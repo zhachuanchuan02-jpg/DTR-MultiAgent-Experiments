@@ -1,0 +1,5 @@
+{"items":[{"name":"DtrGoal","binders":"(n : ℕ)","goal":"n + 0 = n","body":"  rfl"}],"mode":"verify"}
+{"items":[{"name":"DtrGoal","binders":"(a b : ℝ) (ha : 0 < a)","goal":"(b+a)^2=b^2+2*a*b+a^2","body":"  ring"}],"mode":"verify"}
+{"items":[{"name":"DtrLemma11","binders":"(x : ℝ) (h : x = 2)","goal":"x*x = 4","body":"  rw [h]; norm_num"},{"name":"DtrGoal","binders":"(x : ℝ) (h : x = 2)","goal":"x*x+1=5","body":"  linarith [(@DtrLemma11 x h)]"}],"mode":"verify"}
+{"items":[{"name":"DtrGoal","binders":"","goal":"False","body":"  sorry"}],"mode":"verify"}
+{"items":[{"name":"DtrGoal","binders":"(n : ℕ)","goal":"n + 0 = n","body":"  exact True.intro"}],"mode":"verify"}

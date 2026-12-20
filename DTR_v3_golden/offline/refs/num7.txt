@@ -1,0 +1,78 @@
+%% F4811 num
+have he : a+b = c+d := by
+  rcases lt_trichotomy (a+b) (c+d) with h1|h1|h1
+  · nlinarith
+  · exact h1
+  · nlinarith
+rw [he] at h
+omega
+%% F1069 num
+refine ⟨⟨77,1,1,by decide,by decide,by decide,by decide,by decide⟩,?_⟩
+rintro x ⟨a,b,c,ha,hb,hc,he,hx⟩
+omega
+%% F1870 dis
+have hall : ∀ a b c : Fin 10, 0 < a.val → a.val*100+b.val*10+c.val=b.val^c.val-a.val →
+    a.val*100+b.val*10+c.val=127 := by decide +kernel
+exact hall ⟨A,by omega⟩ ⟨B,by omega⟩ ⟨C,by omega⟩ h₀ h₄
+%% F2572 num
+have hs : 4*x*y ≤ (x+y)^2 := by nlinarith [sq_nonneg ((x:ℤ)-y)]
+have he : 4*(x+y)^3=4*(x+y)^2+4*x*y*(3*(x+y)+40) := by linarith
+have hu : x+y ≤ 44 := by
+  have hh := Nat.mul_le_mul_right (3*(x+y)+40) hs
+  by_contra! hu
+  have hl := Nat.mul_le_mul_right ((x+y)^2) hu
+  nlinarith [show 0 < (x+y)^2 by positivity]
+have hd : 3*(x+y)+40 ∣ (x+y)^3-(x+y)^2 := by
+  refine ⟨x*y,?_⟩
+  have hl : (x+y)^3=(x+y)^2+(3*(x+y)+40)*(x*y) := by linarith
+  omega
+have hall : ∀ k : Fin 45, 2 ≤ k.val → 3*k.val+40 ∣ k.val^3-k.val^2 →
+    k.val=8 ∨ k.val=20 ∨ k.val=40 ∨ k.val=44 := by decide +kernel
+have hh : x+y=8 ∨ x+y=20 ∨ x+y=40 ∨ x+y=44 := hall ⟨x+y,by omega⟩ (by change 2≤x+y;omega) hd
+rcases hh with h1|h1|h1|h1 <;> rw [h1] at he <;> norm_num at he
+all_goals
+  have : x < 45 := by omega
+  interval_cases x <;> norm_num at he <;> omega
+%% F2766 num
+have hh : x^6 ≤ 32*(y^3+z^3) := by
+  have h := congrArg (fun t : ℕ => t^3) h1
+  have hq : 2*y*z ≤ y^2+z^2 := by nlinarith [sq_nonneg ((y:ℤ)-z)]
+  linarith [Nat.mul_le_mul_left (y+z) hq]
+have ht : (y^3+z^3)^2 ≤ 2*x^6 := by
+  nlinarith [sq_nonneg ((y:ℤ)^3-z^3)]
+have hk : y^3+z^3 ≤ 64 := by nlinarith
+have hb : x < 4 := by
+  by_contra! hu
+  have hc := Nat.pow_le_pow_left hu 6
+  norm_num at hc
+  omega
+interval_cases x <;> norm_num at * <;> omega
+%% F4906 num
+obtain ⟨hab,hbc⟩ := hle
+have h1 : 1 ≤ b^2*c^2-a := by
+  by_contra! hl
+  have : b^2*c^2 ≤ a := by omega
+  nlinarith [Nat.mul_le_mul_left (a^2) this,show 0 < b^3 by positivity]
+have h2 : a^2 ≤ b^3+c^3 := by
+  have ht : a+1 ≤ b^2*c^2 := by omega
+  linarith [Nat.mul_le_mul_left (a^2) ht]
+have h3 : b^2*c^2 ≤ a+2*b := by
+  apply Nat.le_of_mul_le_mul_left _ (show 0 < a^2 by positivity)
+  nlinarith [Nat.pow_le_pow_left hbc 3,Nat.mul_le_mul_left b (Nat.pow_le_pow_left hab 2)]
+have hc1 : c=1 := by
+  by_contra! hn
+  have ht : 4*b^2 ≤ a+2*b := by nlinarith [Nat.mul_le_mul_left (b^2) (show 4 ≤ c^2 by nlinarith [show 2 ≤ c by omega])]
+  have ha' : 2*b^2 ≤ a := by nlinarith
+  nlinarith [Nat.pow_le_pow_left ha' 2,Nat.pow_le_pow_left hbc 3,Nat.pow_le_pow_right hb (show 3 ≤ 4 by decide),show 0 < b^3 by positivity]
+subst c
+norm_num at h2 h3 h
+have h4 : b^2 ≤ a+b+1 := by
+  apply Nat.le_of_mul_le_mul_left _ (show 0 < a^2 by positivity)
+  nlinarith [Nat.mul_le_mul_left b (Nat.pow_le_pow_left hab 2)]
+have hb1 : b ≤ 4 := by
+  by_contra! hn
+  have ht : 2*b^2 ≤ 3*a := by nlinarith
+  have hs := Nat.mul_le_mul_left (b^3) hn
+  nlinarith [Nat.pow_le_pow_left ht 2,show 1 < b^3 by nlinarith]
+have hu : a ≤ 8 := by nlinarith [Nat.pow_le_pow_left hb1 3]
+interval_cases b <;> interval_cases a <;> norm_num at * <;> omega

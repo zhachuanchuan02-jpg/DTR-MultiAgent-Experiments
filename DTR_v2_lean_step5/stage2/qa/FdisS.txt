@@ -1,0 +1,1 @@
+F0845 {n : ℕ} (hn : n > 0) (h : (n ^ n).divisors.card = 861) : n = 20

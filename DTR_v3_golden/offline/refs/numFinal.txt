@@ -1,0 +1,33 @@
+%% F3361 num
+rintro ⟨x,y,z,hx,hy,hz,he⟩
+have H := fermatLastTheoremFor_iff_int.mp fermatLastTheoremFour
+have h₁ : x ≠ 0 := by omega
+have h₂ : y ≠ 0 := by omega
+have h₃ : z ≠ 0 := by omega
+exact H x y z h₁ h₂ h₃ he
+%% F5222 dis
+let u := Finset.Icc 1 62
+let v := Finset.Icc 2 7
+let t := ((u ×ˢ v).filter (fun p => p.1*p.2^3 ≤ 500)).image (fun p => (p.1,p.1*p.2,p.1*p.2^2,p.1*p.2^3))
+have he : {s : ℕ × ℕ × ℕ × ℕ | ∃ a q : ℕ, a > 0 ∧ q > 0 ∧ q ≥ 2 ∧ a * q ^ 3 ≤ 500 ∧ s = (a, a*q, a*q^2, a*q^3)} = ↑t := by
+  ext s
+  simp only [Set.mem_setOf_eq,t,u,v,Finset.mem_coe,Finset.mem_image,Finset.mem_filter,Finset.mem_product,Finset.mem_Icc]
+  constructor
+  · rintro ⟨a,q,ha,hq,h2,h,rfl⟩
+    have hl := Nat.mul_le_mul_left a (Nat.pow_le_pow_left h2 3)
+    have hu : q ≤ 7 := by
+      by_contra! hi
+      have hp := Nat.mul_le_mul (show 1 ≤ a by omega) (Nat.pow_le_pow_left (show 8 ≤ q by omega) 3)
+      omega
+    exact ⟨(a,q),⟨⟨⟨ha,by dsimp;omega⟩,h2,hu⟩,h⟩,rfl⟩
+  · rintro ⟨⟨a,q⟩,⟨⟨⟨ha,_⟩,hq,_⟩,h⟩,rfl⟩
+    exact ⟨a,q,ha,by dsimp at hq;omega,hq,h,rfl⟩
+rw [he,Set.ncard_coe_finset]
+decide +kernel
+%% F2190 dis
+let s := (Finset.Icc 1000 9999).filter (fun n => (Nat.digits 10 n).toFinset.card < 4)
+have he : {n : ℕ | n ∈ Icc 1000 9999 ∧ (Nat.digits 10 n).toFinset.card < 4} = ↑s := by
+  ext n
+  simp [s]
+rw [he,Set.ncard_coe_finset]
+decide +kernel

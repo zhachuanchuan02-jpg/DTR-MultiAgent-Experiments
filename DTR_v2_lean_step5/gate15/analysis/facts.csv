@@ -1,0 +1,96 @@
+id,arm,r,seat,alias,public,goal,norm,proof_sha,direct
+F0013,on0,5,2,L52,1,"∑ k : Fin n, (x k - a) = 0","∑k:Finn,(xk-a)=0",c8b97a07bb82096f489269e34279ef45349ecab1849c5971328aea716b5ce658,
+F0013,on0,6,1,L61,0,"∑ k : Fin n, (x k - a) = 0","∑k:Finn,(xk-a)=0",378abd5d2507f5330181ecc77ca8cf0c769a42ffa25db51a08473d1d03567c46,
+F0013,on2,5,1,L51,1,"∑ i : Fin n, (x i - a) = 0","∑i:Finn,(xi-a)=0",04d425b6b4ac0cffba45468370a5d7162d02f4340daa14a2e880774dde5c95f4,
+F0013,on2,5,2,L52,1,"∑ k : Fin n, (x k - a) = 0","∑k:Finn,(xk-a)=0",c8b97a07bb82096f489269e34279ef45349ecab1849c5971328aea716b5ce658,
+F0013,on4,6,2,L62,0,"∑ k : Fin n, (x k - a) = 0","∑k:Finn,(xk-a)=0",50fde91f18d01ce053d8c8942d6800fe1a68f2f429de54e82f0ccd2e4dd65848,
+F0013,off0,5,4,L54,1,"∑ k : Fin n, (x k - (∑ i : Fin n, x i / n)) = 0","∑k:Finn,(xk-(∑i:Finn,xi/n))=0",cfeff3e5600b03fe5089228d67c953527d4045ccadcad32d35860f8958012988,
+F0013,off2,4,1,L41,1,"∑ i : Fin n, |x i - a| ≥ 0","∑i:Finn,|xi-a|≥0",e8264821cdad5063cc5c2c8d5baf86609effe4faa89828c2e7f2b6e418a0e57b,
+F0013,off2,5,3,L53,1,"∑ k : Fin n, (x k - a) = 0","∑k:Finn,(xk-a)=0",ae3414b45bd47e2c32fb951667756597052c3d61f73e13c902a0322915513dfe,
+M159,on0,5,2,L52,1,"∀ n : ℕ, Nat.gcd (n + 7) (2 * n + 1) ∣ 13","∀n:ℕ,Nat.gcd(n+7)(2*n+1)∣13",aeb1841f4b290a029e020a022988c05aebe8477dfc90c40751fc587a7455781f,
+M159,on0,6,2,L62,0,"∀ n : ℕ, Nat.gcd (n + 7) (2 * n + 1) ∣ 13","∀n:ℕ,Nat.gcd(n+7)(2*n+1)∣13",f139fdda4b93a332fb90972d06a1b0021e9616fb09da0741ce2d25743de1bb00,
+M159,on0,6,3,L63,0,"∀ n : ℕ, Nat.gcd (n + 7) (2 * n + 1) ∣ 13","∀n:ℕ,Nat.gcd(n+7)(2*n+1)∣13",e33140cb74dc14ad950444ba88daedfaf28582d5c2c77f83d6b493225e91bf34,
+M159,on2,5,2,L52,1,"∀ n : ℕ, Nat.gcd (n + 7) (2 * n + 1) ∣ 13","∀n:ℕ,Nat.gcd(n+7)(2*n+1)∣13",aeb1841f4b290a029e020a022988c05aebe8477dfc90c40751fc587a7455781f,
+M159,on2,6,2,L62,0,"∀ n : ℕ, Nat.gcd (n + 7) (2 * n + 1) ∣ 13","∀n:ℕ,Nat.gcd(n+7)(2*n+1)∣13",f139fdda4b93a332fb90972d06a1b0021e9616fb09da0741ce2d25743de1bb00,
+M159,off0,6,1,L61,0,"∀ n : ℕ, (n + 7).gcd (2 * n + 1) ∣ 13","∀n:ℕ,(n+7).gcd(2*n+1)∣13",77020bb5dbcc0254e3914814ceb8167119ea5b9ada613b870d9c4fd1d3cb427a,
+M159,off0,6,2,L62,0,"∀ n : ℕ, Nat.gcd (n + 7) (2 * n + 1) ∣ 13","∀n:ℕ,Nat.gcd(n+7)(2*n+1)∣13",f139fdda4b93a332fb90972d06a1b0021e9616fb09da0741ce2d25743de1bb00,
+M159,off2,6,2,L62,0,"∀ n : ℕ, Nat.gcd (n + 7) (2 * n + 1) ∣ 13","∀n:ℕ,Nat.gcd(n+7)(2*n+1)∣13",f139fdda4b93a332fb90972d06a1b0021e9616fb09da0741ce2d25743de1bb00,
+M159,off4,6,4,L64,0,"∀ n : ℕ, 2 * (n + 7) - (2 * n + 1) = 13","∀n:ℕ,2*(n+7)-(2*n+1)=13",5914037e37e0eeb000ed101cc09c40c1b0d94ff5596298c4beefb4f4522053f5,
+F0137,prefix,1,3,L13,0,"∀ a b : ℕ, a + 1 = b → Nat.Coprime a b","∀ab:ℕ,a+1=b→Nat.Coprimeab",a52e137efd2c57b363a3ece8d244639c37f9a14312a2f35406df250218aa9f08,
+F0137,prefix,2,3,L23,1,"∀ n : ℕ, 1 ≤ n → n ≤ 100 → 1 ≤ (n + 1) / 2 ∧ (n + 1) / 2 ≤ 50","∀n:ℕ,1≤n→n≤100→1≤(n+1)/2∧(n+1)/2≤50",d7b325b9772ae90ad372d0370718b2b49f6ea8d3113e08d91a302e26221f2f75,
+F0137,prefix,3,2,L32,0,"∀ a : ℕ, Nat.Coprime a (a + 1)","∀a:ℕ,Nat.Coprimea(a+1)",34fa99a8bfcec1949aea6ed17af537ece34b888f853705c0745a55f0cfd9952e,
+F0137,on0,5,2,L52,1,"∀ n : ℕ, 1 ≤ n → n ≤ 100 → 1 ≤ (n + 1) / 2 ∧ (n + 1) / 2 ≤ 50","∀n:ℕ,1≤n→n≤100→1≤(n+1)/2∧(n+1)/2≤50",fa2d4278771353b1d9275a2640920dcc346b132b32a35f83d4204eafd11b2d55,
+F0137,on0,6,2,L62,0,"∀ (s : Finset ℕ) (f : ℕ → ℕ), s.image f ⊆ Finset.Icc 1 50 → (s.image f).card ≤ 50","∀(s:Finsetℕ)(f:ℕ→ℕ),s.imagef⊆Finset.Icc150→(s.imagef).card≤50",87fbfeda1caf5fefdd0bc5a0105e2b27736678f4764784dd1d27bfd11b6947ff,
+F0137,on2,4,1,L41,1,"∀ a b : ℕ, 1 ≤ a → a ≤ 100 → 1 ≤ b → b ≤ 100 → (a + 1) / 2 = (b + 1) / 2 → a ≠ b → Nat.Coprime a b","∀ab:ℕ,1≤a→a≤100→1≤b→b≤100→(a+1)/2=(b+1)/2→a≠b→Nat.Coprimeab",a7cdde30c5863d001c73ea09714ca2bd76f98ce5fcce3ba2b2bade4dfe0cebcd,
+F0137,on2,4,2,L42,1,"∀ a b : ℕ, a + 1 = b → Nat.Coprime a b","∀ab:ℕ,a+1=b→Nat.Coprimeab",8e609ca581d440d12583914fd01b1a6d2ba88a70100f6a8e407ddc49f5f832e0,
+F0137,on2,4,3,L43,1,"∀ n : ℕ, 1 ≤ n → n ≤ 100 → 1 ≤ (n + 1) / 2 ∧ (n + 1) / 2 ≤ 50","∀n:ℕ,1≤n→n≤100→1≤(n+1)/2∧(n+1)/2≤50",1ec8995c66deee6ab396bb6cc6f7fb1ce3c11dd79225a187eb824effb5c54f92,
+F0137,on2,4,4,L44,1,"∀ n : ℕ, n ∈ Finset.Icc 1 100 → (n + 1) / 2 ∈ Finset.Icc 1 50","∀n:ℕ,n∈Finset.Icc1100→(n+1)/2∈Finset.Icc150",a9cf5956dc1a637d783620b3117a2da2efd2da315805604484b3a52ba263c298,
+F0137,on2,5,3,L53,1,"∀ (s : Finset ℕ) (f : ℕ → ℕ), Set.InjOn f (↑s) → (Finset.image f s).card = s.card","∀(s:Finsetℕ)(f:ℕ→ℕ),Set.InjOnf(↑s)→(Finset.imagefs).card=s.card",3a5d816eb84c8a1be7c685408fb9e55b51dcba98adde5365c19e43632aba455b,
+F0137,on4,4,3,L43,1,"∀ n : ℕ, Nat.Coprime n (n + 1)","∀n:ℕ,Nat.Coprimen(n+1)",620fb9acef265f0347ee0caadd682b6f31b6ab463aa8a5fa63fef9864bca061a,
+F0137,on4,4,4,L44,1,"∀ a b : ℕ, (a + 1) / 2 = (b + 1) / 2 → a = b ∨ a + 1 = b ∨ b + 1 = a","∀ab:ℕ,(a+1)/2=(b+1)/2→a=b∨a+1=b∨b+1=a",9a812925a9d661dfb74919d0b56610a7a509e91a9f6eddcf5ceca5b9eff5b8a9,
+F0137,on4,5,1,L51,1,"∀ a b : ℕ, Nat.Coprime a b → Nat.Coprime b a","∀ab:ℕ,Nat.Coprimeab→Nat.Coprimeba",d7cb9997fb43f5c61374560d5c182fb495cc909d57bf1f6969f054808e7dc030,
+F0137,on4,5,2,L52,1,"∀ a b : ℕ, (a + 1) / 2 = (b + 1) / 2 → a ≠ b → Nat.Coprime a b","∀ab:ℕ,(a+1)/2=(b+1)/2→a≠b→Nat.Coprimeab",aa43c7169729fbe0c4825e54bfa3de44d4cab2031275d4a9e6047d64b46c8002,"L43,L44"
+F0137,on4,5,3,L53,1,"∀ a b : ℕ, (a + 1) / 2 = (b + 1) / 2 → a = b ∨ a + 1 = b ∨ b + 1 = a","∀ab:ℕ,(a+1)/2=(b+1)/2→a=b∨a+1=b∨b+1=a",ddf2be9c608abc353c9f639330537ce01917f889cb92ab8a643cd579a83d6838,L44
+F0137,on4,5,4,L54,0,"∀ a b : ℕ, (a + 1) / 2 = (b + 1) / 2 → a = b ∨ a + 1 = b ∨ b + 1 = a","∀ab:ℕ,(a+1)/2=(b+1)/2→a=b∨a+1=b∨b+1=a",87e46cba7194bbf484bb8e8c29e29453d32631d95d813fa1f5edfa7138188da5,L44
+F0137,on4,6,4,L64,0,"∀ a b : ℕ, (a + 1) / 2 = (b + 1) / 2 → a ≠ b → Nat.Coprime a b","∀ab:ℕ,(a+1)/2=(b+1)/2→a≠b→Nat.Coprimeab",bcf3ab2e69a4312c49580b4181fd60bc8a390f09f2e4a61b2327cb9cfa1a8971,L52
+F0137,off0,4,1,L41,1,"∀ a b : ℕ, b = a + 1 → Nat.Coprime a b","∀ab:ℕ,b=a+1→Nat.Coprimeab",8fe8789e6815e3a3fcf920133380484f1eda85e9bda161615295db21e758f732,
+F0137,off0,4,2,L42,1,"∀ a b : ℕ, Nat.Coprime a (a + 1) → Nat.Coprime (a + 1) a","∀ab:ℕ,Nat.Coprimea(a+1)→Nat.Coprime(a+1)a",7d65ed13acc3d23f3214ea5bc6be456b4b4b86841133e3d8d38d485d6bb8a4d1,
+F0137,off0,5,2,L52,1,"∀ a b : ℕ, Nat.Coprime a (a + 1) → Nat.Coprime (a + 1) a","∀ab:ℕ,Nat.Coprimea(a+1)→Nat.Coprime(a+1)a",1d3a30a159391d82143340de15815f3897db69f5cd90ec32c84493720b68f09e,
+F0137,off0,5,3,L53,1,"∀ (s : Finset ℕ) (f : ℕ → ℕ), Set.InjOn f (↑s) → (s.image f).card = s.card","∀(s:Finsetℕ)(f:ℕ→ℕ),Set.InjOnf(↑s)→(s.imagef).card=s.card",9b64e56a83471f4609d39a49387b60f79e054f886887bc5aa43e8e51bc81e1c1,
+F0137,off0,6,3,L63,0,"∀ a b : ℕ, 1 ≤ a → a ≤ 100 → 1 ≤ b → b ≤ 100 → (a + 1) / 2 = (b + 1) / 2 → a = b ∨ a + 1 = b ∨ b + 1 = a","∀ab:ℕ,1≤a→a≤100→1≤b→b≤100→(a+1)/2=(b+1)/2→a=b∨a+1=b∨b+1=a",5b4268afcd960b3f94c5234e02104bf25827c55296ad0bf6b43a072cb286dbb9,
+F0137,off0,6,4,L64,0,"∀ m n : ℕ, m + 1 = n ∨ n + 1 = m → Nat.Coprime m n","∀mn:ℕ,m+1=n∨n+1=m→Nat.Coprimemn",e8b19e56b164dceab1d68fd0380f5b4e8700377826e9bc50d289e8cd2f29b1df,
+F0137,off2,4,1,L41,1,"∀ n : ℕ, Nat.Coprime n (n + 1)","∀n:ℕ,Nat.Coprimen(n+1)",cc884b608a9e3749eb92367d9be292bc28a8120d9a6db40cbe0a04c67b120205,
+F0137,off2,4,2,L42,1,"∀ a b : ℕ, a + 1 = b → Nat.Coprime a b","∀ab:ℕ,a+1=b→Nat.Coprimeab",2d2ae0aa65b90a374e4c43802486fc28c8649d673b18d68448058a0ca0d2cef1,
+F0137,off2,4,3,L43,1,"∀ n : ℕ, 1 ≤ n → n ≤ 100 → 1 ≤ (n + 1) / 2 ∧ (n + 1) / 2 ≤ 50","∀n:ℕ,1≤n→n≤100→1≤(n+1)/2∧(n+1)/2≤50",1ec8995c66deee6ab396bb6cc6f7fb1ce3c11dd79225a187eb824effb5c54f92,
+F0137,off2,4,4,L44,1,"∀ k : ℕ, Nat.Coprime k (k + 1)","∀k:ℕ,Nat.Coprimek(k+1)",34aa8315999daddd1f1016314e8e9ea6c82ac995ced5537710e04b3d0b3f3e77,
+F0137,off2,5,2,L52,1,(Finset.Icc 1 50).card = 50,(Finset.Icc150).card=50,db49f00743fff0678079b25dcef129a2958362627bac248aa35a6972788fac21,
+F0137,off2,5,3,L53,1,"∀ a b : ℕ, 1 ≤ a → a ≤ 100 → 1 ≤ b → b ≤ 100 → (a + 1) / 2 = (b + 1) / 2 → a = b ∨ a + 1 = b ∨ b + 1 = a","∀ab:ℕ,1≤a→a≤100→1≤b→b≤100→(a+1)/2=(b+1)/2→a=b∨a+1=b∨b+1=a",1b6a5cff0f7666020a94d351fa4c138030024b90870fd5f9ee7cdc157106f6cb,
+F0137,off2,6,1,L61,0,"∀ a b : ℕ, (a + 1) / 2 = (b + 1) / 2 → a ≤ b + 1 → b ≤ a + 1 → a = b ∨ a + 1 = b ∨ b + 1 = a","∀ab:ℕ,(a+1)/2=(b+1)/2→a≤b+1→b≤a+1→a=b∨a+1=b∨b+1=a",bf89fd8385d027ab5090639245caa574224cd8a8b04fd43893b97643be2456c3,
+F0137,off4,4,1,L41,1,"∀ m n : ℕ, 1 ≤ m → m ≤ 100 → 1 ≤ n → n ≤ 100 → (m + 1) / 2 = (n + 1) / 2 → m = n ∨ m + 1 = n ∨ n + 1 = m","∀mn:ℕ,1≤m→m≤100→1≤n→n≤100→(m+1)/2=(n+1)/2→m=n∨m+1=n∨n+1=m",733d2fa7abe7e0808ddef8cbbc43e4f9a34df0ba97c782e7010d55c5cb830ed7,
+F0137,off4,4,2,L42,1,"∀ n : ℕ, 1 ≤ n → n ≤ 100 → 1 ≤ (n + 1) / 2 ∧ (n + 1) / 2 ≤ 50","∀n:ℕ,1≤n→n≤100→1≤(n+1)/2∧(n+1)/2≤50",06af85fe98ccd7a858dce3ac6a3a819dd9f8b6cc18fb8810a9f5e54d46b9b54c,
+F0137,off4,4,4,L44,1,"∀ n : ℕ, Nat.Coprime n (n + 1)","∀n:ℕ,Nat.Coprimen(n+1)",f616f911a45a3143861c9caf5e968ebbeb486eee2d434a417e1cd55df59b4a70,
+F0137,off4,5,1,L51,1,"∀ m n : ℕ, 1 ≤ m → m ≤ 100 → 1 ≤ n → n ≤ 100 → (m + 1) / 2 = (n + 1) / 2 → m = n ∨ m + 1 = n ∨ n + 1 = m","∀mn:ℕ,1≤m→m≤100→1≤n→n≤100→(m+1)/2=(n+1)/2→m=n∨m+1=n∨n+1=m",9d170827bba452dd58472d92db2e9ad1fc1ea3c6066968bafe50103a7d101c96,
+F0137,off4,5,3,L53,1,"∀ a b : ℕ, 1 ≤ a → a ≤ 100 → 1 ≤ b → b ≤ 100 → a ≠ b → (a + 1) / 2 = (b + 1) / 2 → Nat.Coprime a b","∀ab:ℕ,1≤a→a≤100→1≤b→b≤100→a≠b→(a+1)/2=(b+1)/2→Nat.Coprimeab",5b7fb50d04acf8d4c57d28e1cd79592aa4a16161c05e787e021e67c75ceffac2,
+F0137,off4,6,1,L61,0,"∀ m n : ℕ, 1 ≤ m → m ≤ 100 → 1 ≤ n → n ≤ 100 → (m + 1) / 2 = (n + 1) / 2 → m = n ∨ m + 1 = n ∨ n + 1 = m","∀mn:ℕ,1≤m→m≤100→1≤n→n≤100→(m+1)/2=(n+1)/2→m=n∨m+1=n∨n+1=m",88ffa5ef10baee403ceb65ead713b7983bfcbbd082311c52787039105068e2f2,L41
+F0137,off4,6,3,L63,0,"∀ a b : ℕ, 1 ≤ a → a ≤ 100 → 1 ≤ b → b ≤ 100 → a ≠ b → (a + 1) / 2 = (b + 1) / 2 → Nat.Coprime a b","∀ab:ℕ,1≤a→a≤100→1≤b→b≤100→a≠b→(a+1)/2=(b+1)/2→Nat.Coprimeab",e5c4307195566c98c38a9de543404ddae40cb98fa25a7fde01f98ce04605182e,L53
+F2634,prefix,1,4,L14,0,Nat.Prime (1 ^ 4 + 4 * 1 ^ 4),Nat.Prime(1^4+4*1^4),6f0c41725a5030db99af9b4dcc35b318cf1f3518f6f8622b7c0de2f83259bcd7,
+F2634,prefix,2,1,L21,1,(a - b) ^ 2 + b ^ 2 = 1 → a = 1 ∧ b = 1,(a-b)^2+b^2=1→a=1∧b=1,f4677e90a73881afbc1e8808c2b152733c91d69e79a9ceb0b941b1fd91eb3394,
+F2634,prefix,2,4,L24,1,(a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ) → a = 1 ∧ b = 1,(a:ℤ)^2+2*(b:ℤ)^2=1+2*(a:ℤ)*(b:ℤ)→a=1∧b=1,a5061acd69a8cec1f57421d510a1033beb6fb4f4dde143a6353ed3dab1579cd8,
+F2634,prefix,3,4,L34,0,a ^ 2 + 2 * b ^ 2 - 2 * a * b = 1 → a = 1 ∧ b = 1,a^2+2*b^2-2*a*b=1→a=1∧b=1,aae4e9eec227a8266084ebc1e72e8c0ebf6945ef0e970ee54bca14d8122d544d,L24
+F2634,on0,4,1,L41,1,(a - b) ^ 2 + b ^ 2 = 1 → a = 1 ∧ b = 1,(a-b)^2+b^2=1→a=1∧b=1,220fc3eba75d96b3934ef401761708edc137fbdb88faf6923d3c735bf6508043,L21
+F2634,on0,5,4,L54,1,2 * a * b ≤ a ^ 2 + 2 * b ^ 2,2*a*b≤a^2+2*b^2,9636000e5562b0e00c2f14359b8218acae7852290d06648cd7ba51fe55d4e1d4,
+F2634,on0,6,1,L61,0,(a - b) ^ 2 + b ^ 2 = 1 → a = 1 ∧ b = 1,(a-b)^2+b^2=1→a=1∧b=1,33aa0aa9f395b03857aa4d6684788bda5bf19cc9292226ffbf925336dc952ed6,
+F2634,on2,4,3,L43,1,b ≤ a → a ^ 4 + 4 * b ^ 4 = ((a - b) ^ 2 + b ^ 2) * (a ^ 2 + 2 * a * b + 2 * b ^ 2),b≤a→a^4+4*b^4=((a-b)^2+b^2)*(a^2+2*a*b+2*b^2),69ff9475963717647194df2ea336b93415bd2e7c9eec5e55dcca7e05f3c07bcd,
+F2634,on2,4,4,L44,1,(a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ) → a = 1 ∧ b = 1,(a:ℤ)^2+2*(b:ℤ)^2=1+2*(a:ℤ)*(b:ℤ)→a=1∧b=1,09e4cf1fe3ee562eb4b3cbd755555c8ae133de253dec09b3f324fd4071017bc9,L24
+F2634,on2,5,3,L53,1,0 < a → 0 < b → 1 < a ^ 2 + 2 * a * b + 2 * b ^ 2,0<a→0<b→1<a^2+2*a*b+2*b^2,6ba60fba63407267332299b387e6cf9802b85cde5e62284f5155966837872a99,
+F2634,on2,6,2,L62,0,(a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ) → a = 1 ∧ b = 1,(a:ℤ)^2+2*(b:ℤ)^2=1+2*(a:ℤ)*(b:ℤ)→a=1∧b=1,632d2ddc01494bc61db35f3bed681f685d4a48278519e4c990f83c40d43ee563,L44
+F2634,on2,6,4,L64,0,a ^ 2 + 2 * b ^ 2 - 2 * a * b = 1 → a = 1 ∧ b = 1,a^2+2*b^2-2*a*b=1→a=1∧b=1,eeace380ae90619a2c8ebd10ff13853fdef9467bc0f20bae32c4378252d88a5f,L34
+F2634,on4,4,3,L43,1,"∀ x y : ℕ, x ^ 2 + y ^ 2 = 1 → 0 < y → y = 1 ∧ x = 0","∀xy:ℕ,x^2+y^2=1→0<y→y=1∧x=0",985fd35be271cccb489de698f3e89eff243c33a21285462d48120ec20d4bb4fe,
+F2634,on4,5,3,L53,0,"∀ x y : ℕ, x ^ 2 + y ^ 2 = 1 → 0 < x → x = 1 ∧ y = 0","∀xy:ℕ,x^2+y^2=1→0<x→x=1∧y=0",01f344cb8308a8a9b608a50e2588938b543cd0a06c340ab8e33b9122cd0539fc,L43
+F2634,on4,6,2,L62,0,(a ^ 2 + 2 * b ^ 2 + 2 * a * b = 1) → False,(a^2+2*b^2+2*a*b=1)→False,63b61f5625f8eac7a4af8a29ff58e5aed550dc373c2ca1f1b6b6046ce5c3824f,
+F2634,off0,4,1,L41,1,0 < b → 1 < (a + b) ^ 2 + b ^ 2,0<b→1<(a+b)^2+b^2,863171aabdf11cda475347b12cd2006f7acb132697898c3eba88d0c4665f23e9,
+F2634,off0,4,2,L42,1,(a - b) ^ 2 + b ^ 2 = 1 → a = 1 ∧ b = 1,(a-b)^2+b^2=1→a=1∧b=1,f506eae65db2113cb4b793f9d9b998bac72abd0342b561c9d330b7d6e6a450f3,L21
+F2634,off0,4,4,L44,1,(a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ) → a = 1 ∧ b = 1,(a:ℤ)^2+2*(b:ℤ)^2=1+2*(a:ℤ)*(b:ℤ)→a=1∧b=1,09e4cf1fe3ee562eb4b3cbd755555c8ae133de253dec09b3f324fd4071017bc9,L24
+F2634,off0,5,1,L51,1,0 < a → 0 < b → 1 < (a + b) ^ 2 + b ^ 2,0<a→0<b→1<(a+b)^2+b^2,f44238152305d1e42bf53e340bbf0292eaa62e120eda4fa50b3433eb717fceb8,
+F2634,off0,5,3,L53,1,2 * a * b ≤ a ^ 2 + 2 * b ^ 2,2*a*b≤a^2+2*b^2,37450205dd8a49388920a20587bb74b4f14d7adf8515d5f89109c02bbf8a9285,
+F2634,off0,5,4,L54,0,(a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ) → a = 1 ∧ b = 1,(a:ℤ)^2+2*(b:ℤ)^2=1+2*(a:ℤ)*(b:ℤ)→a=1∧b=1,937c3a4be666c3b76a4c625f23e34ca01a08ee8e50d887b470d0843d0d91aefa,L44
+F2634,off0,6,1,L61,0,(a - b) ^ 2 + b ^ 2 = 1 → a = 1 ∧ b = 1,(a-b)^2+b^2=1→a=1∧b=1,2233fe08d6eeb4610854d46f2f780503e9fa19b445df2d7e7f906379dd0ba8cb,L21
+F2634,off0,6,4,L64,0,(a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ) → a = 1 ∧ b = 1,(a:ℤ)^2+2*(b:ℤ)^2=1+2*(a:ℤ)*(b:ℤ)→a=1∧b=1,78288857a381e37c01d61ba0a31e1912a936a561978eebfd6f3615edd74dea79,L44
+F2634,off2,4,2,L42,1,(a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ) → a = 1 ∧ b = 1,(a:ℤ)^2+2*(b:ℤ)^2=1+2*(a:ℤ)*(b:ℤ)→a=1∧b=1,50eee86e2299ced6e4169a3a6ca8fe389e9f14ba351836893066b5b775aa6d04,L24
+F2634,off2,4,4,L44,1,(a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ) → a = 1 ∧ b = 1,(a:ℤ)^2+2*(b:ℤ)^2=1+2*(a:ℤ)*(b:ℤ)→a=1∧b=1,09e4cf1fe3ee562eb4b3cbd755555c8ae133de253dec09b3f324fd4071017bc9,L24
+F2634,off2,5,1,L51,1,(a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ) → a = 1 ∧ b = 1,(a:ℤ)^2+2*(b:ℤ)^2=1+2*(a:ℤ)*(b:ℤ)→a=1∧b=1,e6098f43b70d99088a00ea3b71c89164dd8a204d12c4a93da636cb0b98f33dbd,L24
+F2634,off2,5,2,L52,1,(a - b) ^ 2 + b ^ 2 = 1 → a = 1 ∧ b = 1,(a-b)^2+b^2=1→a=1∧b=1,1c22154b2044ce9b4f0e20c02398dfe7917a9f3bbe999cb6ecf7ebf444cc0e97,L21
+F2634,off2,5,3,L53,1,2 * a * b ≤ a ^ 2 + 2 * b ^ 2,2*a*b≤a^2+2*b^2,37450205dd8a49388920a20587bb74b4f14d7adf8515d5f89109c02bbf8a9285,
+F2634,off2,5,4,L54,0,(a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ) → a = 1 ∧ b = 1,(a:ℤ)^2+2*(b:ℤ)^2=1+2*(a:ℤ)*(b:ℤ)→a=1∧b=1,937c3a4be666c3b76a4c625f23e34ca01a08ee8e50d887b470d0843d0d91aefa,L44
+F2634,off2,6,1,L61,0,(a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ) → a = 1 ∧ b = 1,(a:ℤ)^2+2*(b:ℤ)^2=1+2*(a:ℤ)*(b:ℤ)→a=1∧b=1,91629abdf1822fdd0aca92296b7b70bb540eb3cd0f44632b53d35b71a0959930,L24
+F2634,off2,6,2,L62,0,(a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ) → a = 1 ∧ b = 1,(a:ℤ)^2+2*(b:ℤ)^2=1+2*(a:ℤ)*(b:ℤ)→a=1∧b=1,aca407b2705759597be90621ff410f356b15a2e76664021004d796e91ff58f0b,L42
+F2634,off2,6,3,L63,0,(a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ) → a = 1 ∧ b = 1,(a:ℤ)^2+2*(b:ℤ)^2=1+2*(a:ℤ)*(b:ℤ)→a=1∧b=1,9dd36c85e6425718780e6d87b55a3440db7d7baf18d3fb458d4f84ffbb9979b0,L24
+F2634,off2,6,4,L64,0,(a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ) → a = 1 ∧ b = 1,(a:ℤ)^2+2*(b:ℤ)^2=1+2*(a:ℤ)*(b:ℤ)→a=1∧b=1,78288857a381e37c01d61ba0a31e1912a936a561978eebfd6f3615edd74dea79,L44
+F2634,off4,5,1,L51,1,(a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ) → 0 < b → a = 1 ∧ b = 1,(a:ℤ)^2+2*(b:ℤ)^2=1+2*(a:ℤ)*(b:ℤ)→0<b→a=1∧b=1,dfc49c2be899454c23a97a6e938761fae74281b98856f2436733b34c5a887d05,
+F2634,off4,5,2,L52,1,"∀ a b : ℕ, ∃ d : ℕ, (a = b + d ∨ b = a + d) ∧ a ^ 4 + 4 * b ^ 4 = (d ^ 2 + b ^ 2) * (a ^ 2 + 2 * a * b + 2 * b ^ 2)","∀ab:ℕ,∃d:ℕ,(a=b+d∨b=a+d)∧a^4+4*b^4=(d^2+b^2)*(a^2+2*a*b+2*b^2)",dda45ed86bbcdc6e9d238bfe8251c72d480ca2e7e259d8788731e414b14ab5b6,
+F2634,off4,5,3,L53,1,(a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 - 2 * (a : ℤ) * (b : ℤ) = 1 → a = 1 ∧ b = 1,(a:ℤ)^2+2*(b:ℤ)^2-2*(a:ℤ)*(b:ℤ)=1→a=1∧b=1,89695afc1565e4855be0f524d7c283a7e2311fdf95c209d1cfe0308b46130b8f,L24
+F2634,off4,6,2,L62,0,(a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ) → a = 1 ∧ b = 1,(a:ℤ)^2+2*(b:ℤ)^2=1+2*(a:ℤ)*(b:ℤ)→a=1∧b=1,833772d6b3bb42fb2290702d3639ec7217b84ac00abe4e7950f177d0232504c3,L24
+M017,prefix,2,3,L23,1,"∀ n : ℕ, ∏ k ∈ Finset.Icc (1 : ℕ) n, ((4 : ℝ) * k + 4) / (4 * k) = (n + 1 : ℝ)","∀n:ℕ,∏k∈Finset.Icc(1:ℕ)n,((4:ℝ)*k+4)/(4*k)=(n+1:ℝ)",6818f9c8ce56367ba9af5bf5b20441ff5a5010b20908419853d579248561a5e2,
+M017,prefix,3,2,L32,0,"∀ n : ℕ, 1 ≤ 1 + n","∀n:ℕ,1≤1+n",f58c02ab45a8be76c543a5f20b6ce3bb9edf2bcada12014e154b928eb77820f5,
+M017,prefix,3,3,L33,0,(501 : ℝ) + 1 = 502,(501:ℝ)+1=502,d6c0a1578f02676046363a378a5b4913b577cf8c35131071143a1b94bfc78dab,
+F2864,prefix,3,3,L33,0,(a : ℝ) ^ 2 - 4 * (b : ℝ) ≤ 0,(a:ℝ)^2-4*(b:ℝ)≤0,a868e267ec7da4873734942a965f1093fe4e8959b0a7b9ea17e001bd89947627,

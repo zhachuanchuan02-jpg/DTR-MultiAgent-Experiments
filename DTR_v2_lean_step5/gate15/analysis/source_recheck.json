@@ -1,0 +1,28 @@
+{
+  "locked_inputs": true,
+  "selected": 8,
+  "screened": 8,
+  "results": {
+    "pass": 8
+  },
+  "normalized_answer_wrappers": 4,
+  "source_match_count": 8,
+  "distribution": {
+    "F": 4,
+    "M": 4
+  },
+  "partitions_disjoint": true,
+  "n_sent": 8,
+  "held_out_sent": 0,
+  "request_count": 384,
+  "static_policy": [
+    "simp",
+    "omega",
+    "linarith",
+    "ring",
+    "norm_num",
+    "nlinarith",
+    "positivity",
+    "rfl"
+  ]
+}

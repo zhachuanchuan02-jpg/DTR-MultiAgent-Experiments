@@ -1,0 +1,110 @@
+%% F4324 alg
+rw [hl,hd]
+norm_num
+%% F0695 alg
+have s₁ := sq_nonneg (x+2*y+2*z)
+have s₂ := sq_nonneg (y-2*z)
+linarith
+%% F1675 alg
+have hs : x+y ≠ 0 := by
+  intro h
+  rw [h,div_zero] at h1
+  norm_num at h1
+rw [div_eq_iff hs] at h1 h2
+have h : (x+y) * (x+y-3) = 0 := by
+  linear_combination ((-5*x-4*y)/40)*h1 - h2/20
+have := (mul_eq_zero.mp h).resolve_left hs
+linarith
+%% F2090 alg
+rw [show z = -x-y by linarith]
+linarith [sq_nonneg ((x-y)*(x+2*y)*(2*x+y))]
+%% F1688 alg
+rw [div_eq_iff (ne_of_gt h₁)]
+linarith
+%% F0044 alg
+have hs := sq_nonneg (a-b-3*(a+c))
+linarith
+%% F3815 alg
+constructor
+· intro h
+  have hx : x = -1 := by nlinarith [sq_nonneg (x+2*y-1)]
+  have hy : y = 1 := by nlinarith [sq_nonneg (2*x+y+1)]
+  rw [hx,hy]
+· intro h
+  simp at h
+  rw [h.1,h.2]
+  norm_num
+%% F3927 alg
+by_cases h₁ : 2*x+6 = 0
+· rw [show x = -3 by linarith]; norm_num
+by_cases h₂ : 5*x+5 = 0
+· rw [show x = -1 by linarith]; norm_num
+have eq : (x / (2 * x + 6) - 2 / (5 * x + 5)) * (10 * x ^ 2 + 40 * x + 30) = 5*x^2 + x - 12 := by
+  rw [show 10*x^2+40*x+30 = (2*x+6)*(5*x+5) by ring,sub_mul,
+      ← mul_assoc,div_mul_cancel₀ _ h₁,mul_comm (2*x+6),← mul_assoc,div_mul_cancel₀ _ h₂]
+  ring
+rw [eq]
+constructor <;> intro h <;> linarith
+%% F4107 alg
+rw [h₁] at h₀
+linarith
+%% F2631 alg
+have he : r^2*h = 98/9 := by
+  apply mul_left_cancel₀ Real.pi_ne_zero
+  linarith
+rw [hrh] at he
+have h : (h-2)*(9*h^2+24*h+49) = 0 := by linarith
+have h' := (mul_eq_zero.mp h).resolve_right (by positivity)
+constructor <;> linarith
+%% F3923 alg
+have hx : x = 9 := by nlinarith [sq_nonneg (y+2)]
+have hy : y = -2 := by nlinarith [sq_nonneg (x-9)]
+exact ⟨hx,hy,by linarith⟩
+%% F4442 alg
+have h' : 8 < a^2 := by
+  by_contra! h'
+  have : a ≥ 3 := by nlinarith [mul_le_mul_of_nonneg_left h' ha.le]
+  nlinarith
+rintro ⟨x,hx⟩
+nlinarith [sq_nonneg (2*x+a)]
+%% F3968 alg
+rw [hx,hy]
+field_simp
+ring
+%% F2600 alg
+constructor
+· intro h; linarith
+· rintro rfl; norm_num
+%% F3944 alg
+constructor
+· intro h
+  constructor
+  · nlinarith [sq_nonneg (y+2)]
+  · nlinarith [sq_nonneg (x-1)]
+· rintro ⟨rfl,rfl⟩
+  norm_num
+%% F5159 alg
+have he : (x*y)^2 = (1/6:ℝ)^2 := by
+  linarith [congrArg (fun a : ℝ => a^2) h1]
+exact (sq_eq_sq₀ (mul_pos hx hy).le (by norm_num)).mp he
+%% F1272 alg
+have h := congrArg (fun a : ℝ => 4*a*x) hx
+linarith [sq_nonneg (2*x^2+p)]
+%% F4598 alg
+by_cases h' : 3 ≤ a+b+c
+· nlinarith [sq_nonneg (a-b),sq_nonneg (b-c),sq_nonneg (a-c)]
+by_cases h₁ : a ≤ 1
+· nlinarith [mul_le_mul_of_nonneg_right h₁ (mul_pos hb hc).le, sq_nonneg (b-c)]
+by_cases h₂ : b ≤ 1
+· nlinarith [mul_le_mul_of_nonneg_right h₂ (mul_pos ha hc).le, sq_nonneg (a-c)]
+have h₃ : c ≤ 1 := by linarith
+nlinarith [mul_le_mul_of_nonneg_right h₃ (mul_pos ha hb).le, sq_nonneg (a-b)]
+%% F4155 alg
+obtain ⟨n,hn,rfl⟩ := ha
+have h : (1 : ℝ) < n := by exact_mod_cast hn
+have hl : (0:ℝ) < 1 / (n:ℝ) := by positivity
+have hu : (1:ℝ) / n < 1 := (div_lt_self zero_lt_one h)
+constructor
+· nlinarith
+· rw [lt_div_iff₀ hl]
+  nlinarith

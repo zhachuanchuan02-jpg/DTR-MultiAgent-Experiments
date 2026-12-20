@@ -1,0 +1,181 @@
+F0025 (a : Fin 2011 → ℝ) (ha : StrictMono a) (ha' : ∀ i, 0 < a i) : ∃ i j, i < j ∧ a j - a i < ((1 + a i) * (1 + a j)) / 2010
+F0205 (f : ℝ → ℝ) : (∀ x y, f (x ^ 3 + y ^ 3 + x * y) = x ^ 2 * f x + y ^ 2 * f y + f (x * y)) ↔ ∃ c, ∀ x, f x = c * x
+F0224 {f : ℝ → ℝ} (h : ∀ x y, f x * f y = f (x - y)) : f 2017 = 0 ∨ f 2017 = 1
+F0287 {f : ℚ → ℝ} (A : Set ℚ) (hA : A = {x : ℚ | x ≠ 0 ∧ x ≠ 1}) (hf : ∀ x ∈ A, f x + f (1 - 1/x) = log (abs x)) : f 2007 = log (2007/2006)
+F0298 {b c : ℝ} (P : ℝ → ℝ) (hP : P = fun x => x^2 + b * x + c) (hP1 : P (P 1) = 0) (hP2 : P (P 2) = 0) (hP3 : P 1 ≠ P 2) : P 0 = -3 / 2
+F0306 {f : ℝ → ℝ} (h : ∀ x y, f x + f (2 * x + y) + 5 * x * y = f (3 * x - y) + 2 * x ^ 2 + 1) : f 10 = -49
+F0314 (y : ℝ → ℝ) (hy : ∃ y0 k, ∀ t, y t = y0 * Real.exp (k * t)) (h4 : y 4 = 100) (h8 : y 8 = 10) : y 12 = 1
+F0335 (f : ℝ → ℝ) (h₀ : ∀ x, f (x ^ 2) * iteratedDeriv 2 f x = iteratedDeriv 1 f x * iteratedDeriv 1 f (x ^ 2)) (h₁ : f 1 = 1) (h₂ : iteratedDeriv 3 f 1 = 8) : deriv f 1 + iteratedDeriv 2 f 1 = 6
+F0337 (f : ℝ → ℝ) (hf' : ContDiff ℝ 2 f) (hff : ∀ x, f (7 * x + 1) = 49 * f x) : ∃ k, ∀ x, f x = k * (x + 1 / 6) ^ 2
+F0353 (f : ℝ → ℝ) : (∀ x y, abs x * f y + y * f x = f (x * y) + f (x ^ 2) + f (f y)) ↔ ∃ c, ∀ x, f x = c * (x - abs x)
+F0371 (f : ℝ → ℝ) : (∀ x y, f (x * y) * (f x - f y) = (x - y) * f x * f y) ↔ ∃ S : Set ℝ, ∀ x, x ∈ S → f x = f 1 * x ∧ ∀ x, x ∉ S → f x = 0
+F0378 (f : ℝ → ℝ) (hf : f = fun x => 1 / x) (b : ℝ) (h : (f b - f 2) / (b - 2) = -1 / 10) : b = 5
+F0401 (f : ℝ → ℝ) (h : ∀ x y, f (x ^ 2) + f (x * y) = f x * f y + y * f x + x * f (x + y)) : ∀ x, f x = 0 ∨ f x = 2 - x ∨ f x = -x
+F0413 (f : ℝ → ℝ) : (∀ x y, f (⌊x⌋ * y) = f x * ⌊f y⌋) ↔ (∀ x, f x = 0) ∨ ∃ c, 1 ≤ c ∧ c < 2 ∧ ∀ x, f x = c
+F0420 {a b c d : ℝ} (g : ℝ → ℝ) (h₀ : ∀ x, g x = (1/3) * (a + b) * x^3 + (1/2) * (a + b + c) * x^2 - (a + b + c + d) * x + a * b * c * d) (h₁ : ∀ x, x^2 + x = a + b) : ∀ x, deriv g x = (a + b)^2 + c * x - (a + b + c + d)
+F0426 {f : ℝ → ℝ} (hf : ∃ a b, ∀ x, f x = a * b ^ x) (hf1 : f 1 = 10) (hf2 : f 2 = 20) (hf3 : f 3 = 40) (hf4 : f 4 = 80) : ∀ x, f x = 5 * 2 ^ x
+F0442 {f : ℝ → ℝ} (hf : ContDiff ℝ 2 f) (hpos : ∀ x, f x > 0) (hfn : ∀ x, iteratedDeriv 2 f x * f x ≥ 2 * (deriv f x)^2) : ∃ c, ∀ x, f x = c ∧ c > 0
+F0461 (f g : ℝ → ℝ) (hfg : ∀ x y, f (x * g (y + 1)) + y = x * f y + f (x + g y)) (hf0 : f 0 + g 0 = 0) : ∀ x, f x = x ∧ g x = x
+F0466 {f : ℝ → ℝ} {T a b : ℝ} (hf : Function.Periodic f T) (ha : 0 < a) : Function.Periodic (fun x => f (a * x + b)) (T / a)
+F0473 (f : ℝ → ℝ) : (∀ x y, f x * f y = x * f (f (y - x)) + x * f (2 * x) + f (x ^ 2)) ↔ (∀ x, f x = 0) ∨ (∀ x, f x = 3 * x)
+F0489 (f : ℝ → ℝ) : (∀ x y, (x + y ^ 2) * f (y * f x) = x * y * f (y ^ 2 + f x)) ↔ ∀ x, f x = x ∨ f x = 0 ∨ ∃ a, a ≤ -1 ∨ a > 0 ∧ f x = if x ≠ -a ^ 2 then 0 else a
+F0500 (f : ℝ → ℝ) (hf : f = fun x => 2 * x ^ 4 - 13 * x ^ 3 + 24 * x ^ 2 - 13 * x + 2) : f (2 + Real.sqrt 3) = 0 ∧ f (2 - Real.sqrt 3) = 0 ∧ f 2 = 0 ∧ f (1 / 2) = 0
+F0505 (f : ℝ → ℝ) (h : ∀ x y, f (x ^ 2 + f y) = f (f x) + f (y ^ 2) + 2 * f (x * y)) : (∀ x, f x = x ^ 2) ∨ (∀ x, f x = 0)
+F0506 (f : ℝ → ℝ) : (∀ x y, 0 < x → 0 < y → f (x * f (x + y)) = y * f x + 1) ↔ ∀ x, 0 < x → f x = 1 / x
+F0521 (f : ℝ → ℝ) : (∀ x y, f (x ^ 2 - y ^ 2) = x * f x - y * f y) ↔ ∃ c, ∀ x, f x = c * x
+F0528 (f : ℝ → ℝ) (h₀ : ∀ x, f x = abs (x - 1) - abs (x + 1)) : f (-3) = 2 ∧ f 2 = -2 ∧ ∀ a, f (-a) = abs (a + 1) - abs (-a + 1) ∧ ∀ a, -f a = -abs (a - 1) + abs (a + 1) ∧ ∀ a h, f (a + h) = abs (a + h - 1) - abs (a + h + 1)
+F0539 (h : ℝ → ℝ) (v0 : ℝ) (t : ℝ) (h_def : h = fun t => -16 * t ^ 2 + v0 * t + 196) (v0_val : v0 = 0) (ht : h t = 0) : t = 7 / 2
+F0547 {f : ℝ → ℝ} (hf : ∀ x y, f (y / x) = sqrt (x ^ 2 + y ^ 2) / x) (hx : 0 < x) : f x = sqrt (1 + x ^ 2)
+F0559 {f : ℝ → ℝ} (hf : ∃ a b, f = fun x => a * b ^ x) (h1 : f 3 = 1) (h2 : f 5 = 4) : f = fun x => (1 / 8) * 2 ^ x
+F0598 {f : ℝ → ℝ} (hf : f = λ x => 20 * x - 2 * x ^ 2) (a : ℝ) (ha : a = 3) : (f (a + 0.1) - f a) / 0.1 = 7.8 ∧ (f (a + 0.01) - f a) / 0.01 = 7.98 ∧ (f (a + 0.001) - f a) / 0.001 = 7.998 ∧ deriv f 3 = 8
+F0608 (N : ℝ → ℝ) (hN : N = fun t => 500 / (1 + 49 * exp (-0.7 * t))) : round (N 3) = 71
+F0611 {m : ℤ} (hm : m ≠ 0) (P : ℝ → ℝ) : (∀ x, (x^3 - m * x^2 + 1) * P (x + 1) + (x^3 + m * x^2 + 1) * P (x - 1) = 2 * (x^3 - m * x + 1) * P x) ↔ ∃ c, P = fun x => c * x
+F0617 (f g : ℝ → ℝ) (hfg : ∀ x y, f (x + y * g x) = g x + x * f (y)) : (∀ x, f x = 0 ∧ g x = 0) ∨ (∀ x, f x = g x ∧ f 0 = 0)
+F0625 (f : ℚ → ℚ) : (∀ x y, f (2 * x * y + 1 / 2) + f (x - y) = 4 * f x * f y + 1 / 2) ↔ ∀ x, f x = x ^ 2 + 1 / 2
+F0631 (f : ℝ → ℝ) : (∀ x y, f (x + y ^ 2) = f x + |y * f y|) ↔ ∃ a, 0 ≤ a ∧ ∀ x, f x = a * x
+F0639 (f : ℝ → ℝ) (h : ∀ x y, f (x * f y + y ^ 3) = y * f x + f y ^ 3) : ∀ x, f x = 0
+F0785 (r s t : ℝ) (P : ℝ → ℝ) (hP : P = fun x => x^3 + x^2 - r^2 * x - 2020) (hroots : {r, s, t} = P⁻¹' {0}) : P 1 = -4038
+F0890 (f : ℝ → ℝ) (hf : f = fun x => abs (x - 20) + abs (x + 18)) (c : ℝ) : (∃! x, f x = x + c) ↔ c = 18
+F0920 {f : ℝ → ℝ} (hf : ∀ x, x ≠ 0 ∧ x ≠ 1 → f x + f (1 - 1 / x) = 1 + x) : ∀ x, x ≠ 0 ∧ x ≠ 1 → f x = (-x^3 + x^2 + 1) / (2 * x * (1 - x))
+F0921 (f : ℝ → ℝ) (hf : ∀ x, 0 < f x) (h1 : ∀ x, f (x ^ 2) = f x ^ 2 - 2 * x * f x) (h2 : ∀ x, f (-x) = f (x - 1)) (h3 : ∀ x y, 1 < x ∧ x < y → f x < f y) : ∀ x, f x = x ^ 2 + x + 1
+F0966 (f : ℝ → ℝ) : (∀ x y, f (x * f y + y) + f (-f x) = f (y * f x - y) + y) ↔ ∀ x, f x = x + 1
+F0984 (f : ℝ → ℝ) : (∀ x y, f (x + y) = f (x - y) + f (f (1 - x * y))) ↔ ∀ x, f x = 0
+F1006 (f : ℝ → ℝ) (h₀ : f 0 = 1) (h₁ : deriv f 0 = 2) (h₂ : ∀ t, iteratedDeriv 2 f t = 4 * deriv f t - 3 * f t + 1) : iteratedDeriv 4 f 0 = 54
+F1067 (f : ℝ → ℝ) : (∀ x y, f (f x) + f (f y) = 2 * y + f (x - y)) ↔ ∀ x, f x = x
+F1102 {f : ℝ → ℝ} (hf : f = fun x => x / (x + 1)) : f (f (f (f 2009))) = 2009 / 8037
+F1111 (f g : ℝ → ℝ) : (∀ x y : ℝ, g (f (x + y)) = f x + (2 * x + y) * g y) ↔ (f = 0 ∧ g = 0) ∨ ∃ a : ℝ, ∀ x : ℝ, f x = x ^ 2 + a ∧ g x = x
+F1173 (f : ℝ → ℝ) (hf0 : f 0 ≠ 0) (hadd : ∀ x y, f (x + y) ^ 2 = 2 * f x * f y + max (f (x ^ 2) + f (y ^ 2)) (f (x ^ 2 + y ^ 2))) : ∀ x, f x = x - 1
+F1179 (f : ℝ → ℝ) (h0 : f 0 ≠ 0) (hadd : ∀ x y, f (x + y) ^ 2 = 2 * f x * f y + max (f (x ^ 2) + f (y ^ 2)) (f (x ^ 2 + y ^ 2))) : ∀ x, f x = -1 ∨ f x = x - 1
+F1221 {f : ℝ → ℝ} (hf : ∀ x > 0, f x > 0) (h : ∀ x y, x > 0 → y > 0 → x * f (x ^ 2) * f (f y) + f (y * f x) = f (x * y) * (f (f (x ^ 2)) + f (f (y ^ 2)))) : ∀ x, x > 0 → f x = 1 / x
+F1263 (f : ℝ → ℝ) (h : ∀ x y : ℝ, (f x + y) * (f y + x) > 0 → f x + y = f y + x) : ∀ x y : ℝ, x > y → f x + y ≤ f y + x
+F1316 (f : ℝ → ℝ) : (∀ x y, f (f x + 3 * y) = 12 * x + f (f y - x)) ↔ ∃ a, ∀ x, f x = a + 3 * x
+F1321 {f : ℝ → ℝ} (hfpos : ∀ x, 0 < x → 0 < f x) (hf : ∀ x y, 0 < x → 0 < y → x * (f x + f y) ≥ (f (f x) + y) * f y) : ∃ c, 0 < c ∧ ∀ x, 0 < x → f x = c / x
+F1338 (f : ℝ → ℝ) : (∀ x y : ℝ, 0 < x → 0 < y → (x + 1 / x) * f y = f (x * y) + f (y / x)) ↔ ∃ c1 c2 : ℝ, ∀ t : ℝ, 0 < t → f t = c1 * t + c2 / t
+F1348 {f : ℝ → ℝ} (hf : ∀ x > 0, f x > 0) (P : ℝ[X]) (hP : ∀ n, P.coeff n ≥ 0) (hP0 : P.eval 0 = 0) (h : ∀ x y, 0 < y → y < x → f (f x + P.eval y) = f (x - y) + 2 * y) : (∀ x > 0, f x = x) ∧ (∀ y > 0, P.eval y = y)
+F1371 {f : ℝ → ℝ} (hf : ∀ x > 0, ∀ y > 0, (x + 1 / x) * f y = f (x * y) + f (y / x)) : ∃ c1 c2, ∀ x > 0, f x = c1 * x + c2 / x
+F1386 (f : ℝ → ℝ) : (∀ x y : ℝ, f (x^2 + x * y + f (y^2)) = x * f y + f (x^2) + y^2) ↔ ∀ x : ℝ, f x = x ∨ f x = -x
+F1393 (f : ℝ → ℝ) : (∀ x y : ℝ, f x * f y * f (x - y) = x ^ 2 * f y - y ^ 2 * f x) ↔ ∀ x : ℝ, f x = 0 ∨ f x = x ∨ f x = -x
+F1404 {f : ℚ → ℝ} (hf : ∀ x, x ≠ 0 ∧ x ≠ 1 → f x + f (1 - 1 / x) = log (abs x)) : f 2007 = log (2007 / 2006)
+F1453 (P : ℝ → ℝ) (hP : ∃ a b c, P = fun x => a*x^2+b*x+c) (hP1 : ∀ x, x^2-2*x+2 ≤ P x ∧ P x ≤ 2*x^2-4*x+3) (hP2 : P 11 = 181) : P 16 = 406
+F1460 (f : ℝ → ℝ) (h₀ : ∀ x, f x = (2 * x - 3) ^ ((1 : ℝ) / 3) + (3 * x + 2) ^ ((1 : ℝ) / 3) - 3) : f 2 = 0 ∧ (∀ x, f x = 0 → x = 2)
+F1523 (f : ℝ → ℝ) (hf : f = fun x ↦ 2^(333*x-2) + 2^(111*x+2) - 2^(222*x+1) - 1) (r1 r2 r3 : ℝ) (hr : f r1 = 0 ∧ f r2 = 0 ∧ f r3 = 0) (rsum : ℚ) (hrsum : rsum = r1+r2+r3) : rsum.num + rsum.den = 113
+F1603 (y : ℝ → ℝ) (h : y = fun x => x) : (fun x => y (x - 3) - 2) 0 = -5
+F1646 {a b : ℝ} (f : ℝ → ℝ) (h₁ : ∀ x, f x = a * x + b) (h₂ : ∀ x, f (b * x + a) = x) : a + b = -2
+F1679 (f : ℝ → ℝ) (hf : f = fun x => 3 * x + 5) : ∀ x, f (x - 2) = 3 * x - 1
+F1680 (P : ℝ → ℝ[X]) (hP : P = fun k => C 1 * X ^ 2 + C (2 * k) * X + C (7 * k - 10)) (k₁ k₂ : ℝ) (hk₁ : ∃! r : ℝ, (P k₁).eval r = 0) (hk₂ : ∃! r : ℝ, (P k₂).eval r = 0) (hk₁₂ : k₁ ≠ k₂) : k₁ + k₂ = 7
+F1881 (f : ℚ → ℚ) (h : ∀ x y, ∃ n : ℤ, f (x + y) - f x - f y = n) : ∃ c, ∀ x, ∃ m : ℤ, f x - c * x = m
+F1893 (f : ℝ → ℝ) : (∀ x y, 0 < x → 0 < y → f (x * y + f x) = x * f y + 2) ↔ ∀ x, 0 < x → f x = x + 1
+F1979 (f : ℝ → ℝ) (h : ∀ x y, f (x ^ 2 - y) + 2 * y * f x = f (f x) + f y) : ∀ x, f x = x ^ 2 ∨ f x = 0 ∨ f x = -x ^ 2
+F2091 (f : ℝ → ℝ) (h : ∀ x y, f (x * f y - y * f x) = f (x * y) - x * y) : (∀ x, f x = x) ∨ (∀ x, f x = abs x)
+F2139 (f : ℝ → ℝ) : (∀ x y, f (x + y * f x) + f (x * y) = f x + f (2019 * y)) ↔ False
+F2161 (f g : ℕ+ → ℕ+) (hf : Function.Surjective f) (hg : Function.Injective g) (hfg : ∀ n, f n ≥ g n) : ∀ n, f n = g n
+F2169 (f : ℝ → ℝ) (h₀ : ∀ x, f (f x * f (1 - x)) = f x) (h₁ : ∀ x, f (f x) = 1 - f x) : ∀ x, f x = 1 / 2
+F2177 (a : ℝ) : ∃ f : ℝ → ℝ, (∀ x, f (f x) = f x + x) ∧ (∀ x, f (f x - x) = f x + a * x) ↔ a = (Real.sqrt 5 + 1) / 2 ∨ a = (Real.sqrt 5 - 1) / 2
+F2201 (f : ℝ → ℝ) : (∀ x y, f (f x + y) = f (x ^ 2 - y) + 4 * y * f x) ↔ ∀ x, f x = 0 ∨ f x = x ^ 2
+F2251 (f : ℝ → ℝ) (hf : f = fun x => 2003^x + 2004^x - 2005^x) : Set.ncard {x | f x = 0} = 1
+F2262 {f : ℝ → ℝ} (hf : ∃ p q : Polynomial ℝ, f = fun x => p.eval x / q.eval x) (h : ∀ x ≠ 0, 3 * f (1 / x) + 2 * f x / x = x ^ 2) : f (-2) = 67 / 20
+F2316 {f : ℝ → ℝ} (hf1 : Set.Finite {x | f x = 0}) (hf2 : ∀ x y, f (x ^ 4 + y) = x ^ 3 * f x + f (f y)) : ∀ x, f x = x
+F2338 (f : ℝ → ℝ) (h : ∀ x y, f (x ^ 2 + f y) = y + f x ^ 2) : ∀ x, f x = x
+F2367 (f : ℚ → ℚ) : (∀ x y, f (x * f x + y) = f y + x ^ 2) ↔ (∀ x, f x = x) ∨ (∀ x, f x = -x)
+F2388 (f : ℝ → ℝ) : (∀ x y, f (x + y) + f x * f y = f (x * y) + f x + f y) ↔ ∀ x, f x = 0 ∨ f x = 2 ∨ f x = x
+F2408 (f : ℝ → ℝ) : (∀ x y, f (x * f y) + x = f x * f (y + 1)) ↔ ∀ x, f x = x ∨ f x = -x
+F2412 (f : ℝ → ℝ) : (∀ x y, f (x + y) ^ 2 - f (2 * x ^ 2) = f (y + x) * f (y - x) + 2 * x * f y) ↔ ∀ x, f x = 0 ∨ f x = x
+F2415 (f : ℝ → ℝ) : (∀ x y, f (x + y * f (x + y)) = y^2 + f x * f y) ↔ ∀ t, f t = 1 - t ∨ f t = t + 1
+F2425 (f : ℝ → ℝ) : (∀ x y, f (x ^ 2 * y) + 2 * f (y ^ 2) = (x ^ 2 + f y) * f y) ↔ ∀ x, f x = 0 ∨ f x = 2 * x ∨ f x = 2 * abs x
+F2445 (f : ℝ → ℝ) : (∀ x y, f (x ^ 2) - f (y ^ 2) ≤ (f x + y) * (x - f y)) ↔ (∀ x, f x = x) ∨ (∀ x, f x = -x)
+F2509 {P : ℝ → ℝ} (hP : P = fun t => 53000 + 2100 * t) : P (-530 / 21) = 0 ∧ P 0 = 53000
+F2528 (f : ℝ → ℝ) (h₀ : ∀ x, 0 ≤ x → 0 ≤ f x) (h₁ : f 2 = 0) (h₂ : ∀ x, 0 ≤ x ∧ x < 2 → f x ≠ 0) (h₃ : ∀ x y, f (x * f y) * f y = f (x + y)) : ∀ x, 0 ≤ x → (x < 2 → f x = 2 / (2 - x)) ∧ (x ≥ 2 → f x = 0)
+F2530 (f : ℝ → ℝ) (h : ∀ x y, f (f x - y) * f (x + f y) = x ^ 2 - y ^ 2) : ∀ x, f x = x
+F2543 {f : ℝ → ℝ} (hf : ∃ a b, f = fun x => a * b ^ x) (h₁ : f (-2) = 6) (h₂ : f 3 = 1) : ∀ x, f x = 6 ^ ((3 : ℝ) / 5) * 6 ^ (-(x : ℝ) / 5)
+F2544 (f : ℝ → ℝ) (h : ∀ x y, f x * f y - f (x - 1) - f (y + 1) = f (x * y) + 2 * x - 2 * y - 4) (hf : f = fun x => x ^ 2 + 1) : True
+F2585 (f : ℝ → ℝ) : (∀ x y, f (x * y + f (x ^ 2)) = x * f (x + y)) ↔ ∀ x, f x = 0 ∨ f x = x
+F2589 (f : ℝ → ℝ) (hf : ∀ x y : ℝ, (f x + y) * (f y + x) = f (x ^ 2) + f (y ^ 2) + 2 * f (x * y)) : ∀ x : ℝ, f x = x
+F2608 (a : ℝ) : a < 0 ∨ a = 1 ↔ ∃ f : ℝ → ℝ, ∀ x y : ℝ, x + a * f y ≤ y + f (f x)
+F2624 (f : ℝ → ℝ) : (∀ x y, f (x ^ 2 + f x * f y) = x * f (x + y)) ↔ ∀ x, f x = 0 ∨ f x = x ∨ f x = -x
+F2626 (f : ℚ → ℚ) (h : ∀ x y z t, x < y ∧ y < z ∧ z < t ∧ ∃ d, y = x + d ∧ z = y + d ∧ t = z + d → f x + f t = f y + f z) : ∃ a b, ∀ x, f x = a * x + b
+F2648 (f : ℝ → ℝ) (h : ∀ x y z, x + y + z = 0 → f (x ^ 3) + f y ^ 3 + f z ^ 3 = 3 * x * y * z) : ∀ x, f x = x
+F2660 {f : ℝ → ℝ} (hf : ∀ x y, 0 < x → 0 < y → f (y * (f x)^3 + x) = x^3 * f y + f x) (hf' : ∀ x, 0 < x → 0 < f x) : ∀ x, 0 < x → f x = x
+F2698 (f : ℝ → ℝ) (hf : f = fun x => 10 * x ^ 4 - 21 * x ^ 2 + 11) : {x | 0 < x ∧ f x = 0}.encard = 2 ∨ {x | 0 < x ∧ f x = 0}.encard = 0 ∧ {x | x < 0 ∧ f x = 0}.encard = 2 ∨ {x | x < 0 ∧ f x = 0}.encard = 0
+F2702 {f : ℝ → ℝ} (h : ∀ x y z, f (f x + f y + z) = f (f x - f y - z) + 4 * f x * (f y + z)) : (∀ x, f x = 0) ∨ ∃ a, ∀ x, f x = x ^ 2 + a
+F2749 {f : ℝ → ℝ} (hf : f = fun x => 3 ^ ((1 : ℝ) / x) + 1 / 6 ^ (5 * x) + 4 ^ sqrt x) : deriv f 1 = -0.5244
+F2752 (f : ℝ → ℝ) : (f 0 + 1 = f 1 ∧ ∀ x y, f (x * y - x) + f (x + f y) = y * f x + 3) ↔ ∀ x, f x = x + 1
+F2756 (f : ℝ → ℝ) : (∀ x y, f (x * (x + f y)) = (x + y) * f x) ↔ ∀ x, f x = 0 ∨ f x = x
+F2759 {f : ℝ → ℝ} (hf : f = fun x => abs (cos x)) : Function.Periodic f π
+F2789 {f : ℝ → ℝ → ℝ} (hf : f = λ x t => log (exp x + exp t)) : (∀ x t, deriv (fun t => f x t) t = exp t / (exp t + exp x)) ∧ (∀ x t, x = t ^ 3 → deriv (fun t => f x t) t = (3 * exp (t ^ 3) * t ^ 2 + exp t) / (exp t + exp x))
+F2807 (f : ℝ → ℝ) : (∀ x y z, f (f x + f y + f z) = f (f x - f y) + f (2 * x * y + f z) + 2 * f (x * z - y * z)) ↔ ∀ x, f x = 0 ∨ f x = x ^ 2
+F2826 (a b A B : ℝ) (f : ℝ → ℝ) (h₀ : ∀ x, f x = 1 - a * cos x - b * sin x - A * cos (2 * x) - B * sin (2 * x)) (h₁ : ∀ x, f x ≥ 0) : a ^ 2 + b ^ 2 ≤ 2 ∧ A ^ 2 + B ^ 2 ≤ 1
+F2851 (g : ℝ → ℝ) (hg : g = fun x => cos (x ^ ((1 : ℝ) / 3))) : ¬ ∃ c, Function.Periodic g c
+F2854 {f : ℝ → ℝ} (h : ∀ x y, f (2 * x) + f (2 * y) = f (x + y) * f (x - y)) (h' : f Real.pi = 0) (h'' : ∃ x, f x ≠ 0) : (∀ x, f (-x) = f x) ∧ (∃ c, Function.Periodic f c)
+F2855 {f : ℝ → ℝ} : (∀ x y, f (x + y) = f x + f y) ↔ (∀ x y, f (x * y + x + y) = f (x * y) + f x + f y)
+F2867 {f : ℝ → ℝ} (h : ∀ x, f (x + 2) * (1 - f x) = 1 + f x) : (∃ c, Function.Periodic f c) ∧ ((f 1 = 2 + Real.sqrt 3) → f 2001 = 2 + Real.sqrt 3 ∧ f 2005 = 2 + Real.sqrt 3)
+F2868 {f : ℝ → ℝ} (h : ∀ x y, f (x + y) ≤ y * f x + f (f x)) : ∀ x ≤ 0, f x = 0
+F2871 {f : ℝ → ℝ} (h1 : f 1 = 1) (h2 : ∀ a b, f (a + b) = f a + f b) (h3 : ∀ x ≠ 0, f x * f (1 / x) = 1) : ∀ x, f x = x
+F2872 (f : ℝ → ℝ) (h₀ : ∀ x, x ≠ 0 → f x = x * f (1 / x)) (h₁ : ∀ x y, x ≠ 0 → y ≠ 0 → x ≠ -y → f x + f y = 1 + f (x + y)) : ∃! f : ℝ → ℝ, (∀ x, x ≠ 0 → f x = x * f (1 / x)) ∧ (∀ x y, x ≠ 0 → y ≠ 0 → x ≠ -y → f x + f y = 1 + f (x + y))
+F3031 {f : ℝ → ℝ → ℝ} (hf : ∀ a b, f a b = (a + b) / (a * b)) : f 3 6 = 1 / 2
+F3147 (f : ℝ → ℝ) (h : ∀ x y, f (x^2 + f y) = f (f x) + f (y^2) + 2 * f (x * y)) : (∀ x, f x = 0) ∨ (∀ x, f x = x^2)
+F3158 (f : ℝ → ℝ) : (∀ x y, f (x + y * f (x ^ 2)) = f x + x * f (x * y)) ↔ (∀ x, f x = 0) ∨ (∀ x, f x = x)
+F3172 {a b c : ℝ} (ha : a ≠ 0) (x : ℝ) (y : ℝ → ℝ) (hy : y = fun x => 1 / sqrt (a * x ^ 2 + b * x + c)) : deriv (deriv y) x * y x - 3 * (deriv y) x ^ 2 + (y x) ^ 4 = (1 - a) / (a * x ^ 2 + b * x + c) ^ 2
+F3187 {f : ℝ → ℝ} (hf : f = λ x => log ((x + 7) / (x - 7))) : iteratedDeriv 3 f = λ x => -(84 * x ^ 2 + 1372) / (x ^ 2 - 49) ^ 3
+F3244 {f : ℝ → ℝ} (hf : ∀ x y, |f x - f y| ≤ |x - y|) (hk : ∃ k > 0, f^[k] 0 = 0) : f 0 = 0 ∨ f (f 0) = 0
+F3552 {f : ℝ → ℝ} (hf : f = fun x => cos (cos (cos (cos (cos (cos (cos (cos x)))))))) (a : ℝ) (ha : a = cos a) : deriv f a = a^8 - 4 * a^6 + 6 * a^4 - 4 * a^2 + 1
+F3557 {b c : ℝ} (P : ℝ → ℝ) (hP : ∀ x, P x = x ^ 2 + b * x + c) (hP1 : P (P 1) = 0) (hP2 : P (P 2) = 0) (hP3 : P 1 ≠ P 2) : P 0 = -3 / 2
+F3558 (f : ℝ → ℝ) (h : ∀ x y z w v : ℝ, f (x + y + z + w + v) = f x + f y + f z + f w + f v - 8) : f 0 = 2
+F3596 {f : ℝ → ℝ} (hf : ContDiff ℝ 4 f) (hfn : ∀ x, (deriv f x)^2 = f x * iteratedDeriv 2 f x) (hf0 : f 0 = 1) (hf4 : iteratedDeriv 4 f 0 = 9) : deriv f 0 = Real.sqrt 3 ∨ deriv f 0 = -Real.sqrt 3
+F3598 {f : ℝ → ℝ} (hf : ContDiff ℝ ⊤ f) (hfn : ∀ x, deriv f x = f (1 - x)) (hf0 : f 0 = 1) : f 1 = 1 / Real.cos 1 + Real.tan 1
+F3629 (f : ℝ → ℝ) : (∀ x y, x * f (x + x * y) = x * f x + f (x ^ 2) * f y) ↔ (∀ x, f x = 0) ∨ (∀ x, f x = x)
+F3682 (f : ℝ → ℝ) : (∀ a b, f (a ^ 2) - f (b ^ 2) ≤ (f a + b) * (a - f b)) ↔ ∀ x, f x = x ∨ f x = -x
+F3689 (f : ℚ → ℚ) : (∀ x y, f (2 * f x + f y) = 2 * x + y) ↔ ∀ x, f x = x ∨ f x = -x
+F3714 (f : ℚ → ℝ) (hf : ∀ x, 0 < f x) (h2 : f 2 = 1 / 2) (hf' : ∀ x, f x ≤ 1 → f (x + 1) ≤ 1) (hmul : ∀ x y, f (x * y) = f x * f y) : f 2018 = 1 / 2
+F3724 (f : ℝ → ℝ) : (∀ x y, f (x + y) = f x + f y) ↔ (∀ x y, f (x + y + x * y) = f x + f y + f (x * y))
+F3759 {f : ℝ → ℝ} (hf : ∀ x y, f x + f y = f (f x * f y)) : ∀ x, f x = 0
+F3890 (f : ℝ → ℝ) (h : ∀ x y, (f x + x * y) * f (x - 3 * y) + (f y + x * y) * f (3 * x - y) = (f (x + y)) ^ 2) : (∀ x, f x = 0) ∨ (∀ x, f x = x ^ 2)
+F3932 {f : ℝ → ℝ} (hf : f = fun x => 2 * exp (3 * x) * sin (2 * x)) : iteratedDeriv 5 f = fun x => 2 * exp (3 * x) * (122 * cos (2 * x) - 597 * sin (2 * x))
+F3933 {y : ℝ → ℝ} (hy : y = fun x => sqrt ((x - 1) * (x - 2) / ((x - 3) * (x - 4)))) : deriv y = fun x => -((2 * x ^ 2 - 10 * x + 11) / ((x - 1) ^ ((1 : ℝ) / 2) * (x - 2) ^ ((1 : ℝ) / 2) * (x - 3) ^ ((3 : ℝ) / 2) * (x - 4) ^ ((3 : ℝ) / 2)))
+F3936 (f : ℝ → ℝ) (hf : f = λ x => exp (x / 3) * sin (x / 2)) : iteratedDeriv 5 f = λ x => (1 / 7776) * exp (x / 3) * (122 * sin (x / 2) - 597 * cos (x / 2))
+F4087 (A B C : ℝ) : ∃ f : ℝ → ℝ, ∀ x y, f (x + f y) = A * x + B * y + C ↔ (A, B, C) = (-1, 1, 0) ∨ (∃ a c, A = a ∧ B = a ^ 2 ∧ C = c ∧ a ≠ -1)
+F4111 {f : ℝ → ℝ} (hf : ∃ L, ∀ x, |f x| < L) (h : ∀ x, f (x + 1 / 3) + f (x + 1 / 2) = f x + f (x + 5 / 6)) : ∃ k, 0 < k ∧ ∀ x, f (x + k) = f x
+F4114 (f : ℝ → ℝ) (hf0 : f 0 = 0) (hf1 : f 1 = 1) (hf2 : ∀ x y z, 0 ≤ x ∧ x < y ∧ y < z ∧ z ≤ 1 → z - y = y - x → 1 / 2 ≤ (f z - f y) / (f y - f x) ∧ (f z - f y) / (f y - f x) ≤ 2) : 1 / 7 ≤ f (1 / 3) ∧ f (1 / 3) ≤ 4 / 7
+F4163 {f : ℝ → ℝ} (hf : ∀ x, x ≠ 0 ∧ x ≠ 1 ∧ x ≠ -1 → (f x)^2 * f ((1 - x) / (1 + x)) = 64 * x) : ∀ x, x ≠ 0 ∧ x ≠ 1 ∧ x ≠ -1 → f x = 4 * ((x^2 * (1 + x) / (1 - x))^(1 / 3 : ℝ))
+F4188 (a : ℝ) : ∃ f : ℝ → ℝ, ∀ x y, f (x - f y) = f x + a * ⌊y⌋ ↔ ∃ n : ℤ, a = -n ^ 2
+F4196 (f : ℝ → ℝ) : (∀ x y : ℝ, f (x^3 + y^3 + x * y) = x^2 * f x + y^2 * f y + f (x * y)) ↔ ∃ a : ℝ, ∀ x, f x = a * x
+F4214 (f : ℝ → ℝ) : (∀ x y, f (x^2 + y * f x) = x * f (x + y)) ↔ (∀ x, f x = 0) ∨ (∀ x, f x = x)
+F4250 (f : ℝ → ℝ) : (∀ x y, f (x + y) * f (x - y) = (f x + f y) ^ 2 - 4 * x ^ 2 * f y) ↔ ∀ x, f x = 0 ∨ f x = x ^ 2
+F4298 (f : ℝ → ℝ) : (∀ x y z, f (x ^ 2 + y * f z) = x * f x + z * f y) ↔ ∀ x, f x = 0 ∨ f x = x
+F4326 (f : ℝ → ℝ) : (∀ x y, f (x + y) = f x * f y * f (x * y)) ↔ ∀ x, f x = 0 ∨ f x = 1 ∨ f x = -1
+F4381 (f : ℝ → ℝ) : (∀ x y, f x + f (y * f x + f y) = f (x + 2 * f y) + x * y) ↔ ∀ x, f x = x + 1
+F4426 (f g : ℝ → ℝ) : (∀ x y, f (x + g y) = x * f y - y * f x + g x) ↔ ∃ c, ∀ x, f x = (c * x - c ^ 2) / (1 + c) ∧ g x = c * x - c ^ 2 ∧ c ≠ -1
+F4530 {f : ℝ → ℝ} (hf₁ : ∀ x, |f x| ≤ 1) (hf₂ : ∀ x, f (x + 13 / 42) + f x = f (x + 1 / 6) + f (x + 1 / 7)) : ∃ c, c ≠ 0 ∧ Function.Periodic f c
+F4608 {f g : ℝ → ℝ} (hf : ∀ x, 2 < x ∧ x < 4 → 2 < f x ∧ f x < 4) (hg : ∀ x, 2 < x ∧ x < 4 → 2 < g x ∧ g x < 4) (hfg : ∀ x, 2 < x ∧ x < 4 → f (g x) = x ∧ g (f x) = x) (hfg' : ∀ x, 2 < x ∧ x < 4 → f x * g x = x ^ 2) : f 3 = g 3 ∧ f 3 = 3
+F4609 (f : ℝ → ℝ) : (∀ x y, f (x + f y) + x = f (f (2 * x) + y)) ↔ ∃ a, ∀ x, f x = x + a
+F4626 (a b c : ℝ) (f : ℝ → ℝ) (h₀ : ∀ x, f x = x^3 + a * x^2 + b * x + c) (h₁ : b < 0) (h₂ : a * b = 9 * c) : ∃ x y z, x ≠ y ∧ y ≠ z ∧ z ≠ x ∧ f x = 0 ∧ f y = 0 ∧ f z = 0
+F4692 (α : ℝ) (hα : α ≠ 0) (f : ℝ → ℝ) (h : ∀ x y, x * f (x + y) = (x + α * y) * f x + x * f y) : (α = 2 → ∃ c, ∀ x, f x = c * x ^ 2) ∧ (α ≠ 2 → ∀ x, f x = 0)
+F4708 (f phi : ℝ → ℝ) (h₁ : ∀ x y, f (x + y) + f (x - y) = 2 * phi y * f x) (h₂ : ∃ x, f x ≠ 0) (h₃ : ∀ x, |f x| ≤ 1) : ∀ x, |phi x| ≤ 1
+F4740 (f : ℝ → ℝ) (h : ∀ x y, f (f x + x + y) = f (x + y) + y * f y) : ∀ x, f x = 0
+F4770 (f : ℝ → ℝ) (h : ∀ x y, f (x ^ 2 * y) = f (x * y) + y * f (f x + y)) : ∀ y, f y = 0
+F4809 (f : ℝ → ℝ) : (∀ x y, abs x * f y + y * f x = f (x * y) + f (x ^ 2) + f (f y)) ↔ ∃ c, ∀ x, f x = c * (abs x - x) ∧ c ≥ 0
+F4819 (f : ℝ → ℝ) : (∀ x y, f (f x + y) = 2 * x + f (f y - x)) ↔ ∃ c, ∀ x, f x = x + c
+F4905 (a b c : ℝ) (f : ℝ → ℝ) (h₀ : f = fun x => x^4 + a * x^2 + b * x + c) (h₁ : f 2 = 0) (h₂ : f (-3) = 0) (h₃ : f 5 = 0) : a + b + c = 79
+F4925 {f : ℝ → ℝ → ℝ} (hpos : ∀ x y, 0 < x → 0 < y → 0 < f x y) (h1 : ∀ x y, f (x * y) y = x * f y y) (h2 : ∀ x, f (f x 1) x = f x 1) (h3 : f 1 1 = 1) : f 19 98 = 19
+F4966 {f : ℝ → ℝ} (hf : ∀ x > 0, f x > 0) (h : ∀ x y, 0 < x → 0 < y → f (x + f (x * y)) + y = f x * f y + 1) : ∀ x, 0 < x → f x = x + 1
+F5030 {f : ℚ → ℚ} (hfpos : ∀ x, 0 < x → 0 < f x) (hf : ∀ x y, f (f x ^ 2 * y) = x ^ 3 * f (x * y)) : ∀ x, 0 < x → f x = 1 / x
+F5083 (f g : ℝ → ℝ) : (∀ x y, g (f (x + y)) = f x + (2 * x + y) * g y) ↔ (∀ x, f x = 0 ∧ g x = 0) ∨ ∃ C, ∀ x, f x = x ^ 2 + C ∧ g x = x
+F5111 {f : ℚ → ℚ} (h1 : ∀ x y, f x * f y = f x + f y - f (x * y)) (h2 : ∀ x y, 1 + f (x + y) = f (x * y) + f x * f y) : (∀ x, f x = 1 - x) ∨ (∀ x, f x = 1)
+F5307 (a b c : ℤ) (ha : |a| ≤ 10) (hb : |b| ≤ 10) (hc : |c| ≤ 10) (f : ℝ → ℝ) (hf : ∀ x, f x = x ^ 3 + a * x ^ 2 + b * x + c) (h : |f (2 + Real.sqrt 3)| < 0.0001) : f (2 + Real.sqrt 3) = 0
+F5310 (a b : ℝ) (f : ℝ → ℝ) (h₀ : ∀ x, f x = x ^ 2 + a * x + b * Real.cos x) (h₁ : {x | f x = 0} = {x | f (f x) = 0}) (h₂ : {x | f x = 0}.Nonempty) : 0 ≤ a ∧ a < 4 ∧ b = 0
+F5312 {f g : ℝ → ℝ} (hf : f = fun x => (1 - 2^x) / (1 + 2^x)) (hg : ∀ x, ∃ y, g x = y ∧ f y = x) : g (3 / 5) = -2
+F5348 {f : ℝ → ℝ} (hf1 : ∀ x > 0, f x * f (f x + 1 / x) = 1) (hf2 : ∀ x y, 0 < x → 0 < y → x < y → f x < f y) : f 1 = (1 - Real.sqrt 5) / 2
+F5350 (f g : ℝ → ℝ) (hf : ∃ x, f x ≠ 0) (hg : ∃ x, g x ≠ 0) (hfg : ∀ x y, f (x + y) = f x * g y + g x * f y ∧ g (x + y) = g x * g y - f x * f y) : f 0 = 0 ∧ g 0 = 1
+F5353 (a : ℝ) (ha : a > 0) (f : ℝ → ℝ) (hf : ∀ x, f x = x ^ 2 + x + a) (m : ℝ) (hm : f m < 0) : f (m + 1) > 0
+F5355 (f : ℚ → ℚ) (h₀ : ∀ x y, f (x + y) = f x + f y + 4 * x * y) (h₁ : f (-1) * f 1 ≥ 4) : ∀ x, f x = 2 * x ^ 2
+F5358 {a b c : ℝ} (f : ℝ → ℝ) (hf : ∀ x, f x = x^5 + a * x^3 + b * x + c * Real.sin x + 8) (h : f (-2) = 10) : f 2 = 6
+F5360 (f : ℝ → ℝ) (h₀ : ∀ x y, 0 ≤ x ∧ x ≤ 1 → 0 ≤ y ∧ y ≤ 1 → x < y → f x ≤ f y) (h₁ : f 0 = 0) (h₂ : ∀ x, f (x / 3) = (f x) / 2) (h₃ : ∀ x, f (1 - x) = 1 - f x) : f (18 / 1991) = 5 / 128
+F5365 (f : ℝ → ℝ) : (∀ x y z, 1 / 2 * f (x * y) + 1 / 2 * f (x * z) - f x * f (y * z) ≥ 1 / 4) ↔ ∀ x, f x = 1 / 2
+F5368 (f : ℝ → ℝ) (h₀ : f 0 = 2008) (h₁ : ∀ x, f (x + 2) - f x ≤ 3 * 2 ^ x) (h₂ : ∀ x, f (x + 6) - f x ≥ 63 * 2 ^ x) : f 2008 = 2 ^ 2008 + 2007
+F5373 {f g : ℝ → ℝ} (hf : ∀ x, f (-x) = f x) (hg : ∀ x, g (-x) = -g x) (hfg : ∀ x, f x + g x = 1993 * x * Real.sqrt (9 - x ^ 2) + x ^ 1994) : ∀ x, f x = x ^ 1994 ∧ g x = 1993 * x * Real.sqrt (9 - x ^ 2)
+F5375 {f g : ℝ → ℝ} (hf : ∀ x, f x = (2 * x + 3) / (x - 1)) (hg : ∀ x, ∃ y, g x = y ∧ f y = x + 1) : g 3 = 7 / 2
+F5376 {f : ℝ → ℝ} (h : ∀ x, f (x - 1 / x) = x ^ 2 + 1 / x ^ 2 + 1) : ∀ x, f (x + 1) = x ^ 2 + 2 * x + 4
+F5380 {f : ℝ → ℝ} (h : ∀ x y, x ≠ log 2 → y ≠ log 2 → f (x + y) + f (x - y) = exp (x + y) * (f x + f y)) (hf0 : f 0 = 1) : ∀ x, x ≠ log 2 → f x = exp x / (2 - exp x)
+F5385 {f : ℚ → ℚ} (hf : ∀ x y, 0 < x → 0 < y → f (x * f y) = f x / y) (a b : ℚ) (ha : f 2 = a) (hb : f 3 = b) : ∀ n, f (3 ^ n) = b ^ n ∧ f 486 = a * b ^ 5
+F5416 (f : ℝ → ℝ) (a b : ℝ) (hf : ∀ x, f x = a * sin x ^ 3 + b * x ^ ((1 : ℝ) / 3) * cos x ^ 3 + 4) (hsin : f (sin (10 * π / 180)) = 5) : f (cos (100 * π / 180)) = 3
+F5437 (f g h : ℝ → ℝ) : (∀ x y, f x - g y = (x - y) * h (x + y)) ↔ ∃ a b c, ∀ x, f x = a * x ^ 2 + b * x + c ∧ g x = a * x ^ 2 + b * x + c ∧ h x = a * x + b
+F5445 {f : ℝ → ℝ} (h : ∀ x, f (Real.tan x) = Real.sin (2 * x)) : f (-1) = -1

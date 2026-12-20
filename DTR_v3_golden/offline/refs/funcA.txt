@@ -1,0 +1,167 @@
+%% F3043 fun
+have ha (x : ℝ) : -2 ≤ f x := by rw [hf];dsimp;nlinarith [sq_nonneg (x+3)]
+have hb (x : ℝ) (h : -2≤x) : -1 ≤ f x := by rw [hf];dsimp;nlinarith
+have hc (x : ℝ) (h : -1≤x) : 2 ≤ f x := by rw [hf];dsimp;nlinarith
+refine ⟨⟨-3,by rw [hf];norm_num⟩,?_⟩
+rintro _ ⟨x,rfl⟩
+have hd (z : ℝ) (h : 2≤z) : 23 ≤ f z := by rw [hf];dsimp;nlinarith
+exact hd _ (hc _ (hb _ (ha x)))
+%% F5480 fun
+intro x
+have ht := h (Real.pi-x)
+rw [Real.cos_pi_sub,← sub_eq_add_neg,neg_sq] at ht
+rw [h,ht]
+%% F5423 fun
+intro k x hx y hy hxy
+rw [hf]
+apply Real.rpow_le_rpow_of_exponent_le (by norm_num)
+apply neg_le_neg
+rw [← Real.cos_sub_int_mul_two_pi x k,← Real.cos_sub_int_mul_two_pi y k]
+apply Real.antitoneOn_cos
+· exact ⟨by linarith [hx.1],by linarith [hx.2]⟩
+· exact ⟨by linarith [hy.1],by linarith [hy.2]⟩
+· linarith
+%% F2589 fun
+have eq (x : ℝ) : (f x-x)^2=4*f 0*(f x-3) := by
+  have h := hf x 0
+  norm_num at h
+  have k := hf x x
+  rw [← pow_two,← pow_two] at k
+  linarith
+have h0 : f 0 * (f 0 - 4) = 0 := by
+  have h := hf 0 0
+  norm_num at h
+  linarith
+intro x
+rcases mul_eq_zero.mp h0 with he | he
+· have h := eq x
+  rw [he] at h
+  nlinarith
+· have h := eq (-2)
+  rw [sub_eq_zero.mp he] at h
+  nlinarith [sq_nonneg (f (-2)-6)]
+%% F5384 fun
+let F : ℝ →+ ℝ := { toFun := f, map_zero' := by simpa using (h 0 0).symm, map_add' := h }
+refine ⟨f 1, fun x => ?_⟩
+have h1 := map_real_smul F hf x 1
+simpa [F,smul_eq_mul,mul_comm] using h1
+%% F2683 fun
+subst f
+refine ⟨?_,?_,?_⟩
+· apply IsMaxOn.isLocalMax (s := Set.univ) _ (Filter.univ_mem)
+  intro y _
+  norm_num
+· apply IsMaxOn.isLocalMax (s := Set.univ) _ (Filter.univ_mem)
+  intro y _
+  norm_num
+· show ∀ᶠ y : ℝ in nhds 0, _ ≤ _
+  filter_upwards [Ioo_mem_nhds (by norm_num : (-1:ℝ)<0) (by norm_num : (0:ℝ)<1)] with y hy
+  have hy1 : Real.arctan (y^2-1) ≤ 0 := by
+    rw [← Real.arctan_zero,Real.arctan_le_arctan_iff]
+    nlinarith [hy.1,hy.2]
+  simp only [zero_pow (by decide : 2≠0), zero_sub, abs_of_nonpos hy1]
+  have ht := Real.arctan_le_arctan_iff.mpr (by nlinarith : (-1:ℝ) ≤ y^2-1)
+  linarith [neg_le_abs (Real.arctan (-1))]
+%% F0846 fun
+have ha : 0 ≤ f 1 := by
+  have h := h₁ (1/2) (1/2)
+  rw [show (1:ℝ)/2+1/2=1 by norm_num] at h
+  rw [h]
+  exact mul_self_nonneg _
+have hb := h₁ 1 1
+rw [show (1:ℝ)+1=2 by norm_num,h₂] at hb
+have hc : f 1 = Real.sqrt 5 := by nlinarith [Real.sq_sqrt (by norm_num : (0:ℝ)≤5), Real.sqrt_nonneg 5]
+rw [show (5:ℝ)=2+2+1 by norm_num,h₁,h₁,h₂,hc]
+norm_num
+%% F2855 fun
+constructor
+· intro h x y
+  rw [h,h]
+· intro h
+  have hz : f 0 = 0 := by have ht := h 0 0;norm_num at ht;linarith
+  have odd (x : ℝ) : f (-x) = - f x := by
+    have ht := h (-1) x
+    rw [neg_one_mul,show -x + -1+x=(-1:ℝ) by ring] at ht
+    linarith
+  have j (x y : ℝ) (hx : x ≤ 0) : f (x+y)+f (x-y)=2*f x := by
+    let d := Real.sqrt (y^2-4*x)
+    have hs : d^2 = y^2-4*x := Real.sq_sqrt (by nlinarith)
+    let a := (y+d)/2
+    let b := (y-d)/2
+    have hab : a*b=x := by unfold a b;nlinarith
+    have hab' : a+b=y := by unfold a b;ring
+    have ht := h a b
+    have hu := h (-a) (-b)
+    rw [hab,add_assoc,hab'] at ht
+    rw [neg_mul_neg,hab,add_assoc,← neg_add,hab',← sub_eq_add_neg,odd,odd] at hu
+    linarith
+  have k (x y : ℝ) : f (x+y)+f (x-y)=2*f x := by
+    rcases le_total x 0 with hx|hx
+    · exact j x y hx
+    have ht := j (-x) (-y) (by linarith)
+    rw [← neg_add,show -x - -y= -(x-y) by ring,odd,odd,odd] at ht
+    linarith
+  intro x y
+  have ha := k ((x+y)/2) ((x-y)/2)
+  have hb := k ((x+y)/2) ((x+y)/2)
+  rw [show (x+y)/2+(x-y)/2=x by ring,show (x+y)/2-(x-y)/2=y by ring] at ha
+  rw [show (x+y)/2+(x+y)/2=x+y by ring,sub_self,hz] at hb
+  linarith
+%% F5339 fun
+intro f
+constructor
+· rintro ⟨h1,h⟩
+  have hs (x : ℚ) : f (x+1) = f x + 1 := by
+    have ht := h x 1
+    rw [h1,mul_one] at ht
+    linarith
+  have hz : f 0 = 1 := by have ht := hs 0;rw [zero_add,h1] at ht;linarith
+  have ha (x y : ℚ) : f (x+y)=f x+f y-1 := by
+    by_cases hx : x=0
+    · rw [hx,zero_add,hz];ring
+    have ht := h x (y/x+1)
+    rw [hs,← add_assoc,hs,mul_add,mul_one,mul_div_cancel₀ _ hx,add_comm y x] at ht
+    have hu := h x (y/x)
+    rw [mul_div_cancel₀ _ hx] at hu
+    linarith
+  let F : ℚ →+ ℚ := { toFun := fun x => f x - 1, map_zero' := by simp [hz], map_add' := by intro a b;rw [ha];ring }
+  intro x
+  have ht := map_rat_smul F x (1:ℚ)
+  simp [F,smul_eq_mul,h1] at ht
+  linarith
+· intro h
+  constructor
+  · rw [h];norm_num
+  · intro x y;rw [h,h,h,h];ring
+%% F4983 fun
+by_contra! h
+have up (t : ℝ) : f t ≤ t + f 0 := by
+  have ht := h (t + f 0) 0
+  simpa using ht
+have lo (y : ℝ) (hy : 0 ≤ y) : -|f 0| ≤ f y := by
+  have ht := h (f y) y
+  rw [sub_self] at ht
+  by_contra! he
+  have : f (f y) ≤ 0 := by linarith [up (f y),le_abs_self (f 0)]
+  linarith [mul_nonpos_of_nonneg_of_nonpos hy this,neg_le_abs (f 0)]
+have hp : 0 ≤ f 1 := by
+  have ht := h (f 1) 1
+  rw [sub_self] at ht
+  linarith [up (f 1)]
+rcases hp.eq_or_lt with he|he
+· have ht := h (-1) 1
+  rw [← he,sub_zero] at ht
+  linarith
+let t := - (1+|f 0|)/f 1 - |f 0| - 1
+have ht : 0 ≤ 1 - f t := by
+  have hu : - (1+|f 0|)/f 1 ≤ 0 := div_nonpos_of_nonpos_of_nonneg (by linarith [abs_nonneg (f 0)]) he.le
+  have hv := up t
+  unfold t at *
+  linarith [le_abs_self (f 0)]
+have hu := h 1 t
+have hv := lo _ ht
+have hw : t * f 1 < - (1+|f 0|) := by
+  unfold t
+  rw [sub_mul,sub_mul,div_mul_cancel₀ _ he.ne']
+  nlinarith [abs_nonneg (f 0)]
+linarith

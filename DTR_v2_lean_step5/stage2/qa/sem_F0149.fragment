@@ -1,0 +1,7 @@
+theorem pairStep (x y : ℕ) (h : x < y) (z : ℕ) (hz : y < z) :
+    z ∉ ({x, y} : Finset ℕ) := by
+  simp only [Finset.mem_insert, Finset.mem_singleton]
+  omega
+theorem diag : ¬ (∀ a ∈ ({1,2} : Finset ℕ), ∀ b ∈ ({1,2} : Finset ℕ), a+b ∉ ({1,2} : Finset ℕ)) := by
+  intro h
+  exact h 1 (by simp) 1 (by simp) (by decide)

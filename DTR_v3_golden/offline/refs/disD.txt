@@ -1,0 +1,54 @@
+%% F3993 dis
+let P := (Finset.Icc (1:ℕ) 5).powerset
+let S := (P ×ˢ P).filter (fun q => q.1.card*q.2.card = (q.1 ∩ q.2).card * (q.1 ∪ q.2).card)
+have he : {⟨A,B⟩ : Finset ℕ × Finset ℕ | A ⊆ Finset.Icc 1 5 ∧ B ⊆ Finset.Icc 1 5 ∧ A.card*B.card=(A∩B).card*(A∪B).card} = ↑S := by
+  ext ⟨A,B⟩
+  simp only [S,P,Finset.mem_powerset,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,Finset.mem_product,and_assoc]
+rw [he,Set.ncard_coe_finset]
+decide +kernel
+%% F3611 num
+let S := (Finset.Icc 1 2013).filter (fun k : ℕ => k^k%10=1)
+have he : {k : ℕ | 1 ≤ k ∧ k ≤ 2013 ∧ (k ^ k) % 10 = 1} = ↑S := by
+  ext k
+  simp only [S,Finset.mem_Icc,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,and_assoc]
+rw [he,Set.encard_coe_eq_coe_finsetCard]
+norm_num [show S.card=202 by decide +kernel]
+%% F5107 dis
+obtain ⟨hu0,hu1⟩ := h₁
+obtain ⟨hv0,hv1⟩ := h₃
+by_cases he : n=1
+· rw [he,hu1,hv1]
+have recV (k : ℕ) (hk : 1≤k) (hk' : k<n) : v (n-k+1)=v (n-k)+a k*v (n-k-1) := by
+  rw [h₄ _ (Finset.mem_Icc.mpr ⟨by omega,by omega⟩),show n-(n-k)=k by omega]
+have rep (k : ℕ) (hk : 1≤k) (hk' : k<n) : u k*v (n-k)+a k*u (k-1)*v (n-k-1)=v n := by
+  induction k,hk using Nat.le_induction with
+  | base =>
+    have h := recV 1 (by decide) hk'
+    rw [show n-1+1=n by omega] at h
+    rw [hu1,show 1-1=0 by decide,hu0,h];ring
+  | succ k hk ih =>
+    rw [h₂ _ (Finset.mem_Icc.mpr ⟨hk,by omega⟩),Nat.add_sub_cancel]
+    have h := recV (k+1) (by omega) hk'
+    rw [show n-(k+1)+1=n-k by omega] at h
+    have g := ih (by omega)
+    rw [h,show n-k-1=n-(k+1) by omega] at g
+    linarith
+have hh := rep (n-1) (by omega) (by omega)
+rw [show n-(n-1)=1 by omega,hv1,show 1-1=0 by decide,hv0] at hh
+have h := h₂ (n-1) (Finset.mem_Icc.mpr ⟨by omega,le_rfl⟩)
+rw [show n-1+1=n by omega] at h
+linarith
+%% F1601 dis
+let S := ((Finset.Icc 1 100) ×ˢ (Finset.Icc 101 205)).filter (fun p : ℕ × ℕ => 10 ∣ 3^p.1 + 7^p.2)
+have he : {p : ℕ × ℕ | p.1 ∈ Finset.Icc 1 100 ∧ p.2 ∈ Finset.Icc 101 205 ∧ 10 ∣ 3^p.1 + 7^p.2} = ↑S := by
+  ext p
+  simp only [S,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,Finset.mem_product,and_assoc]
+rw [he,Set.ncard_coe_finset]
+decide +kernel
+%% F2995 num
+let S := (Finset.Icc 1000 9999).filter (fun n : ℕ => 11 ∣ n ∧ (Nat.digits 10 n).sum ≡ 0 [MOD 11])
+have he : {n : ℕ | n ∈ Finset.Icc 1000 9999 ∧ 11 ∣ n ∧ (Nat.digits 10 n).sum ≡ 0 [MOD 11]} = ↑S := by
+  ext n
+  simp only [S,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter]
+rw [he,Set.ncard_coe_finset]
+decide +kernel

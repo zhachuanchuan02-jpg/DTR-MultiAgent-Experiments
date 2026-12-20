@@ -1,0 +1,13 @@
+  constructor
+  · exact ⟨-1,1,by norm_num,by norm_num⟩
+  · rintro z ⟨x,y,h,rfl⟩
+    have a := le_abs_self (x+y)
+    have b := le_abs_self (x-y)
+    have c := neg_le_abs (x+y)
+    have d := neg_le_abs (x-y)
+    have x1 : -1 ≤ x := by linarith
+    have x2 : x ≤ 1 := by linarith
+    have y1 : -1 ≤ y := by linarith
+    have y2 : y ≤ 1 := by linarith
+    nlinarith [mul_nonneg (sub_nonneg.mpr x1) (sub_nonneg.mpr x2),
+      mul_nonneg (sub_nonneg.mpr y1) (sub_nonneg.mpr y2)]

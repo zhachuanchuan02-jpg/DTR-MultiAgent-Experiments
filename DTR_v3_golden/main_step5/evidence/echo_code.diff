@@ -1,0 +1,70 @@
+--- ledger.py
++++ ledger_checked.py
+@@ -23,14 +23,17 @@
+     a=[u['prompt_tokens']-cache,cache,u['completion_tokens'],u.get('reasoning_tokens',0),u['total_tokens']]
+     require(min(a)>=0 and a[0]+a[1]+a[2]==a[4] and a[2]<=4096,'counter format')
+     return a
+-def reserve(q,r,i,msg,repeat=False):
++def reserve(q,r,i,msg,repeat=False,arm=None,db=None):
+     require(q==QS[q['id']] and i in SEATS and 1<=r<=5,'unknown seat')
+     require(set(msg)=={'model','messages','max_tokens','reasoning_effort','temperature','seed'} and msg['model']=='step-5'
+         and msg['temperature']==.2 and msg['max_tokens']==4096 and msg['reasoning_effort']=='low' and msg['seed']==hseed(q,r,i,repeat),'settings')
+     a,b=msg['messages']
+     require(a==dict(role='system',content=template(OPTIONS)) and b.keys()=={'role','content'} and b['role']=='user','shape')
+     head='Target\n'+(q['opens']+'\n' if q['opens'] else '')+declaration(q)+f'\nSeat {i}, round {r} of 5. '
+-    require(b['content'].startswith(head) and b['content'].count('theorem DtrGoal ')==1,'payload statement')
++    require(b['content'].startswith(head),'payload statement')
++    if b['content'].count('theorem DtrGoal ')!=1:
++        import echo_guard
++        echo_guard.check(q,arm,r,i,msg,db)
+     size=300+sum(len(x['content'].encode()) for x in msg['messages'])
+     require(size<=30000,'input too long')
+     return max(D('.105'),(D(8)*size+D(20)*4096)/1000000*D('1.05')) if size>11000 else D('.105')
+@@ -222,7 +225,7 @@
+             if not pending:return 0,received,{}
+             trial=self.db.execute('SELECT coalesce(max(try),0)+1 FROM waves WHERE p=? AND arm=? AND r=?',(p,arm,r)).fetchone()[0]
+             require(trial<=10 and len(requests)==4,'retry ceiling')
+-            costs={i:reserve(q,r,i,requests[i-1],arm.startswith('rep_')) for i in sorted(pending)};add=sum(costs.values())
++            costs={i:reserve(q,r,i,requests[i-1],arm.startswith('rep_'),arm,self.db) for i in sorted(pending)};add=sum(costs.values())
+             while True:
+                 self.allowed(q,arm,r)
+                 z=self.read_meter(label+'.before.'+str(trial))
+--- engine.py
++++ engine_checked.py
+@@ -1,6 +1,6 @@
+ """Three independent problems at most. A question stays in its lane through its final arm."""
+ from protocol import *
+-from ledger import Guard,boundary,AUTH,CLOSED,STOP,BudgetStop
++from ledger_checked import Guard,boundary,AUTH,CLOSED,STOP,BudgetStop
+ from leanpool import Pool
+ from concurrent.futures import ThreadPoolExecutor,as_completed
+ import sys,threading
+@@ -67,7 +67,7 @@
+     put(arm_path(p,arm),doc,locked=True)
+ 
+     return doc
+-from ledger import price,DB
++from ledger_checked import price,DB
+ def update(g,tag):
+     with g.lock:
+         n,f,v,held=g.local()
+@@ -135,6 +135,8 @@
+         sources={str(p.relative_to(ROOT)):fhash(p) for p in files})
+ def validate():
+     boundary()
++    import echo_guard
++    echo_guard.lock_check()
+     plan=read(AUTH)
+     require(fhash(AUTH)==(DATA/'plan.sha256').read_text().split()[0] and sha(manifest())==sha(plan['body'])==plan['sha'],'plan drift')
+     require(not (EV/'inference_complete.json').exists(),'complete')
+--- continue_batch.py
++++ resume_checked.py
+@@ -13,7 +13,7 @@
+             if open_items:
+                 require(all(z['status']=='unknown' and z['attempt']<4 for z in open_items) and nf<=max(10,n//20),'review delivery')
+                 subprocess.run([ROOT/'py',ROOT/'src/reconcile.py'],check=True)
+-            result=subprocess.run([ROOT/'py',ROOT/'src/engine.py','main'],stdout=logfile,stderr=subprocess.STDOUT)
++            result=subprocess.run([ROOT/'py',ROOT/'src/engine_checked.py','main'],stdout=logfile,stderr=subprocess.STDOUT)
+             if result.returncode==0:
+                 require((ROOT/'DISPATCH_STOPPED').exists(),'missing gate')
+                 signal('completed within authorized quota');return

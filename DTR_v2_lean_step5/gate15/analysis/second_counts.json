@@ -1,0 +1,525 @@
+{
+  "verified_claims": 126,
+  "responses": 384,
+  "totals": {
+    "input": 262835,
+    "cache": 171776,
+    "output": 425576,
+    "reasoning": 128547,
+    "tokens": 860187
+  },
+  "solves": {
+    "prefix": 4,
+    "on0": 2,
+    "on2": 2,
+    "on4": 1,
+    "off0": 1,
+    "off2": 3,
+    "off4": 1
+  },
+  "unsolved": [
+    "F0013",
+    "M159",
+    "F0137",
+    "F2634"
+  ],
+  "outcomes": {
+    "F0013": {
+      "off0": {
+        "full": 0,
+        "lemma": 1,
+        "length": 0,
+        "body": 11,
+        "noncut_body": 11,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "solved": 0,
+        "mean_seconds": 9.603166666666667
+      },
+      "off2": {
+        "full": 1,
+        "lemma": 2,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "solved": 1,
+        "mean_seconds": 10.14275
+      },
+      "off4": {
+        "full": 0,
+        "lemma": 0,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "solved": 0,
+        "mean_seconds": 10.7085
+      },
+      "on0": {
+        "full": 0,
+        "lemma": 2,
+        "length": 0,
+        "body": 11,
+        "noncut_body": 11,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "solved": 0,
+        "mean_seconds": 10.342416666666667
+      },
+      "on2": {
+        "full": 0,
+        "lemma": 2,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "solved": 0,
+        "mean_seconds": 8.64675
+      },
+      "on4": {
+        "full": 0,
+        "lemma": 1,
+        "length": 1,
+        "body": 12,
+        "noncut_body": 11,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "solved": 0,
+        "mean_seconds": 11.966666666666667
+      },
+      "prefix": {
+        "full": 0,
+        "lemma": 0,
+        "length": 0,
+        "body": 11,
+        "noncut_body": 11,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "solved": 0,
+        "mean_seconds": 13.269499999999999
+      }
+    },
+    "F0137": {
+      "off0": {
+        "full": 0,
+        "lemma": 6,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "solved": 0,
+        "mean_seconds": 7.292833333333333
+      },
+      "off2": {
+        "full": 3,
+        "lemma": 7,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "solved": 1,
+        "mean_seconds": 7.7348333333333334
+      },
+      "off4": {
+        "full": 2,
+        "lemma": 7,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "solved": 1,
+        "mean_seconds": 11.79125
+      },
+      "on0": {
+        "full": 4,
+        "lemma": 2,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "solved": 1,
+        "mean_seconds": 7.70925
+      },
+      "on2": {
+        "full": 2,
+        "lemma": 5,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "solved": 1,
+        "mean_seconds": 7.79225
+      },
+      "on4": {
+        "full": 1,
+        "lemma": 7,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "solved": 1,
+        "mean_seconds": 8.036083333333334
+      },
+      "prefix": {
+        "full": 0,
+        "lemma": 3,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "solved": 0,
+        "mean_seconds": 10.2975
+      }
+    },
+    "F2634": {
+      "off0": {
+        "full": 0,
+        "lemma": 8,
+        "length": 2,
+        "body": 12,
+        "noncut_body": 10,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "solved": 0,
+        "mean_seconds": 13.078916666666666
+      },
+      "off2": {
+        "full": 0,
+        "lemma": 10,
+        "length": 0,
+        "body": 11,
+        "noncut_body": 11,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "solved": 0,
+        "mean_seconds": 12.20725
+      },
+      "off4": {
+        "full": 0,
+        "lemma": 4,
+        "length": 2,
+        "body": 10,
+        "noncut_body": 8,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "solved": 0,
+        "mean_seconds": 15.873
+      },
+      "on0": {
+        "full": 0,
+        "lemma": 3,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "solved": 0,
+        "mean_seconds": 13.460166666666666
+      },
+      "on2": {
+        "full": 0,
+        "lemma": 5,
+        "length": 2,
+        "body": 11,
+        "noncut_body": 10,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "solved": 0,
+        "mean_seconds": 15.097000000000001
+      },
+      "on4": {
+        "full": 0,
+        "lemma": 3,
+        "length": 1,
+        "body": 11,
+        "noncut_body": 10,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "solved": 0,
+        "mean_seconds": 14.725166666666667
+      },
+      "prefix": {
+        "full": 0,
+        "lemma": 4,
+        "length": 1,
+        "body": 12,
+        "noncut_body": 11,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "solved": 0,
+        "mean_seconds": 14.53725
+      }
+    },
+    "F2864": {
+      "prefix": {
+        "full": 1,
+        "lemma": 1,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "solved": 1,
+        "mean_seconds": 13.73475
+      }
+    },
+    "M017": {
+      "prefix": {
+        "full": 1,
+        "lemma": 3,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "solved": 1,
+        "mean_seconds": 6.966916666666666
+      }
+    },
+    "M095": {
+      "prefix": {
+        "full": 1,
+        "lemma": 0,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "solved": 1,
+        "mean_seconds": 7.84975
+      }
+    },
+    "M159": {
+      "off0": {
+        "full": 3,
+        "lemma": 2,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "solved": 1,
+        "mean_seconds": 5.862333333333334
+      },
+      "off2": {
+        "full": 3,
+        "lemma": 1,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "solved": 1,
+        "mean_seconds": 6.062166666666666
+      },
+      "off4": {
+        "full": 0,
+        "lemma": 1,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "solved": 0,
+        "mean_seconds": 6.680416666666667
+      },
+      "on0": {
+        "full": 4,
+        "lemma": 3,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "solved": 1,
+        "mean_seconds": 6.11225
+      },
+      "on2": {
+        "full": 3,
+        "lemma": 2,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "solved": 1,
+        "mean_seconds": 6.162
+      },
+      "on4": {
+        "full": 0,
+        "lemma": 0,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "solved": 0,
+        "mean_seconds": 6.745333333333333
+      },
+      "prefix": {
+        "full": 0,
+        "lemma": 0,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "solved": 0,
+        "mean_seconds": 7.057666666666667
+      }
+    },
+    "M224": {
+      "prefix": {
+        "full": 2,
+        "lemma": 0,
+        "length": 0,
+        "body": 12,
+        "noncut_body": 12,
+        "successful_seats": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "solved": 1,
+        "mean_seconds": 8.2265
+      }
+    }
+  },
+  "consistent": true
+}

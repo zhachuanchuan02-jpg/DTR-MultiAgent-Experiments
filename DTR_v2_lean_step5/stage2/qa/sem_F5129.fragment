@@ -1,0 +1,7 @@
+theorem wrongWitness : (107:ℕ)^2 ≠ 2*5720+1 ∧ (131:ℕ)^2 = 3*5720+1 := by norm_num
+theorem missingSquare : ¬∃ k : ℕ, k^2 = 2*5720+1 := by
+  rintro ⟨k, hk⟩
+  rcases le_or_gt k 106 with h|h
+  · nlinarith
+  · have : 107 ≤ k := by omega
+    nlinarith

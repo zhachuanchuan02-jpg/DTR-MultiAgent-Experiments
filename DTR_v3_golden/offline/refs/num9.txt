@@ -1,0 +1,44 @@
+%% F0486 num
+have aux (n : ℕ) (k : ℤ) : 2*(∑ i ∈ Finset.range n, (k+i)) = n*(2*k+n-1) := by
+  induction n with
+  | zero => simp
+  | succ n ih =>
+    rw [Finset.sum_range_succ]
+    push_cast
+    linarith
+refine ⟨⟨by decide,51,by decide +kernel,45,by decide +kernel,40,by decide +kernel⟩,?_⟩
+rintro x ⟨hx,k,hk,m,hm,p,hp⟩
+have a := aux 9 k
+have b := aux 10 m
+have c := aux 11 p
+rw [← hk] at a
+rw [← hm] at b
+rw [← hp] at c
+norm_num at a b c
+omega
+%% F2976 num
+refine ⟨⟨by decide,by decide +kernel⟩,?_⟩
+rintro n ⟨hn,hd⟩
+by_contra! hu
+have he := (pow_dvd_pow (2:ℤ) (show 15≤n by omega)).trans hd
+exact (by decide +kernel : ¬(2:ℤ)^15 ∣ 7^2048-1) he
+%% F2985 num
+refine ⟨7,⟨5,by decide,?_⟩,?_⟩
+· rintro b ⟨_,_,_,h⟩;omega
+· rintro a ⟨b,⟨_,_,_,h⟩,_⟩;omega
+%% F4559 num
+refine ⟨⟨0,6,7,1,1,by decide,by decide⟩,?_⟩
+rintro n ⟨s,p,a,c,e,he,hh⟩
+by_contra! hu
+have hv : 1 ≤ e := by omega
+have hn : 317 ≤ n := by nlinarith
+have h1 : e=1 := by nlinarith
+interval_cases n <;> norm_num at * <;> omega
+%% F0019 num
+have he : (11111+a)%4 * ((11111-b)%4) % 4 = 1 := by
+  rw [← Int.mul_emod,h₁]; decide
+have ha : (11111+a)%4 = 1 ∨ (11111+a)%4 = 3 := by
+  have h : 0≤(11111+a)%4 := by omega
+  have u : (11111+a)%4≤3 := by omega
+  interval_cases (11111+a)%4 <;> norm_num at he <;> omega
+rcases ha with h|h <;> rw [h] at he <;> omega

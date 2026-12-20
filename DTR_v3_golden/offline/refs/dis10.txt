@@ -1,0 +1,119 @@
+%% F1952 dis
+let t := Real.sqrt 10
+have ht : 0<t := by unfold t;positivity
+have ht2 : t^2=10 := Real.sq_sqrt (by norm_num)
+have est (u v : ℝ) (hs : u^2+v^2=10) (hv : 0≤v) : 9*u - 3*v ≤ 5*u^2-5 := by
+  by_contra! h
+  have hl : 0 < 3*v + (-5*u^2+9*u+5) := by linarith
+  have hp : (3*v)^2 < (-5*u^2+9*u+5)^2 := by nlinarith
+  have hq : 0 ≤ -25*u^2+40*u+65 := by nlinarith [sq_nonneg v]
+  linarith [mul_nonneg (sq_nonneg (u-1)) hq]
+have pt (i : Fin 10) : 9*t*sin (x i)-3*t*cos (x i) ≤ 50*sin (x i)^2-5 := by
+  have hp := hx i
+  have hc := Real.cos_nonneg_of_mem_Icc (show x i ∈ Set.Icc (-(π/2)) (π/2) by
+    exact ⟨by linarith [hp.1,Real.pi_pos],hp.2⟩)
+  have hh := est (t*sin (x i)) (t*cos (x i)) (by rw [mul_pow,mul_pow,ht2];linarith [Real.sin_sq_add_cos_sq (x i)]) (mul_nonneg ht.le hc)
+  rw [mul_pow,ht2] at hh
+  linarith
+have hh := Finset.sum_le_sum (s:=Finset.univ) (fun i _ => pt i)
+rw [Finset.sum_sub_distrib,Finset.sum_sub_distrib,← Finset.mul_sum,← Finset.mul_sum,← Finset.mul_sum,h] at hh
+norm_num at hh
+apply le_of_mul_le_mul_left _ ht
+linarith
+%% F2964 dis
+have pair (k : ℕ) : (k:ℝ)*a (k+1) ≤ 2*∑ i ∈ Icc 1 k, a i := by
+  have hl (i : ℕ) (hi : i ∈ Icc 1 k) : a (k+1) ≤ a i+a (k+1-i) := by
+    have ht := h i (k+1-i)
+    rw [Nat.add_sub_of_le (show i ≤ k+1 by have := mem_Icc.mp hi;omega)] at ht
+    exact ht
+  have he : ∑ i ∈ Icc 1 k, a (k+1-i) = ∑ i ∈ Icc 1 k, a i := by
+    rw [← Ico_add_one_right_eq_Icc,sum_Ico_reflect a 1 (by omega)]
+    simp
+  have hh := sum_le_sum hl
+  rw [sum_const,Nat.card_Icc,sum_add_distrib,he] at hh
+  simpa [two_mul] using hh
+have aux (k : ℕ) : 2*∑ i ∈ Icc 1 k, a i ≤ (k+1:ℝ)*∑ i ∈ Icc 1 k, a i/i := by
+  induction k with
+  | zero => simp
+  | succ k ih =>
+    rw [sum_Icc_succ_top (by omega),sum_Icc_succ_top (by omega)]
+    push_cast
+    apply le_of_mul_le_mul_left _ (show 0 < (k:ℝ)+1 by positivity)
+    field_simp
+    linarith [mul_le_mul_of_nonneg_left ih (show 0 ≤ (k:ℝ)+1 by positivity),pair k]
+obtain ⟨k,rfl⟩ := Nat.exists_eq_succ_of_ne_zero hn.ne'
+rw [sum_Icc_succ_top (by omega)]
+push_cast
+apply le_of_mul_le_mul_left _ (show 0 < (k:ℝ)+1 by positivity)
+field_simp
+linarith [pair k,aux k]
+%% F3772 dis
+have aux (m : ℕ) : (p+2)*(∑ k ∈ Icc 1 m, ∏ i ∈ range (p+1), (k+i)) = ∏ i ∈ range (p+2), (m+i) := by
+  induction m with
+  | zero => rw [prod_range_succ'];simp
+  | succ k ih =>
+    rw [sum_Icc_succ_top (by omega),mul_add,ih,prod_range_succ',prod_range_succ (fun i => k+1+i) (p+1)]
+    have h (i : ℕ) : k+(i+1)=k+1+i := by omega
+    rw [show (∏ i ∈ range (p+1), (k+(i+1))) = ∏ i ∈ range (p+1), (k+1+i) from prod_congr rfl (fun i _ => h i)]
+    ring
+rw [← aux,Nat.mul_div_cancel_left _ (by omega)]
+%% F4620 dis
+have ht : (Finset.univ : Finset (Fin n)).Nonempty := ⟨⟨0,hn⟩,Finset.mem_univ _⟩
+have hp (i : Fin n) : 0 < x i * y i := mul_pos (hx i) (hy i)
+have h1 : 0 < ∑ i, x i*y i := Finset.sum_pos (fun i _ => hp i) ht
+have h2 : 4*(∑ i, x i*y i) ≤ ∑ i, (x i+y i)^2 := by
+  rw [Finset.mul_sum]
+  exact Finset.sum_le_sum (fun i _ => by nlinarith [sq_nonneg (x i-y i)])
+have h3 := Finset.sq_sum_div_le_sum_sq_div Finset.univ (fun _ => (1:ℝ)) (fun i _ => hp i)
+simp only [Finset.sum_const,Finset.card_univ,Fintype.card_fin,nsmul_eq_mul,mul_one,one_pow] at h3
+apply le_trans _ h3
+rw [div_le_div_iff₀ (by linarith) h1]
+nlinarith [mul_le_mul_of_nonneg_left h2 (sq_nonneg (n:ℝ))]
+%% F0467 dis
+rintro ⟨s,_,h2,h3,h4,_⟩
+have he : 0 ≤ ∑ x ∈ s, (9*x^4-24*x^3+16*x^2) := by
+  apply Finset.sum_nonneg
+  intro x _
+  linarith [sq_nonneg (x*(3*x-4))]
+rw [Finset.sum_add_distrib,Finset.sum_sub_distrib,← Finset.mul_sum,← Finset.mul_sum,← Finset.mul_sum] at he
+linarith
+%% F0033 dis
+intro n
+induction n with
+| zero =>
+  have he := h 0
+  norm_num at he ⊢
+  have ht : x 0 * x 0 * (x 0-1)=0 := by linarith
+  rcases mul_eq_zero.mp ht with ht|ht
+  · exact ⟨0,by rcases mul_eq_zero.mp ht with h|h <;> norm_num [h]⟩
+  · exact ⟨1,by linarith⟩
+| succ n ih =>
+  obtain ⟨m,hm⟩ := ih
+  have he := h (n+1)
+  rw [Finset.sum_range_succ _ (n+1),Finset.sum_range_succ x (n+1),h n,hm] at he
+  rw [Finset.sum_range_succ,hm]
+  have ht : x (n+1)*(x (n+1)-(m+1))*(x (n+1)+m)=0 := by linarith
+  rcases mul_eq_zero.mp ht with ht|ht
+  · rcases mul_eq_zero.mp ht with h0|h1
+    · exact ⟨m,by linarith⟩
+    · exact ⟨m+1,by linarith⟩
+  · exact ⟨m-1,by linarith⟩
+%% F1302 dis
+have hn : n ≠ 0 := by intro he;subst n;simp at h₀
+by_cases he : n=1
+· subst n
+  simp at h₀
+  simp [h₀]
+let t := 1/(n:ℝ)
+have ht : t ≤ 1/2 := by
+  have h : (2:ℝ) ≤ n := by exact_mod_cast (show 2≤n by omega)
+  unfold t
+  gcongr
+have aux (i : Fin n) : x i*(1-x i)^2 ≤ (1-4*t+3*t^2)*x i+2*t^2*(1-t) := by
+  have hu : x i ≤ 1 := by rw [← h₀]; exact Finset.single_le_sum (fun i _ => h₁ i) (Finset.mem_univ i)
+  linarith [mul_nonneg (sq_nonneg (x i-t)) (show 0≤2-2*t-x i by linarith)]
+have hs := Finset.sum_le_sum (s:=Finset.univ) (fun i _ => aux i)
+rw [Finset.sum_add_distrib,← Finset.mul_sum,h₀,Finset.sum_const,Finset.card_univ,Fintype.card_fin,nsmul_eq_mul] at hs
+change _ ≤ (1-t)^2
+have he : n*t=1 := by unfold t;field_simp
+linear_combination hs + (2*t-2*t^2)*he

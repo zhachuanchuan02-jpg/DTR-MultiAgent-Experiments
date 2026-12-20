@@ -1,0 +1,68 @@
+--- verifier.py
++++ verifier_both.py
+@@ -112,7 +112,18 @@
+         r=self.raw(job)
+         if not r['ok']:return r
+         proof=r['proofs'][-1]
+-        if not side and 'type_hash' in q:require(q['type_hash']==proof['type_hash'],'elaborated target drift')
++        if not side and 'type_hash' in q and q['type_hash']!=proof['type_hash']:
++            # The elaborator may reuse a compiled pattern matcher from a predecessor.
++            # Require the original declaration AND the same proof with local facts
++            # elaborated after the target. Never change the recorded raw fingerprint.
++            require(len(job['items'])>1 and self.exact and q['id']=='M118' and q['type_hash']=='1812251261','unexplained type drift')
++            first=self.static(q)
++            require(first.get('ok') and first.get('type_hash')==q['type_hash'],'original fingerprint mismatch')
++            a=job['items'][-1].copy()
++            a['body']=''.join('  have '+x['name']+' '+x['binders']+' : '+x['goal']+' := by\n'+textwrap.indent(x['body'],'  ')+'\n' for x in job['items'][:-1])+a['body']
++            local=dict(job,items=[a]);actual=self.raw(local)
++            require(actual.get('ok') and actual['proofs'][-1]['type_hash']==q['type_hash'],'inline target mismatch')
++            r['local_check']=dict(locked=first['type_hash'],proof=actual['proofs'][-1],source_sha=sha(source(local)))
+         if self.exact:
+             semantic=['L'+n[8:] for n in proof['deps']]
+             # Retain the syntactic visibility check as well. Even an unused
+--- leanpool_steady.py
++++ leanpool_both.py
+@@ -7,7 +7,10 @@
+     def __init__(self,n=2):self.n=n;self.workers=Queue();self.lock=threading.Lock()
+     def open_one(self,i):
+         from timeout_diagnostic import LongerWait
+-        w=LongerWait()
++        from verifier_both import Worker as MatcherWorker
++        class ConfirmedWorker(LongerWait):
++            verify=MatcherWorker.verify
++        w=ConfirmedWorker()
+         try:
+             w.start()
+             with self.lock:append(LOG/'workers.jsonl',dict(slot=i,pid=w.proc.pid,ready=utctime()))
+--- engine_steady.py
++++ engine_both.py
+@@ -1,7 +1,7 @@
+ """Three independent problems at most. A question stays in its lane through its final arm."""
+ from protocol import *
+ from ledger_checked import Guard,boundary,AUTH,CLOSED,STOP,BudgetStop
+-from leanpool_steady import Pool
++from leanpool_both import Pool
+ from concurrent.futures import ThreadPoolExecutor,as_completed
+ import sys,threading
+ def freeze_path(p):return DATA/'frozen'/(p+'.json')
+@@ -140,6 +140,9 @@
+     extra=EV/'io_read_limit.json'
+     require(fhash(extra)==(EV/'io_read_limit.sha256').read_text().split()[0],'additional I/O record')
+     for key,value in read(extra)['files'].items():require(fhash(ROOT/key)==value,'I/O record mismatch')
++    matcher=EV/'matcher_boundary.json'
++    require(fhash(matcher)==(EV/'matcher_boundary.sha256').read_text().split()[0],'matcher record')
++    for key,value in read(matcher)['files'].items():require(fhash(ROOT/key)==value,'matcher update')
+     plan=read(AUTH)
+     require(fhash(AUTH)==(DATA/'plan.sha256').read_text().split()[0] and sha(manifest())==sha(plan['body'])==plan['sha'],'plan drift')
+     require(not (EV/'inference_complete.json').exists(),'complete')
+--- resume_steady.py
++++ resume_both.py
+@@ -13,7 +13,7 @@
+             if open_items:
+                 require(all(z['status']=='unknown' and z['attempt']<4 for z in open_items) and nf<=max(10,n//20),'review delivery')
+                 subprocess.run([ROOT/'py',ROOT/'src/reconcile.py'],check=True)
+-            result=subprocess.run([ROOT/'py',ROOT/'src/engine_steady.py','main'],stdout=logfile,stderr=subprocess.STDOUT)
++            result=subprocess.run([ROOT/'py',ROOT/'src/engine_both.py','main'],stdout=logfile,stderr=subprocess.STDOUT)
+             if result.returncode==0:
+                 require((ROOT/'DISPATCH_STOPPED').exists(),'missing gate')
+                 signal('completed within authorized quota');return

@@ -1,0 +1,154 @@
+%% F4753 alg
+have aux (x : ℝ) (hx : 0 < x) : (x+1)^3 ≤ 4*(x^3+1) := by
+  linarith [mul_nonneg (sq_nonneg (x-1)) (by linarith : 0 ≤ x+1)]
+have h : 0 ≤ (a+b+c+3)*((a-b)^2+(a-c)^2+(b-c)^2) := by positivity
+linarith [aux a ha,aux b hb,aux c hc]
+%% F0394 alg
+rintro ⟨x,y,hx,hy,h₁,h₂⟩
+linarith
+%% F2859 alg
+obtain ⟨hab,hbc⟩ := h₂
+have he := congrArg (fun t : ℝ => t^2) h₀
+have hu : c < 0 := by
+  by_contra! hn
+  have hb := lt_of_le_of_lt hn hbc
+  have ha := lt_trans hb hab
+  nlinarith [mul_pos ha hb, mul_nonneg ha.le hn,mul_nonneg hb.le hn]
+refine ⟨?_,hu⟩
+have hs := sq_pos_of_ne_zero (sub_ne_zero.mpr hab.ne')
+have hp := congrArg (fun t : ℝ => t*c) h₀
+nlinarith
+%% F1148 alg
+by_contra! hl
+have hu : x < 131/100 := by
+  by_contra! hg
+  have he := pow_le_pow_left₀ (by norm_num : (0:ℝ) ≤ 131/100) hg 6
+  linarith
+have h₂ : x^2 ≤ 172/100 := by nlinarith
+have h₄ : x^4-x^2+1 ≤ 224/100 := by nlinarith [mul_le_mul_of_nonneg_right h₂ (sq_nonneg x)]
+linarith [mul_le_mul h₄ hu.le hx.le (by norm_num)]
+%% F0643 alg
+have he : (x-2)*(x+1)^2 = -12*(y-4) := by linarith
+have hf : (y-4)*(y+2)^2 = 3*(z-6) := by linarith
+have hg : (z-6)*(z+3)^2 = 27*(x-2) := by linarith
+have hx : (x-2)*((x+1)^2*(y+2)^2*(z+3)^2+972)=0 := by
+  linear_combination (y+2)^2*(z+3)^2*he - 12*(z+3)^2*hf - 36*hg
+have h := (mul_eq_zero.mp hx).resolve_right (by positivity)
+have x2 : x=2 := by linarith
+rw [x2] at he
+have y4 : y=4 := by linarith
+rw [y4] at hf
+rw [x2,y4,show z=6 by linarith]
+%% F4093 alg
+have aux (x y : ℝ) (hy : 0 < y) : 2*x-y/2 ≤ 2*x^2/y := by
+  rw [le_div_iff₀ hy]
+  nlinarith [sq_nonneg (2*x-y)]
+linarith [aux a (b+c) (by positivity),aux b (c+a) (by positivity),aux c (a+b) (by positivity)]
+%% F3090 alg
+constructor
+· intro he
+  have hz : s*((s-1)*(s-5)) = 0 := by linarith
+  rcases mul_eq_zero.mp ((mul_eq_zero.mp hz).resolve_left hs.ne') with h|h
+  · left;linarith
+  · right;linarith
+· rintro (rfl|rfl) <;> norm_num
+%% F2106 alg
+obtain ⟨n,h₁,h₂,h₃⟩ := h
+have h₄ : (a-1)*x = 30 := by linarith
+have h₅ : a*((a-1)*x) = 50 := by linarith
+rw [h₄] at h₅
+linarith
+%% F0712 alg
+have hlog := congrArg Real.log habc
+rw [Real.log_mul (by positivity) hc.ne',Real.log_mul ha.ne' hb.ne',Real.log_one] at hlog
+have h : 3 ≤ a+b+c := by
+  linarith [Real.log_le_sub_one_of_pos ha,Real.log_le_sub_one_of_pos hb,Real.log_le_sub_one_of_pos hc]
+field_simp
+linarith
+%% F2806 alg
+have h : 30/v_J = 2 := by rw [h_d,h_vU] at ht_U;rw [h_d] at ht_J;linarith
+have hn : v_J ≠ 0 := by
+  intro e
+  rw [e,div_zero] at h
+  norm_num at h
+rw [div_eq_iff hn] at h
+linarith
+%% F2567 alg
+constructor
+· intro h
+  have he : (x^2+y^2-5)^2+(x-2)^2 = 0 := by linarith
+  have hx : x=2 := by nlinarith [sq_nonneg (x^2+y^2-5)]
+  rw [hx] at he
+  have hy : y^2 = (1:ℝ)^2 := by nlinarith
+  rcases sq_eq_sq_iff_eq_or_eq_neg.mp hy with e|e
+  · exact .inr ⟨hx,e⟩
+  · exact .inl ⟨hx,e⟩
+· rintro (⟨rfl,rfl⟩|⟨rfl,rfl⟩) <;> norm_num
+%% F4754 alg
+have aux (a b c : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hc : 0 ≤ c)
+    (he : a^2+b^2+c^2=1) : a^2 ≤ a/(1+b*c) := by
+  have hu : a ≤ 1 := by nlinarith
+  have hh : 2*b*c ≤ 1-a^2 := by nlinarith [sq_nonneg (b-c)]
+  have h₁ : a*(1+b*c) ≤ 1 := by
+    nlinarith [mul_le_mul_of_nonneg_left hh ha,
+      mul_nonneg (sq_nonneg (a-1)) (by linarith : 0 ≤ a+2)]
+  rw [le_div_iff₀ (by positivity)]
+  linarith [mul_le_mul_of_nonneg_left h₁ ha]
+linarith [aux x y z hx hy hz h,aux y z x hy hz hx (by linarith),aux z x y hz hx hy (by linarith)]
+%% F3806 alg
+have he : a^2=(2:ℝ)^2 := by linarith
+have hp := congrArg (fun t : ℝ => a*t) h₀
+rcases sq_eq_sq_iff_eq_or_eq_neg.mp he with e|e
+· right;linarith
+· left;linarith
+%% F2341 alg
+rintro ⟨x,y,z,hx,hy,hz,h⟩
+have aux (u v : ℝ) (hu : 0 < u) (hv : 0 < v) : 27*u^2*v ≤ (2*u+v)^3 := by
+  linarith [mul_nonneg (sq_nonneg (u-v)) (by positivity : 0 ≤ 8*u+v)]
+have a := aux (x^2) (y*z) (by positivity) (by positivity)
+have b := aux (y^2) (x*z) (by positivity) (by positivity)
+have c := aux (z^2) (x*y) (by positivity) (by positivity)
+have hh := mul_le_mul (mul_le_mul a b (by positivity) (by positivity)) c (by positivity) (by positivity)
+rw [← mul_pow,← mul_pow,h] at hh
+linarith [show 0 < x^6*y^6*z^6 by positivity]
+%% F1982 alg
+have aux (t : ℝ) (ht : 0 < t) : (6-t)/9 ≤ 1/t := by
+  rw [le_div_iff₀ ht]
+  nlinarith [sq_nonneg (3-t)]
+have hs : a*b+b*c+c*a ≤ 3 := by nlinarith [sq_nonneg (a-b),sq_nonneg (b-c),sq_nonneg (c-a)]
+linarith [aux (1+2*a*b) (by positivity),aux (1+2*b*c) (by positivity),aux (1+2*c*a) (by positivity)]
+%% F0191 alg
+constructor
+· rintro ⟨ha,hb,hc⟩
+  have he : (x-12)*(x-6)=0 := by linear_combination x*hc+hc-ha-hb
+  rcases mul_eq_zero.mp he with e|e
+  · have hx : x=12 := by linarith
+    rw [hx] at ha hb
+    left;exact ⟨hx,by linarith,by linarith⟩
+  · have hx : x=6 := by linarith
+    rw [hx] at ha hb
+    right;exact ⟨hx,by linarith,by linarith⟩
+· rintro (⟨rfl,rfl,rfl⟩|⟨rfl,rfl,rfl⟩) <;> norm_num
+%% F5503 alg
+have e : (x*y-1)^2+(x-y)^2+(z*(x*y+1))^2+(z*(x+y))^2 = 0 := by linarith
+have h1 := sq_nonneg (z*(x*y+1))
+have h2 := sq_nonneg (z*(x+y))
+have h3 := sq_nonneg (x-y)
+have hp : x*y = 1 := by nlinarith
+have he : x=y := by nlinarith [sq_nonneg (x*y-1)]
+rw [hp] at e
+have hz : z=0 := by nlinarith
+have hy : y^2 = (1:ℝ)^2 := by rw [he] at hp;linarith
+rcases sq_eq_sq_iff_eq_or_eq_neg.mp hy with h|h
+· left;exact ⟨he.trans h,h,hz⟩
+· right;exact ⟨he.trans h,h,hz⟩
+%% F5073 alg
+have he : x/2*(y/2)*(z/2)=1 := by linarith
+have hl := congrArg Real.log he
+rw [Real.log_mul (by positivity) (by positivity),Real.log_mul (by positivity) (by positivity),Real.log_one] at hl
+have h : 6 ≤ x+y+z := by
+  linarith [Real.log_le_sub_one_of_pos (show 0 < x/2 by positivity),
+      Real.log_le_sub_one_of_pos (show 0 < y/2 by positivity),
+      Real.log_le_sub_one_of_pos (show 0 < z/2 by positivity)]
+field_simp
+linarith

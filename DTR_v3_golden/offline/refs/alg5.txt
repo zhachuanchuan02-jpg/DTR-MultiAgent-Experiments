@@ -1,0 +1,91 @@
+%% F4285 alg
+let q := a^2-a*b+b^2-2*(a+b)+4
+have he : (a+b+2)*q = -3 := by unfold q;linarith
+have hp : 0 ≤ q := by
+  unfold q
+  linarith [sq_nonneg (a-b),sq_nonneg (a+b-4)]
+have hu : a+b< -2 := by nlinarith
+have hq : 9 < q := by unfold q; nlinarith [sq_nonneg (a-b)]
+constructor <;> nlinarith
+%% F4475 alg
+have ht (x y z : ℝ) (hx : 1≤x) (hy : 1≤y) (hz : 1≤z) : 1-x+y+z ≤ 1/x+y*z := by
+  have he : 2-x ≤ 1/x := by rw [le_div_iff₀ (by linarith)];nlinarith [sq_nonneg (x-1)]
+  nlinarith
+have ha : 0<a := by linarith
+have hb : 0<b := by linarith
+have hc : 0<c := by linarith
+have he : (1+a*b*c)*(1/a+1/b+1/c)=(1/a+b*c)+(1/b+c*a)+(1/c+a*b) := by field_simp
+rw [he]
+linarith [ht a b c h₀ h₁ h₂,ht b c a h₁ h₂ h₀,ht c a b h₂ h₀ h₁]
+%% F2519 alg
+have ha : x+1 ≠ 0 := by intro h;exact hx.1 (by linarith)
+have hb : 2*x+1 ≠ 0 := by intro h;exact hx.2 (by linarith)
+rw [div_sub_div _ _ ha hb]
+congr 1
+ring
+%% F1606 alg
+rw [h₁,h₂,h₃] at h₄
+field_simp at h₄
+linarith
+%% F0402 fun
+have ht : (4:ℝ)^((3:ℝ)/2+1)=32 := by
+  rw [show (4:ℝ)=2^(2:ℕ) by norm_num,← Real.rpow_natCast_mul (by norm_num)]
+  norm_num
+rw [sub_eq_zero,← ht,Real.rpow_right_inj (by norm_num) (by norm_num)]
+constructor <;> intro h <;> linarith
+%% F3139 alg
+rw [div_eq_iff ha.ne'] at h1
+rw [div_eq_iff hb.ne'] at h2
+rw [div_eq_iff hc.ne'] at h3
+apply mul_right_cancel₀ hc.ne'
+linarith
+%% F1705 alg
+have hp : -3*x+4*w ≠ 0 := by intro h;rw [h,div_zero] at h1;norm_num at h1
+have hq : x-w ≠ 0 := by intro h;rw [h,div_zero] at h2;norm_num at h2
+rw [div_eq_iff hp] at h1
+rw [div_eq_iff hq] at h2
+rw [div_eq_iff hw]
+linarith
+%% F4691 alg
+have g (x y z : ℝ) : 8*x^2*y^3*z^3 ≤ 2*x^8+3*y^8+3*z^8 := by
+  have hp : 0 ≤ (x^2-y*z)^2*((x^2+y*z)^2+2*(y*z)^2) := by positivity
+  linarith [sq_nonneg (y^4-z^4)]
+field_simp
+linarith [g a b c,g b c a,g c a b]
+%% F3444 alg
+have hp : 1<a := by nlinarith [h2.1]
+have hq : a⁻¹<1 := inv_lt_one_of_one_lt₀ hp
+have h3 : ⌊a⁻¹⌋ = 0 := by rw [Int.floor_eq_iff];norm_num;exact ⟨by positivity,hq⟩
+have h4 : ⌊a^2⌋ = 2 := by rw [Int.floor_eq_iff];norm_num;exact ⟨h2.1.le,h2.2⟩
+unfold Int.fract at h1
+rw [h3,h4] at h1
+push_cast at h1
+have he : (a+1)*(a^2-a-1)=0 := by linarith [congrArg (fun t => a*t) h1,mul_inv_cancel₀ ha.ne']
+have hr := (mul_eq_zero.mp he).resolve_left (by linarith)
+have hi : a⁻¹=a-1 := by linarith
+rw [hi]
+linear_combination (a^10+a^9+2*a^8+3*a^7+5*a^6+8*a^5+13*a^4+21*a^3+34*a^2+55*a+89)*hr
+%% F4544 alg
+obtain ⟨ha,hb,hc⟩ := h₀
+have pt (x : ℝ) (hx : 0<x) (hu : x≤2) : 5-4*x ≤ (2-x^3)/x := by
+  rw [le_div_iff₀ hx]
+  linarith [mul_nonneg (sq_nonneg (x-1)) (sub_nonneg.mpr hu)]
+have big (x y z : ℝ) (hx : 2<x) (hy : 0<y) (hz : 0<z) (hs : x+y+z=3) :
+    3 ≤ (2-x^3)/x+(2-y^3)/y+(2-z^3)/z := by
+  have hh : 8+8*(x-2) ≤ 2/y+2/z := by
+    have h1 : 8/(y+z) ≤ 2/y+2/z := by field_simp; nlinarith [sq_nonneg (y-z)]
+    apply le_trans _ h1
+    rw [le_div_iff₀ (by positivity)]
+    rw [show x=3-y-z by linarith]
+    nlinarith [sq_nonneg (y+z-1)]
+  have hg (t : ℝ) (ht : 0<t) : (2-t^3)/t=2/t-t^2 := by field_simp
+  rw [hg _ (by linarith),hg _ hy,hg _ hz]
+  have h2 : y^2+z^2 ≤ (3-x)^2 := by rw [show 3-x=y+z by linarith];nlinarith
+  nlinarith [show 0<2/x by exact div_pos (by norm_num) (by linarith)]
+by_cases h1 : 2<a
+· exact big a b c h1 hb hc h₁
+by_cases h2 : 2<b
+· linarith [big b c a h2 hc ha (by linarith)]
+by_cases h3 : 2<c
+· linarith [big c a b h3 ha hb (by linarith)]
+linarith [pt a ha (le_of_not_gt h1),pt b hb (le_of_not_gt h2),pt c hc (le_of_not_gt h3)]

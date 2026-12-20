@@ -1,0 +1,40 @@
+{
+  "before": {
+    "du": "7.2G\tmain_step5",
+    "df": "Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on\n/dev/disk3s3s1   228Gi    17Gi    24Gi    42%    493k  254M    0%   /"
+  },
+  "target": "/Users/chen/cc随手做/DTR_v3_golden/main_step5/runtime_mount",
+  "original_hashes": {
+    "Certify.lean": "f18fcf4121ee4b74c9c587a4b32aa7def7c714cb9051aa5c8c0725923df88787",
+    "CertifyNamed.lean": "3f07869ccf3764df77e273590095d8f943f0a1b7c612fd8d7e6fb4dcfa398780",
+    "Knowledge.lean": "81c392954b8c6b73fa726fd3a1c2d0be6e30029437c4b22f9e2354a9534c10d0",
+    "WorkerExact.lean": "1b77004e6c707c413f9e1298b577ff312002c3e50d7505a422070e55858f8fe2",
+    "runlean": "d4d037e306e77a7e4290549b926d10dc708149989ae74d08e890e656165f3830"
+  },
+  "size": "6.7G\truntime_mount",
+  "cache_files": {
+    ".c": 8690,
+    ".hash": 60830,
+    ".ir": 8690,
+    ".private": 8690,
+    ".sig": 8690,
+    ".trace": 8690,
+    ".server": 8690,
+    ".olean": 8690,
+    ".ilean": 8690
+  },
+  "restored_hashes": {
+    "Certify.lean": "f18fcf4121ee4b74c9c587a4b32aa7def7c714cb9051aa5c8c0725923df88787",
+    "CertifyNamed.lean": "3f07869ccf3764df77e273590095d8f943f0a1b7c612fd8d7e6fb4dcfa398780",
+    "Knowledge.lean": "81c392954b8c6b73fa726fd3a1c2d0be6e30029437c4b22f9e2354a9534c10d0",
+    "WorkerExact.lean": "1b77004e6c707c413f9e1298b577ff312002c3e50d7505a422070e55858f8fe2",
+    "runlean": "d4d037e306e77a7e4290549b926d10dc708149989ae74d08e890e656165f3830"
+  },
+  "after": {
+    "du": "526M\tmain_step5",
+    "df": "Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on\n/dev/disk3s3s1   228Gi    17Gi    31Gi    37%    493k  325M    0%   /"
+  },
+  "closed_files_check": "no open handles under target or alias; lsof exit 0",
+  "removed": true,
+  "time_utc": "2026-12-16T12:22:11Z"
+}

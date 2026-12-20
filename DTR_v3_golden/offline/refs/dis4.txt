@@ -1,0 +1,92 @@
+%% M238 num
+constructor
+· exact ⟨by decide,by decide⟩
+· rintro t ⟨ht,h⟩
+  by_contra! e
+  have p : ∀ i : Fin 18, 0 < i.val → Nat.lcm 12 i.val ^ 3 ≠ (12 * i.val) ^ 2 := by decide
+  exact p ⟨t,e⟩ ht h
+%% M129 dis
+have h : { b ∈ Finset.Icc 1 9 | IsSquare (10 * b + 6) } = {1,3} := by
+  ext b
+  simp only [Finset.mem_filter,Finset.mem_Icc,Finset.mem_insert,Finset.mem_singleton]
+  by_cases hb : 1 ≤ b ∧ b ≤ 9
+  · obtain ⟨l,u⟩ := hb
+    interval_cases b <;> decide +kernel
+  · omega
+rw [h]
+decide
+%% M072 num
+have h : Nat.sqrt 196 = 14 := by decide +kernel
+rw [h]
+decide +kernel
+%% F1336 num
+by_contra! h
+rcases le_or_gt m k with e|e
+· nlinarith
+· nlinarith
+%% F1049 alg
+have he : (x-y)^2 + (y-2)^2 = 0 := by linarith
+have h' : y = 2 := by nlinarith [sq_nonneg (x-y)]
+rw [h'] at h
+exact ⟨by nlinarith,h'⟩
+%% F4037 dis
+let A : Finset ℕ := {1,2,3,4,5,6,7,8}
+let B : Finset ℕ := {1,2,3,4,5}
+let C : Finset ℕ := {4,5,6,7,8}
+let s := A.powerset.filter fun t => ¬t ⊆ B ∧ ¬t ⊆ C
+have h : {t : Finset ℕ | t ⊆ A ∧ ¬t ⊆ B ∧ ¬t ⊆ C} = (s : Set _) := by
+  ext t
+  simp [s]
+rw [h,Set.ncard_coe_finset]
+decide +kernel
+%% F3569 dis
+let u : Finset ℕ := {1,2,3,4,5,6}
+let s := u.powerset.filter fun a => a ≠ ∅ ∧ ∀ b ∈ a.powerset, b.sum id ≠ 10
+have h : {a : Finset ℕ | a ⊆ u ∧ a ≠ ∅ ∧ ∀ b ⊆ a, b.sum id ≠ 10} = (s : Set _) := by
+  ext t
+  simp only [s,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,Finset.mem_powerset]
+rw [h,Set.ncard_coe_finset]
+decide +kernel
+%% F3133 dis
+let s := ((Finset.Icc 1 10).powerset).filter fun a => ∀ i ∈ Finset.Icc 1 9, i ∈ a ∨ i+1 ∈ a
+have h : {a : Finset ℕ | a ⊆ Finset.Icc 1 10 ∧ ∀ i ∈ Finset.Icc 1 9, i ∈ a ∨ i+1 ∈ a} = (s : Set _) := by
+  ext t
+  simp only [s,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,Finset.mem_powerset]
+rw [h,Set.ncard_coe_finset]
+decide +kernel
+%% F2286 dis
+let u := Finset.Icc 1 9
+let s := (u ×ˢ u ×ˢ u).filter fun t => 20 ∣ t.1 * t.2.1 * t.2.2
+have he : {(a,b,c) : ℕ × ℕ × ℕ | a > 0 ∧ b > 0 ∧ c > 0 ∧ a < 10 ∧ b < 10 ∧ c < 10 ∧ 20 ∣ a*b*c} = (s : Set _) := by
+  ext ⟨a,b,c⟩
+  simp only [s,u,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,Finset.mem_product,Finset.mem_Icc]
+  omega
+rw [he,Set.ncard_coe_finset]
+decide +kernel
+%% F3369 dis
+let t := Finset.Icc (1:ℤ) 30
+let s := (t ×ˢ t).filter fun p => p.1 ≤ 2*p.2 ∧ p.2 ≤ 2*p.1
+have h : {p : ℤ × ℤ | p.1 > 0 ∧ p.2 > 0 ∧ p.1 ≤ 2 * p.2 ∧ 2 * p.2 ≤ 60 ∧ p.2 ≤ 2 * p.1 ∧ 2 * p.1 ≤ 60} = (s : Set _) := by
+  ext ⟨a,b⟩
+  simp only [s,t,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,Finset.mem_product,Finset.mem_Icc]
+  omega
+rw [h,Set.ncard_coe_finset]
+decide +kernel
+%% F3023 num
+let t := Finset.Icc 1 57
+let s := (t ×ˢ t).filter fun p => p.1^2%57 < p.2^2%57 ∧ p.1 < p.2
+have h : {p : ℕ × ℕ | p.1 ^ 2 % 57 < p.2 ^ 2 % 57 ∧ 1 ≤ p.1 ∧ p.1 < p.2 ∧ p.2 ≤ 57} = (s : Set _) := by
+  ext ⟨a,b⟩
+  simp only [s,t,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,Finset.mem_product,Finset.mem_Icc]
+  omega
+rw [h,Set.ncard_coe_finset]
+decide +kernel
+%% F2287 num
+let t := Finset.Icc 1 60
+let s := (t ×ˢ t).filter fun p => p.1 ≤ p.2 ∧ p.2%p.1=0 ∧ (p.2+1)%(p.1+1)=0
+have h : {p : ℕ × ℕ | p.1 ∈ Finset.Icc 1 60 ∧ p.2 ∈ Finset.Icc 1 60 ∧ p.1 ≤ p.2 ∧ p.2 % p.1 = 0 ∧ (p.2 + 1) % (p.1 + 1) = 0} = (s : Set _) := by
+  ext ⟨a,b⟩
+  simp only [s,t,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,Finset.mem_product,Finset.mem_Icc]
+  tauto
+rw [h,Set.ncard_coe_finset]
+decide +kernel

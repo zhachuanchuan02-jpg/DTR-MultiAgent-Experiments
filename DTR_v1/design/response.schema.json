@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DTR 1.0 submitted action",
+  "type": "object",
+  "required": [
+    "kind",
+    "claim",
+    "body",
+    "deps",
+    "route",
+    "anchor",
+    "note",
+    "share",
+    "publish"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "enum": [
+        "proof",
+        "lemma",
+        "program",
+        "pass"
+      ]
+    },
+    "claim": {
+      "type": "string"
+    },
+    "body": {
+      "type": "string"
+    },
+    "deps": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^L[1-6]_[0-3]$"
+      }
+    },
+    "route": {
+      "type": "string"
+    },
+    "anchor": {
+      "type": "string"
+    },
+    "note": {
+      "type": "string"
+    },
+    "share": {
+      "type": "string"
+    },
+    "publish": {
+      "type": "boolean"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "enum": [
+              "proof",
+              "lemma"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "body": {
+            "type": "string",
+            "pattern": "^by(?:\\s|$)"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "lemma"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "claim": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "claim": {
+            "const": ""
+          },
+          "publish": {
+            "const": false
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "enum": [
+              "program",
+              "pass"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "deps": {
+            "maxItems": 0
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "pass"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "body": {
+            "const": ""
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "program"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "body": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  ]
+}

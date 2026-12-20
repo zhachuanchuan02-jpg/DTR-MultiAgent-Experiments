@@ -1,0 +1,159 @@
+%% F0614 fun
+rw [hf]
+ext y
+simp only [Set.mem_range,Set.mem_setOf_eq]
+constructor
+· rintro ⟨x,rfl⟩
+  have h : 0 < 1+x^2 := by positivity
+  rw [le_div_iff₀ h,div_le_iff₀ h]
+  constructor
+  · nlinarith [sq_nonneg (x+1)]
+  · nlinarith [sq_nonneg (x-1)]
+· rintro ⟨l,u⟩
+  have h : 0 ≤ 1 - 4*y^2 := by nlinarith
+  let t := Real.sqrt (1-4*y^2)
+  have hs : t^2=1-4*y^2 := Real.sq_sqrt h
+  have hp : 0 < 1+t := by unfold t; positivity
+  refine ⟨2*y/(1+t), ?_⟩
+  rw [div_eq_iff (by positivity)]
+  field_simp
+  linear_combination -y*hs
+%% F0306 fun
+have g := h 10 5
+norm_num at g
+linarith
+%% F3031 fun
+rw [hf]
+norm_num
+%% F0314 fun
+obtain ⟨a,k,h⟩ := hy
+have he : y 12 * y 4 = y 8 * y 8 := by
+  rw [h 12,h 4,h 8,mul_mul_mul_comm a,← Real.exp_add,mul_mul_mul_comm a (Real.exp (k*8)),← Real.exp_add]
+  ring_nf
+rw [h4,h8] at he
+linarith
+%% F0224 fun
+have h0 := h 0 0
+have h1 := h 2017 2017
+have h2 := h 2017 0
+have h3 := h (2017/2) (2017/2)
+have h4 := h 0 (2017/2)
+have h5 := h (2017/2) (-(2017/2))
+rw [show (2017:ℝ)/2- -(2017/2) = 2017 by ring] at h5
+simp only [sub_self,sub_zero,zero_sub] at *
+have g : f 0*(f 0-1) = 0 := by linarith
+rcases mul_eq_zero.mp g with p|p
+· left;nlinarith
+· right
+  have he : f 0=1 := by linarith
+  rw [he,one_mul] at h4
+  rw [← h4] at h5
+  linarith
+%% F2509 fun
+rw [hP]
+norm_num
+%% F3558 fun
+have h0 := h 0 0 0 0 0
+norm_num at h0
+linarith
+%% F5414 fun
+rw [hf,hg]
+intro x
+dsimp
+rw [show -2*(x-π/6) = -2*x+π/3 by ring]
+%% F0785 fun
+have h : r ∈ P ⁻¹' {0} := by rw [← hroots];simp
+change P r = 0 at h
+rw [hP] at h ⊢
+dsimp at h ⊢
+linarith
+%% F3557 fun
+rw [hP (P 1)] at hP1
+rw [hP (P 2)] at hP2
+have he : (P 1 - P 2)*(P 1+P 2+b)=0 := by linarith
+have he' := (mul_eq_zero.mp he).resolve_left (sub_ne_zero.mpr hP3)
+rw [hP, hP] at he'
+have hv : P 2 = 3/2 := by rw [hP]; linarith
+rw [hv] at hP2
+rw [hP]
+linarith
+%% F5424 fun
+rw [hf,hg]
+intro x
+dsimp
+rw [show -(x-π/3)=π/3-x by ring,show -2*(x+π/6)=-(2*x+π/3) by ring,Real.cos_neg]
+simp
+%% F5350 fun
+obtain ⟨x,hx⟩ := hf
+obtain ⟨p,q⟩ := hfg 0 0
+rw [zero_add] at p q
+have hp : f 0*(2*g 0-1)=0 := by linarith
+have h0 : f 0 = 0 := by
+  rcases mul_eq_zero.mp hp with t|t
+  · exact t
+  · nlinarith [sq_nonneg (f 0)]
+have h := (hfg x 0).1
+rw [add_zero,h0,mul_zero,add_zero] at h
+refine ⟨h0,?_⟩
+apply mul_left_cancel₀ hx
+linarith
+%% F4770 fun
+have h' (y : ℝ) (hy : y ≠ 0) : f (f 0+y) = 0 := by
+  have p := h 0 y
+  norm_num at p
+  exact p.resolve_left hy
+have h0 : f 0 = 0 := by
+  by_contra hn
+  have p := h' (-(f 0)) (neg_ne_zero.mpr hn)
+  rw [add_neg_cancel] at p
+  contradiction
+intro y
+by_cases e : y=0
+· rw [e,h0]
+· simpa only [h0,zero_add] using h' y e
+%% F2672 fun
+rintro ⟨f,hf,h⟩
+obtain ⟨t,ht⟩ := hf 0
+have h0 : f 0 = 2 := by simpa [ht] using h t
+have h2 : f 2 = 0 := by simpa [h0] using h 0
+have hinv (x : ℝ) (hx : f x = 2) : x = 0 := by
+  have he := h x
+  rw [hx,h2] at he
+  linarith
+have h1 : f 1 = 0 := hinv _ (by simpa using h 1)
+obtain ⟨u,hu⟩ := hf 1
+have h3 := h u
+rw [hu,h1] at h3
+have he : f (-1) = 1 := by rwa [show (-1:ℝ)=u by linarith]
+obtain ⟨v,hv⟩ := hf (-1)
+have h4 := h v
+rw [hv,he] at h4
+rw [show v=2 by linarith,h2] at hv
+norm_num at hv
+%% F5343 fun
+have l := h 2 (by constructor <;> norm_num)
+have u := h (-1) (by constructor <;> norm_num)
+rw [hf] at l u
+constructor <;> linarith
+%% F0375 fun
+intro x
+rw [h₀,Real.sqrt_sq_eq_abs,Real.sqrt_sq_eq_abs,Real.sqrt_sq_eq_abs,Set.mem_Icc]
+constructor
+· intro h
+  constructor
+  · linarith [le_abs_self (x+3),neg_le_abs (x-2),neg_le_abs (2*x-8)]
+  · linarith [le_abs_self (x+3),le_abs_self (x-2),le_abs_self (2*x-8)]
+· rintro ⟨l,u⟩
+  rw [abs_of_nonneg (show 0 ≤ x+3 by linarith),abs_of_nonneg (by linarith : 0 ≤ x-2),
+    abs_of_nonpos (by linarith : 2*x-8 ≤ 0)]
+  ring
+%% F5298 fun
+obtain ⟨x,y,hne,hx,hy,⟨l,u⟩,⟨v,w⟩⟩ := hroots
+rw [hf] at hx hy
+dsimp at hx hy
+have h : (x-y)*(x+y+a)=0 := by linarith
+have e := (mul_eq_zero.mp h).resolve_left (sub_ne_zero.mpr hne)
+have hb : 2*b = x*y+2 := by linear_combination hx-x*e
+have hn : a-1 < 0 := by linarith
+rw [lt_div_iff_of_neg hn,div_lt_iff_of_neg hn]
+constructor <;> nlinarith

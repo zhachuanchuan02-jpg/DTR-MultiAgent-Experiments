@@ -1,0 +1,9 @@
+theorem parityAlias (n : ℕ) : n = 2 * (n / 2) ↔ n % 2 = 0 := by omega
+theorem oddSubcaseIsWeaker :
+    ∃ f : ℕ → ℕ, (∀ m : ℕ, Odd m → f (2 * m) ≤ m) ∧ ¬(∀ m : ℕ, f m ≤ m) := by
+  refine ⟨fun m => if m = 1 then 2 else 0, ?_, ?_⟩
+  · intro n _
+    simp [show 2 * n ≠ 1 by omega]
+  · intro h
+    have := h 1
+    norm_num at this

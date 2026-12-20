@@ -1,0 +1,380 @@
+{
+  "schema_version": 1,
+  "manuscript_sha256": "b773712c84d9d16c1983521034fc9bc24ad3c4af62dc47159b8381bafa578f4d",
+  "source_files_sha256": "147c7a403630902215789874a9aff6197d01c22f5883a2bea9ff1d7737d294ca",
+  "contract_sha256": "72180693b4d5ed7dd29bd38bc37b08d7596631af3c56b9dfcc51a78c80cb4402",
+  "coverage": [
+    {
+      "pass_id": "corr",
+      "lanes": [
+        "correctness"
+      ],
+      "scope": "§3.2–3.10，§4.15–4.18 与 §4.21 的条件推导与计算",
+      "unit_ids": [
+        "sha256:0378ae2fd2da1df22db65f042e13970d700e5c6bc9492ddea1fe4a99feedd357:1",
+        "sha256:03bfcbc305bfb7b0695fd448d8afaa0d15aacd33ef40b85257e7ef5423b27522:1",
+        "sha256:1c20de634e32c16246b8c85a4c2c91c15cf19c7c1ad0ba64402b67c4f4cadec1:1",
+        "sha256:c14193e782adca8a8a0dd8e7e33486fd0c1150c76e0d139c6f18a04d18e2b0e6:1",
+        "sha256:8ff00e28859f9df70816c96ccdb757b4849857dbcdeb3d76740bad31deb71760:1",
+        "sha256:2a813de2f29bed12dbdd0bb95a8601baab3c3cd83e9cf524cebbcac6a737f085:1",
+        "sha256:e04926fbaf1517d920b6e450f16303a1066f208da6721d256b7f8b6e3fe3001f:1",
+        "sha256:abcd7a46b1a8239dd9c398ccecdadf799b55387c2812b75b5b36679f11646642:1",
+        "sha256:f5f337827cd1fb525b1dcdeba78b8402bf7be9bdd0051a04c6046ec5330d5f8e:1",
+        "sha256:0f68f4717b61e770c7feeb82c4144e48e4324552954656fbcda795ad162a6e53:1",
+        "sha256:d6df6c565b70989d3decda4e6e0cfe2e0a61ce77ed58ff9a487ea55db9709ce9:1",
+        "sha256:2d39cd7d71db14941f392cb36381cb99af9e661d65f69009f8a4c327bb223f66:1",
+        "sha256:77c852898331bbbb6e6d7f3c08ff67a5ab4400ee348e2489214886d10878b055:1",
+        "sha256:a7f21fd00866f44af5b248c078f0f7c01e27704fc9d8a8a47f0708f996ad24c7:1"
+      ],
+      "context": [
+        {
+          "path": "checks/numeric/manifest.json",
+          "sha256": "97c4f183f8886a063e94a57c442c1d9afe9c78ca9c3f04b800e17da531845ece"
+        },
+        {
+          "path": "checks/numeric/stdout.txt",
+          "sha256": "a45db634e1f648fb25bedd2c57ed3a5f2d413baf29e91ccafcc35193c41e627e"
+        },
+        {
+          "path": "design/analyse.py",
+          "sha256": "3d738b035a0fdabb5102ee39e1784d52bd5a8bd24d52772d90074d8e4dfdbff5"
+        },
+        {
+          "path": "design/replan.py",
+          "sha256": "3824a130eec84b0371ea212ce455cc0ae0dfbc8a410ed26e6836c8dab34072e2"
+        }
+      ],
+      "status": "complete",
+      "executor": "coordinator",
+      "method": "self-review",
+      "model_assignment": {
+        "assignment_source": "项目工作约定的默认验收偏好",
+        "requested_model": "gpt-6.2-astra",
+        "requested_reasoning": "medium",
+        "actual_model": null,
+        "actual_reasoning": null,
+        "fallback_reason": "单会话顺序自审。未启动独立会话，运行参数未向本次审查提供可验证的分配记录。"
+      }
+    },
+    {
+      "pass_id": "adv",
+      "lanes": [
+        "adversarial"
+      ],
+      "scope": "题间混合、共因错误、拼接失败、缺失和样本量传递",
+      "unit_ids": [
+        "sha256:03bfcbc305bfb7b0695fd448d8afaa0d15aacd33ef40b85257e7ef5423b27522:1",
+        "sha256:1c20de634e32c16246b8c85a4c2c91c15cf19c7c1ad0ba64402b67c4f4cadec1:1",
+        "sha256:8ff00e28859f9df70816c96ccdb757b4849857dbcdeb3d76740bad31deb71760:1",
+        "sha256:2a813de2f29bed12dbdd0bb95a8601baab3c3cd83e9cf524cebbcac6a737f085:1",
+        "sha256:e04926fbaf1517d920b6e450f16303a1066f208da6721d256b7f8b6e3fe3001f:1",
+        "sha256:abcd7a46b1a8239dd9c398ccecdadf799b55387c2812b75b5b36679f11646642:1",
+        "sha256:f5f337827cd1fb525b1dcdeba78b8402bf7be9bdd0051a04c6046ec5330d5f8e:1",
+        "sha256:5e0c3b11f4f5e1c16d1c1401c05001b170b77740704103289a4d94f4ed9c238d:1",
+        "sha256:77c852898331bbbb6e6d7f3c08ff67a5ab4400ee348e2489214886d10878b055:1",
+        "sha256:eadf6055875268f6ee38bb49fea198617631c4fc40b6c5ea8166cfa356a30c93:1",
+        "sha256:e0c831d669ca12a1cca0b45f939b0d7001c49a1c5532a991923180010b3e2d24:1"
+      ],
+      "context": [
+        {
+          "path": "checks/test_design.py",
+          "sha256": "4ede91123b8f6d000efc1f79be85fd690a30a13a7e7eee0dcf6af466ec7a50de"
+        },
+        {
+          "path": "checks/test_allocation.py",
+          "sha256": "b1af3a6d38d7a813d03d22bdbf8127cd1a12fc193cc666cf61a4a3aa4ced70f8"
+        },
+        {
+          "path": "design/missing_bounds.py",
+          "sha256": "3baf1821af904a86bfbedfc00fd625bb8cbba3ecc4e8618b0599bd92b98ba7bf"
+        }
+      ],
+      "status": "complete",
+      "executor": "coordinator",
+      "method": "self-review",
+      "model_assignment": {
+        "assignment_source": "项目工作约定的默认验收偏好",
+        "requested_model": "gpt-6.2-astra",
+        "requested_reasoning": "medium",
+        "actual_model": null,
+        "actual_reasoning": null,
+        "fallback_reason": "单会话顺序自审。未启动独立会话，运行参数未向本次审查提供可验证的分配记录。"
+      }
+    },
+    {
+      "pass_id": "notation",
+      "lanes": [
+        "notation"
+      ],
+      "scope": "题内索引、条件、费用、公共状态与处理掩码",
+      "unit_ids": [
+        "sha256:860a068de4af86d27639acefec7c1ae747fea2c785955db475ba4cccd0bcd7d9:1",
+        "sha256:0378ae2fd2da1df22db65f042e13970d700e5c6bc9492ddea1fe4a99feedd357:1",
+        "sha256:03bfcbc305bfb7b0695fd448d8afaa0d15aacd33ef40b85257e7ef5423b27522:1",
+        "sha256:1c20de634e32c16246b8c85a4c2c91c15cf19c7c1ad0ba64402b67c4f4cadec1:1",
+        "sha256:c14193e782adca8a8a0dd8e7e33486fd0c1150c76e0d139c6f18a04d18e2b0e6:1",
+        "sha256:8ff00e28859f9df70816c96ccdb757b4849857dbcdeb3d76740bad31deb71760:1",
+        "sha256:2a813de2f29bed12dbdd0bb95a8601baab3c3cd83e9cf524cebbcac6a737f085:1",
+        "sha256:e04926fbaf1517d920b6e450f16303a1066f208da6721d256b7f8b6e3fe3001f:1",
+        "sha256:abcd7a46b1a8239dd9c398ccecdadf799b55387c2812b75b5b36679f11646642:1",
+        "sha256:f5f337827cd1fb525b1dcdeba78b8402bf7be9bdd0051a04c6046ec5330d5f8e:1",
+        "sha256:75cf70aa84f40f76ba8e6fefa79997a85b4ab76e92730b17484a67a26f72716b:1",
+        "sha256:6e8f7f789519c02b85415e38de8f0a6514ca3ed3b8b46ae27c8c6cedc6eb2901:1",
+        "sha256:d9154ebaac8ba85abc6d339a0a397b87f9bef339fd742030bea0ac33b82b8e28:1",
+        "sha256:1cae569270f25312b2edff5b8376f56eb31790376b732f0abf865394bb149698:1",
+        "sha256:9bf8f97915746d5304f82c6bdbe9c4bf4df10572d83a3e704eaf2851a2d966e7:1",
+        "sha256:a39e95b14d5c539fba7d904ce5cebab607ca0ede69a3c0954b0b40ad102a2ca9:1",
+        "sha256:f5c12322f62f12270e87fa3795abf4459384f09ae8f007e228b19b956a0a5a7e:1",
+        "sha256:1f6b39cf5e35e12eea228c10dab3e5ad6f090674445c16e4cec83ca5a8ea3f2a:1",
+        "sha256:f15f5ca70c5d2bec9701c709fc0d04e36e88468c2ba138cc96d0b5fb3718b148:1",
+        "sha256:0c96e5d45dc5f07dd9d1450b2f704edc7bc2f1f56ca9a04f1f144970c660fa72:1",
+        "sha256:68a9943ce021b824e33e318c11402264be378507466d6e15588a362fbf99ce15:1",
+        "sha256:a1efd77fae0909fbee563cc14910f4caab948e4a8bcea6cb3590941de7d76775:1",
+        "sha256:6b5585b9eb71e7877ffde313993707a1cbdc9b5a27a7283e59d5e68c82e75686:1",
+        "sha256:5e0c3b11f4f5e1c16d1c1401c05001b170b77740704103289a4d94f4ed9c238d:1",
+        "sha256:0f68f4717b61e770c7feeb82c4144e48e4324552954656fbcda795ad162a6e53:1",
+        "sha256:d6df6c565b70989d3decda4e6e0cfe2e0a61ce77ed58ff9a487ea55db9709ce9:1",
+        "sha256:2d39cd7d71db14941f392cb36381cb99af9e661d65f69009f8a4c327bb223f66:1",
+        "sha256:77c852898331bbbb6e6d7f3c08ff67a5ab4400ee348e2489214886d10878b055:1",
+        "sha256:ef8da0ea23f78d20d8f8d41b9055a73196f0d864ef920c7ae8c593808122a36d:1",
+        "sha256:82884c3098c3d33720cfab0f9aae60cf9d44445de08b4789d332a5b47fbf9bcc:1",
+        "sha256:a7f21fd00866f44af5b248c078f0f7c01e27704fc9d8a8a47f0708f996ad24c7:1",
+        "sha256:a425e315c3ec91599835a9e2800a98001d935373015b563daef44c551654a986:1",
+        "sha256:2a543fe3aa2adb2210db817dc0cfba29cfb9a2a85876134820980411e84669f0:1",
+        "sha256:63858ea6f8955c6d602266b1cae2d3cbc64c08cf3fb9360a9aabce06751613ec:1"
+      ],
+      "context": [
+        {
+          "path": "design/prompts.md",
+          "sha256": "392eef891ebc778bde4d3a3584c4be25d2d943ef4e17e2fce8ca1f7f6ebfdd37"
+        },
+        {
+          "path": "design/codebook.md",
+          "sha256": "f81ac2ba28f90c019c46ca3e55a32aa1c9f22b091ec85b8845d9b45fe070772c"
+        },
+        {
+          "path": "design/register.template.json",
+          "sha256": "b8c57da66c7355092856ebdbb5bf306e694caadf2e38a98849575ae8457f03bc"
+        }
+      ],
+      "status": "complete",
+      "executor": "coordinator",
+      "method": "self-review",
+      "model_assignment": {
+        "assignment_source": "项目工作约定的默认验收偏好",
+        "requested_model": "gpt-6.2-astra",
+        "requested_reasoning": "medium",
+        "actual_model": null,
+        "actual_reasoning": null,
+        "fallback_reason": "单会话顺序自审。未启动独立会话，运行参数未向本次审查提供可验证的分配记录。"
+      }
+    },
+    {
+      "pass_id": "expo",
+      "lanes": [
+        "exposition"
+      ],
+      "scope": "报告导航、正文和登记底稿的读者核对",
+      "unit_ids": [
+        "sha256:6d83df42932ba15781e56371ced745524267bc294b34195f61addbd45ae9a6dc:1",
+        "sha256:8186191ca4dfa4ca10a1c5e4a7798261d4fba174f44bfff41b61129f211d2980:1",
+        "sha256:f996c3e3a72195411676129c83bf571bdea25e5d5fb67a2d52eeff0faa8b9f65:1",
+        "sha256:725a3fac97354564032272bc01c4ba4aaf0ac32235cc498b29ac0cb13906c15a:1",
+        "sha256:942d2e4508e8288670ebc93a9f78977ea20af7016e66a59a2378dcc32a262eb1:1",
+        "sha256:edd03665632403c4d3bc99a0b50a33524b1cd659f6c7f968c624208e48a54976:1",
+        "sha256:952825b2c6ace466acbf366c6c572a4fb805f5bec6d1e831e8626a47f269b720:1",
+        "sha256:93da75229f593d9776f1db8d626fada095e7dd21f554c903cec0d9602230dce4:1",
+        "sha256:b8ed7127f1a29e370dc9494b2dd2ba87a9d29659915d07119360b08d4668f777:1",
+        "sha256:14f1e4a8f7bed3deaa995dc5f7deaeade1b79945c9eef78b7730096bd2fd4778:1",
+        "sha256:2ce496669568a4e0b170df77d9a1f153ea0f2681cd69908f8debc70e9c551cff:1",
+        "sha256:613e005f2e29165ef948b924aaae21c5faa9516afc96fef50d2414cc34c16727:1",
+        "sha256:511c63f74b3e73c35c1ba1a9c0dcc567b4ce19d020111b710a69293ef307a692:1",
+        "sha256:a7dad71319947445dc5364be69fc1bdbf5895b58d35bfe16f6a8cba120b63165:1",
+        "sha256:ae63dcbd011fa3ccf6ddc834cf638ea5a0ee0a1d5461d93cfa53b16a4c588795:1",
+        "sha256:9190c4310475d8f05ced1ef4c9629cc1942cf86822ef6747b1b085fbcf15a313:1",
+        "sha256:f572d9d96bd875d11add19909c03000ffb9dd2ad555752a371f6bdf377ef7fc5:1",
+        "sha256:bb4243dda2a8ebdf8b86a8347dcb89c0054b0c5ace6d5de2b9c7b00fa7898ac3:1",
+        "sha256:7f2aaae13dc25f431360f7d898ea211376b3924bccedacf415d942b56713b7a9:1",
+        "sha256:8d8d82d9f02b17ac63adef7e411ec09db609f12f47250009fe9fe634967c66a8:1",
+        "sha256:d7210ec455ddbcca94a80ccadc3acc5c86d224fc4272ff4524331442a7b98279:1",
+        "sha256:f33cff58f9f882e131b8ec58787529ffb58b0c2a4dce8547158297b6829b465a:1",
+        "sha256:95e20425a24f68e5d328cd1542bcbf2e79408743cc98a563a0ee84f08b5b4dd0:1",
+        "sha256:9121e4959ad0df95d23ee8fcf281a36a948909bd146e9e25cdeb23f812aaec60:1",
+        "sha256:860a068de4af86d27639acefec7c1ae747fea2c785955db475ba4cccd0bcd7d9:1",
+        "sha256:0378ae2fd2da1df22db65f042e13970d700e5c6bc9492ddea1fe4a99feedd357:1",
+        "sha256:03bfcbc305bfb7b0695fd448d8afaa0d15aacd33ef40b85257e7ef5423b27522:1",
+        "sha256:1c20de634e32c16246b8c85a4c2c91c15cf19c7c1ad0ba64402b67c4f4cadec1:1",
+        "sha256:c14193e782adca8a8a0dd8e7e33486fd0c1150c76e0d139c6f18a04d18e2b0e6:1",
+        "sha256:8ff00e28859f9df70816c96ccdb757b4849857dbcdeb3d76740bad31deb71760:1",
+        "sha256:2a813de2f29bed12dbdd0bb95a8601baab3c3cd83e9cf524cebbcac6a737f085:1",
+        "sha256:e04926fbaf1517d920b6e450f16303a1066f208da6721d256b7f8b6e3fe3001f:1",
+        "sha256:abcd7a46b1a8239dd9c398ccecdadf799b55387c2812b75b5b36679f11646642:1",
+        "sha256:f5f337827cd1fb525b1dcdeba78b8402bf7be9bdd0051a04c6046ec5330d5f8e:1",
+        "sha256:75cf70aa84f40f76ba8e6fefa79997a85b4ab76e92730b17484a67a26f72716b:1",
+        "sha256:6e8f7f789519c02b85415e38de8f0a6514ca3ed3b8b46ae27c8c6cedc6eb2901:1",
+        "sha256:d9154ebaac8ba85abc6d339a0a397b87f9bef339fd742030bea0ac33b82b8e28:1",
+        "sha256:1cae569270f25312b2edff5b8376f56eb31790376b732f0abf865394bb149698:1",
+        "sha256:9bf8f97915746d5304f82c6bdbe9c4bf4df10572d83a3e704eaf2851a2d966e7:1",
+        "sha256:a39e95b14d5c539fba7d904ce5cebab607ca0ede69a3c0954b0b40ad102a2ca9:1",
+        "sha256:f5c12322f62f12270e87fa3795abf4459384f09ae8f007e228b19b956a0a5a7e:1",
+        "sha256:1f6b39cf5e35e12eea228c10dab3e5ad6f090674445c16e4cec83ca5a8ea3f2a:1",
+        "sha256:f15f5ca70c5d2bec9701c709fc0d04e36e88468c2ba138cc96d0b5fb3718b148:1",
+        "sha256:0c96e5d45dc5f07dd9d1450b2f704edc7bc2f1f56ca9a04f1f144970c660fa72:1",
+        "sha256:68a9943ce021b824e33e318c11402264be378507466d6e15588a362fbf99ce15:1",
+        "sha256:a1efd77fae0909fbee563cc14910f4caab948e4a8bcea6cb3590941de7d76775:1",
+        "sha256:6b5585b9eb71e7877ffde313993707a1cbdc9b5a27a7283e59d5e68c82e75686:1",
+        "sha256:5e0c3b11f4f5e1c16d1c1401c05001b170b77740704103289a4d94f4ed9c238d:1",
+        "sha256:0f68f4717b61e770c7feeb82c4144e48e4324552954656fbcda795ad162a6e53:1",
+        "sha256:d6df6c565b70989d3decda4e6e0cfe2e0a61ce77ed58ff9a487ea55db9709ce9:1",
+        "sha256:2d39cd7d71db14941f392cb36381cb99af9e661d65f69009f8a4c327bb223f66:1",
+        "sha256:77c852898331bbbb6e6d7f3c08ff67a5ab4400ee348e2489214886d10878b055:1",
+        "sha256:ef8da0ea23f78d20d8f8d41b9055a73196f0d864ef920c7ae8c593808122a36d:1",
+        "sha256:82884c3098c3d33720cfab0f9aae60cf9d44445de08b4789d332a5b47fbf9bcc:1",
+        "sha256:a7f21fd00866f44af5b248c078f0f7c01e27704fc9d8a8a47f0708f996ad24c7:1",
+        "sha256:a425e315c3ec91599835a9e2800a98001d935373015b563daef44c551654a986:1",
+        "sha256:eadf6055875268f6ee38bb49fea198617631c4fc40b6c5ea8166cfa356a30c93:1",
+        "sha256:1b9780b2371a58506f1fbbb2a2e87c0044ad16ae53b8b6baa9272e72b841aadc:1",
+        "sha256:b5a61912a5b874811354a83bbe2f5cc5152e730408671d36062d192ea636dd55:1",
+        "sha256:de1c2b96f1edea0ced82c037bd66951d2ad9efd6e3ed5f44a49f5f59dd71b93e:1",
+        "sha256:e0c831d669ca12a1cca0b45f939b0d7001c49a1c5532a991923180010b3e2d24:1",
+        "sha256:2a543fe3aa2adb2210db817dc0cfba29cfb9a2a85876134820980411e84669f0:1",
+        "sha256:63858ea6f8955c6d602266b1cae2d3cbc64c08cf3fb9360a9aabce06751613ec:1"
+      ],
+      "context": [
+        {
+          "path": "output/report.md",
+          "sha256": "b773712c84d9d16c1983521034fc9bc24ad3c4af62dc47159b8381bafa578f4d"
+        },
+        {
+          "path": "layout/export_pdf.py",
+          "sha256": "7edc58b3328a684359d474581c0a93bc6b49451d6312ef81191424540b705980"
+        }
+      ],
+      "status": "complete",
+      "executor": "coordinator",
+      "method": "self-review",
+      "model_assignment": {
+        "assignment_source": "项目工作约定的默认验收偏好",
+        "requested_model": "gpt-6.2-astra",
+        "requested_reasoning": "medium",
+        "actual_model": null,
+        "actual_reasoning": null,
+        "fallback_reason": "单会话顺序自审。未启动独立会话，运行参数未向本次审查提供可验证的分配记录。"
+      }
+    },
+    {
+      "pass_id": "claims",
+      "lanes": [
+        "claims"
+      ],
+      "scope": "证据范围、查重八问、候选覆盖与建议采纳条件",
+      "unit_ids": [
+        "sha256:6d83df42932ba15781e56371ced745524267bc294b34195f61addbd45ae9a6dc:1",
+        "sha256:8186191ca4dfa4ca10a1c5e4a7798261d4fba174f44bfff41b61129f211d2980:1",
+        "sha256:f996c3e3a72195411676129c83bf571bdea25e5d5fb67a2d52eeff0faa8b9f65:1",
+        "sha256:725a3fac97354564032272bc01c4ba4aaf0ac32235cc498b29ac0cb13906c15a:1",
+        "sha256:942d2e4508e8288670ebc93a9f78977ea20af7016e66a59a2378dcc32a262eb1:1",
+        "sha256:edd03665632403c4d3bc99a0b50a33524b1cd659f6c7f968c624208e48a54976:1",
+        "sha256:952825b2c6ace466acbf366c6c572a4fb805f5bec6d1e831e8626a47f269b720:1",
+        "sha256:93da75229f593d9776f1db8d626fada095e7dd21f554c903cec0d9602230dce4:1",
+        "sha256:b8ed7127f1a29e370dc9494b2dd2ba87a9d29659915d07119360b08d4668f777:1",
+        "sha256:14f1e4a8f7bed3deaa995dc5f7deaeade1b79945c9eef78b7730096bd2fd4778:1",
+        "sha256:2ce496669568a4e0b170df77d9a1f153ea0f2681cd69908f8debc70e9c551cff:1",
+        "sha256:613e005f2e29165ef948b924aaae21c5faa9516afc96fef50d2414cc34c16727:1",
+        "sha256:511c63f74b3e73c35c1ba1a9c0dcc567b4ce19d020111b710a69293ef307a692:1",
+        "sha256:a7dad71319947445dc5364be69fc1bdbf5895b58d35bfe16f6a8cba120b63165:1",
+        "sha256:ae63dcbd011fa3ccf6ddc834cf638ea5a0ee0a1d5461d93cfa53b16a4c588795:1",
+        "sha256:9190c4310475d8f05ced1ef4c9629cc1942cf86822ef6747b1b085fbcf15a313:1",
+        "sha256:f572d9d96bd875d11add19909c03000ffb9dd2ad555752a371f6bdf377ef7fc5:1",
+        "sha256:bb4243dda2a8ebdf8b86a8347dcb89c0054b0c5ace6d5de2b9c7b00fa7898ac3:1",
+        "sha256:7f2aaae13dc25f431360f7d898ea211376b3924bccedacf415d942b56713b7a9:1",
+        "sha256:8d8d82d9f02b17ac63adef7e411ec09db609f12f47250009fe9fe634967c66a8:1",
+        "sha256:d7210ec455ddbcca94a80ccadc3acc5c86d224fc4272ff4524331442a7b98279:1",
+        "sha256:f33cff58f9f882e131b8ec58787529ffb58b0c2a4dce8547158297b6829b465a:1",
+        "sha256:95e20425a24f68e5d328cd1542bcbf2e79408743cc98a563a0ee84f08b5b4dd0:1",
+        "sha256:9121e4959ad0df95d23ee8fcf281a36a948909bd146e9e25cdeb23f812aaec60:1",
+        "sha256:eadf6055875268f6ee38bb49fea198617631c4fc40b6c5ea8166cfa356a30c93:1",
+        "sha256:1b9780b2371a58506f1fbbb2a2e87c0044ad16ae53b8b6baa9272e72b841aadc:1",
+        "sha256:b5a61912a5b874811354a83bbe2f5cc5152e730408671d36062d192ea636dd55:1",
+        "sha256:de1c2b96f1edea0ced82c037bd66951d2ad9efd6e3ed5f44a49f5f59dd71b93e:1",
+        "sha256:e0c831d669ca12a1cca0b45f939b0d7001c49a1c5532a991923180010b3e2d24:1",
+        "sha256:2a543fe3aa2adb2210db817dc0cfba29cfb9a2a85876134820980411e84669f0:1",
+        "sha256:63858ea6f8955c6d602266b1cae2d3cbc64c08cf3fb9360a9aabce06751613ec:1"
+      ],
+      "context": [
+        {
+          "path": "evidence/ams_answer_review.csv",
+          "sha256": "a82d35ed877ce2b28882c25849ebcd31726fc25e098989b00cc200f8f29c227b"
+        },
+        {
+          "path": "evidence/neighbors.json",
+          "sha256": "d16480b3a61cfe3ff5b1d9dcdc3e0e903d24d0169b4465e614038c9ac4a78b35"
+        },
+        {
+          "path": "evidence/sources.csv",
+          "sha256": "11eddee4755be220210c7a3a2e6ca790f231c8e2f30a079fdbf89f7509b0ac88"
+        },
+        {
+          "path": "evidence/overlap_matrix.csv",
+          "sha256": "64d68f107ddbc681a5ede27a1f980ce48a1678e4fc89e489d84f3efaee0b020b"
+        }
+      ],
+      "status": "complete",
+      "executor": "coordinator",
+      "method": "self-review",
+      "model_assignment": {
+        "assignment_source": "项目工作约定的默认验收偏好",
+        "requested_model": "gpt-6.2-astra",
+        "requested_reasoning": "medium",
+        "actual_model": null,
+        "actual_reasoning": null,
+        "fallback_reason": "单会话顺序自审。未启动独立会话，运行参数未向本次审查提供可验证的分配记录。"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "corr-F001",
+      "unit_id": "sha256:1f6b39cf5e35e12eea228c10dab3e5ad6f090674445c16e4cec83ca5a8ea3f2a:1",
+      "reviewer": "corr",
+      "type": "hidden-hypothesis",
+      "lane": "correctness",
+      "title": "确定性拼接仍需后端验证",
+      "location": "src/04_protocol.md:153 §4.8",
+      "quote": "逐 token 重放只在已验证的确定性实现中成立。",
+      "severity": "major",
+      "confidence": 0.99,
+      "analysis": "分离转移和共同随机数足以推出逐路径拼接。实际后端隔离、前缀缓存、工具反馈和限额尚未检验。",
+      "suggested_fix": "同掩码实跑对照，逐席比对轨迹。失败时改为实跑无通信分支并重算成本。"
+    },
+    {
+      "id": "adv-F001",
+      "unit_id": "sha256:1c20de634e32c16246b8c85a4c2c91c15cf19c7c1ad0ba64402b67c4f4cadec1:1",
+      "reviewer": "adv",
+      "type": "non-uniformity",
+      "lane": "adversarial",
+      "title": "不能从每类题的结论推出全题均值形状",
+      "location": "src/03_proposal.md:96 §3.4",
+      "quote": "每类都单调，团队成员从未交流。",
+      "severity": "major",
+      "confidence": 0.99,
+      "analysis": "最优端点可以随题变化，最大化和对题平均不交换。汇总曲线的严格内峰不证明存在组织互补。",
+      "suggested_fix": "预设无通信曲线、配对交互、未重置席与端点组合诊断，并报告损失。"
+    },
+    {
+      "id": "claims-F001",
+      "unit_id": "sha256:2ce496669568a4e0b170df77d9a1f153ea0f2681cd69908f8debc70e9c551cff:1",
+      "reviewer": "claims",
+      "type": "unsupported-framing",
+      "lane": "claims",
+      "title": "组合创新性仍受未读全文限制",
+      "location": "src/01_core.md:190 §1.11",
+      "quote": "原站要求浏览器验证，未取得正文",
+      "severity": "major",
+      "confidence": 0.99,
+      "analysis": "已有直接先例且两项高风险近邻尚不完整。未确认同构研究不能推出优先权。",
+      "suggested_fix": "仅陈述已核材料的差异，投稿前按矩阵重查高风险近邻。"
+    }
+  ],
+  "notes": "五项均为本次顺序自审，complete 只针对 scope。未审部分见 report.md。"
+}

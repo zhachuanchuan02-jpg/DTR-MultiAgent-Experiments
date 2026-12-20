@@ -1,0 +1,111 @@
+%% F0294 alg
+have h1 : (x+y)*7-(x*y)*3=16 := by
+  rw [← h₁,← h₂,← h₃];ring
+have h2 : (x+y)*16-(x*y)*7=42 := by
+  rw [← h₂,← h₃,← h₄];ring
+have h3 : a*x^5+b*y^5=(x+y)*42-(x*y)*16 := by
+  rw [← h₃,← h₄];ring
+linarith
+%% F0457 alg
+let p := x*y+y*z+z*x
+let r := x*y*z
+have h2 : x^2+y^2+z^2=9-2*p := by
+  unfold p
+  linarith [congrArg (fun a : ℝ => a^2) h₀]
+have h3 : 15=3^3-3*3*p+3*r := by
+  calc
+    _ = (x+y+z)^3-3*(x+y+z)*p+3*r := by unfold p r;linarith
+    _ = _ := by rw [h₀]
+have h4 : 35=3^4-4*3^2*p+2*p^2+4*3*r := by
+  calc
+    _ = (x+y+z)^4-4*(x+y+z)^2*p+2*p^2+4*(x+y+z)*r := by unfold p r;linarith
+    _ = _ := by rw [h₀]
+have hp : p=1 := by nlinarith
+have hr : r= -1 := by linarith
+have he : x^5+y^5+z^5 = (x+y+z)*(x^4+y^4+z^4)-p*(x^3+y^3+z^3)+r*(x^2+y^2+z^2) := by
+  unfold p r;ring
+rw [he,h₀,h₂,h₁,h2,hp,hr]
+norm_num
+%% F4415 alg
+have he : (a-5)^2+(b-5)^2+(c-5)^2+(d-5)^2=0 := by
+  linarith [congrArg (fun x : ℝ => x^2) h₀]
+refine ⟨?_,?_,?_,?_⟩ <;>
+  nlinarith [sq_nonneg (a-5),sq_nonneg (b-5),sq_nonneg (c-5),sq_nonneg (d-5)]
+%% F4569 alg
+let s := a+b+c+d
+have pair (t x y : ℝ) (ht : 0<t) (hx : 0<x) (hy : 0<y) (he : x+y=s) :
+    4*t/s ≤ t/x+t/y := by
+  rw [← he]
+  field_simp
+  nlinarith [sq_nonneg (x-y)]
+have hg : 4*(a+c)/s+4*(b+d)/s=4 := by
+  unfold s;field_simp;ring
+rw [add_comm c a,add_comm d b]
+linarith [pair (a+c) (a+b) (c+d) (by positivity) (by positivity) (by positivity) (by unfold s;ring),
+  pair (b+d) (b+c) (d+a) (by positivity) (by positivity) (by positivity) (by unfold s;ring),show c+a=a+c by ring]
+%% F1927 alg
+let s := a+b+c
+have t (x y z : ℝ) (hx : 0<x) (hy : 0<y) (hz : 0<z) (he : x+y+z=s) (ht : x<y+z) : x/(y+z)<2*x/s := by
+  rw [← he];field_simp;linarith
+have hs : 2*a/s+2*b/s+2*c/s=2 := by unfold s;field_simp
+linarith [t a b c ha hb hc rfl h'',t b c a hb hc ha (by unfold s;ring) (by linarith),t c a b hc ha hb (by unfold s;ring) h]
+%% F4332 alg
+obtain ⟨ha,hb,hc⟩ := h₀
+have g (x : ℝ) (hx : 0<x) : Real.log x ≤ x*Real.log x := by
+  have ht := Real.log_le_sub_one_of_pos (inv_pos.mpr hx)
+  rw [Real.log_inv,inv_eq_one_div] at ht
+  have hg : 1-Real.log x ≤ 1/x := by linarith
+  rw [le_div_iff₀ hx] at hg
+  linarith [Real.log_le_sub_one_of_pos hx]
+have he : Real.log a+Real.log b+Real.log c = 0 := by
+  rw [← Real.log_mul ha.ne' hb.ne',← Real.log_mul (by positivity) hc.ne',h₁,Real.log_one]
+apply (Real.log_le_log_iff (by positivity) (by norm_num)).mp
+rw [Real.log_mul (by positivity) (by positivity),Real.log_mul (by positivity) (by positivity),Real.log_rpow ha,Real.log_rpow hb,Real.log_rpow hc,Real.log_one]
+linarith [g a ha,g b hb,g c hc,congrArg (fun t => (a+b+c)*t) he]
+%% F0714 alg
+have p (x y z : ℝ) (hy : 0<y) (hz : 0<z) : x^2-(y^2+z)/4 ≤ x^4/(y^2+z) := by
+  rw [le_div_iff₀ (by positivity)]
+  linarith [sq_nonneg (2*x^2-y^2-z)]
+have h2 : 3 ≤ a^2+b^2+c^2 := by nlinarith [sq_nonneg (a-1),sq_nonneg (b-1),sq_nonneg (c-1)]
+linarith [p a b c hb hc,p b c a hc ha,p c a b ha hb]
+%% F2081 alg
+have p (a b : ℝ) (ha : 0≤a) (hb : 0≤b) : 1/(b+1)-1/(a+1) ≤ (a-b)/(a*b+2*b+1) := by
+  field_simp
+  linarith [sq_nonneg (a-b)]
+linarith [p x y hx hy,p y z hy hz,p z x hz hx]
+%% F1375 alg
+let t := 3*(a+b+c+d)/2
+have ht : 0<t := by unfold t;positivity
+have p (x y : ℝ) (hx : 0<x) (hy : 0<y) : 2*x*t-x*y ≤ t^2*(x/y) := by
+  field_simp
+  nlinarith [sq_nonneg (t-y)]
+apply le_of_mul_le_mul_left _ (sq_pos_of_pos ht)
+have h1 := p a (b+2*c+3*d) ha (by positivity)
+have h2 := p b (c+2*d+3*a) hb (by positivity)
+have h3 := p c (d+2*a+3*b) hc (by positivity)
+have h4 := p d (a+2*b+3*c) hd (by positivity)
+unfold t at *
+linarith [sq_nonneg (a-b),sq_nonneg (b-c),sq_nonneg (a-c),sq_nonneg (a-d),sq_nonneg (b-d),sq_nonneg (c-d)]
+%% F0718 alg
+have g (x y z : ℝ) (hx : 0<x) (hy : 0<y) (hz : 0<z) (he : x+y+z=1) :
+    4/(1+x) ≤ 1/(1-y)+1/(1-z) := by
+  have hp : 0<1-y := by linarith
+  have hq : 0<1-z := by linarith
+  rw [show 1+x=1-y+(1-z) by linarith]
+  field_simp
+  linarith [sq_nonneg (y-z)]
+have g1 := g a b c ha hb hc h
+have g2 := g b c a hb hc ha (by linarith)
+have g3 := g c a b hc ha hb (by linarith)
+simp only [div_eq_mul_inv] at g1 g2 g3 ⊢
+linarith
+%% F2221 alg
+have he : (a+b+c)*(1/a+1/b+1/c)=a/b+b/c+c/a+a/c+c/b+b/a+3 := by
+  field_simp
+  ring
+rw [h1,h2] at he
+linarith
+%% F0525 alg
+have h3 : y=15000 := by linarith
+have h4 : x=75000 := by linarith
+exact ⟨h4,h3,by linarith⟩

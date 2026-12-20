@@ -1,0 +1,34 @@
+{
+  "locked_inputs": true,
+  "selected": 100,
+  "screened": 369,
+  "results": {
+    "pass": 329,
+    "nlinarith_solved": 7,
+    "rfl_timeout": 2,
+    "linarith_solved": 12,
+    "omega_solved": 13,
+    "invalid": 5,
+    "simp_solved": 1
+  },
+  "normalized_answer_wrappers": 35,
+  "source_match_count": 100,
+  "distribution": {
+    "M": 52,
+    "F": 48
+  },
+  "partitions_disjoint": true,
+  "n_sent": 14,
+  "held_out_sent": 0,
+  "request_count": 444,
+  "static_policy": [
+    "simp",
+    "omega",
+    "linarith",
+    "ring",
+    "norm_num",
+    "nlinarith",
+    "positivity",
+    "rfl"
+  ]
+}

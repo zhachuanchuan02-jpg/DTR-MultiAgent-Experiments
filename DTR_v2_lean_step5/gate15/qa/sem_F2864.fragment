@@ -1,0 +1,12 @@
+theorem completion (a b x : ℝ) :
+    4 * (x^2 + a*x + b) = (2*x+a)^2 - (a^2-4*b) := by ring
+theorem discriminant_goal (a b : ℤ) (f : ℝ → ℝ) (hf : ∀ x, f x = x ^ 2 + a * x + b) :
+    ((a : ℝ) ^ 2 - 4 * (b : ℝ) ≤ 0) ↔ ∀ x : ℝ, f x ≥ 0 := by
+  constructor
+  · intro h x
+    rw [hf]
+    nlinarith [completion a b x, sq_nonneg (2*x+(a:ℝ))]
+  · intro h
+    have hv := h (-(a:ℝ)/2)
+    rw [hf] at hv
+    nlinarith

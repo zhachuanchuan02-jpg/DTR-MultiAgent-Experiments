@@ -1,0 +1,86 @@
+%% M040 num
+have hlt := h₃.two_le
+have a2 := h₀.two_le
+have b2 := h₁.two_le
+have no (n : ℕ) (hn : Nat.Prime n) (hr : 3<n) : ¬ 3 ∣ n :=
+  fun hd => ((hn.eq_one_or_self_of_dvd 3 hd).elim (by omega) (by omega))
+have hb : b=2 := by
+  obtain ha|ha := h₀.eq_two_or_odd
+  · omega
+  obtain hb|hb := h₁.eq_two_or_odd
+  · exact hb
+  obtain hc|hc := h₂.eq_two_or_odd
+  · omega
+  omega
+subst b
+have ha : a≤5 := by
+  by_contra! h
+  have h1 := no _ h₀ (by omega)
+  have h2 := no _ h₂ (by omega)
+  have h3 := no _ h₃ (by omega)
+  omega
+interval_cases a <;> norm_num at *
+%% M075 alg
+norm_num at h₀ h₁ h₂ h₃
+linarith
+%% M099 alg
+rw [h₀] at h₁ h₂ ⊢
+rw [pow_one] at h₁
+rw [pow_zero,mul_one]
+have hr : r^2=3 := by linarith [congrArg (fun x : ℝ => x*r^2) h₁]
+have ha : a^2 * 3 = 4 := by
+  rw [← hr,← mul_pow,h₁]; norm_num
+have hs : (2/Real.sqrt 3)^2=a^2 := by
+  rw [div_pow,Real.sq_sqrt (by norm_num)]
+  linarith
+exact sq_eq_sq_iff_eq_or_eq_neg.mp hs.symm
+%% M200 alg
+rintro ⟨h1,h2,h3⟩
+have hf (u v : ℝ) (h : u>v) : |u-v|=u-v := abs_of_pos (sub_pos.mpr h)
+rw [hf _ _ h1,hf _ _ (lt_trans h2 h1),hf _ _ (by linarith)] at h₆
+rw [abs_sub_comm,hf _ _ h1,hf _ _ h2,hf _ _ (by linarith)] at h₇
+rw [abs_sub_comm (a 3) (a 1),abs_sub_comm (a 3) (a 2),hf _ _ (by linarith),hf _ _ h2,hf _ _ h3] at h₈
+rw [abs_sub_comm (a 4) (a 1),abs_sub_comm (a 4) (a 2),abs_sub_comm (a 4) (a 3),hf _ _ (by linarith),hf _ _ (by linarith),hf _ _ h3] at h₉
+have u1 : -x 1+x 2+x 3+x 4=0 := (mul_eq_zero.mp (show (a 1-a 2)*(-x 1+x 2+x 3+x 4)=0 by linarith)).resolve_left (by linarith)
+have u2 : -x 1-x 2+x 3+x 4=0 := (mul_eq_zero.mp (show (a 2-a 3)*(-x 1-x 2+x 3+x 4)=0 by linarith)).resolve_left (by linarith)
+have u3 : -x 1-x 2-x 3+x 4=0 := (mul_eq_zero.mp (show (a 3-a 4)*(-x 1-x 2-x 3+x 4)=0 by linarith)).resolve_left (by linarith)
+have z2 : x 2=0 := by linarith
+have z3 : x 3=0 := by linarith
+rw [z2,z3] at h₉ h₆
+rw [hf _ _ (by linarith)]
+refine ⟨z2,z3,?_,?_⟩ <;> apply (eq_div_iff (by linarith)).mpr <;> linarith
+%% M081 dis
+let A := Finset.Icc 1 84
+let B := Finset.Icc 85 119
+have hu : Finset.Icc 1 119 = A ∪ B := by ext i;simp [A,B];omega
+have hd : Disjoint A B := by
+  rw [Finset.disjoint_left]
+  intro i hi ht
+  simp [A,B] at hi ht
+  omega
+have ha : ∑ k ∈ A, (k:ℝ) = 3570 := by
+  rw [← Nat.cast_sum]
+  exact_mod_cast (show ∑ k ∈ A, k=3570 by decide +kernel)
+have hb : ∑ k ∈ B, (k:ℝ) = 3570 := by
+  rw [← Nat.cast_sum]
+  exact_mod_cast (show ∑ k ∈ B, k=3570 by decide +kernel)
+have sumCalc (x : ℝ) : (∑ k ∈ A, (1-k*x)) + (∑ k ∈ B, (k*x-1)) = 49 := by
+  rw [Finset.sum_sub_distrib,Finset.sum_sub_distrib,← Finset.sum_mul,← Finset.sum_mul,ha,hb]
+  norm_num [A,B,Nat.card_Icc]
+constructor
+· refine ⟨1/84,?_⟩
+  rw [hu,Finset.sum_union hd,← sumCalc (1/84)]
+  congr 1
+  · apply Finset.sum_congr rfl
+    intro i hi
+    have ht := (Finset.mem_Icc.mp hi).2
+    have hb : (i:ℝ)≤84 := by exact_mod_cast ht
+    rw [abs_of_nonpos (by linarith)];ring
+  · apply Finset.sum_congr rfl
+    intro i hi
+    have ht := (Finset.mem_Icc.mp hi).1
+    have hb : 85≤(i:ℝ) := by exact_mod_cast ht
+    rw [abs_of_nonneg (by linarith)]
+· rintro _ ⟨x,rfl⟩
+  rw [hu,Finset.sum_union hd,← sumCalc x]
+  exact add_le_add (Finset.sum_le_sum (fun i _ => by linarith [neg_le_abs ((i:ℝ)*x-1)])) (Finset.sum_le_sum (fun _ _ => le_abs_self _))

@@ -1,0 +1,68 @@
+%% F4084 num
+obtain ⟨k,hk⟩ := hn
+have le : k^3 ≤ (k+1)^3 := Nat.pow_le_pow_left (by omega) _
+have he := Nat.sub_eq_iff_eq_add le |>.mp hk.symm
+have hn0 : 0<n := by
+  by_contra! hh
+  have : n=0 := by omega
+  subst n; nlinarith [Nat.zero_le k]
+have hp : (2*n-1)*(2*n+1)=3*(2*k+1)^2 := by
+  rw [Nat.sub_mul];apply Nat.sub_eq_of_eq_add;linarith
+have hc : Nat.Coprime (2*n-1) (2*n+1) := by
+  apply Nat.coprime_of_dvd'
+  intro d _ h1 h2
+  have hd := Nat.dvd_sub h2 h1
+  rw [show 2*n+1-(2*n-1)=2 by omega] at hd
+  simpa using Nat.dvd_sub h2 (dvd_mul_of_dvd_left hd n)
+have hd : 3 ∣ (2*n-1)*(2*n+1) := ⟨_,hp⟩
+obtain ⟨u,hu⟩ : ∃ u, 2*n-1 = u^2 := by
+  rcases (Nat.prime_three.dvd_mul.mp hd) with h|h
+  · obtain ⟨v,hv⟩ := h
+    have ht := hc.symm.of_dvd_right (show v ∣ 2*n-1 by rw [hv];simp)
+    have eq : (2*n+1)*v=(2*k+1)^2 := by rw [hv] at hp;linarith
+    obtain ⟨t,ht2⟩ := exists_eq_pow_of_mul_eq_pow (Nat.isUnit_iff.mpr ht.gcd_eq_one) eq
+    have hm : (t^2)%3 = 2 := by omega
+    rw [Nat.pow_mod] at hm
+    rcases (show t%3=0 ∨ t%3=1 ∨ t%3=2 by omega) with h|h|h <;> rw [h] at hm <;> contradiction
+  · obtain ⟨v,hv⟩ := h
+    have ht := hc.of_dvd_right (show v ∣ 2*n+1 by rw [hv];simp)
+    have eq : (2*n-1)*v=(2*k+1)^2 := by rw [hv] at hp;linarith
+    exact exists_eq_pow_of_mul_eq_pow (Nat.isUnit_iff.mpr ht.gcd_eq_one) eq
+have hodd : u%2 = 1 := by
+  have hm : (u^2)%2=1 := by omega
+  rw [Nat.pow_mod] at hm
+  by_contra! h
+  rw [show u%2=0 by omega] at hm
+  contradiction
+obtain ⟨t,rfl⟩ := (Nat.odd_iff.mpr hodd)
+refine ⟨t,?_⟩
+have : 2*n = (2*t+1)^2+1 := by omega
+linarith
+%% F4578 num
+obtain ⟨_,hbc,_⟩ := hrel
+obtain ⟨ha,hc⟩ := hodd
+have hbe : 2 ∣ b := by
+  have hb : Even (b^2) := by
+    apply Nat.even_iff.mpr
+    have u := Nat.odd_iff.mp (ha.pow (n:=2))
+    have v := Nat.odd_iff.mp (hc.pow (n:=2))
+    omega
+  exact Nat.prime_two.dvd_of_dvd_pow hb.two_dvd
+have hl : b ≤ c := by nlinarith
+have he : (b+c)*(c-b) = a^2 := by
+  rw [Nat.mul_sub]; apply Nat.sub_eq_of_eq_add;linarith
+have hco : Nat.Coprime (b+c) (c-b) := by
+  apply Nat.coprime_of_dvd
+  intro p hp h1 h2
+  have hne : ¬p ∣ 2 := by
+    intro hd
+    have ht := (Nat.dvd_prime Nat.prime_two).mp hd
+    have := Nat.odd_iff.mp hc
+    rcases ht with ht|ht
+    · exact hp.ne_one ht
+    · rw [ht] at h1;omega
+  have hpb : p ∣ 2*b := by rw [show 2*b=b+c-(c-b) by omega];exact Nat.dvd_sub h1 h2
+  have hpc : p ∣ 2*c := by rw [show 2*c=b+c+(c-b) by omega];exact dvd_add h1 h2
+  exact Nat.not_coprime_of_dvd_of_dvd hp.one_lt ((hp.dvd_mul.mp hpb).resolve_left hne) ((hp.dvd_mul.mp hpc).resolve_left hne) hbc
+obtain ⟨t,ht⟩ := exists_eq_pow_of_mul_eq_pow (Nat.isUnit_iff.mpr hco.gcd_eq_one) he
+exact ⟨t,by rw [ht,sq]⟩

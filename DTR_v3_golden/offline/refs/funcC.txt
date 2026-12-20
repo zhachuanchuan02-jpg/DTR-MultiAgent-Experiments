@@ -1,0 +1,90 @@
+%% F5432 fun
+subst f
+have den (x : ℝ) : 0 < 1+2*x^2+x^4 := by positivity
+let a := Real.sqrt 2 - 1
+have h : a^2+2*a-1=0 := by unfold a;nlinarith [Real.sq_sqrt (by norm_num : (0:ℝ)≤2)]
+have he := congrArg (fun t : ℝ => t^2) h
+constructor
+· refine ⟨⟨a,?_⟩,?_⟩
+  · dsimp;rw [div_eq_iff (den _).ne'];linarith
+  · rintro _ ⟨x,rfl⟩
+    dsimp
+    rw [div_le_iff₀ (den _)]
+    linarith [sq_nonneg (x^2+2*x-1)]
+· refine ⟨⟨-a,?_⟩,?_⟩
+  · dsimp;rw [div_eq_iff (den _).ne'];linarith
+  · rintro _ ⟨x,rfl⟩
+    dsimp
+    rw [le_div_iff₀ (den _)]
+    linarith [sq_nonneg (x^2-2*x-1)]
+%% F5226 fun
+let a := Real.sqrt 7
+let t := (1+a)/6
+have h : a^2=7 := Real.sq_sqrt (by norm_num)
+have hp : 0<t := by unfold t a;positivity
+have ident (x : ℝ) : t*(x^2+6) - 2*(1-x) = t*(x-1+a)^2 := by
+  unfold t
+  linear_combination ((-2*x+1-a)/6)*h
+have aux (x : ℝ) : t*(x^2+6) - 2*(x-1) = t*(x+1-a)^2+4 := by
+  linarith [ident (-x)]
+rw [Set.eq_empty_iff_forall_notMem]
+simp only [Set.mem_setOf_eq,not_lt]
+constructor
+· intro H
+  have hu := H (1-a)
+  change t ≤ k
+  apply le_of_mul_le_mul_right _ (show 0 < (1-a)^2+6 by positivity)
+  have he := ident (1-a)
+  rw [show 1-a-1+a=0 by ring] at he
+  linarith [neg_le_abs (1-a-1)]
+· intro hk x
+  have hi := mul_le_mul_of_nonneg_right hk (show 0≤x^2+6 by positivity)
+  change t*(x^2+6) ≤ _ at hi
+  rcases le_total (x-1) 0 with hx|hx
+  · rw [abs_of_nonpos hx]
+    linarith [ident x,mul_nonneg hp.le (sq_nonneg (x-1+a))]
+  · rw [abs_of_nonneg hx]
+    linarith [aux x,mul_nonneg hp.le (sq_nonneg (x+1-a))]
+%% F1431 fun
+have hs : 0 < Real.sin x := by
+  rcases (Real.sin_nonneg_of_nonneg_of_le_pi hx.1 (by linarith [hx.2,Real.pi_pos])).eq_or_lt with he|he
+  · rw [← he,mul_zero,Real.logb_zero_left] at h;norm_num at h
+  exact he
+have hc : 0 < Real.cos x := by
+  rcases (Real.cos_nonneg_of_mem_Icc (x:=x) ⟨by linarith [hx.1,Real.pi_pos],hx.2⟩).eq_or_lt with he|he
+  · rw [← he,mul_zero,Real.logb_zero] at h;norm_num at h
+  exact he
+unfold Real.logb at h
+have hn : Real.log (24*Real.sin x) ≠ 0 := by intro he;rw [he,div_zero] at h;norm_num at h
+have he : (24*Real.cos x)^2=(24*Real.sin x)^3 := by
+  apply Real.log_injOn_pos (show 0<(24*Real.cos x)^2 by positivity) (show 0<(24*Real.sin x)^3 by positivity)
+  rw [Real.log_pow,Real.log_pow]
+  norm_num
+  linarith [(div_eq_iff hn).mp h]
+have ht := Real.sin_sq_add_cos_sq x
+have hu : (3*Real.sin x-1)*(8*Real.sin x^2+3*Real.sin x+1)=0 := by linarith
+have hv := (mul_eq_zero.mp hu).resolve_right (by positivity)
+have hw : Real.sin x=1/3 := by linarith
+rw [Real.tan_eq_sin_div_cos]
+field_simp
+rw [hw] at ht ⊢
+linarith
+%% F0216 fun
+have formula (x : ℝ) :
+    Real.sin (Real.arctan (x/9)-Real.arctan (x/16)) =
+      (x/9-x/16)/(Real.sqrt (1+(x/9)^2)*Real.sqrt (1+(x/16)^2)) := by
+  rw [Real.sin_sub,Real.sin_arctan,Real.sin_arctan,Real.cos_arctan,Real.cos_arctan]
+  field_simp
+constructor
+· refine ⟨12,by norm_num,?_⟩
+  rw [formula]
+  symm
+  rw [div_eq_iff (by positivity)]
+  apply (sq_eq_sq₀ (by norm_num) (by positivity)).mp
+  rw [mul_pow,mul_pow,Real.sq_sqrt (by positivity),Real.sq_sqrt (by positivity)]
+  norm_num
+· rintro _ ⟨x,hx,rfl⟩
+  rw [formula,div_le_iff₀ (by positivity)]
+  apply le_of_sq_le_sq _ (by positivity)
+  rw [mul_pow,mul_pow,Real.sq_sqrt (by positivity),Real.sq_sqrt (by positivity)]
+  linarith [sq_nonneg (x^2-144)]

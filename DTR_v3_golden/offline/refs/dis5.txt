@@ -1,0 +1,118 @@
+%% F3406 dis
+have h₁ := Real.log_prod (s := Finset.univ) (f := a) (fun i _ => (ha i).ne')
+rw [h,Real.log_one] at h₁
+have h₂ := Finset.sum_le_sum (s := Finset.univ) (fun i _ => Real.log_le_sub_one_of_pos (ha i))
+rw [← h₁,Finset.sum_sub_distrib] at h₂
+simpa using sub_nonneg.mp h₂
+%% F2108 dis
+have hp (i : Fin n) : 27*a i ≤ (2+a i)^3 := by
+  linarith [mul_nonneg (sq_nonneg (a i-1)) (show 0 ≤ a i+8 by linarith [ha i])]
+apply (pow_le_pow_iff_left₀ (by positivity) (Finset.prod_nonneg (fun i _ => by linarith [ha i])) (show (3:ℕ) ≠ 0 by decide)).mp
+rw [← Finset.prod_pow]
+have hg := Finset.prod_le_prod (s := Finset.univ) (f := fun i => 27*a i) (fun i _ => by have := ha i; positivity) (fun i _ => hp i)
+rw [Finset.prod_mul_distrib,h,mul_one,Finset.prod_const,Finset.card_univ,Fintype.card_fin] at hg
+rw [← pow_mul,mul_comm,pow_mul]
+norm_num
+exact hg
+%% F0743 dis
+have hl : 0 = ∑ i, Real.log (x i) := by
+  rw [← Real.log_prod (fun i _ => (hx i).ne'),hxp,Real.log_one]
+have aux (i : Fin n) : 2 - 3*Real.log (x i) ≤ 4*(1/(x i*(1+x i))) := by
+  have h := hx i
+  have hg := Real.log_le_sub_one_of_pos (inv_pos.mpr h)
+  rw [Real.log_inv] at hg
+  have hq : 3*(x i)⁻¹-1 ≤ 4*(1/(x i*(1+x i))) := by
+    field_simp
+    nlinarith [sq_nonneg (x i-1)]
+  linarith
+have hs := Finset.sum_le_sum (s := Finset.univ) (fun i _ => aux i)
+rw [Finset.sum_sub_distrib,← Finset.mul_sum,← Finset.mul_sum,← hl] at hs
+simp only [Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul, mul_zero, sub_zero] at hs
+linarith
+%% F1846 dis
+have hn' : (2:ℝ) ≤ n := by exact_mod_cast hn
+have hp : 0 < 2*(n:ℝ)-1 := by linarith
+have aux (i : Fin n) : (2*(n:ℝ)^2*a i - 1)/(2*(n:ℝ)-1)^2 ≤ a i/(2-a i) := by
+  have hu : a i ≤ 1 := by
+    rw [← hsum]
+    exact Finset.single_le_sum (fun j _ => (ha j).le) (Finset.mem_univ i)
+  have h₁ : 0 < 2-a i := by linarith
+  rw [div_le_div_iff₀ (by positivity) h₁]
+  linarith [sq_nonneg ((n:ℝ)*a i-1)]
+have hs := Finset.sum_le_sum (s := Finset.univ) (fun i _ => aux i)
+rw [← Finset.sum_div, Finset.sum_sub_distrib, ← Finset.mul_sum,hsum] at hs
+simp only [Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul, mul_zero, sub_zero] at hs
+apply le_trans _ hs
+exact le_of_eq (by field_simp)
+%% F4241 dis
+by_contra! hr'
+let i : Fin r := ⟨0,by omega⟩
+let j : Fin r := ⟨1,by omega⟩
+let k : Fin r := ⟨2,by omega⟩
+let l : Fin r := ⟨3,by omega⟩
+let d := fun a b => m a*n b-m b*n a
+have h1 : |d i j*d k l| = 1 := by
+  unfold d
+  rw [abs_mul,h i j (by exact Nat.zero_lt_succ _),h k l (by exact Nat.lt_succ_self _),one_mul]
+have h2 : |d i k*d j l| = 1 := by
+  unfold d
+  rw [abs_mul,h i k (by exact Nat.zero_lt_succ _),h j l (by exact Nat.lt_succ_of_lt (Nat.lt_succ_self _)),one_mul]
+have h3 : |d i l*d j k| = 1 := by
+  unfold d
+  rw [abs_mul,h i l (by exact Nat.zero_lt_succ _),h j k (by exact Nat.lt_succ_self _),one_mul]
+have eq : d i j*d k l - d i k*d j l + d i l*d j k = 0 := by unfold d;ring
+rw [abs_eq (by decide : (0:ℤ) ≤ 1)] at h1 h2 h3
+omega
+%% F0161 dis
+by_contra! h
+obtain ⟨hl,hu⟩ := hx 1 (Finset.mem_Icc.mpr ⟨by omega,by omega⟩)
+obtain ⟨l,u⟩ := hx n (Finset.mem_Icc.mpr ⟨by omega,by omega⟩)
+have step : ∀ i, 1 ≤ i → i < n → x 1 / 2 ≤ x i → (1 + x n)/2 < x (i+1) := by
+  intro i h₁ h₂ h₃
+  have h' := h i (Finset.mem_Icc.mpr ⟨by omega,by omega⟩)
+  have h₄ := (hx (i+1) (Finset.mem_Icc.mpr ⟨by omega,by omega⟩)).2
+  by_contra! hh
+  have := mul_le_mul h₃ (show (1-x n)/2 ≤ 1-x (i+1) by linarith) (by linarith) (by linarith)
+  linarith
+have mid (i : ℕ) (hi : 1 ≤ i) (hi' : i ≤ n) : x 1 / 2 ≤ x i := by
+  induction i,hi using Nat.le_induction with
+  | base => linarith
+  | succ i hpos ih =>
+    have hp := step i hpos (by omega) (ih (by omega))
+    linarith
+have h' := step (n-1) (by omega) (by omega) (mid _ (by omega) (by omega))
+rw [Nat.sub_add_cancel (by omega)] at h'
+linarith
+%% F2960 dis
+let f := fun i => x i ^ 3 / (1 - 3 * x i + 3 * x i ^ 2)
+have aux (i : ℕ) (hi : i ∈ Finset.range 102) : f i + f (102-1-i) = 1 := by
+  have h₀ : x (102-1-i) = 1-x i := by
+    rw [hx i hi,hx _ (Finset.mem_range.mpr (by omega))]
+    have hu : i ≤ 102 - 1 := by rw [Finset.mem_range] at hi;omega
+    rw [Nat.cast_sub hu]
+    norm_num
+    ring
+  unfold f
+  rw [h₀]
+  have hh : 1 - 3*x i + 3*x i^2 ≠ 0 := by nlinarith [sq_nonneg (2*x i-1)]
+  rw [show 1 - 3*(1-x i) + 3*(1-x i)^2 = 1 - 3*x i + 3*x i^2 by ring,← add_div,div_eq_iff hh]
+  ring
+have h := Finset.sum_congr rfl aux
+rw [Finset.sum_add_distrib,Finset.sum_range_reflect] at h
+simp at h
+change ∑ i ∈ Finset.range 102, f i = 51
+linarith
+%% F0133 num
+rintro ⟨m,hm⟩
+have hp : ∀ j, (∑ i ∈ Finset.range (j+2), (10:ℕ)^i) % 4 = 3 := by
+  intro j
+  induction j with
+  | zero => decide
+  | succ j ih =>
+    rw [Nat.succ_add,Finset.sum_range_succ,Nat.add_mod,ih,pow_add]
+    have hd : 4 ∣ 10^j * (10:ℕ)^2 := dvd_mul_of_dvd_right (by decide) _
+    rw [Nat.mod_eq_zero_of_dvd hd]
+have hf := hp (n-2)
+rw [Nat.sub_add_cancel (by omega),← hm,Nat.pow_mod] at hf
+have h := Nat.mod_lt m (show 0 < 4 by decide)
+interval_cases m%4 <;> norm_num at hf

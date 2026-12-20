@@ -1,0 +1,16 @@
+theorem wrong18 (f : ℝ → ℝ) (hf : ∀ x, f x = abs (x-20) + abs (x+18)) :
+    f (-16) ≠ -16 + 18 ∧ f 20 = 20 + 18 := by
+  rw [hf, hf]
+  norm_num
+theorem wrong60 (f : ℝ → ℝ) (hf : ∀ x, f x = abs (x-20) + abs (x+18)) :
+    f 62 = 62 + 60 ∧ f (-58/3) = (-58/3) + 60 ∧ (62 : ℝ) ≠ -58/3 := by
+  rw [hf, hf]
+  norm_num
+theorem wrong19 (f : ℝ → ℝ) (hf : ∀ x, f x = abs (x-20) + abs (x+18)) :
+    f 21 = 21 + 19 ∧ f 19 = 19 + 19 ∧ (21 : ℝ) ≠ 19 := by
+  rw [hf, hf]
+  norm_num
+theorem wrongNeg18 (f : ℝ → ℝ) (hf : ∀ x, f x = abs (x-20) + abs (x+18)) :
+    f 20 ≠ 20 + -18 := by
+  rw [hf]
+  norm_num

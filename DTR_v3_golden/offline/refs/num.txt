@@ -1,0 +1,137 @@
+%% F0123 num
+rintro ⟨x,y,z,rfl⟩
+have aux : ∀ a : ℤ, a^3 % 9 = 0 ∨ a^3 % 9 = 1 ∨ a^3 % 9 = 8 := by
+  intro a
+  have r : a ≡ a%9 [ZMOD 9] := (Int.emod_emod a 9).symm
+  rw [show a^3 % 9 = (a%9)^3 % 9 from r.pow 3]
+  have ha := Int.emod_nonneg a (show (9 : ℤ) ≠ 0 by decide)
+  have hb := Int.emod_lt_of_pos a (show (0:ℤ) < 9 by decide)
+  interval_cases a % 9 <;> decide
+change (x^3+y^3+z^3)%9 = 4%9 at h
+have hx := aux x
+have hy := aux y
+have hz := aux z
+omega
+%% F5141 num
+by_cases h : 2 ∣ a
+· exact dvd_mul_of_dvd_left (dvd_mul_of_dvd_left h _) _
+by_cases g : 2 ∣ b
+· exact dvd_mul_of_dvd_left (dvd_mul_of_dvd_right g _) _
+have k : 2 ∣ a - b := by omega
+exact dvd_mul_of_dvd_right k _
+%% F0989 num
+have r : n ≡ n%6 [ZMOD 6] := (Int.emod_emod n 6).symm
+have p := (r.pow 3).sub (r.mul_left 7)
+rw [Int.dvd_iff_emod_eq_zero]
+refine Eq.trans p ?_
+have ha := Int.emod_nonneg n (show (6 : ℤ) ≠ 0 by decide)
+have hb := Int.emod_lt_of_pos n (show (0:ℤ) < 6 by decide)
+interval_cases n % 6 <;> decide
+%% F1671 num
+use 495
+constructor
+· refine ⟨⟨247,by decide⟩, by decide, by decide, by decide, by decide, ?_⟩
+  decide
+· intro y h
+  obtain ⟨⟨k,hk⟩,h1,h2,h3,h4,h5⟩ := h
+  omega
+%% F1128 dis
+have ha : ∀ i, (a i)^2 ≤ 15 * a i + 34 := by
+  intro i
+  obtain ⟨l,u⟩ := h₁ i
+  nlinarith
+calc
+  _ ≤ ∑ i, (15 * a i + 34) := Finset.sum_le_sum fun i _ => ha i
+  _ = _ := by rw [Finset.sum_add_distrib, ← Finset.mul_sum, h₂]; norm_num
+%% F4700 dis
+have h := h₁ 0 1 (by decide)
+norm_num at h
+obtain ⟨a₀,b₀⟩ := h₀ 0
+obtain ⟨a₁,b₁⟩ := h₀ 1
+rcases le_abs.mp h with h|h <;> linarith
+%% F2741 dis
+have h : x 8 = 23900 * 1.09^8 := by
+  have hg : ∀ n, x n = 23900 * 1.09^n := by
+    intro n
+    induction n with
+    | zero => simpa using hx0
+    | succ n ih => rw [hxp,ih,pow_succ,mul_assoc]
+  exact hg 8
+rw [h,round_eq]
+norm_num
+%% F4441 num
+rw [hz,hy,hx]
+norm_num
+%% F0109 num
+rintro ⟨m,hm⟩
+have h1 : m^2 < (n^2+3*n+1)^2 := by nlinarith
+have h2 : (n^2+3*n)^2 < m^2 := by nlinarith
+have u : m < n^2+3*n+1 := by nlinarith
+have l : n^2+3*n < m := by nlinarith
+omega
+%% F3435 num
+rintro ⟨n,m,hn,hm,h⟩
+rcases le_or_gt n m with l|g
+· nlinarith
+· nlinarith
+%% F3411 num
+refine ⟨-1,0,?_⟩
+norm_num
+%% F5404 num
+have hb : b = -1-a := by linarith
+have hc : c = 3-2*a := by linarith
+have h : 2 ≤ a := by
+  by_contra! hn
+  have he : a = 1 := by omega
+  rw [hb,hc,he] at h3
+  norm_num at h3
+constructor <;> omega
+%% F3392 num
+rintro ⟨m,n,h⟩
+have hv : ∀ z : ℤ, z^2 % 8 = 0 ∨ z^2 % 8 = 1 ∨ z^2 % 8 = 4 := by
+  intro z
+  have r : z ≡ z%8 [ZMOD 8] := (Int.emod_emod z 8).symm
+  rw [show z^2%8 = (z%8)^2%8 from r.pow 2]
+  have l := Int.emod_nonneg z (show (8:ℤ) ≠ 0 by decide)
+  have u := Int.emod_lt_of_pos z (show (0:ℤ) < 8 by decide)
+  interval_cases z % 8 <;> decide
+have p := hv (5*m-3*n)
+have q := hv n
+have e : (5*m-3*n)^2 + 26*n^2 = 9925 := by linarith
+omega
+%% F1174 num
+obtain ⟨k,hk⟩ := h
+have l : n < k := by
+  by_contra! h
+  have p := Nat.pow_le_pow_left h 3
+  nlinarith
+by_cases hn' : n ≤ 7
+· interval_cases n <;> norm_num at hk ⊢ <;>
+    first | omega | (have u : k ≤ 9 := by
+                       by_contra! h
+                       have hu := Nat.pow_le_pow_left (show 10 ≤ k by omega) 3
+                       omega
+                     interval_cases k <;> norm_num at hk)
+· have u := Nat.pow_le_pow_left (show n+1 ≤ k by omega) 3
+  nlinarith [Nat.mul_le_mul (show 8 ≤ n by omega) (show 8 ≤ n by omega)]
+%% F0055 num
+obtain ⟨m,h⟩ := h
+have hm : m % 3 = 1 ∨ m % 3 = 2 := by
+  by_contra! no
+  obtain ⟨z,hz⟩ : 3 ∣ m := by omega
+  rw [hz] at h
+  have : 3 * (3 * z^2 - n) = 1 := by linarith
+  omega
+rcases hm with e|e
+· obtain ⟨z,hz⟩ : 3 ∣ m - 1 := by omega
+  exact ⟨z,z,z+1,by rw [show m = 3*z+1 by omega] at h; nlinarith⟩
+· obtain ⟨z,hz⟩ : 3 ∣ m + 1 := by omega
+  exact ⟨z,z,z-1,by rw [show m = 3*z-1 by omega] at h; nlinarith⟩
+%% F2206 dis
+have h1 : 0 < p := hp.1
+have h2 : 0 < 1-p := sub_pos.mpr hp.2
+norm_num [Nat.choose] at h
+have h3 : p^2*(1-p)*(6-10*p) = 0 := by linarith
+have hl : p^2*(1-p) ≠ 0 := by positivity
+have := (mul_eq_zero.mp h3).resolve_left hl
+linarith

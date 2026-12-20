@@ -1,0 +1,135 @@
+%% F4969 alg
+ext ⟨a,b⟩
+simp only [Set.mem_setOf_eq,Set.mem_insert_iff,Set.mem_singleton_iff,List.cons.injEq, Prod.mk.injEq,true_and,and_true]
+constructor
+· rintro ⟨d,ha,hb,hc⟩
+  have h : b=2*a-10 := by linarith
+  rw [h] at hc
+  have ht : (a-4)*(2*a-5)=0 := by linarith
+  rcases mul_eq_zero.mp ht with he|he
+  · left;constructor <;> linarith
+  · right;constructor <;> linarith
+· rintro (⟨rfl,rfl⟩|⟨rfl,rfl⟩)
+  · exact ⟨-6,by norm_num⟩
+  · exact ⟨-15/2,by norm_num⟩
+%% F1785 alg
+ext ⟨x,y,z⟩
+simp only [Set.mem_setOf_eq,Set.mem_insert_iff,Set.mem_singleton_iff,Prod.mk.injEq]
+constructor
+· rintro ⟨h1,h2,h3⟩
+  have h : (x-12)*(x-6)=0 := by linarith [congrArg (fun t : ℝ => x*t) h3]
+  rcases mul_eq_zero.mp h with he|he
+  · rw [sub_eq_zero.mp he] at h1 h2 h3 ⊢
+    left
+    norm_num
+    constructor <;> linarith
+  · rw [sub_eq_zero.mp he] at h1 h2 h3 ⊢
+    right
+    norm_num
+    constructor <;> linarith
+· rintro (⟨rfl,rfl,rfl⟩|⟨rfl,rfl,rfl⟩) <;> norm_num
+%% F3587 dis
+let S : Set ℝ := {-1,0,1}
+have ha (x : ℝ) : x^4-x^2=0 → x ∈ S := by
+  intro h
+  have ht : (x+1)*x^2*(x-1)=0 := by linarith
+  simp only [S,Set.mem_insert_iff,Set.mem_singleton_iff]
+  simp only [mul_eq_zero,pow_eq_zero_iff (by decide : 2≠0)] at ht
+  rcases ht with (h|h)|h <;> first | left;linarith | right;left;linarith | right;right;linarith
+have he : {(x,y) : ℝ × ℝ | y^4-y^2=0 ∧ x*y^3-x*y=0 ∧ x^3*y-x*y=0 ∧ x^4-x^2=0} = S ×ˢ S := by
+  ext ⟨x,y⟩
+  constructor
+  · rintro ⟨hy,_,_,hx⟩;exact ⟨ha _ hx,ha _ hy⟩
+  · simp only [S,Set.mem_prod,Set.mem_insert_iff,Set.mem_singleton_iff,Set.mem_setOf_eq]
+    rintro ⟨rfl|rfl|rfl,rfl|rfl|rfl⟩ <;> norm_num
+rw [he,Set.ncard_prod]
+have hs : S.ncard=3 := by
+  unfold S
+  rw [Set.ncard_insert_of_notMem (by norm_num),Set.ncard_insert_of_notMem (by norm_num),Set.ncard_singleton]
+rw [hs]
+%% F2457 alg
+ext z
+simp only [Set.mem_setOf_eq,Set.mem_insert_iff,Set.mem_singleton_iff]
+constructor
+· rintro ⟨x,y,rfl,h,hx,hy⟩
+  let a := 1/x
+  let b := 1/y
+  have he : a^3+b^3+3*a*b=1 := by
+    unfold a b
+    field_simp
+    linarith
+  have ht : (a+b-1)*((a-b)^2+(a+1)^2+(b+1)^2)=0 := by linarith
+  change a+b= -2 ∨ a+b=1
+  rcases mul_eq_zero.mp ht with hh|hh
+  · right;linarith
+  left
+  nlinarith [sq_nonneg (a-b),sq_nonneg (a+b+2)]
+· rintro (rfl|rfl)
+  · exact ⟨-1,-1,by norm_num⟩
+  · exact ⟨2,2,by norm_num⟩
+%% F2254 alg
+constructor
+· rintro ⟨x,hx,hu⟩
+  have hn : x ≠ 0 := by intro h;rw [h] at hx;norm_num at hx
+  have ht : 4/x=x := hu (4/x) (by field_simp;linarith)
+  have hh := (div_eq_iff hn).mp ht
+  have he : (x+2)*(x-2)=0 := by linarith
+  rcases mul_eq_zero.mp he with h|h
+  · rw [show x= -2 by linarith] at hx;left;linarith
+  · rw [show x=2 by linarith] at hx;right;linarith
+· rintro (rfl|rfl)
+  · refine ⟨-2,by norm_num,?_⟩
+    intro y hy
+    have ht : (y+2)^2*(4*y^2-7*y+16)=0 := by linarith
+    have hp : 0<4*y^2-7*y+16 := by nlinarith [sq_nonneg (8*y-7)]
+    nlinarith [(mul_eq_zero.mp ht).resolve_right hp.ne']
+  · refine ⟨2,by norm_num,?_⟩
+    intro y hy
+    have ht : (y-2)^2*(4*y^2+7*y+16)=0 := by linarith
+    have hp : 0<4*y^2+7*y+16 := by nlinarith [sq_nonneg (8*y+7)]
+    nlinarith [(mul_eq_zero.mp ht).resolve_right hp.ne']
+%% F0839 alg
+apply mul_left_cancel₀ (show h*m*m*t ≠ 0 by rw [h₁];norm_num)
+calc
+  _ = (h*a*r*v*a*r*d)*(m*i*t)^2 := by ring
+  _ = _ := by rw [h₀,h₁,h₂];norm_num
+%% F4788 alg
+rw [Set.eq_empty_iff_forall_notMem]
+rintro ⟨a,b,c,d⟩ ⟨h1,h2,h3,h4⟩
+let u := a*d-b*c
+have p : u^2*(a*c)= -12 := by
+  rw [show u^2*(a*c)=(a^3+c^3)*(a*b^2+c*d^2)-(a^2*b+c^2*d)^2 by unfold u;ring,h1,h4,h2]
+  norm_num
+have q : u^2*(b*d)= -36 := by
+  rw [show u^2*(b*d)=(a^2*b+c^2*d)*(b^3+d^3)-(a*b^2+c*d^2)^2 by unfold u;ring,h2,h3,h4]
+  norm_num
+have r : u^2*(a*d+b*c)=2 := by
+  rw [show u^2*(a*d+b*c)=(a^3+c^3)*(b^3+d^3)-(a^2*b+c^2*d)*(a*b^2+c*d^2) by unfold u;ring,h1,h3,h2,h4]
+  norm_num
+have h : 0 ≤ (u^2*(a*d+b*c))^2-4*(u^2*(a*c))*(u^2*(b*d)) := by
+  linarith [sq_nonneg (u^2*(a*d-b*c))]
+rw [p,q,r] at h
+norm_num at h
+%% F0239 alg
+obtain ⟨h1,h2⟩ := hroots
+have he : a * (k^4-1)=0 := by linear_combination k*h1-h2
+have ht := (mul_eq_zero.mp he).resolve_left ha
+have hg : (k-1)*(k+1)*(k-Complex.I)*(k+Complex.I)=0 := by
+  rw [mul_assoc _ (k-Complex.I),mul_comm (k-Complex.I) (k+Complex.I),mul_comm (k-1) (k+1),← sq_sub_sq,← sq_sub_sq,Complex.I_sq]
+  linear_combination ht
+simp only [mul_eq_zero,sub_eq_zero,add_eq_zero_iff_eq_neg] at hg
+tauto
+%% F4988 alg
+rw [show (4:ℝ)=2^(2:ℝ) by norm_num,← Real.rpow_mul (by norm_num)]
+rw [show (2:ℝ)*(3*x+2)=x*6+4 by ring,Real.rpow_add (by norm_num),Real.rpow_mul (by norm_num),hx]
+norm_num
+%% F2681 alg
+rw [show (27:ℝ)=3^(3:ℝ) by norm_num,← Real.rpow_mul (by norm_num),one_div,← Real.rpow_neg (by norm_num),← Real.rpow_add (by norm_num)]
+rw [(Real.strictMono_rpow_of_base_gt_one (by norm_num : (1:ℝ)<3)).injective.eq_iff]
+constructor
+· intro h
+  have ht : (t+3)*(t+1)=0 := by linarith
+  rcases mul_eq_zero.mp ht with he|he
+  · left;linarith
+  · right;linarith
+· rintro (rfl|rfl) <;> norm_num

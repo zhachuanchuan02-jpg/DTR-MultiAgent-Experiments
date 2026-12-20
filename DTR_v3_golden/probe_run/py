@@ -1,0 +1,6 @@
+#!/bin/bash
+set -eu
+umask 077
+cd "$(dirname "$0")"
+export TIKTOKEN_CACHE_DIR="$PWD/work/tokenizer" TMPDIR="$PWD/tmp" PYTHONDONTWRITEBYTECODE=1
+exec ../../DTR_v2_lean_step5/.venv/bin/python3 -B -s "$@"

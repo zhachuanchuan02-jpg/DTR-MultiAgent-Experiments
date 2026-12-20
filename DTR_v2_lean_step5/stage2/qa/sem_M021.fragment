@@ -1,0 +1,10 @@
+theorem filter_ext (S : Finset ℕ) :
+    (∀ x : ℕ, x ∈ S ↔ 0 < x ∧ x < 1000 ∧ x.divisors.card = 3) ↔
+    S = (Finset.range 1000).filter (fun x : ℕ => 0 < x ∧ x < 1000 ∧ x.divisors.card = 3) := by
+  simp only [Finset.ext_iff, Finset.mem_filter, Finset.mem_range]
+  constructor <;> intro h x <;> specialize h x <;> tauto
+theorem primeSquares :
+    ((Finset.range 32).filter Nat.Prime).image (fun p => p^2) =
+     ({4, 9, 25, 49, 121, 169, 289, 361, 529, 841, 961} : Finset ℕ) := by decide
+theorem eleven :
+    ({4, 9, 25, 49, 121, 169, 289, 361, 529, 841, 961} : Finset ℕ).card = 11 := by decide

@@ -1,0 +1,17 @@
+theorem unusedOffset (P : ℝ → ℝ → Prop) :
+    (∀ x y z : ℝ, 0 ≤ z → x + y + z ≤ 2 → 0 ≤ x → 0 ≤ y → P x y) ↔
+    (∀ x y : ℝ, 0 ≤ x → 0 ≤ y → x + y ≤ 2 → P x y) := by
+  constructor
+  · intro h x y hx hy hu
+    exact h x y 0 le_rfl (by simpa using hu) hx hy
+  · intro h x y z hz hu hx hy
+    exact h x y hx hy (by linarith)
+theorem ordered (P : ℝ → Prop) :
+    (∀ x y z : ℝ, (0 ≤ x ∧ x ≤ 2) → (0 ≤ y ∧ y ≤ 2) → (0 ≤ z ∧ z ≤ 2) → y ≤ x → z ≤ y → P ((x-y)*(y-z)*(x-z))) ↔
+    (∀ u v : ℝ, 0 ≤ u → 0 ≤ v → u+v ≤ 2 → P (u*v*(u+v))) := by
+  constructor
+  · intro h u v hu hv hsum
+    simpa using h (u+v) v 0 ⟨by linarith,hsum⟩ ⟨hv,by linarith⟩ ⟨le_rfl,by norm_num⟩ (by linarith) hv
+  · intro h x y z hx hy hz hyx hzy
+    have hp := h (x-y) (y-z) (by linarith) (by linarith) (by linarith [hx.2,hz.1])
+    rwa [show x-y+(y-z) = x-z by ring] at hp

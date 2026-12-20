@@ -1,0 +1,78 @@
+%% F4528 num
+have aux (x y : ℤ) (hx : 0 < x) (hy : 0 < y) (h : x≤y)
+    (h1 : 2*x+1 ∣ 3*y-1) (h2 : 2*y+1 ∣ 3*x-1) :
+    (x=2 ∧ y=2) ∨ (x=12 ∧ y=17) := by
+  obtain ⟨r,hr⟩ := h1
+  obtain ⟨s,hs⟩ := h2
+  have hs1 : s=1 := by
+    have : 0 < s := pos_of_mul_pos_right (by linarith : 0 < (2*y+1)*s) (by linarith)
+    nlinarith
+  rw [hs1] at hs
+  have hrp : 0 < r := pos_of_mul_pos_right (by linarith : 0 < (2*x+1)*r) (by linarith)
+  have hr2 : r≤2 := by nlinarith
+  interval_cases r <;> omega
+rcases le_total a b with h|h
+· have := aux a b h₀ h₁ h h₂ h₃
+  omega
+· have := aux b a h₁ h₀ h h₃ h₂
+  omega
+%% F1663 num
+have ha : a=2*b-c := by omega
+rw [ha] at h3
+have h4 : (c-b)*(5*b+7*c)=0 := by linarith
+have hc := (mul_eq_zero.mp h4).resolve_left (sub_ne_zero.mpr habc.2.2.symm)
+have ht : 49*(a*b*c)= -95*b^3 := by
+  calc
+    _ = (7*a)*b*(7*c) := by ring
+    _ = _ := by rw [show 7*a=19*b by omega,show 7*c= -5*b by omega];ring
+rw [h1] at ht
+have hb : b= -21 := by
+  have hg : (b+21)*(b^2-21*b+441)=0 := by linarith
+  have hp : 0<b^2-21*b+441 := by nlinarith [sq_nonneg (2*b-21)]
+  linarith [(mul_eq_zero.mp hg).resolve_right hp.ne']
+omega
+%% F1480 num
+have hd1 : m ∣ 85 := (Nat.modEq_iff_dvd' (by decide : 702 ≤ 787)).mp (h1.trans h2.symm)
+have hd2 : m ∣ 153 := (Nat.modEq_iff_dvd' (by decide : 702 ≤ 855)).mp (h1.trans h3.symm)
+have hd3 : n ∣ 310 := (Nat.modEq_iff_dvd' (by decide : 412 ≤ 722)).mp (h4.trans h5.symm)
+have hd4 : n ∣ 403 := (Nat.modEq_iff_dvd' (by decide : 412 ≤ 815)).mp (h4.trans h6.symm)
+have hmp : m ∣ 17 := Nat.dvd_gcd hd1 hd2
+have hnp : n ∣ 31 := Nat.dvd_gcd hd3 hd4
+have hm : m=17 := ((by decide : Nat.Prime 17).eq_one_or_self_of_dvd m hmp).resolve_left (by intro he;rw [he] at h1;omega)
+have hn : n=31 := ((by decide : Nat.Prime 31).eq_one_or_self_of_dvd n hnp).resolve_left (by intro he;rw [he] at h4;omega)
+subst m n
+omega
+%% F4339 num
+refine ⟨⟨44,41,by decide,by decide,by decide,by decide⟩,?_⟩
+rintro x ⟨p,q,hp,hq,he,rfl⟩
+have hu : p ≤ 44 := by omega
+omega
+%% F1896 num
+refine ⟨⟨2,2,13,by decide,by decide,by decide,by decide,by decide,by decide,by decide⟩,?_⟩
+rintro n ⟨a,b,c,ha,hb,hc,rfl,h1,h2,h3⟩
+by_contra! he
+have t : ∀ i j k : Fin 17, i.val+j.val+k.val<17 → (i.val^j.val)%10=4 → (j.val^k.val)%10=2 → (k.val^i.val)%10≠9 := by decide +kernel
+exact t ⟨a,by omega⟩ ⟨b,by omega⟩ ⟨c,by omega⟩ he h1 h2 h3
+%% F1974 num
+refine ⟨⟨19,6,3,by decide,by decide,by decide,by decide,by decide,by decide,by decide⟩,?_⟩
+rintro n ⟨a,b,c,ha,hb,hc,h1,h2,h3,rfl⟩
+by_contra! he
+have t : ∀ i j k : Fin 28, i.val+j.val+k.val<28 → Nat.lcm i.val j.val % 10=4 → Nat.lcm j.val k.val % 10=6 → Nat.lcm k.val i.val % 10≠7 := by decide +kernel
+exact t ⟨a,by omega⟩ ⟨b,by omega⟩ ⟨c,by omega⟩ he h1 h2 h3
+%% F3843 num
+refine ⟨⟨9801,1820,by decide,by decide,by decide,by decide⟩,?_⟩
+rintro k ⟨x,y,hx,hy,he,rfl⟩
+by_contra! h
+have hu : y<1820 := by
+  by_contra! hh
+  have hx' : x≤9800 := by omega
+  nlinarith
+lift x to ℕ using (by omega)
+lift y to ℕ using (by omega)
+have hr : 29*y^2+1=x^2 := by
+  zify
+  linarith
+have ht : ∀ i : Fin 1820, 0 < i.val → Nat.sqrt (29*i.val^2+1)^2 ≠ 29*i.val^2+1 := by decide +kernel
+apply ht ⟨y,by omega⟩ (by dsimp;omega)
+dsimp
+rw [hr,← (Nat.eq_sqrt.mpr (show x*x≤x^2 ∧ x^2<(x+1)*(x+1) by constructor <;> nlinarith))]

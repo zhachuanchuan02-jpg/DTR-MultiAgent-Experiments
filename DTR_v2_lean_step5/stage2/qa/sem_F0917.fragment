@@ -1,0 +1,8 @@
+theorem previousStep (u : ℕ → ℝ) :
+    (∀ m n : ℕ, m ≤ n → u n ≤ u m) ↔ (∀ s i : ℕ, i < s → u (s-1) ≤ u i) := by
+  constructor
+  · intro h s i hi
+    apply h
+    omega
+  · intro h m n hm
+    exact h (n+1) m (by omega)

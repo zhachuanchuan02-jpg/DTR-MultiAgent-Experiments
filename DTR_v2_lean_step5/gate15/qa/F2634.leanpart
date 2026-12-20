@@ -1,0 +1,29 @@
+  constructor
+  · intro hp
+    let u : ℕ := Int.toNat (((a:ℤ) - b)^2 + (b:ℤ)^2)
+    let v : ℕ := Int.toNat (((a:ℤ) + b)^2 + (b:ℤ)^2)
+    have hu : (u:ℤ) = ((a:ℤ)-b)^2 + (b:ℤ)^2 := Int.toNat_of_nonneg (by positivity)
+    have hv : (v:ℤ) = ((a:ℤ)+b)^2 + (b:ℤ)^2 := Int.toNat_of_nonneg (by positivity)
+    have hu0 : 0 < u := by nlinarith [sq_nonneg ((a:ℤ)-b), show (1:ℤ) ≤ b by omega]
+    have hv1 : 1 < v := by nlinarith [show (2:ℤ) ≤ a + b by omega, show (1:ℤ) ≤ b by omega]
+    have fac : a^4 + 4*b^4 = u*v := by
+      zify
+      rw [hu,hv]
+      ring
+    rw [fac] at hp
+    have eq : u = 1 := (hp.eq_one_or_self_of_dvd u (dvd_mul_right u v)).resolve_right
+      (ne_of_lt (lt_mul_of_one_lt_right hu0 hv1))
+    have bb : b = 1 := by
+      by_contra hb
+      have hb2 : (2:ℤ) ≤ b := by omega
+      rw [eq] at hu
+      norm_num at hu
+      nlinarith [sq_nonneg ((a:ℤ) - b)]
+    rw [eq,bb] at hu
+    norm_num at hu
+    refine ⟨?_,bb⟩
+    by_contra ha
+    have ha2 : (2:ℤ) ≤ a := by omega
+    nlinarith
+  · rintro ⟨rfl,rfl⟩
+    norm_num

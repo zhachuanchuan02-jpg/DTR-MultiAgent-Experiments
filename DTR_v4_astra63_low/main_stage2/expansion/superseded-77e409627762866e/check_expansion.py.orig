@@ -1,0 +1,126 @@
+"""Blinded expansion checks and a fully independent synthetic journal across the stop."""
+from fixtures import *
+import copy,gc,unittest
+from audit_stage2 import audit
+from prepare import code_hashes
+from independent_design import independent_enrollment
+from protocol import suspicious,configure
+from expansion.build import build,compare_to
+from run_stage2 import parse_args
+from expand_stage2 import require_clearance
+
+LOSSES={'alg':8,'num':12,'fun':13,'dis':16}
+def fixture():
+    root,inputs,qs=make()
+    rows=expansion_rows()
+    src={r['id']:r['source'] for r in map(strict_load,(XP/'provenance_private.jsonl').read_bytes().splitlines())}
+    p=dict(root,index=append_queue(root['index'],rows,src),origin_plan=sha(root),expansion={'prior_segments':1})
+    return root,p,inputs,synthetic_inputs(p)
+
+class Expansion(unittest.TestCase):
+    def test_material_and_shield(self):
+        result,meta=build()
+        self.assertEqual((result['static'],result['tactic_failures']),(80,800))
+        self.assertLess(max(result['max_internal'],result['max_previous']),.85)
+        old=prepare_inputs();qs=pool_rows()
+        root=dict(index=schedule(qs,old['sources']),slots=allocation())
+        p,i=expanded_plan(root,old,3)
+        self.assertEqual(p['index'][:120],root['index'])
+        self.assertEqual(p['slots'],root['slots'])
+        self.assertEqual(len(pool_rows(p)),200)
+        configure(i['shield'])
+        for x in meta:
+            self.assertTrue(suspicious(x['name']))
+            if x.get('alias'):self.assertTrue(suspicious(x['alias']))
+            if x.get('solution_sha'):self.assertIn(x['solution_sha'],i['shield']['whole_proof_sha'])
+        self.assertRaises(Block,compare_to,meta[:1],meta[:1])
+        other=dict(meta[0],name='new_reference',alias='',raw_sha='',decl_sha='f'*64,type_hash='1',solution_sha='',refined_sha='')
+        self.assertRaisesRegex(Block,'near collision',compare_to,[other],meta[:1])
+        self.assertEqual([x['rank'] for x in p['index']],list(range(1,201)))
+        for d,n in EXP_COUNTS.items():
+            self.assertEqual([x['domain_rank'] for x in p['index'] if x['domain']==d],list(range(1,n+31)))
+    def test_limits_and_closed_gate(self):
+        self.assertEqual(LIMITS,dict(wave1=[42,68],wave2=[38,65],all=[70,80]))
+        args='--live --mode wave1 --resume --max-inflight 16 --lean-workers 4 --max-delta-pp 42 --max-used-pct 68'.split()
+        self.assertEqual(parse_args(args).max_used_pct,68)
+        args[-3]='35';args[-1]='60'
+        self.assertRaises(Block,parse_args,args)
+        with tempfile.TemporaryDirectory(dir=BASE/'tests') as tmp:
+            self.assertRaises(Amendment,require_clearance,fixture_store(Path(tmp)))
+    def test_deficits_and_exhaustion(self):
+        root,p,_,_=fixture()
+        for scenario in ('balanced','fallback','none'):
+            done={};batches=[]
+            while True:
+                group,assignment,gaps=accrue(p['index'],p['slots'],done)
+                if not group:break
+                batches.append(group)
+                for q in group:
+                    r=next(x for x in p['index'] if x['id']==q)
+                    done[q]=(r['domain_rank']>LOSSES[r['domain']] if q.startswith('V4M') else
+                             scenario=='none' or (scenario=='fallback' and r['domain']=='dis'))
+            if scenario=='none':
+                self.assertEqual((len(done),len(gaps)),(200,23))
+                self.assertEqual(gap_table(p,{q:sealed(dict(solved=v)) for q,v in done.items()})['N'],49)
+                continue
+            self.assertEqual(independent_enrollment(p,done),(batches,assignment))
+            self.assertEqual((len(assignment),len(set(assignment.values())),len(gaps)),(72,72,0))
+            if scenario=='balanced':
+                self.assertEqual(len(done),143)
+                self.assertEqual([len(b) for b in batches[30:]],[4,4,3,3,3,2,1,1,1,1])
+            else:
+                self.assertEqual(sum(q.startswith('V4X') and any(x['domain']=='dis' and x['id']==q for x in p['index']) for q in done),12)
+                self.assertTrue(all(len(b)==1 for b in batches[-2:]))
+    def test_960_resume_and_two_reductions(self):
+        root,p,inputs,qs=fixture()
+        with tempfile.TemporaryDirectory(dir=BASE/'tests',prefix='add-') as tmp:
+            s=fixture_store(Path(tmp))
+            original=Sim(root,'wave1')
+            original.solved={x['id'] for x in root['index'] if x['domain_rank']>LOSSES[x['domain']]}
+            first=Engine(s,root,inputs,qs,'wave1',original,FakePool())
+            with self.assertRaises(Amendment):first.run()
+            self.assertEqual((first.committed,len(first.snaps),s.get('state/shortfall.json')['N']),(960,120,49))
+            immutable={f:sha(s.raw(f)) for d in ('calls','rounds','frozen','state/intents','state/barriers','quota')
+                       for f in s.files(d+'/**/*')}
+            s.path('state/shortfall.json').rename(s.path('state/archived-shortfall.json'))
+            def resume(prev,interrupt=False):
+                sim=Sim(p,'wave1');sim.t=prev.now()+3;sim.offset=prev.io.count+prev.io.offset
+                sim.solved=original.solved
+                e=Engine(s,p,inputs,qs,'wave1',sim,FakePool())
+                if interrupt:
+                    sim.triggers[13]=lambda:e.interrupt(15)
+                    with self.assertRaisesRegex(Block,'signal'):e.run()
+                else:e.run()
+                self.assertFalse(any(k.startswith('V4M') and '-prefix-' in k for k in sim.sent))
+                return e
+            interrupted=resume(first,True)
+            self.assertEqual(interrupted.samples[-1]['remaining'],4960)
+            wave=resume(interrupted)
+            self.assertFalse(set(wave.io.sent)&set(interrupted.io.sent))
+            self.assertEqual((wave.committed,len(wave.snaps)),(5464,143))
+            self.assertEqual(wave.b['body']['deviations'],0)
+            self.assertEqual(wave.plan_sha,first.plan_sha)
+            self.assertEqual(wave.samples[0]['baseline'],wave.samples[-1]['baseline'])
+            self.assertTrue(all(sha(s.raw(f))==digest for f,digest in immutable.items()))
+            del first,interrupted,wave
+            gc.collect()
+            cert=audit(s,p,inputs,qs,'wave1',FakePool())
+            self.assertEqual(cert['prefix_cohorts'],{'V4M':120,'V4X':23})
+            last=Engine(s,p,inputs,qs,'wave2',Sim(p,'wave2'),FakePool())
+            last.run()
+            self.assertEqual(last.committed,11224)
+            self.assertFalse(any('-prefix-' in k for k in last.io.sent))
+            del last
+            gc.collect()
+            cert=audit(s,p,inputs,qs,'final',FakePool())
+            layer=s.get(cert['layers']['L4']['file'])
+            self.assertTrue(cert['completed'] and cert['synthetic'])
+            self.assertEqual(layer['difference_rows'],0)
+            self.assertEqual(layer['table_sha_A'],layer['table_sha_B'])
+            tables=s.get(cert['path']+'/A_tables.json')
+            cohorts={group:tables['sensitivity']['cohort/'+group]['n'] for group in ('V4M','V4X')}
+            self.assertEqual(cohorts,{'V4M':49,'V4X':23})
+            tag=sha(code_hashes())
+            Store().put('tests/expansion-'+tag[:16]+'.json',sealed(dict(code_sha=tag,synthetic=True,prior=960,
+                 formal=11224,cohorts=cohorts,differences=0,real_model_calls=0,B=layer['B'])))
+            print('SYNTHETIC expansion · 960 retained · 49+23 · 11224 unique formal seats · L1-L4 aligned',flush=True)

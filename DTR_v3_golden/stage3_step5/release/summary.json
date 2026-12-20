@@ -1,0 +1,764 @@
+{
+  "denominator": 55,
+  "success_histogram": {
+    "0": 30,
+    "1": 4,
+    "2": 3,
+    "3": 1,
+    "4": 3,
+    "5": 5,
+    "6": 9
+  },
+  "first_round": {
+    "prefix": {
+      "0": 55,
+      "1": 16,
+      "2": 9
+    },
+    "Random2": {
+      "0": 37,
+      "3": 6,
+      "4": 6,
+      "5": 6
+    },
+    "Reset4": {
+      "0": 41,
+      "3": 4,
+      "4": 5,
+      "5": 5
+    },
+    "Keep": {
+      "3": 10,
+      "0": 37,
+      "5": 4,
+      "4": 4
+    },
+    "When": {
+      "5": 6,
+      "0": 38,
+      "3": 9,
+      "4": 2
+    },
+    "Whom": {
+      "5": 7,
+      "0": 37,
+      "3": 7,
+      "4": 4
+    },
+    "Control": {
+      "4": 7,
+      "0": 36,
+      "3": 7,
+      "5": 5
+    }
+  },
+  "detail": {
+    "Control": {
+      "wins": 19,
+      "e2e": 44,
+      "masks": [
+        45,
+        8,
+        0,
+        0,
+        2
+      ],
+      "triggers": 10,
+      "vs_reset4": {
+        "up": 6,
+        "down": 1,
+        "tied": 48,
+        "net": 5
+      },
+      "vs_keep": {
+        "up": 4,
+        "down": 3,
+        "tied": 48,
+        "net": 1
+      },
+      "same_action_keep": {
+        "up": 2,
+        "down": 3,
+        "tied": 40,
+        "net": -1
+      },
+      "no_trigger_vs_random": {
+        "up": 4,
+        "down": 2,
+        "tied": 39,
+        "net": 2
+      },
+      "trigger_vs_random": {
+        "up": 1,
+        "down": 2,
+        "tied": 7,
+        "net": -1
+      },
+      "trigger_vs_keep": {
+        "up": 2,
+        "down": 0,
+        "tied": 8,
+        "net": 2
+      }
+    },
+    "Keep": {
+      "wins": 18,
+      "e2e": 43,
+      "masks": [
+        55,
+        0,
+        0,
+        0,
+        0
+      ],
+      "triggers": 0,
+      "vs_reset4": {
+        "up": 6,
+        "down": 2,
+        "tied": 47,
+        "net": 4
+      },
+      "vs_keep": {
+        "up": 0,
+        "down": 0,
+        "tied": 55,
+        "net": 0
+      },
+      "same_action_keep": {
+        "up": 0,
+        "down": 0,
+        "tied": 55,
+        "net": 0
+      },
+      "no_trigger_vs_random": {
+        "up": 4,
+        "down": 4,
+        "tied": 47,
+        "net": 0
+      },
+      "trigger_vs_random": {
+        "up": 0,
+        "down": 0,
+        "tied": 0,
+        "net": 0
+      },
+      "trigger_vs_keep": {
+        "up": 0,
+        "down": 0,
+        "tied": 0,
+        "net": 0
+      }
+    },
+    "Random2": {
+      "wins": 18,
+      "e2e": 43,
+      "masks": [
+        0,
+        0,
+        55,
+        0,
+        0
+      ],
+      "triggers": 55,
+      "vs_reset4": {
+        "up": 6,
+        "down": 2,
+        "tied": 47,
+        "net": 4
+      },
+      "vs_keep": {
+        "up": 4,
+        "down": 4,
+        "tied": 47,
+        "net": 0
+      },
+      "same_action_keep": {
+        "up": 0,
+        "down": 0,
+        "tied": 0,
+        "net": 0
+      },
+      "no_trigger_vs_random": {
+        "up": 0,
+        "down": 0,
+        "tied": 0,
+        "net": 0
+      },
+      "trigger_vs_random": {
+        "up": 0,
+        "down": 0,
+        "tied": 55,
+        "net": 0
+      },
+      "trigger_vs_keep": {
+        "up": 4,
+        "down": 4,
+        "tied": 47,
+        "net": 0
+      }
+    },
+    "Whom": {
+      "wins": 18,
+      "e2e": 43,
+      "masks": [
+        0,
+        0,
+        55,
+        0,
+        0
+      ],
+      "triggers": 55,
+      "vs_reset4": {
+        "up": 5,
+        "down": 1,
+        "tied": 49,
+        "net": 4
+      },
+      "vs_keep": {
+        "up": 2,
+        "down": 2,
+        "tied": 51,
+        "net": 0
+      },
+      "same_action_keep": {
+        "up": 0,
+        "down": 0,
+        "tied": 0,
+        "net": 0
+      },
+      "no_trigger_vs_random": {
+        "up": 0,
+        "down": 0,
+        "tied": 0,
+        "net": 0
+      },
+      "trigger_vs_random": {
+        "up": 4,
+        "down": 4,
+        "tied": 47,
+        "net": 0
+      },
+      "trigger_vs_keep": {
+        "up": 2,
+        "down": 2,
+        "tied": 51,
+        "net": 0
+      }
+    },
+    "When": {
+      "wins": 17,
+      "e2e": 42,
+      "masks": [
+        54,
+        0,
+        1,
+        0,
+        0
+      ],
+      "triggers": 1,
+      "vs_reset4": {
+        "up": 5,
+        "down": 2,
+        "tied": 48,
+        "net": 3
+      },
+      "vs_keep": {
+        "up": 2,
+        "down": 3,
+        "tied": 50,
+        "net": -1
+      },
+      "same_action_keep": {
+        "up": 2,
+        "down": 3,
+        "tied": 49,
+        "net": -1
+      },
+      "no_trigger_vs_random": {
+        "up": 3,
+        "down": 4,
+        "tied": 47,
+        "net": -1
+      },
+      "trigger_vs_random": {
+        "up": 0,
+        "down": 0,
+        "tied": 1,
+        "net": 0
+      },
+      "trigger_vs_keep": {
+        "up": 0,
+        "down": 0,
+        "tied": 1,
+        "net": 0
+      }
+    },
+    "Reset4": {
+      "wins": 14,
+      "e2e": 39,
+      "masks": [
+        0,
+        0,
+        0,
+        0,
+        55
+      ],
+      "triggers": 55,
+      "vs_reset4": {
+        "up": 0,
+        "down": 0,
+        "tied": 55,
+        "net": 0
+      },
+      "vs_keep": {
+        "up": 2,
+        "down": 6,
+        "tied": 47,
+        "net": -4
+      },
+      "same_action_keep": {
+        "up": 0,
+        "down": 0,
+        "tied": 0,
+        "net": 0
+      },
+      "no_trigger_vs_random": {
+        "up": 0,
+        "down": 0,
+        "tied": 0,
+        "net": 0
+      },
+      "trigger_vs_random": {
+        "up": 2,
+        "down": 6,
+        "tied": 47,
+        "net": -4
+      },
+      "trigger_vs_keep": {
+        "up": 2,
+        "down": 6,
+        "tied": 47,
+        "net": -4
+      }
+    }
+  },
+  "primary": {
+    "Control": {
+      "ci95": [
+        -0.09090909090909091,
+        0.12727272727272726
+      ],
+      "delta": 0.01818181818181818,
+      "down": 4,
+      "holm": 1.0,
+      "holm_fraction": "1",
+      "p": 0.5,
+      "p_fraction": "1/2",
+      "reject": false,
+      "tied": 46,
+      "up": 5
+    },
+    "When": {
+      "ci95": [
+        -0.10909090909090909,
+        0.07272727272727272
+      ],
+      "delta": -0.01818181818181818,
+      "down": 4,
+      "holm": 1.0,
+      "holm_fraction": "1",
+      "p": 0.7734375,
+      "p_fraction": "99/128",
+      "reject": false,
+      "tied": 48,
+      "up": 3
+    },
+    "Whom": {
+      "ci95": [
+        -0.10909090909090909,
+        0.10909090909090909
+      ],
+      "delta": 0.0,
+      "down": 4,
+      "holm": 1.0,
+      "holm_fraction": "1",
+      "p": 0.63671875,
+      "p_fraction": "163/256",
+      "reject": false,
+      "tied": 47,
+      "up": 4
+    }
+  },
+  "cost": {
+    "prefix": {
+      "full": {
+        "uncached": 561134,
+        "cached": 0,
+        "completion_tokens": 1081300,
+        "reasoning_tokens": 725687,
+        "total_tokens": 1642434,
+        "cny": "24.3356089540",
+        "seats": 640,
+        "input": 561134
+      },
+      "early": {
+        "uncached": 493577,
+        "cached": 0,
+        "completion_tokens": 1049328,
+        "reasoning_tokens": 715510,
+        "total_tokens": 1542905,
+        "cny": "23.2585320049",
+        "seats": 576,
+        "input": 493577
+      },
+      "saved_cny": "1.0770769491",
+      "saved_pct": "4.425929719432653897993762120"
+    },
+    "Control": {
+      "full": {
+        "uncached": 938909,
+        "cached": 0,
+        "completion_tokens": 875874,
+        "reasoning_tokens": 397009,
+        "total_tokens": 1814783,
+        "cny": "23.1102115060",
+        "seats": 660,
+        "input": 938909
+      },
+      "early": {
+        "uncached": 812553,
+        "cached": 0,
+        "completion_tokens": 831298,
+        "reasoning_tokens": 388303,
+        "total_tokens": 1643851,
+        "cny": "21.3828818537",
+        "seats": 576,
+        "input": 812553
+      },
+      "saved_cny": "1.7273296523",
+      "saved_pct": "7.474313473295305807141927940"
+    },
+    "Keep": {
+      "full": {
+        "uncached": 947073,
+        "cached": 0,
+        "completion_tokens": 897080,
+        "reasoning_tokens": 417328,
+        "total_tokens": 1844153,
+        "cny": "23.5675436970",
+        "seats": 660,
+        "input": 947073
+      },
+      "early": {
+        "uncached": 811218,
+        "cached": 0,
+        "completion_tokens": 823528,
+        "reasoning_tokens": 389010,
+        "total_tokens": 1634746,
+        "cny": "21.2269318232",
+        "seats": 564,
+        "input": 811218
+      },
+      "saved_cny": "2.3406118738",
+      "saved_pct": "9.931505395269279427953615640"
+    },
+    "Random2": {
+      "full": {
+        "uncached": 892184,
+        "cached": 0,
+        "completion_tokens": 948518,
+        "reasoning_tokens": 486798,
+        "total_tokens": 1840702,
+        "cny": "24.1529049661",
+        "seats": 660,
+        "input": 892184
+      },
+      "early": {
+        "uncached": 785273,
+        "cached": 0,
+        "completion_tokens": 909937,
+        "reasoning_tokens": 479471,
+        "total_tokens": 1695210,
+        "cny": "22.6750796887",
+        "seats": 588,
+        "input": 785273
+      },
+      "saved_cny": "1.4778252774",
+      "saved_pct": "6.118623326983703649095111070"
+    },
+    "Whom": {
+      "full": {
+        "uncached": 903178,
+        "cached": 0,
+        "completion_tokens": 912459,
+        "reasoning_tokens": 455521,
+        "total_tokens": 1815637,
+        "cny": "23.5497555302",
+        "seats": 660,
+        "input": 903178
+      },
+      "early": {
+        "uncached": 797604,
+        "cached": 0,
+        "completion_tokens": 870207,
+        "reasoning_tokens": 444788,
+        "total_tokens": 1667811,
+        "cny": "22.0120539145",
+        "seats": 588,
+        "input": 797604
+      },
+      "saved_cny": "1.5377016157",
+      "saved_pct": "6.529586320877365079629110140"
+    },
+    "When": {
+      "full": {
+        "uncached": 952449,
+        "cached": 0,
+        "completion_tokens": 867244,
+        "reasoning_tokens": 402225,
+        "total_tokens": 1819693,
+        "cny": "23.0423844262",
+        "seats": 660,
+        "input": 952449
+      },
+      "early": {
+        "uncached": 825737,
+        "cached": 0,
+        "completion_tokens": 817661,
+        "reasoning_tokens": 389761,
+        "total_tokens": 1643398,
+        "cny": "21.2180978018",
+        "seats": 580,
+        "input": 825737
+      },
+      "saved_cny": "1.8242866244",
+      "saved_pct": "7.917091350692518028292941230"
+    },
+    "Reset4": {
+      "full": {
+        "uncached": 836478,
+        "cached": 0,
+        "completion_tokens": 999466,
+        "reasoning_tokens": 575989,
+        "total_tokens": 1835944,
+        "cny": "24.7232909205",
+        "seats": 660,
+        "input": 836478
+      },
+      "early": {
+        "uncached": 761530,
+        "cached": 0,
+        "completion_tokens": 973248,
+        "reasoning_tokens": 568953,
+        "total_tokens": 1734778,
+        "cny": "23.7029187122",
+        "seats": 608,
+        "input": 761530
+      },
+      "saved_cny": "1.0203722083",
+      "saved_pct": "4.127169847983021472127242570"
+    }
+  },
+  "all": {
+    "full": {
+      "uncached": 6031405,
+      "cached": 0,
+      "completion_tokens": 6581941,
+      "reasoning_tokens": 3460557,
+      "total_tokens": 12613346,
+      "cny": "166.4817000000",
+      "seats": 4600,
+      "input": 6031405
+    },
+    "early": {
+      "uncached": 5287492,
+      "cached": 0,
+      "completion_tokens": 6275207,
+      "reasoning_tokens": 3375796,
+      "total_tokens": 11562699,
+      "cny": "155.4764957990",
+      "seats": 4080,
+      "input": 5287492
+    },
+    "saved_cny": "11.0052042010",
+    "saved_pct": "6.610458807784879659446053230"
+  },
+  "suffix": {
+    "full": {
+      "uncached": 5470271,
+      "cached": 0,
+      "completion_tokens": 5500641,
+      "reasoning_tokens": 2734870,
+      "total_tokens": 10970912,
+      "cny": "142.1460910460",
+      "seats": 3960,
+      "input": 5470271
+    },
+    "early": {
+      "uncached": 4793915,
+      "cached": 0,
+      "completion_tokens": 5225879,
+      "reasoning_tokens": 2660286,
+      "total_tokens": 10019794,
+      "cny": "132.2179637941",
+      "seats": 3504,
+      "input": 4793915
+    },
+    "saved_cny": "9.9281272519",
+    "saved_pct": "6.984453233179061893962058740"
+  },
+  "standalone": {
+    "Control": {
+      "full": {
+        "uncached": 1500043,
+        "cached": 0,
+        "completion_tokens": 1957174,
+        "reasoning_tokens": 1122696,
+        "total_tokens": 3457217,
+        "cny": "47.4458204600",
+        "seats": 1300,
+        "input": 1500043
+      },
+      "early": {
+        "uncached": 1306130,
+        "cached": 0,
+        "completion_tokens": 1880626,
+        "reasoning_tokens": 1103813,
+        "total_tokens": 3186756,
+        "cny": "44.6414138586",
+        "seats": 1152,
+        "input": 1306130
+      },
+      "saved_cny": "2.8044066014",
+      "saved_pct": "5.910755835204288087043863500"
+    },
+    "Keep": {
+      "full": {
+        "uncached": 1508207,
+        "cached": 0,
+        "completion_tokens": 1978380,
+        "reasoning_tokens": 1143015,
+        "total_tokens": 3486587,
+        "cny": "47.9031526510",
+        "seats": 1300,
+        "input": 1508207
+      },
+      "early": {
+        "uncached": 1304795,
+        "cached": 0,
+        "completion_tokens": 1872856,
+        "reasoning_tokens": 1104520,
+        "total_tokens": 3177651,
+        "cny": "44.4854638281",
+        "seats": 1140,
+        "input": 1304795
+      },
+      "saved_cny": "3.4176888229",
+      "saved_pct": "7.134580155506015945789613580"
+    },
+    "Random2": {
+      "full": {
+        "uncached": 1453318,
+        "cached": 0,
+        "completion_tokens": 2029818,
+        "reasoning_tokens": 1212485,
+        "total_tokens": 3483136,
+        "cny": "48.4885139201",
+        "seats": 1300,
+        "input": 1453318
+      },
+      "early": {
+        "uncached": 1278850,
+        "cached": 0,
+        "completion_tokens": 1959265,
+        "reasoning_tokens": 1194981,
+        "total_tokens": 3238115,
+        "cny": "45.9336116936",
+        "seats": 1164,
+        "input": 1278850
+      },
+      "saved_cny": "2.5549022265",
+      "saved_pct": "5.269087501237923920475478400"
+    },
+    "Whom": {
+      "full": {
+        "uncached": 1464312,
+        "cached": 0,
+        "completion_tokens": 1993759,
+        "reasoning_tokens": 1181208,
+        "total_tokens": 3458071,
+        "cny": "47.8853644842",
+        "seats": 1300,
+        "input": 1464312
+      },
+      "early": {
+        "uncached": 1291181,
+        "cached": 0,
+        "completion_tokens": 1919535,
+        "reasoning_tokens": 1160298,
+        "total_tokens": 3210716,
+        "cny": "45.2705859194",
+        "seats": 1164,
+        "input": 1291181
+      },
+      "saved_cny": "2.6147785648",
+      "saved_pct": "5.460496318583433604929920730"
+    },
+    "When": {
+      "full": {
+        "uncached": 1513583,
+        "cached": 0,
+        "completion_tokens": 1948544,
+        "reasoning_tokens": 1127912,
+        "total_tokens": 3462127,
+        "cny": "47.3779933802",
+        "seats": 1300,
+        "input": 1513583
+      },
+      "early": {
+        "uncached": 1319314,
+        "cached": 0,
+        "completion_tokens": 1866989,
+        "reasoning_tokens": 1105271,
+        "total_tokens": 3186303,
+        "cny": "44.4766298067",
+        "seats": 1156,
+        "input": 1319314
+      },
+      "saved_cny": "2.9013635735",
+      "saved_pct": "6.123863351951340648560193030"
+    },
+    "Reset4": {
+      "full": {
+        "uncached": 1397612,
+        "cached": 0,
+        "completion_tokens": 2080766,
+        "reasoning_tokens": 1301676,
+        "total_tokens": 3478378,
+        "cny": "49.0588998745",
+        "seats": 1300,
+        "input": 1397612
+      },
+      "early": {
+        "uncached": 1255107,
+        "cached": 0,
+        "completion_tokens": 2022576,
+        "reasoning_tokens": 1284463,
+        "total_tokens": 3277683,
+        "cny": "46.9614507171",
+        "seats": 1184,
+        "input": 1255107
+      },
+      "saved_cny": "2.0974491574",
+      "saved_pct": "4.275369327004047186932603910"
+    }
+  },
+  "accounting": "CNY allocated from actual high water. First-pass replay retains all four seats of winning round.",
+  "incident_158": {
+    "retry_id": 166,
+    "reads": 2,
+    "unassigned_successes": 0,
+    "unassigned_tokens": 0
+  },
+  "offline_only": true
+}

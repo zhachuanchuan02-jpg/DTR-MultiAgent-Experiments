@@ -1,0 +1,110 @@
+%% F3484 dis
+have upper (n : ℕ) (hn : 0 < n) : a n ≤ n := by
+  induction n,hn using Nat.le_induction with
+  | base => simp [ha1]
+  | succ n hn ih =>
+    rw [han (n+1) (by omega),Nat.add_sub_cancel]
+    have hp : 0 < a n := by
+      rcases eq_or_lt_of_le hn with he|ht
+      · subst n; simp [ha1]
+      · rw [han n ht]; omega
+    exact Nat.succ_le_succ ((Nat.gcd_le_left _ hp).trans ih)
+have hp : 0 < a 1998 := by rw [han 1998 (by decide)]; omega
+have hc : Nat.Coprime 1999 (a 1998) :=
+  (show Nat.Prime 1999 by norm_num).coprime_iff_not_dvd.mpr (fun hd => by
+    have := Nat.le_of_dvd hp hd
+    have := upper 1998 (by decide)
+    omega)
+have hg := hc.symm.gcd_eq_one
+norm_num [han 2002 (by decide),han 2001 (by decide),han 2000 (by decide),han 1999 (by decide),hg]
+%% F3316 dis
+have h1 := hf3 14 38
+have h2 := hf3 14 24
+have h3 := hf3 14 10
+have h4 := hf3 10 4
+have h5 := hf3 4 6
+have h6 := hf3 4 2
+have h7 := hf3 2 2
+norm_num [hf1] at h1 h2 h3 h4 h5 h6 h7
+rw [hf2 10 14] at h4
+rw [hf2 4 10] at h5
+rw [hf2 2 4] at h7
+omega
+%% F3294 dis
+have slope (j : ℕ) : (j+1:ℤ) * a j ≤ (j:ℤ) * a (j+1) := by
+  induction j with
+  | zero => simp [ha0]
+  | succ j ih =>
+    have h := han (j+2) (by omega)
+    rw [Nat.add_sub_cancel,show j+2-1=j+1 by omega] at h
+    push_cast
+    linarith [mul_le_mul_of_nonneg_left h (show (0:ℤ) ≤ j+1 by omega)]
+intro n hn k hk
+obtain ⟨_,hkn⟩ := Finset.mem_Icc.mp hk
+by_cases h0 : k = 0
+· simp [h0,ha0]
+clear hn hk
+induction n,hkn using Nat.le_induction with
+| base => exact le_rfl
+| succ n hkn ih =>
+  have hn : 0 < (n:ℤ) := by omega
+  push_cast
+  apply le_of_mul_le_mul_left _ hn
+  linarith [mul_le_mul_of_nonneg_left (slope n) (show 0 ≤ (k:ℤ) by omega), mul_le_mul_of_nonneg_left ih (show 0 ≤ (n:ℤ)+1 by omega)]
+%% F2374 dis
+by_contra! h
+have h1 := hx 1 (by simp;omega)
+have h2 := hx n (by simp;omega)
+have step (i : ℕ) (hi : 1 ≤ i) (hi' : i < n) (hp : x 1/2 ≤ x i) : (1+x n)/2 < x (i+1) := by
+  have hq := hx (i+1) (by rw [Finset.mem_Icc];omega)
+  have ht := h i (by rw [Finset.mem_Icc];omega)
+  by_contra! hh
+  nlinarith [mul_le_mul hp (show (1-x n)/2 ≤ 1-x (i+1) by linarith) (by linarith) (by linarith)]
+have hh (i : ℕ) (hi : 1 ≤ i) (hi' : i ≤ n) : x 1/2 ≤ x i := by
+  induction i,hi using Nat.le_induction with
+  | base => linarith
+  | succ i hi ih => linarith [step i hi hi' (ih (by omega))]
+have hh' := step (n-1) (by omega) (by omega) (hh (n-1) (by omega) (by omega))
+rw [Nat.sub_add_cancel (by omega)] at hh'
+linarith
+%% F2062 num
+ext n
+simp only [Set.mem_setOf_eq,Set.mem_insert_iff,Set.mem_singleton_iff,Finset.mem_Icc]
+constructor
+· rintro ⟨⟨hl,hu⟩,hp⟩
+  have hn (d : ℕ) (hd : d ∣ n^n+1) (hl' : 1 < d) (hu' : d < n^n+1) : False :=
+    (hp.eq_one_or_self_of_dvd d hd).elim (by omega) (by omega)
+  interval_cases n <;> first
+    | omega
+    | exfalso; exact hn 2 (by decide) (by decide) (by decide)
+    | exfalso; exact hn 13 (by decide) (by decide) (by decide)
+    | exfalso; exact hn 97 (by decide) (by decide) (by decide)
+    | exfalso; exact hn 101 (by decide) (by decide) (by decide)
+    | exfalso; exact hn 89 (by decide) (by decide) (by decide)
+    | exfalso; exact hn 29 (by decide) (by decide) (by decide)
+· rintro (rfl|rfl|rfl) <;> decide
+%% F3750 dis
+constructor
+· intro h x
+  by_cases hx : x = 0
+  · rw [hx]
+  have h1 := h 1 0
+  norm_num at h1
+  have grow (n : ℕ) : ∃ y, n < y ∧ f y = f x := by
+    induction n with
+    | zero => exact ⟨x,by omega,rfl⟩
+    | succ n ih =>
+      obtain ⟨y,hy,he⟩ := ih
+      refine ⟨y^2+y^2,by nlinarith,?_⟩
+      rw [← he]
+      apply Nat.eq_of_mul_eq_mul_left (show 0 < y+y by omega)
+      rw [← h y y,add_mul]
+  obtain ⟨y,hy,he⟩ := grow (f 0+f x)
+  have hg := h y 1
+  rw [he,← h1] at hg
+  by_cases hk : f (y^2+1^2) = f 0
+  · rw [hk] at hg; nlinarith
+  rcases lt_or_gt_of_ne hk with ht|ht <;>
+    nlinarith [Nat.mul_le_mul_left (y+1) ht]
+· intro h x y
+  rw [h y,h x,h (x^2+y^2),add_mul]

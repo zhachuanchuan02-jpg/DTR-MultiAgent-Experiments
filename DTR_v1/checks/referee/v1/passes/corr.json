@@ -1,0 +1,69 @@
+{
+  "pass_id": "corr",
+  "issues": [
+    {
+      "id": "corr-F001",
+      "unit_id": "sha256:1f6b39cf5e35e12eea228c10dab3e5ad6f090674445c16e4cec83ca5a8ea3f2a:1",
+      "reviewer": "corr",
+      "type": "hidden-hypothesis",
+      "lane": "correctness",
+      "title": "确定性拼接仍需后端验证",
+      "location": "src/04_protocol.md:153 §4.8",
+      "quote": "逐 token 重放只在已验证的确定性实现中成立。",
+      "severity": "major",
+      "confidence": 0.99,
+      "analysis": "分离转移和共同随机数足以推出逐路径拼接。实际后端隔离、前缀缓存、工具反馈和限额尚未检验。",
+      "suggested_fix": "同掩码实跑对照，逐席比对轨迹。失败时改为实跑无通信分支并重算成本。"
+    }
+  ],
+  "checks": [
+    "核对有限步轨迹归纳、子集包含概率、AM–GM 指数与零端点、双供给相邻差和共同冲击下相邻比的导数。极端公共供给边界另算。",
+    "按两种端点成功集是否相交推导混合失败子集计数。取单席或全席极值达到上下界。对同一真实掩码逐项核对组合差加净变化恒等式。",
+    "核对固定剂量的交并检验、三剂量多重性、八条有向边及两端功效并集下界。精确二项部分与交互正态近似分开。",
+    "python -B checks/planning.py OUT，有限网格和精确二项尾核查见记录。未对任何真实团队宣称条件成立。"
+  ],
+  "units": [
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "3.8",
+    "3.9",
+    "3.10",
+    "4.15",
+    "4.16",
+    "4.17",
+    "4.18",
+    "4.21"
+  ],
+  "context": [
+    {
+      "path": "checks/numeric/manifest.json",
+      "sha256": "97c4f183f8886a063e94a57c442c1d9afe9c78ca9c3f04b800e17da531845ece"
+    },
+    {
+      "path": "checks/numeric/stdout.txt",
+      "sha256": "a45db634e1f648fb25bedd2c57ed3a5f2d413baf29e91ccafcc35193c41e627e"
+    },
+    {
+      "path": "design/analyse.py",
+      "sha256": "3d738b035a0fdabb5102ee39e1784d52bd5a8bd24d52772d90074d8e4dfdbff5"
+    },
+    {
+      "path": "design/replan.py",
+      "sha256": "3824a130eec84b0371ea212ce455cc0ae0dfbc8a410ed26e6836c8dab34072e2"
+    }
+  ],
+  "executor": "coordinator",
+  "method": "self-review",
+  "model_assignment": {
+    "assignment_source": "项目工作约定的默认验收偏好",
+    "requested_model": "gpt-6.2-astra",
+    "requested_reasoning": "medium",
+    "actual_model": null,
+    "actual_reasoning": null,
+    "fallback_reason": "单会话顺序自审。未启动独立会话，运行参数未向本次审查提供可验证的分配记录。"
+  }
+}

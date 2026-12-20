@@ -1,0 +1,13 @@
+theorem bridge (x : ℝ) : Real.cos x ^ 2 = 1 / 2 ↔ Real.cos (2 * x) = 0 := by
+  rw [Real.cos_two_mul]
+  constructor <;> intro h <;> linarith
+theorem notImplied : ∃ u v w : ℝ,
+    (u + v^2 + w^2 - 1 = 2*u*(4*u-3)*(2*u-1)) ∧
+    (u + v^2 + w^2 = 1 ↔ 2*u*(4*u-3)*(2*u-1) = 0) ∧
+    ¬(v = 0 → u = 1/2) := by
+  refine ⟨0,0,1,?_⟩
+  norm_num
+theorem notReverse : ∃ u v w : ℝ,
+    (u = 1/2 ↔ v = 0) ∧ ¬(u + v^2 + w^2 = 1 ↔ 2*u*(4*u-3)*(2*u-1) = 0) := by
+  refine ⟨0,2,0,?_⟩
+  norm_num

@@ -1,0 +1,119 @@
+%% F1640 alg
+have ha : a ≠ 0 := by rw [h₀]; exact mul_ne_zero (by norm_num) h₁
+rw [div_eq_iff (mul_ne_zero (by norm_num) ha)]
+linarith
+%% F0562 alg
+have h : a+b+c=0 := by linarith
+by_contra! hn
+obtain ⟨hp,hc⟩ := mul_ne_zero_iff.mp hn
+obtain ⟨ha,hb⟩ := mul_ne_zero_iff.mp hp
+have p : b*(a-c-1) = 0 := by linear_combination (a-c)*h - h₀
+have q : c*(b-a-1) = 0 := by linear_combination (b-a)*h - h₁
+have r : a*(c-b-1) = 0 := by linear_combination (c-b)*h - h₂
+linarith [(mul_eq_zero.mp p).resolve_left hb,(mul_eq_zero.mp q).resolve_left hc,(mul_eq_zero.mp r).resolve_left ha]
+%% F2529 alg
+field_simp
+ring
+%% F1660 alg
+rw [h₀] at h₂
+norm_num at h₂
+have e : (w : ℚ) = 40 := by linarith
+exact_mod_cast e
+%% F2714 alg
+have h : x-3 ≠ 0 := sub_ne_zero.mpr hx
+field_simp
+ring
+%% F0267 alg
+have hz : (a-2*d)*(a-4*d)=0 := by linarith
+rcases mul_eq_zero.mp hz with h1|h2
+· left; rw [div_eq_iff ha];linarith
+· right; rw [div_eq_iff ha];linarith
+%% F2939 alg
+obtain ⟨hx,hy⟩ := mul_ne_zero_iff.mp (show x*y ≠ 0 by rw [h₀]; norm_num)
+have h : z = x-2 := by linarith
+field_simp
+rw [h]
+linarith
+%% F2684 alg
+by_cases h₀ : x = 0
+· subst x;norm_num
+by_cases h₁ : x = -1
+· subst x;norm_num
+have h₂ : x+1 ≠ 0 := by intro e; apply h₁; linarith
+have h₃ : x+2 ≠ 0 := by intro e; apply hx; linarith
+constructor
+· intro he
+  field_simp at he
+  have hz : ((x+3)*(x-1))*((x+1)^2+3) = 0 := by linarith
+  have h' := (mul_eq_zero.mp hz).resolve_right (by positivity)
+  rcases mul_eq_zero.mp h' with l|r
+  · left;linarith
+  · right;linarith
+· rintro (rfl|rfl) <;> norm_num
+%% F4378 alg
+have h₀ := h 0
+have h₁ := h 1
+linarith
+%% F0221 alg
+have h : x = y+4 := by linarith
+rw [h] at h₁ ⊢
+linarith
+%% F1581 alg
+rw [hxy.1]
+ring
+%% F5381 alg
+have ho : Odd (5:ℕ) := ⟨2,rfl⟩
+have h1 : StrictMono (fun t : ℝ => t^5+t) := ho.strictMono_pow.add strictMono_id
+have he : 3*x+y = -x := by
+  apply h1.injective
+  change (3*x+y)^5+(3*x+y) = (-x)^5+(-x)
+  linarith
+linarith
+%% F0612 fun
+simp only [Set.mem_union,Set.mem_Ioo,Set.mem_Ioi]
+rw [gt_iff_lt,mul_pos_iff]
+constructor
+· rintro (⟨hp,hg⟩|⟨hn,hl⟩)
+  · right
+    by_contra! he
+    exact hp.not_ge (mul_nonpos_of_nonpos_of_nonneg (by linarith) (by linarith))
+  · left
+    have h : 0 < x+5 := pos_of_mul_neg_right hn (by linarith)
+    constructor <;> linarith
+· rintro (⟨l,u⟩|h)
+  · right;exact ⟨mul_neg_of_neg_of_pos (by linarith) (by linarith),by linarith⟩
+  · left;exact ⟨mul_pos (by linarith) (by linarith),by linarith⟩
+%% F4787 alg
+obtain ⟨l,u⟩ := ha
+obtain ⟨m,v⟩ := hb
+obtain ⟨n,w⟩ := hc
+by_cases e : a*b ≤ 1
+· have h := mul_nonneg (sub_nonneg.mpr e) (sub_pos.mpr w).le
+  linarith [mul_pos (sub_pos.mpr u) (sub_pos.mpr v)]
+· have h := mul_pos (sub_pos.mpr (not_le.mp e)) (show 0 < c+2 by linarith)
+  have h' := mul_pos (show 0 < a+2 by linarith) (sub_pos.mpr v)
+  have h'' := mul_pos (show 0 < b+2 by linarith) (sub_pos.mpr u)
+  linarith
+%% F2066 alg
+let p := a+b-c
+let q := b+c-a
+let r := c+a-b
+have hp : p+q=2*b := by unfold p q; ring
+have hq : q+r=2*c := by unfold q r; ring
+have hr : r+p=2*a := by unfold r p; ring
+change a*b*c ≥ p*q*r
+have habc := mul_pos (mul_pos ha hb) hc
+by_cases h₁ : p ≤ 0
+· exact le_trans (mul_nonpos_of_nonpos_of_nonneg (mul_nonpos_of_nonpos_of_nonneg h₁ (by linarith)) (by linarith)) habc.le
+by_cases h₂ : q ≤ 0
+· exact le_trans (mul_nonpos_of_nonpos_of_nonneg (mul_nonpos_of_nonneg_of_nonpos (by linarith) h₂) (by linarith)) habc.le
+by_cases h₃ : r ≤ 0
+· exact le_trans (mul_nonpos_of_nonneg_of_nonpos (mul_nonneg (by linarith) (by linarith)) h₃) habc.le
+have pp := not_le.mp h₁
+have pq := not_le.mp h₂
+have pr := not_le.mp h₃
+have h₄ : p*q ≤ b^2 := by nlinarith [sq_nonneg (p-q),congrArg (fun t : ℝ => t^2) hp]
+have h₅ : q*r ≤ c^2 := by nlinarith [sq_nonneg (q-r),congrArg (fun t : ℝ => t^2) hq]
+have h₆ : r*p ≤ a^2 := by nlinarith [sq_nonneg (r-p),congrArg (fun t : ℝ => t^2) hr]
+have h₇ := mul_le_mul (mul_le_mul h₄ h₅ (by positivity) (by positivity)) h₆ (by positivity) (by positivity)
+nlinarith [mul_pos (mul_pos pp pq) pr]

@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>4人组队做难题：astra6.3 vs step-5 大白话对比报告</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --card: #ffffff;
+    --ink: #182230;
+    --muted: #5c6b7e;
+    --line: #e4e9f1;
+    --astra-on: #2563eb;
+    --step-on: #d97706;
+    --good: #0f766e;
+    --good-bg: #ecfdf5;
+    --bad: #b91c1c;
+    --bad-bg: #fef2f2;
+    --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 60px; }
+  header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #1d4ed8 100%);
+    color: #fff;
+    padding: 32px 34px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(30, 58, 138, 0.18);
+    margin-bottom: 22px;
+  }
+  .eyebrow {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .04em;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.16);
+    margin-bottom: 12px;
+  }
+  header h1 { margin: 0 0 10px; font-size: 27px; font-weight: 700; letter-spacing: -0.01em; }
+  header p { margin: 0; opacity: 0.92; font-size: 15px; max-width: 860px; }
+  .setup-box {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin-top: 16px;
+    font-size: 13.5px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 20px;
+  }
+  @media (max-width: 720px) { .setup-box { grid-template-columns: 1fr; } }
+  .grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 22px;
+  }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+  @media (max-width: 960px) { .grid-4 { grid-template-columns: repeat(2, 1fr); } .grid-2 { grid-template-columns: 1fr; } }
+  @media (max-width: 560px) { .grid-4 { grid-template-columns: 1fr; } }
+  .kpi {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    box-shadow: var(--shadow);
+  }
+  .kpi .label { font-size: 12.5px; color: var(--muted); font-weight: 600; margin-bottom: 6px; }
+  .kpi .val { font-size: 23px; font-weight: 750; letter-spacing: -0.02em; margin-bottom: 4px; }
+  .kpi .sub { font-size: 12.5px; color: var(--muted); }
+  .badge {
+    display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 650;
+  }
+  .b-blue { background: #dbeafe; color: #1d4ed8; }
+  .b-amber { background: #fef3c7; color: #b45309; }
+  .b-green { background: var(--good-bg); color: var(--good); }
+  .b-red { background: var(--bad-bg); color: var(--bad); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 22px 24px;
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+  }
+  .card-head {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 12px; margin-bottom: 14px;
+  }
+  .card h2 { margin: 0; font-size: 18px; font-weight: 700; }
+  .card .desc { margin: 4px 0 0; font-size: 13.5px; color: var(--muted); }
+  .tabs {
+    display: inline-flex; background: #f1f5f9; padding: 4px; border-radius: 10px; gap: 4px;
+  }
+  .tabs button {
+    border: 0; background: transparent; color: var(--muted); font-size: 13px; font-weight: 600;
+    padding: 6px 14px; border-radius: 7px; cursor: pointer; transition: all .15s;
+  }
+  .tabs button.active { background: #fff; color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  .chart-box { position: relative; width: 100%; overflow-x: auto; }
+  svg { display: block; width: 100%; height: auto; }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12.5px; color: var(--muted); margin-top: 8px; }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 4px; border-radius: 2px; display: inline-block; }
+  .dot.dashed { background: repeating-linear-gradient(90deg, currentColor 0 5px, transparent 5px 8px); }
+  .tooltip {
+    position: fixed; pointer-events: none; z-index: 99;
+    background: #0f172a; color: #f8fafc; font-size: 12.5px; line-height: 1.5;
+    padding: 10px 12px; border-radius: 10px; box-shadow: 0 8px 24px rgba(15,23,42,.28);
+    display: none; min-width: 210px;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th, td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; font-weight: 600; }
+  th { font-size: 12px; color: var(--muted); font-weight: 650; background: #f8fafc; }
+  tr:last-child td { border-bottom: 0; }
+  tr.highlight td { background: #eff6ff; }
+  tr.highlight-amber td { background: #fffbeb; }
+  .code-tag {
+    display: inline-block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 11px; background: #f1f5f9; color: #475569; padding: 1px 5px; border-radius: 4px; margin-left: 5px; font-weight: 500;
+  }
+  .pos { color: var(--good); font-weight: 650; }
+  .neg { color: var(--bad); font-weight: 650; }
+  .table-scroll { overflow-x: auto; }
+  .insight-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  @media (max-width: 900px) { .insight-grid { grid-template-columns: 1fr; } }
+  .insight {
+    border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; background: #fafcff;
+  }
+  .insight h3 { margin: 0 0 8px; font-size: 15px; display: flex; align-items: center; gap: 8px; }
+  .insight p { margin: 0; font-size: 13.5px; color: #334155; }
+  footer {
+    margin-top: 26px; font-size: 12px; color: var(--muted);
+    background: #eef2f7; padding: 14px 18px; border-radius: 12px; line-height: 1.65;
+  }
+  .sub-note { font-size: 12.5px; color: var(--muted); margin-top: 10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">大白话版 · 所有实测数据完整保留</div>
+    <h1>4 个人组队做超难数学题：astra6.3 和 step-5 差在哪？</h1>
+    <p>把复杂的实验翻译成人话：<strong>4 个 AI 一起解数学证明题，前 2 轮没做出来的难题进入“加时赛（3 轮）”</strong>。加时赛开始前，我们同时测两件事——<strong>① 换掉几个人（清空他的旧草稿，0～4 人）</strong>、<strong>② 让不让互相看对方的新草稿（交流 / 不交流）</strong>。</p>
+    <div class="setup-box">
+      <div><strong>本次（astra6.3，偏强模型）：</strong>先筛 158 题，前 2 轮做掉 86 题，剩下 <strong>72 道难题</strong>进加时赛（共跑 11,344 人次，另重考 12 道题）。</div>
+      <div><strong>上次（step-5，偏弱模型）：</strong>先筛 320 题，前 2 轮做掉 113 题，剩下 <strong>150 道难题</strong>进加时赛（共跑 18,000 人次，另完整重考 15 道题）。</div>
+    </div>
+  </header>
+
+  <!-- 顶部 4 张大白话结论卡 -->
+  <section class="grid-4">
+    <div class="kpi">
+      <div class="label">最早的猜想：固定换一半人最强？</div>
+      <div class="val" style="color:var(--bad);">两次都没成</div>
+      <div class="sub">astra6.3：29/72（40.3%）· step-5：54/150（36.0%），都没赢过“一个不换”</div>
+    </div>
+    <div class="kpi">
+      <div class="label">互相看草稿平均多做对多少？</div>
+      <div class="val" style="color:var(--astra-on);">+4.17% <span style="font-size:13px;color:var(--muted);font-weight:500;">vs +0.80%</span></div>
+      <div class="sub">强模型收益是弱模型的 <strong>5.2 倍</strong>（范围 +0.14% ～ +8.19%）</div>
+    </div>
+    <div class="kpi">
+      <div class="label">这次和上次谁拿了第一？</div>
+      <div class="val" style="font-size:20px;">留1老手+交流 <span style="font-size:13px;color:var(--muted);font-weight:500;">vs 全留不交流</span></div>
+      <div class="sub"><span class="badge b-blue">astra6.3</span> 31/72 (43.1%) &nbsp;|&nbsp; <span class="badge b-amber">step-5</span> 62/150 (41.3%)</div>
+    </div>
+    <div class="kpi">
+      <div class="label">原题重考一次，有多少会翻盘？</div>
+      <div class="val" style="color:var(--good);">14.2% ≈ 14.7%</div>
+      <div class="sub">每 7 次约有 1 次靠运气翻转（17/120 vs 22/150）</div>
+    </div>
+  </section>
+
+  <!-- 交互式折线图 -->
+  <section class="card">
+    <div class="card-head">
+      <div>
+        <h2>1. 换几个人、让不让交流，各能做对多少题？</h2>
+        <p class="desc">鼠标放到圆点上就能看精确题数和波动范围；右上角可切换只看一个模型。</p>
+      </div>
+      <div class="tabs" id="chartTabs">
+        <button class="active" data-mode="both">两个模型一起看</button>
+        <button data-mode="astra">只看 astra6.3（72题）</button>
+        <button data-mode="step">只看 step-5（150题）</button>
+      </div>
+    </div>
+    <div class="chart-box">
+      <svg id="doseChart" viewBox="0 0 920 340" aria-label="10种组队方式做对率对比"></svg>
+    </div>
+    <div class="legend">
+      <span><i class="dot" style="background:var(--astra-on);"></i>astra6.3 让互相看草稿（交流）</span>
+      <span><i class="dot dashed" style="color:var(--astra-on);"></i>astra6.3 各做各的（不交流）</span>
+      <span><i class="dot" style="background:var(--step-on);"></i>step-5 让互相看草稿（交流）</span>
+      <span><i class="dot dashed" style="color:var(--step-on);"></i>step-5 各做各的（不交流）</span>
+    </div>
+    <div class="sub-note"><strong>一眼能看出的最大差别：</strong>蓝色实线（强模型+交流）明显飘在蓝色虚线（强模型+不交流）上面，中间裂开了一道大缝，<strong>尤其换 3 人时多做对了 6 道题（+8.33%）</strong>；而两条橙色线（弱模型）几乎缠在一起，交流不交流差不多。</div>
+  </section>
+
+  <!-- 柱状图两张 -->
+  <section class="grid-2">
+    <div class="card" style="margin-bottom:0;">
+      <div class="card-head">
+        <div>
+          <h2>2. 光靠“互相看草稿”，每档多做对几个点？</h2>
+          <p class="desc">同样换这么多人时，“交流”比“不交流”高出多少个百分点</p>
+        </div>
+      </div>
+      <svg id="commChart" viewBox="0 0 520 260"></svg>
+      <div class="sub-note"><strong>规律很清楚：</strong>对 <code>astra6.3</code> 来说，<strong>只要队里还留着哪怕 1 个老手</strong>（换 0～3 人），交流全都是正收益；可一旦<strong>全员清空重来</strong>（换 4 人），交流的优势立刻消失（−1.39%）。</div>
+    </div>
+
+    <div class="card" style="margin-bottom:0;">
+      <div class="card-head">
+        <div>
+          <h2>3. 哪类题最难？（10 种方式全做不出来的比例）</h2>
+          <p class="desc">比例越高，说明这类题对这个模型越“卡脖子”</p>
+        </div>
+      </div>
+      <svg id="domainChart" viewBox="0 0 520 260"></svg>
+      <div class="sub-note"><strong>两个模型怕的东西正好错开：</strong><code>step-5</code> 最怕<strong>组合与离散</strong>（一半全败），<code>astra6.3</code> 最怕<strong>代数与不等式</strong>（72.2% 全败），反而挺擅长组合与离散（只 22.2% 全败）。</div>
+    </div>
+  </section>
+
+  <!-- 10 种组队方式明细表 -->
+  <section class="card">
+    <div class="card-head">
+      <div>
+        <h2>4. 10 种组队方式完整成绩单</h2>
+        <p class="desc">蓝底是 <code>astra6.3</code> 最高分，黄底是 <code>step-5</code> 最高分。“相对端点”表示比“一个不换”和“全员重来”各多/少多少个百分点。</p>
+      </div>
+    </div>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>组队方式（后面括号是原始代号）</th>
+            <th>astra6.3 做对</th>
+            <th>astra6.3 正确率 [可能范围]</th>
+            <th>astra6.3 比全留 / 比全换</th>
+            <th>step-5 做对</th>
+            <th>step-5 正确率</th>
+            <th>step-5 比全留 / 比全换</th>
+            <th>有人做出就停，省多少算力</th>
+          </tr>
+        </thead>
+        <tbody id="armsTableBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 两项对照检验（各自独占整行，避免宽表被裁切） -->
+  <section class="card">
+    <h2>5. 正面 PK：谁赢了谁？（逐题对比）</h2>
+    <p class="desc" style="margin-bottom:12px;">p 值越接近 0，越说明“不是碰运气”；一般要 <strong>&lt; 0.05</strong> 才算过关。</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>对比什么</th>
+            <th>astra6.3（72题）</th>
+            <th>p 值</th>
+            <th>step-5（150题）</th>
+            <th>p 值</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="highlight">
+            <td><strong>核心猜想：换一半同时赢全留和全换</strong></td>
+            <td><span class="badge b-red">没过关</span></td>
+            <td><strong>0.7734</strong></td>
+            <td><span class="badge b-red">没过关</span></td>
+            <td><strong>0.9320</strong></td>
+          </tr>
+          <tr>
+            <td>换一半 vs 一个不换（都交流）</td>
+            <td class="neg">−1.39%（仅3胜/4负）</td>
+            <td>0.7734</td>
+            <td class="neg">−4.67%（仅11胜/18负）</td>
+            <td>0.9320</td>
+          </tr>
+          <tr>
+            <td>换一半 vs 全员重来（都交流）</td>
+            <td class="pos">+1.39%（4胜/3负）</td>
+            <td>0.5000</td>
+            <td class="neg">−1.33%（15胜/17负）</td>
+            <td>0.7017</td>
+          </tr>
+          <tr>
+            <td>留1老手换3人 vs 一个不换（都交流）</td>
+            <td class="pos">+1.39%（5胜/4负）</td>
+            <td>0.5000</td>
+            <td class="neg">−7.33%</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td>留1老手换3人 vs 全员重来（都交流）</td>
+            <td class="pos">+4.17%（8胜/5负）</td>
+            <td>0.2905</td>
+            <td class="neg">−4.00%</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td>留1老手换3人：交流 vs 不交流</td>
+            <td class="pos">+8.33%（9胜/3负）</td>
+            <td>0.0730</td>
+            <td>0.00%（14胜/14负）</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td>全员重来 vs 一个不换（都交流）</td>
+            <td class="neg">−2.78%</td>
+            <td>—</td>
+            <td class="neg">−3.33%</td>
+            <td>—</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="sub-note">两个模型有一点完全一致：<strong>全员清空重来都比一个不换差（−2.8% ～ −3.3%）</strong>，前面攒的思路不能全扔。</div>
+  </section>
+
+  <section class="card">
+    <h2>6. 交流有没有专门放大“换一部分人”的好处？</h2>
+    <p class="desc" style="margin-bottom:12px;">数字为正，说明“开交流后，换 k 人相对全留/全换变得更划算了”。括号里是 95% 可能范围。</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>比较哪一对</th>
+            <th>astra6.3 [可能范围]</th>
+            <th>校正后 p</th>
+            <th>step-5 [可能范围]</th>
+            <th>校正后 p</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>换 1 人 vs 全留</td><td>+2.78% [−9.72, +15.28]</td><td>1.000</td><td>+5.33% [−3.33, +14.00]</td><td>1.000</td></tr>
+          <tr><td>换 1 人 vs 全换</td><td>+6.94% [−5.56, +20.83]</td><td>1.000</td><td>+4.67% [−6.00, +15.33]</td><td>1.000</td></tr>
+          <tr><td>换 2 人 vs 全留</td><td>+2.78% [−8.33, +13.89]</td><td>1.000</td><td>+0.67% [−8.67, +10.00]</td><td>1.000</td></tr>
+          <tr><td>换 2 人 vs 全换</td><td>+6.94% [−4.17, +18.06]</td><td>1.000</td><td>0.00% [−10.00, +10.00]</td><td>1.000</td></tr>
+          <tr><td>换 3 人 vs 全留</td><td>+5.56% [−5.56, +18.06]</td><td>1.000</td><td>+0.67% [−8.67, +10.00]</td><td>1.000</td></tr>
+          <tr class="highlight"><td><strong>换 3 人 vs 全换</strong></td><td class="pos"><strong>+9.72% [−4.17, +23.61]</strong></td><td>1.000</td><td>0.00% [−10.67, +10.67]</td><td>1.000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="sub-note">因为只有 72 道题、样本还不够大，这 6 项在严格校正后都没过关；但 <strong>astra6.3 六项数字全部为正</strong>（最高 +9.72%），说明强模型在“留老手+换新人+交流”上确实有苗头。</div>
+  </section>
+
+  <!-- 幕后机制大白话表 -->
+  <section class="card">
+    <div class="card-head">
+      <div>
+        <h2>7. 幕后发生了什么？（全部关键指标一览）</h2>
+        <p class="desc">为什么同样是“换一半人没赢”，强模型和弱模型在草稿里干的事完全不一样？</p>
+      </div>
+    </div>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>我们看了什么</th>
+            <th>astra6.3（偏强模型）</th>
+            <th>step-5（偏弱模型）</th>
+            <th>一句大白话解释</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>筛了多少题 / 进了多少难题</td>
+            <td>筛 158（先解 86）→ <strong>72 道难题</strong></td>
+            <td>筛 320（先解 113）→ <strong>150 道难题</strong></td>
+            <td>难度选得刚刚好，既没全秒杀也没全挂</td>
+          </tr>
+          <tr>
+            <td>10 种方式全军覆没 / 全通关</td>
+            <td>31/72 (<strong>43.1%</strong>) / 14/72 (19.4%)</td>
+            <td>54/150 (<strong>36.0%</strong>) / 19/150 (12.7%)</td>
+            <td>硬骨头占比差不多，两边能公平比</td>
+          </tr>
+          <tr>
+            <td><strong>拿队友新结论接着往下推的次数</strong></td>
+            <td><strong>802 次</strong>（平均 160.4 次/档）</td>
+            <td>453 次（平均 90.6 次/档）</td>
+            <td>折算到每道题，<strong>强模型借力密度是弱模型的 3.7 倍</strong></td>
+          </tr>
+          <tr>
+            <td>接着用自己旧小结论（全留交流 / 不交流）</td>
+            <td>44 次 / 54 次（共 525 条可用）</td>
+            <td>7 次 / 3 次（共 91 组可用）</td>
+            <td>强模型翻阅和复用老草稿的习惯强得多</td>
+          </tr>
+          <tr>
+            <td>下一轮还会不会顺着老思路写</td>
+            <td>留着：<strong>90.97%</strong> · 换人：72%～81%</td>
+            <td>留着：86.06% · 换人：50%～59%</td>
+            <td>强模型就算换人，看公板也常走回类似思路</td>
+          </tr>
+          <tr>
+            <td>连续两轮犯一模一样错误的概率</td>
+            <td>留着 12.75% → 换1人降到 <strong>3.70%</strong></td>
+            <td>266 次 → 258 次（变化不大）</td>
+            <td>对强模型，换掉 1 个人能明显打断“死磕错路”</td>
+          </tr>
+          <tr>
+            <td>“换一半”救活几题 / 弄丢几题</td>
+            <td>救活 1/39 · 弄丢 5/33</td>
+            <td>救活 4/75 · 弄丢 25/75</td>
+            <td>两个模型下，固定换一半都是“丢的比救的多”</td>
+          </tr>
+          <tr>
+            <td><strong>同一道题重考一遍，结果翻盘率</strong></td>
+            <td><strong>17/120 = 14.17%</strong>（8↑ / 9↓）</td>
+            <td><strong>22/150 = 14.67%</strong>（8↑ / 14↓）</td>
+            <td>几乎一样！<strong>大概每 7 次就有 1 次靠运气翻盘</strong></td>
+          </tr>
+          <tr>
+            <td><strong>有人做出来立刻下班，能省多少算力</strong></td>
+            <td><strong>省 13.93%</strong>（少跑 1,200/8,640 人次）</td>
+            <td>省 10.96%（少跑 2,568/18,000 人次）</td>
+            <td>题一题不少，<strong>稳省 11%～14% 钱和时间</strong></td>
+          </tr>
+          <tr>
+            <td>每队每题平均吃掉多少字（token）</td>
+            <td>全留交流：147,935 / 队</td>
+            <td>全留交流：32,257 / 队</td>
+            <td>强模型带着更长的上下文推演，耗字更多</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 三条人话总结 -->
+  <section class="card">
+    <h2 style="margin-bottom:14px;">8. 最终能拿去用的 3 句大实话</h2>
+    <div class="insight-grid">
+      <div class="insight" style="border-top:3px solid var(--bad);">
+        <h3>1. 别再迷信“固定换一半人”</h3>
+        <p>两回实验结果一模一样：不管模型强弱，<strong>固定换一半人（2 个）都没赢过一个不换（0 个）</strong>，全员清空重来（4 个）更是两回都比一个不换差 3 个点左右。</p>
+      </div>
+      <div class="insight" style="border-top:3px solid var(--astra-on);">
+        <h3>2. 团队交流吃“模型智商”</h3>
+        <p>偏弱的 <code>step-5</code> 不太会用队友半成品，交流几乎没涨分（+0.80%）；<strong>偏强的 <code>astra6.3</code> 才真正学会了读懂队友结论接着破题</strong>，交流优势直接暴涨 <strong>5 倍</strong>（+4.17%，最高单档 +8.33%）。</p>
+      </div>
+      <div class="insight" style="border-top:3px solid var(--good);">
+        <h3>3. 平时干活最划算的配置</h3>
+        <p>用强模型组队时，<strong>一定开交流 + 留住至少 1 个老手</strong>（全留或留 1 老手带新人；因为重考有 ~14% 运气成分，差 1 题别当铁律），再配上<strong>“有人做出就立刻喊停”</strong>，白省 11%～14% 算力。</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <strong>数据来源说明：</strong><br/>
+    • <strong>astra6.3（偏强模型）</strong>：来自 Mac mini <code>main_stage2/audit/runs/1797774477422891000-wave2</code>（2026-12-21 00:26 已通过 Lean 4.33.1 全量洁净重验，零异常），配合原生统计程序（20,000 次整题抽样）算出；后台终审双路复核仍在收尾，完结后会落盘正式结果与图。<br/>
+    • <strong>step-5（偏弱模型）</strong>：全部数字直接摘自 Mac mini <code>DTR_v3_golden/MAIN_STEP5_REPORT.md</code>（150 道主难题 + 15 道完整重考题正式揭榜数据）。<br/>
+    • 本网页完全离线可用，没有联网加载任何外部资源，直接发给别人也能点开交互查看。
+  </footer>
+</div>
+
+<div class="tooltip" id="tip"></div>
+
+<script>
+const ARMS = [
+  { name: "一个不换 + 交流", tag: "on0",  k: 0, aWins: 30, aRate: 41.67, aCI: [30.56, 52.78], aRef: "基准 / +2.78%", sWins: 61, sRate: 40.67, sRef: "基准 / +3.33%", aSave: "15.68%", sSave: "10.98%" },
+  { name: "换 1 人 + 交流",  tag: "on1",  k: 1, aWins: 30, aRate: 41.67, aCI: [30.56, 52.78], aRef: "0.00% / +2.78%", sWins: 59, sRate: 39.33, sRef: "−1.33% / +2.00%", aSave: "13.82%", sSave: "—" },
+  { name: "换一半 + 交流",   tag: "on2",  k: 2, aWins: 29, aRate: 40.28, aCI: [30.56, 50.00], aRef: "−1.39% / +1.39%", sWins: 54, sRate: 36.00, sRef: "−4.67% / −1.33%", aSave: "14.27%", sSave: "—" },
+  { name: "留1老手换3人 + 交流", tag: "on3", k: 3, aWins: 31, aRate: 43.06, aCI: [31.94, 54.17], aRef: "+1.39% / +4.17%", sWins: 50, sRate: 33.33, sRef: "−7.33% / −4.00%", aSave: "15.83%", sSave: "—" },
+  { name: "全员重来 + 交流", tag: "on4",  k: 4, aWins: 28, aRate: 38.89, aCI: [29.17, 50.00], aRef: "−2.78% / 基准", sWins: 56, sRate: 37.33, sRef: "−3.33% / 基准", aSave: "14.04%", sSave: "—" },
+  { name: "一个不换 + 不交流", tag: "off0", k: 0, aWins: 28, aRate: 38.89, aCI: [27.78, 50.00], aRef: "基准 / −1.39%", sWins: 62, sRate: 41.33, sRef: "基准 / +4.00%", aSave: "15.24%", sSave: "10.38%" },
+  { name: "换 1 人 + 不交流",  tag: "off1", k: 1, aWins: 26, aRate: 36.11, aCI: [26.39, 45.83], aRef: "−2.78% / −4.17%", sWins: 52, sRate: 34.67, sRef: "−6.67% / −2.67%", aSave: "12.65%", sSave: "9.78%" },
+  { name: "换一半 + 不交流",   tag: "off2", k: 2, aWins: 25, aRate: 34.72, aCI: [23.61, 45.83], aRef: "−4.17% / −5.56%", sWins: 54, sRate: 36.00, sRef: "−5.33% / −1.33%", aSave: "11.39%", sSave: "7.95%" },
+  { name: "留1老手换3人 + 不交流", tag: "off3", k: 3, aWins: 25, aRate: 34.72, aCI: [25.00, 45.83], aRef: "−4.17% / −5.56%", sWins: 50, sRate: 33.33, sRef: "−8.00% / −4.00%", aSave: "13.06%", sSave: "6.57%" },
+  { name: "全员重来 + 不交流", tag: "off4", k: 4, aWins: 29, aRate: 40.28, aCI: [29.17, 51.39], aRef: "+1.39% / 基准", sWins: 56, sRate: 37.33, sRef: "−4.00% / 基准", aSave: "13.26%", sSave: "9.38%" }
+];
+
+const tip = document.getElementById("tip");
+function showTip(e, html) {
+  tip.innerHTML = html;
+  tip.style.display = "block";
+  const x = Math.min(window.innerWidth - 230, e.clientX + 14);
+  const y = Math.min(window.innerHeight - 120, e.clientY + 14);
+  tip.style.left = x + "px";
+  tip.style.top = y + "px";
+}
+function hideTip() { tip.style.display = "none"; }
+
+// 明细表
+const tbody = document.getElementById("armsTableBody");
+ARMS.forEach(a => {
+  const tr = document.createElement("tr");
+  if (a.tag === "on3") tr.className = "highlight";
+  if (a.tag === "off0") tr.className = "highlight-amber";
+  tr.innerHTML = `
+    <td>${a.name}<span class="code-tag">${a.tag}</span>${a.tag==="on3" ? ' <span class="badge b-blue">astra最高</span>' : ''}${a.tag==="off0" ? ' <span class="badge b-amber">step最高</span>' : ''}</td>
+    <td><strong>${a.aWins}</strong> / 72 题</td>
+    <td>${a.aRate.toFixed(2)}% <span style="color:var(--muted);font-size:12px;">[${a.aCI[0].toFixed(1)}, ${a.aCI[1].toFixed(1)}]</span></td>
+    <td style="font-size:12.5px;color:var(--muted);">${a.aRef}</td>
+    <td><strong>${a.sWins}</strong> / 150 题</td>
+    <td>${a.sRate.toFixed(2)}%</td>
+    <td style="font-size:12.5px;color:var(--muted);">${a.sRef}</td>
+    <td style="font-size:12.5px;">${a.aSave} / ${a.sSave}</td>
+  `;
+  tbody.appendChild(tr);
+});
+
+const svgDose = document.getElementById("doseChart");
+function svgEl(tag, attrs = {}) {
+  const el = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+  return el;
+}
+
+function drawDose(mode) {
+  svgDose.innerHTML = "";
+  const W = 920, H = 340, pad = { l: 58, r: 30, t: 26, b: 48 };
+  const iw = W - pad.l - pad.r, ih = H - pad.t - pad.b;
+  const yMin = 28, yMax = 48;
+  const xPos = k => pad.l + (k / 4) * iw;
+  const yPos = v => pad.t + (1 - (v - yMin) / (yMax - yMin)) * ih;
+
+  for (let y = 30; y <= 46; y += 2) {
+    svgDose.appendChild(svgEl("line", { x1: pad.l, x2: W - pad.r, y1: yPos(y), y2: yPos(y), stroke: y === 40 ? "#cbd5e1" : "#edf2f7", "stroke-width": y === 40 ? 1.2 : 1 }));
+    const t = svgEl("text", { x: pad.l - 10, y: yPos(y) + 4, "text-anchor": "end", fill: "#64748b", "font-size": 12 });
+    t.textContent = y + "%";
+    svgDose.appendChild(t);
+  }
+  const labels = ["一个不换 (0)", "换 1 个人 (1)", "换一半人 (2)", "留1老手换3人 (3)", "全员重来 (4)"];
+  for (let k = 0; k <= 4; k++) {
+    svgDose.appendChild(svgEl("line", { x1: xPos(k), x2: xPos(k), y1: pad.t, y2: H - pad.b, stroke: "#f1f5f9", "stroke-width": 1 }));
+    const t = svgEl("text", { x: xPos(k), y: H - pad.b + 24, "text-anchor": "middle", fill: "#334155", "font-size": 12.5, "font-weight": 600 });
+    t.textContent = labels[k];
+    svgDose.appendChild(t);
+  }
+
+  const series = [];
+  if (mode === "both" || mode === "astra") {
+    series.push({ key: "aOn",  label: "astra6.3 · 让互相看草稿", color: "#2563eb", dash: "",    pts: ARMS.slice(0,5).map(a => ({ k: a.k, v: a.aRate, txt: `${a.aWins}/72 题 (${a.aRate.toFixed(2)}%)`, ci: `[${a.aCI[0].toFixed(1)}%, ${a.aCI[1].toFixed(1)}%]` })) });
+    series.push({ key: "aOff", label: "astra6.3 · 各做各的",     color: "#2563eb", dash: "6,5", pts: ARMS.slice(5,10).map(a => ({ k: a.k, v: a.aRate, txt: `${a.aWins}/72 题 (${a.aRate.toFixed(2)}%)`, ci: `[${a.aCI[0].toFixed(1)}%, ${a.aCI[1].toFixed(1)}%]` })) });
+  }
+  if (mode === "both" || mode === "step") {
+    series.push({ key: "sOn",  label: "step-5 · 让互相看草稿",   color: "#d97706", dash: "",    pts: ARMS.slice(0,5).map(a => ({ k: a.k, v: a.sRate, txt: `${a.sWins}/150 题 (${a.sRate.toFixed(2)}%)`, ci: "" })) });
+    series.push({ key: "sOff", label: "step-5 · 各做各的",       color: "#d97706", dash: "6,5", pts: ARMS.slice(5,10).map(a => ({ k: a.k, v: a.sRate, txt: `${a.sWins}/150 题 (${a.sRate.toFixed(2)}%)`, ci: "" })) });
+  }
+
+  if (mode === "both" || mode === "astra") {
+    const aOn = ARMS.slice(0,5), aOff = ARMS.slice(5,10);
+    const poly = aOn.map(a => `${xPos(a.k)},${yPos(a.aRate)}`).concat(aOff.slice().reverse().map(a => `${xPos(a.k)},${yPos(a.aRate)}`)).join(" ");
+    svgDose.appendChild(svgEl("polygon", { points: poly, fill: "#2563eb", opacity: "0.08" }));
+  }
+
+  series.forEach(s => {
+    const d = s.pts.map((p, i) => `${i===0 ? "M":"L"}${xPos(p.k)},${yPos(p.v)}`).join(" ");
+    svgDose.appendChild(svgEl("path", { d, fill: "none", stroke: s.color, "stroke-width": s.dash ? 2.4 : 3.2, "stroke-dasharray": s.dash, opacity: s.dash ? 0.85 : 1 }));
+    s.pts.forEach(p => {
+      const c = svgEl("circle", { cx: xPos(p.k), cy: yPos(p.v), r: s.dash ? 4.8 : 6, fill: s.dash ? "#fff" : s.color, stroke: s.color, "stroke-width": 2.4, style: "cursor:pointer" });
+      c.addEventListener("mousemove", e => showTip(e, `<strong>${s.label}</strong><br/>${labels[p.k]}<br/>做对：<strong>${p.txt}</strong>${p.ci ? `<br/>可能范围：${p.ci}` : ""}`));
+      c.addEventListener("mouseleave", hideTip);
+      svgDose.appendChild(c);
+
+      if (mode !== "both" || !s.dash) {
+        const dy = s.key === "aOn" ? -11 : (s.key === "sOn" ? 18 : (s.dash ? 18 : -11));
+        const tx = svgEl("text", { x: xPos(p.k), y: yPos(p.v) + dy, "text-anchor": "middle", fill: s.color, "font-size": 11.5, "font-weight": 700 });
+        tx.textContent = p.v.toFixed(1) + "%";
+        svgDose.appendChild(tx);
+      }
+    });
+  });
+}
+drawDose("both");
+
+document.querySelectorAll("#chartTabs button").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#chartTabs button").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    drawDose(btn.dataset.mode);
+  });
+});
+
+// 2. 交流多做对几个点
+const svgComm = document.getElementById("commChart");
+(function() {
+  const W = 520, H = 260, pad = { l: 48, r: 20, t: 24, b: 44 };
+  const iw = W - pad.l - pad.r, ih = H - pad.t - pad.b;
+  const yMin = -4, yMax = 11;
+  const yPos = v => pad.t + (1 - (v - yMin) / (yMax - yMin)) * ih;
+  for (let y = -4; y <= 10; y += 2) {
+    svgComm.appendChild(svgEl("line", { x1: pad.l, x2: W - pad.r, y1: yPos(y), y2: yPos(y), stroke: y === 0 ? "#64748b" : "#edf2f7", "stroke-width": y === 0 ? 1.3 : 1 }));
+    const t = svgEl("text", { x: pad.l - 8, y: yPos(y) + 4, "text-anchor": "end", fill: "#64748b", "font-size": 11 });
+    t.textContent = (y > 0 ? "+" : "") + y + "%";
+    svgComm.appendChild(t);
+  }
+  const aDiff = [2.78, 5.56, 5.56, 8.33, -1.39];
+  const sDiff = [-0.67, 4.67, 0.00, 0.00, 0.00];
+  const xLbls = ["不换", "换1人", "换一半", "换3人", "全换"];
+  const gw = iw / 5;
+  for (let k = 0; k < 5; k++) {
+    const cx = pad.l + k * gw + gw / 2, bw = 22;
+    const av = aDiff[k], ay = Math.min(yPos(0), yPos(av)), ah = Math.abs(yPos(av) - yPos(0));
+    const ra = svgEl("rect", { x: cx - bw - 2, y: ay, width: bw, height: Math.max(2, ah), rx: 4, fill: av >= 0 ? "#2563eb" : "#93c5fd", style: "cursor:pointer" });
+    ra.addEventListener("mousemove", e => showTip(e, `<strong>astra6.3 · ${xLbls[k]}</strong><br/>交流比不交流：<strong>${av>=0?"+":""}${av.toFixed(2)}%</strong>`));
+    ra.addEventListener("mouseleave", hideTip);
+    svgComm.appendChild(ra);
+    const ta = svgEl("text", { x: cx - bw/2 - 2, y: av >= 0 ? ay - 5 : ay + ah + 12, "text-anchor": "middle", fill: "#1d4ed8", "font-size": 10.5, "font-weight": 700 });
+    ta.textContent = (av > 0 ? "+" : "") + av.toFixed(1);
+    svgComm.appendChild(ta);
+
+    const sv = sDiff[k], sy = Math.min(yPos(0), yPos(sv)), sh = Math.abs(yPos(sv) - yPos(0));
+    const rs = svgEl("rect", { x: cx + 2, y: sy, width: bw, height: Math.max(2.5, sh), rx: 4, fill: "#d97706", opacity: "0.9", style: "cursor:pointer" });
+    rs.addEventListener("mousemove", e => showTip(e, `<strong>step-5 · ${xLbls[k]}</strong><br/>交流比不交流：<strong>${sv>=0?"+":""}${sv.toFixed(2)}%</strong>`));
+    rs.addEventListener("mouseleave", hideTip);
+    svgComm.appendChild(rs);
+    const ts = svgEl("text", { x: cx + bw/2 + 2, y: sv >= 0 ? sy - 5 : sy + sh + 12, "text-anchor": "middle", fill: "#b45309", "font-size": 10.5, "font-weight": 700 });
+    ts.textContent = (sv > 0 ? "+" : "") + sv.toFixed(1);
+    svgComm.appendChild(ts);
+
+    const lbl = svgEl("text", { x: cx, y: H - pad.b + 20, "text-anchor": "middle", fill: "#334155", "font-size": 12, "font-weight": 600 });
+    lbl.textContent = xLbls[k];
+    svgComm.appendChild(lbl);
+  }
+})();
+
+// 3. 哪类题最难
+const svgDom = document.getElementById("domainChart");
+(function() {
+  const W = 520, H = 260, pad = { l: 48, r: 20, t: 24, b: 44 };
+  const iw = W - pad.l - pad.r, ih = H - pad.t - pad.b;
+  const yPos = v => pad.t + (1 - v / 80) * ih;
+  for (let y = 0; y <= 80; y += 20) {
+    svgDom.appendChild(svgEl("line", { x1: pad.l, x2: W - pad.r, y1: yPos(y), y2: yPos(y), stroke: "#edf2f7" }));
+    const t = svgEl("text", { x: pad.l - 8, y: yPos(y) + 4, "text-anchor": "end", fill: "#64748b", "font-size": 11 });
+    t.textContent = y + "%";
+    svgDom.appendChild(t);
+  }
+  const doms = [
+    { name: "代数", a: 13/18*100, at: "13/18 题", s: 8/37*100, st: "8/37 题" },
+    { name: "数论", a: 9/18*100,  at: "9/18 题",  s: 15/38*100, st: "15/38 题" },
+    { name: "离散", a: 4/18*100,  at: "4/18 题",  s: 19/38*100, st: "19/38 题" },
+    { name: "函数", a: 5/18*100,  at: "5/18 题",  s: 12/37*100, st: "12/37 题" }
+  ];
+  const gw = iw / 4;
+  doms.forEach((d, i) => {
+    const cx = pad.l + i * gw + gw / 2, bw = 26;
+    const ra = svgEl("rect", { x: cx - bw - 3, y: yPos(d.a), width: bw, height: yPos(0) - yPos(d.a), rx: 4, fill: "#2563eb", style: "cursor:pointer" });
+    ra.addEventListener("mousemove", e => showTip(e, `<strong>astra6.3 · ${d.name}</strong><br/>10 种方式全做不出：<strong>${d.at} (${d.a.toFixed(1)}%)</strong>`));
+    ra.addEventListener("mouseleave", hideTip);
+    svgDom.appendChild(ra);
+    const ta = svgEl("text", { x: cx - bw/2 - 3, y: yPos(d.a) - 5, "text-anchor": "middle", fill: "#1d4ed8", "font-size": 10.5, "font-weight": 700 });
+    ta.textContent = d.a.toFixed(0) + "%";
+    svgDom.appendChild(ta);
+
+    const rs = svgEl("rect", { x: cx + 3, y: yPos(d.s), width: bw, height: yPos(0) - yPos(d.s), rx: 4, fill: "#d97706", opacity: "0.9", style: "cursor:pointer" });
+    rs.addEventListener("mousemove", e => showTip(e, `<strong>step-5 · ${d.name}</strong><br/>10 种方式全做不出：<strong>${d.st} (${d.s.toFixed(1)}%)</strong>`));
+    rs.addEventListener("mouseleave", hideTip);
+    svgDom.appendChild(rs);
+    const ts = svgEl("text", { x: cx + bw/2 + 3, y: yPos(d.s) - 5, "text-anchor": "middle", fill: "#b45309", "font-size": 10.5, "font-weight": 700 });
+    ts.textContent = d.s.toFixed(0) + "%";
+    svgDom.appendChild(ts);
+
+    const lbl = svgEl("text", { x: cx, y: H - pad.b + 20, "text-anchor": "middle", fill: "#334155", "font-size": 12.5, "font-weight": 600 });
+    lbl.textContent = d.name;
+    svgDom.appendChild(lbl);
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{"binders":"{a b : ℝ} (h : 2 * a + a ^ 2 = 2 * b + b ^ 2) (ha : ∃ n : ℤ, a = n)","goal":"∃ m : ℤ, b = m","opens":""}
+{"binders":"(n : ℤ) (h : n ≡ 4 [ZMOD 9])","goal":"¬∃ x y z : ℤ, x^3 + y^3 + z^3 = n","opens":"open Real\nopen scoped BigOperators"}
+{"binders":"","goal":"Set.ncard {A : Finset ℕ | A ⊆ Finset.Icc 1 10 ∧ ∀ x ∈ A, ∀ y ∈ A, x ≠ y → x + y ≠ 11} = 243","opens":""}
+{"binders":"(y : ℝ → ℝ) (hy : ∃ y0 k, ∀ t, y t = y0 * Real.exp (k * t)) (h4 : y 4 = 100) (h8 : y 8 = 10)","goal":"y 12 = 1","opens":""}
+{"binders":"","goal":"{x : ℝ | (x + 2) ^ 4 + (x + 5) ^ 4 = 17} = {-4, -3}","opens":""}
+{"binders":"(n : ℕ) (h₀ : n > 0)","goal":"¬ ∃ m, m^2 = n * (n + 1) * (n + 2) * (n + 3)","opens":""}
+{"binders":"{x : Fin 5 → ℝ} (hx : x 4 = 1) (hxi : ∀ i < 4, x (i + 1) = (x i - 1) / 2 - 1)","goal":"x 0 = 61","opens":""}
+{"binders":"{x : ℝ} (hx : x > 0) (h : cos (arctan x) = x)","goal":"x^2 = (-1 + sqrt 5) / 2","opens":"open Real Set\nopen scoped BigOperators"}
+{"binders":"(a r : ℝ) (u : ℕ → ℝ) (h₀ : ∀ k, u k = a * r ^ k) (h₁ : u 1 = 2) (h₂ : u 3 = 6)","goal":"u 0 = (2 / Real.sqrt 3) ∨ u 0 = -(2 / Real.sqrt 3)","opens":""}
+{"binders":"(n : ℕ) (hn : 3 ≤ n)","goal":"∃ (x y : ℤ), 7 * x^2 + y^2 = 2^n","opens":"open Real\nopen scoped BigOperators"}

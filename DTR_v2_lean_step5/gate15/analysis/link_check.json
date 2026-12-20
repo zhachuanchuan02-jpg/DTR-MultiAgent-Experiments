@@ -1,0 +1,69 @@
+{
+  "checked": true,
+  "verified": 126,
+  "dependency_links": 49,
+  "opportunities": 18,
+  "candidate_events": 3,
+  "tables": 28,
+  "overall": {
+    "strict": {
+      "denominator": 0,
+      "accessible": 0,
+      "numerator": 0,
+      "VLR": null,
+      "conditional_VLR": null,
+      "raw": 0,
+      "full": 0
+    },
+    "frozen": {
+      "denominator": 6,
+      "accessible": 4,
+      "numerator": 2,
+      "VLR": 0.3333333333333333,
+      "conditional_VLR": 0.5,
+      "raw": 2,
+      "full": 2
+    },
+    "hard": {
+      "denominator": 0,
+      "accessible": 0,
+      "numerator": 0,
+      "VLR": null,
+      "conditional_VLR": null,
+      "raw": 0,
+      "full": 0
+    },
+    "all_private": {
+      "denominator": 18,
+      "accessible": 12,
+      "numerator": 2,
+      "VLR": 0.1111111111111111,
+      "conditional_VLR": 0.16666666666666666,
+      "raw": 3,
+      "full": 2
+    }
+  },
+  "chronology": [
+    {
+      "event": "F0137.on0.adj.6.3.full",
+      "approved": true,
+      "first": 4,
+      "relation": "later",
+      "full_at_first": false
+    },
+    {
+      "event": "F0137.off2.adj.6.3.full",
+      "approved": true,
+      "first": 5,
+      "relation": "later",
+      "full_at_first": false
+    },
+    {
+      "event": "F2634.on2.factor.6.4.lemma",
+      "approved": false,
+      "first": null,
+      "relation": "no win",
+      "full_at_first": false
+    }
+  ]
+}

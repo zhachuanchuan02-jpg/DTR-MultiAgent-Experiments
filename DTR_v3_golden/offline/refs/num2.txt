@@ -1,0 +1,100 @@
+%% F4478 num
+obtain ⟨m,hm⟩ := h1
+obtain ⟨n,hn⟩ := h2
+have h : m^2+n^2 = 7*(x+y) := by linarith
+have he := congrArg (fun t : ℕ => (t : ZMod 7)) h
+push_cast at he
+have aux : ∀ a b : ZMod 7, a^2+b^2=0 → a=0 ∧ b=0 := by decide
+have h0 : (7:ZMod 7) = 0 := by decide
+rw [h0, zero_mul] at he
+obtain ⟨u,v⟩ := aux _ _ he
+obtain ⟨a,ha⟩ := (ZMod.natCast_eq_zero_iff m 7).mp u
+obtain ⟨b,hb⟩ := (ZMod.natCast_eq_zero_iff n 7).mp v
+rw [ha] at hm
+rw [hb] at hn
+have hx' : x + 21*a^2 = 28*b^2 := by linarith
+have hy' : y + 21*b^2 = 28*a^2 := by linarith
+omega
+%% F4221 num
+rintro ⟨a,b,x,y,hx,hy⟩
+let f : ℤ → ZMod 9 := fun t => t
+have hx' := congrArg f hx
+have hy' := congrArg f hy
+dsimp [f] at hx' hy'
+push_cast at hx' hy'
+have cube : ∀ t : ZMod 9, t^3 = 0 ∨ t^3 = 1 ∨ t^3 = 8 := by decide
+have aux : ∀ u v : ZMod 9,
+    (u^5*v+3=0 ∨ u^5*v+3=1 ∨ u^5*v+3=8) →
+    (u*v^5+3=0 ∨ u*v^5+3=1 ∨ u*v^5+3=8) → False := by decide
+apply aux a b
+· rw [hx']; exact cube _
+· rw [hy']; exact cube _
+%% F5230 num
+rintro ⟨x,y,z,h⟩
+have he := congrArg (fun t : ℤ => (t : ZMod 16)) h
+push_cast at he
+rw [show (x:ZMod 16)^4 = ((x:ZMod 16)^2)^2 by ring,
+    show (y:ZMod 16)^4 = ((y:ZMod 16)^2)^2 by ring,
+    show (z:ZMod 16)^4 = ((z:ZMod 16)^2)^2 by ring] at he
+have sq : ∀ t : ZMod 16, t^2=0 ∨ t^2=1 ∨ t^2=4 ∨ t^2=9 := by decide
+rcases sq x with e|e|e|e <;> rw [e] at he <;>
+  rcases sq y with f|f|f|f <;> rw [f] at he <;>
+  rcases sq z with g|g|g|g <;> rw [g] at he <;> revert he <;> decide
+%% F3443 num
+constructor
+· intro h
+  have h' : 15*a^2 + (5*(a+2*b)-14)^2/5 ≤ 40 := by
+    have : 75*a^2 + (5*(a+2*b)-14)^2 = 196 := by linarith
+    omega
+  have h'' : 75*a^2 + (5*(a+2*b)-14)^2 = 196 := by linarith
+  have u : -1 ≤ a := by nlinarith [sq_nonneg (5*(a+2*b)-14)]
+  have v : a ≤ 1 := by nlinarith [sq_nonneg (5*(a+2*b)-14)]
+  have l : 0 ≤ b := by nlinarith [sq_nonneg a]
+  have r : b ≤ 3 := by nlinarith [sq_nonneg a]
+  interval_cases a <;> interval_cases b <;> norm_num at *
+· rintro (⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩) <;> norm_num
+%% F3811 num
+constructor
+· rintro ⟨k,hk⟩
+  have h : |k|^2 = |m+3|^2 + 19 := by rw [sq_abs,sq_abs];linarith
+  have hp := abs_nonneg k
+  have hq := abs_nonneg (m+3)
+  have l : |m+3| < |k| := by nlinarith
+  have hu : |m+3| ≤ 9 := by nlinarith [show |m+3|+1 ≤ |k| by omega]
+  have v : |k| ≤ 10 := by nlinarith
+  have vv : 5 ≤ |k| := by nlinarith
+  have he : |m+3| = 9 := by
+    interval_cases |k| <;> interval_cases |m+3| <;> norm_num at *
+  rcases abs_cases (m+3) with ⟨e,_⟩|⟨e,_⟩ <;> omega
+· rintro (rfl|rfl) <;> exact ⟨10,by norm_num⟩
+%% F3904 num
+have h' : 2*(x+y)^2 + (x-y)^2 = 664 := by linarith
+have l : 15 ≤ x+y := by nlinarith [mul_pos hx hy,show (0:ℤ) < x+y by omega]
+have u : x+y ≤ 18 := by nlinarith [sq_nonneg (x-y)]
+have e : x+y = 18 := by
+  interval_cases x+y
+  · by_cases h₀ : |x-y| ≤ 14 <;> nlinarith [sq_abs (x-y),abs_nonneg (x-y)]
+  · by_cases h₀ : |x-y| ≤ 12 <;> nlinarith [sq_abs (x-y),abs_nonneg (x-y)]
+  · by_cases h₀ : |x-y| ≤ 9 <;> nlinarith [sq_abs (x-y),abs_nonneg (x-y)]
+  · rfl
+rw [e] at h'
+have he : (x-y)^2 = (4:ℤ)^2 := by linarith
+rcases sq_eq_sq_iff_eq_or_eq_neg.mp he with h|h <;> omega
+%% F3762 num
+intro h
+by_cases l : n < 6
+· interval_cases n <;> norm_num [Nat.factorial] at h <;> omega
+have h₁ : 8 ∣ Nat.factorial n := dvd_trans (show 8 ∣ Nat.factorial 4 by decide) (Nat.factorial_dvd_factorial (by omega))
+rw [h] at h₁
+have h₂ := (ZMod.natCast_eq_zero_iff _ 8).mpr h₁
+push_cast at h₂
+have h₃ : ∀ t : ZMod 8, t^2+2019 ≠ 0 := by decide
+exact h₃ m h₂
+%% F1937 num
+rintro ⟨h₁,h₂⟩
+have e := congrArg (fun t : ℤ => (t:ZMod 13)) h₁
+have f := congrArg (fun t : ℤ => (t:ZMod 13)) h₂
+push_cast at e f
+have aux : ∀ a b c : ZMod 13, a^6+a^3+a^3*b+b=147^157 →
+    a^3+a^3*b+b^2+b+c^9=157^147 → False := by decide +kernel
+exact aux x y z e f

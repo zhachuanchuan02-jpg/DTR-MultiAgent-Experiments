@@ -1,0 +1,62 @@
+{
+  "ams_commit": "01d0d184fbe47448c908afdca060dee4e1374b6a",
+  "baseline_runs": 190,
+  "costs": {
+    "lone": {
+      "model_usd": 89.0908,
+      "reading_usd": 8.3281,
+      "runs": 125,
+      "wrong_stops": 13
+    },
+    "team": {
+      "model_usd": 277.5371,
+      "reading_usd": 6.6602,
+      "runs": 23,
+      "wrong_stops": 0
+    }
+  },
+  "grade_keys": 103,
+  "october_first_pass": 34,
+  "one_team_to_full": {
+    "0->0": 2,
+    "0->1": 8,
+    "1->0": 3,
+    "1->1": 10
+  },
+  "order_histogram": {
+    "1": 5,
+    "2": 6,
+    "3": 7,
+    "4": 2,
+    "7": 1,
+    "8": 2
+  },
+  "outside_positive": 1,
+  "outside_team_roster": 17,
+  "positive_labels": {
+    "grader": 9,
+    "hand": 14
+  },
+  "questions": 23,
+  "raw_settings": {
+    "('manager', '-', 4)": 5,
+    "('verify', '-', 5)": 4,
+    "('verify', 'definite', 5)": 15
+  },
+  "reference_hashes": {
+    "09": "3f9f6f1575f5da9dbe0f2a8124a033b0b6587e64d3a789a4ad30309fdd925b49",
+    "10": "828559c01516a6da3630c3b67eb3cf4e3791cfdad5693c776104c8ce44c847a8"
+  },
+  "source_files_read": 737,
+  "sums": {
+    "archives": 24,
+    "live_match": 17,
+    "lone_any": 8,
+    "lone_first": 4,
+    "nodes": 941,
+    "one_team": 13,
+    "solved": 18,
+    "usd": 776.988
+  },
+  "teams": 86
+}

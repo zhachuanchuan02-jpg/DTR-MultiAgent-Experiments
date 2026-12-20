@@ -1,0 +1,113 @@
+%% F3859 fun
+have hm : Monotone f := by
+  intro x y h
+  rw [hf]
+  dsimp
+  split_ifs <;> linarith
+have he : {x | f (f (f (f x))) = x} = ({0,2} : Set ℝ) := by
+  ext x
+  simp only [Set.mem_setOf_eq,Set.mem_insert_iff,Set.mem_singleton_iff]
+  constructor
+  · intro hx
+    have h : f x = x := by
+      rcases lt_trichotomy (f x) x with h|h|h
+      · linarith [hm h.le,hm (hm h.le),hm (hm (hm h.le))]
+      · exact h
+      · linarith [hm h.le,hm (hm h.le),hm (hm (hm h.le))]
+    rw [hf] at h
+    dsimp at h
+    split_ifs at h
+    · left;linarith
+    · right;linarith
+  · rintro (rfl|rfl) <;> norm_num [hf]
+rw [he]
+simp
+%% F0275 fun
+rw [Real.cos_arctan] at h
+have hp : 0 < Real.sqrt (1+x^2) := by positivity
+have hm := (div_eq_iff hp.ne').mp h
+have hs : x^2*(1+x^2) = 1 := by
+  rw [← Real.sq_sqrt (show 0 ≤ 1+x^2 by positivity),← mul_pow,← hm,one_pow]
+have he : 2*x^2+1 = Real.sqrt 5 := by
+  rw [← Real.sqrt_sq (show 0 ≤ 2*x^2+1 by positivity)]
+  congr 1
+  linarith
+linarith
+%% F5466 fun
+obtain ⟨h1,h2⟩ := hx
+have he : (sin x + cos x)/sqrt 2 = sin (3*π/4-x) := by
+  rw [sin_sub,show (3*π/4:ℝ)=π-π/4 by ring,sin_pi_sub,cos_pi_sub,sin_pi_div_four,cos_pi_div_four]
+  apply (div_eq_iff (by positivity : sqrt 2 ≠ 0)).mpr
+  linear_combination -(cos x+sin x)/2 * Real.sq_sqrt (by norm_num : (0:ℝ) ≤ 2)
+rw [he,Real.arcsin_sin (by linarith) (by linarith)]
+%% F1987 fun
+obtain ⟨hl,hu⟩ := abs_le.mp hx
+rw [show 4*arcsin x = 2*(2*arcsin x) by ring,sin_two_mul,cos_two_mul',sin_two_mul,Real.sin_arcsin hl hu,Real.cos_arcsin]
+have ht := Real.sq_sqrt (show 0≤1-x^2 by nlinarith)
+linear_combination 4*x*Real.sqrt (1-x^2)*ht
+%% F0524 fun
+ext x
+simp only [Set.mem_setOf_eq,gt_iff_lt,mul_pos_iff,mul_neg_iff]
+constructor <;> intro h <;> rcases lt_trichotomy x (-3) with h1|h1|h1 <;>
+  rcases lt_trichotomy x 2 with h2|h2|h2 <;> rcases lt_trichotomy x 6 with h3|h3|h3 <;> grind
+%% F5499 fun
+let t := Real.sqrt (1+x^2)
+have ht : 0 < t := by unfold t;positivity
+have he : t^2 = 1+x^2 := Real.sq_sqrt (by positivity)
+have hs : x < t := by nlinarith
+have hv : 0 < Real.sqrt 3 := by positivity
+have hq := Real.sq_sqrt (show (0:ℝ) ≤ 3 by norm_num)
+change x/t + (1-x^2)/(1+x^2)>0 ↔ _
+rw [← he]
+have hf : x/t + (1-x^2)/t^2 = (t-x)*(t+2*x)/t^2 := by
+  field_simp;linarith
+rw [hf,gt_iff_lt,div_pos_iff_of_pos_right (by positivity),mul_pos_iff_of_pos_left (by linarith : 0<t-x)]
+constructor <;> intro h <;> by_contra! hh <;> nlinarith
+%% F2102 alg
+let t := Real.sqrt 2
+have ht : 0<t := by unfold t;positivity
+have he : t^2=2 := Real.sq_sqrt (by norm_num)
+have hp : 0<a := by linarith
+have hq : 0<a*b-b^2 := by nlinarith
+have hc : 12/a^2 ≤ 3/(a*b-b^2) := by
+  rw [div_le_div_iff₀ (by positivity) hq]
+  nlinarith [sq_nonneg (a-2*b)]
+have h1 : 6*t*a-8 ≤ t*a^3 := by
+  have hg := mul_nonneg (mul_nonneg ht.le (sq_nonneg (a-t))) (show 0 ≤ a+2*t by positivity)
+  linear_combination hg - 3*t*a * he + 2*(t^2+2) * he
+have h2 : 18-6*t*a ≤ 12/a^2 := by
+  rw [le_div_iff₀ (by positivity)]
+  have hg := mul_nonneg (sq_nonneg (a-t)) (show 0 ≤ 6*t*a+6 by positivity)
+  linear_combination hg + (-12*a^2+6*t*a+6)*he
+change 10 ≤ t*a^3+_
+linarith
+%% F4772 fun
+have h2 : u^2≤2 := by nlinarith [sq_abs u,Real.sq_sqrt (show (0:ℝ) ≤ 2 by norm_num),abs_nonneg u]
+let w := sqrt (2-u^2)
+have hw : w^2=2-u^2 := Real.sq_sqrt (by linarith)
+have h9 : v*(9/v)=9 := by field_simp
+change (u-v)^2+(w-9/v)^2 ≥ 8
+linarith [sq_nonneg (v-3*u),sq_nonneg (9/v-3*w),sq_nonneg (v-9/v)]
+%% F0404 fun
+ext x
+simp only [Set.mem_setOf_eq,ge_iff_le]
+constructor
+· intro h
+  by_contra! hn
+  nlinarith
+· rintro (h|h) <;> nlinarith
+%% F5462 fun
+have hp : Real.pi ≤ 4 := by linarith [Real.pi_lt_four]
+have hq : 4 ≤ 3*Real.pi/2 := by linarith [Real.pi_gt_three]
+have hs : sin 4 ≤ 0 := by
+  rw [← Real.sin_pi_sub]
+  exact Real.sin_nonpos_of_nonpos_of_neg_pi_le (by linarith) (by linarith)
+have hc : cos 4 ≤ 0 := Real.cos_nonpos_of_pi_div_two_le_of_le (by linarith) (by linarith)
+have h1 : 1+sin 8 = (sin 4+cos 4)^2 := by
+  rw [show (8:ℝ)=2*4 by norm_num,sin_two_mul]
+  linarith [sin_sq_add_cos_sq 4]
+have h2 : 2+2*cos 8 = (2*cos 4)^2 := by
+  rw [show (8:ℝ)=2*4 by norm_num,cos_two_mul]
+  ring
+rw [h1,h2,Real.sqrt_sq_eq_abs,Real.sqrt_sq_eq_abs,abs_of_nonpos (by linarith : sin 4+cos 4 ≤ 0),abs_of_nonpos (by linarith)]
+ring

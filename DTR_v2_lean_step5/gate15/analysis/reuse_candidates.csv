@@ -1,0 +1,4 @@
+event,kind,deps,direct,source,target,source_sha
+F0137.off2.adj.6.3.full,full,L13,L13,"∀ a b : ℕ, a + 1 = b → Nat.Coprime a b","∃ m ∈ s, ∃ n ∈ s, m ≠ n ∧ Nat.Coprime m n",e58026b9bc944146d37b49962436559f3d8cee3403104845ef7d24b67552757b
+F0137.on0.adj.6.3.full,full,L13,L13,"∀ a b : ℕ, a + 1 = b → Nat.Coprime a b","∃ m ∈ s, ∃ n ∈ s, m ≠ n ∧ Nat.Coprime m n",7978ecbfb7b798a59e82767e9d50b3a67e508f3060d2ae0f3f87279c4099072b
+F2634.on2.factor.6.4.lemma,lemma,L34,L34,a ^ 2 + 2 * b ^ 2 - 2 * a * b = 1 → a = 1 ∧ b = 1,a ^ 2 + 2 * b ^ 2 - 2 * a * b = 1 → a = 1 ∧ b = 1,eeace380ae90619a2c8ebd10ff13853fdef9467bc0f20bae32c4378252d88a5f

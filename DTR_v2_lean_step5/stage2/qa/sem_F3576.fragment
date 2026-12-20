@@ -1,0 +1,15 @@
+theorem twice (a : ℕ → ℝ) (h : ∀ n ≥ 1, a (n+4) = -4*a n) :
+    ∀ n ≥ 1, a (n+8) = 16*a n := by
+  intro n hn
+  have h' := h (n+4) (by omega)
+  linarith [h n hn]
+theorem nonmultiple :
+    ∃ a : ℕ → ℝ, (∀ k : ℕ, a (4*k+4) = (-4 : ℝ)^(k+1)) ∧ ¬(∀ n ≥ 1, a (n+4) = -4*a n) := by
+  refine ⟨fun i => if i % 4 = 0 then (-4 : ℝ) ^ (i / 4) else 1, ?_, ?_⟩
+  · intro k
+    simp [show (4*k+4) % 4 = 0 by omega, show (4*k+4) / 4 = k + 1 by omega]
+  · intro h
+    have v := h 1 (by decide)
+    norm_num at v
+theorem specialize500 (a : ℕ → ℝ) (h : ∀ k : ℕ, a (4*k+4) = (-4 : ℝ)^(k+1)) :
+    a 2004 = (-4 : ℝ)^501 := h 500

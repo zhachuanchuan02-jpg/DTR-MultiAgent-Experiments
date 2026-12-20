@@ -1,0 +1,61 @@
+test_960_resume_and_two_reductions (check_expansion.Expansion) ... SYNTHETIC expansion · 960 retained · 49+23 · 11224 unique formal seats · L1-L4 aligned
+ok
+test_complete_legacy_exclusions (check_expansion.Expansion) ... ok
+test_deficits_and_exhaustion (check_expansion.Expansion) ... ok
+test_historical_forecast_not_reinterpreted (check_expansion.Expansion) ... ok
+test_limits_and_closed_gate (check_expansion.Expansion) ... ok
+test_material_and_shield (check_expansion.Expansion) ... ok
+test_new_budget_keeps_baseline_margin_and_hard_stop (check_expansion.Expansion) ... ok
+test_window_change_requires_explicit_authorization (check_expansion.Expansion) ... ok
+test_all_fresh_cap (check_failures.FailureTests) ... ok
+test_budget_and_baseline_recovery (check_failures.FailureTests) ... ok
+test_exclusive_and_symlink (check_failures.FailureTests) ... ok
+test_insufficient_pool_terminates (check_failures.FailureTests) ... ok
+test_intent_without_receipt (check_failures.FailureTests) ... ok
+test_lean_interruption_no_repurchase (check_failures.FailureTests) ... ok
+test_limit_three_extra (check_failures.FailureTests) ... ok
+test_malformed_heartbeat (check_failures.FailureTests) ... ok
+test_multiple_429_and_drain (check_failures.FailureTests) ... ok
+test_partial_round_and_tamper (check_failures.FailureTests) ... ok
+test_resource_timeouts_mandatory_l3 (check_failures.FailureTests) ... ok
+test_short_window_no_smoke (check_failures.FailureTests) ... ok
+test_stop_after_failed_delivery (check_failures.FailureTests) ... ok
+test_unregistered_event_and_negative_flip (check_failures.FailureTests) ... ok
+test_wave2_requires_checkpoint (check_failures.FailureTests) ... ok
+test_window_changed_midflight (check_failures.FailureTests) ... ok
+test_offline_freeze_and_dry (check_full.FullProcess) ... SYNTHETIC dry-run wave1 · S=103 · 5144 formal opportunities · plan 3f51cd6e4779247a750677997897fcc3f5e32186005b2a3992eab97add31acec · 0 calls · 0 state changes
+SYNTHETIC dry-run wave2 · S=103 · 5760 formal opportunities · plan 3f51cd6e4779247a750677997897fcc3f5e32186005b2a3992eab97add31acec · 0 calls · 0 state changes
+SYNTHETIC dry-run all · S=103 · 10904 formal opportunities · plan 3f51cd6e4779247a750677997897fcc3f5e32186005b2a3992eab97add31acec · 0 calls · 0 state changes
+ok
+test_two_waves_vs_interrupted_all (check_full.FullProcess) ... split 10904 unique seats, 2 windows; full four-layer synthetic audit
+SYNTHETIC evidence tests/synthetic/f23cf2e7e95c85a7
+all · interrupted half-round + resume, identical per-seat semantic signature 241c05698d5ccfb4e542532bc048c692de0b3d64c41d3cea8308c5f1ff6b3439
+ok
+test_baseline_and_independent_plan (check_units.DesignTests) ... ok
+test_host_boundary (check_units.DesignTests) ... ok
+test_replacement_keeps_real_domain (check_units.DesignTests) ... ok
+test_sample_paths (check_units.DesignTests) ... ok
+test_bad_logs (check_units.EventTests) ... ok
+test_four_resident_lean_workers (check_units.EventTests) ... Lean 4.33.1 ready 1 / 4
+Lean 4.33.1 ready 2 / 4
+Lean 4.33.1 ready 3 / 4
+Lean 4.33.1 ready 4 / 4
+ok
+test_heartbeat_thread_only (check_units.EventTests) ... ok
+test_reconnected_delivery (check_units.EventTests) ... ok
+test_recovered_429_does_not_exhaust_retries (check_units.EventTests) ... ok
+test_window_boundaries (check_units.EventTests) ... ok
+test_worker_timeout_reap_and_restart (check_units.EventTests) ... ok
+test_disclosures (check_units.ProtocolTests) ... ok
+test_lean_real_positive_negative_and_dependencies (check_units.ProtocolTests) ... ok
+test_marker_grammar (check_units.ProtocolTests) ... ok
+test_visibility_isolation_and_no_clearing_twice (check_units.ProtocolTests) ... ok
+test_ancestor_and_budget_censoring (check_units.StatTests) ... ok
+test_statistics (check_units.StatTests) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 2422.196s
+
+OK
+Lean workers reaped 6 remaining 0
+PASS · synthetic only · real dispatches 0 · qualification 5c58c7094a03f8dcbe5db0f0ab9d019fce0a7b3e0bac8384559eb37d54143434

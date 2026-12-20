@@ -1,0 +1,65 @@
+%% F1122 alg
+let t := Polynomial.C (1/6:ℝ)*P
+refine ⟨4,by decide,![(t+1),(t-1),-t,-t],?_⟩
+simp [Fin.sum_univ_succ]
+have he : 6*t=P := by
+  unfold t
+  rw [← mul_assoc,← Polynomial.C_ofNat 6,← Polynomial.C_mul]
+  norm_num
+linear_combination -he
+%% F3594 dis
+let a := Real.sqrt 5
+have ha : a^2=5 := Real.sq_sqrt (by norm_num)
+have he : {x : ℝ | ∃ y, x^2=x+y+4 ∧ y^2=y-15*x+36} = {2,-1+a,-1-a} := by
+  ext x
+  simp only [Set.mem_setOf_eq,Set.mem_insert_iff,Set.mem_singleton_iff]
+  constructor
+  · rintro ⟨y,h1,h2⟩
+    rw [show y=x^2-x-4 by linarith] at h2
+    have h : (x-2)^2*(x+1-a)*(x+1+a)=0 := by linear_combination h2-(x-2)^2*ha
+    simp only [mul_eq_zero,pow_eq_zero_iff (by decide : 2≠0)] at h
+    rcases h with (h|h)|h
+    · left;linarith
+    · right;left;linarith
+    · right;right;linarith
+  · rintro (rfl|rfl|rfl)
+    · exact ⟨-2,by norm_num⟩
+    · refine ⟨3-3*a,?_⟩;constructor <;> nlinarith
+    · refine ⟨3+3*a,?_⟩;constructor <;> nlinarith
+rw [he,finsum_mem_insert _ (by simp only [Set.mem_insert_iff,Set.mem_singleton_iff];push Not;constructor <;> nlinarith) (by simp),
+  finsum_mem_insert _ (by simp only [Set.mem_singleton_iff];intro h;nlinarith) (by simp),finsum_mem_singleton]
+ring
+%% F3113 dis
+let s := ((Finset.Icc 1 19).powersetCard 3).filter (fun t : Finset ℕ => 4 ∣ ∑ i ∈ t, i)
+have h : {t : Finset ℕ | t ⊆ Finset.Icc 1 19 ∧ t.card=3 ∧ 4 ∣ ∑ i ∈ t, i} = (s:Set _) := by
+  ext t
+  simp only [s,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter, Finset.mem_powersetCard,and_assoc]
+rw [h,Set.ncard_coe_finset]
+decide +kernel
+%% F3601 dis
+let s := ((Finset.range 24) ×ˢ (Finset.range 60)).filter (fun t => t.1+t.2<60)
+let g : ℕ × ℕ → Fin 3 → ℕ := fun p => ![p.1,p.2,p.1+p.2]
+have inj : Function.Injective g := by
+  intro a b h
+  exact Prod.ext (congrFun h 0) (congrFun h 1)
+have he : {t : Fin 3 → ℕ | t 0 ≤ 23 ∧ t 1 ≤ 59 ∧ t 2 ≤ 59 ∧ t 0 + t 1 = t 2} = ↑(s.image g) := by
+  ext t
+  simp only [s,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_image,Finset.mem_filter,Finset.mem_product,Finset.mem_range]
+  constructor
+  · rintro ⟨h1,h2,h3,he⟩
+    refine ⟨(t 0,t 1),by dsimp;omega,?_⟩
+    funext i
+    fin_cases i <;> simp [g,he]
+  · rintro ⟨⟨x,y⟩,⟨⟨hx,hy⟩,hs⟩,rfl⟩
+    simp [g] at *
+    omega
+rw [he,Set.ncard_coe_finset,Finset.card_image_of_injective _ inj]
+decide +kernel
+%% F4884 dis
+let s := (Finset.univ : Finset (Fin 4 → Fin 6)).filter (fun r => ∃ i : Fin 6, 3 ≤ (Finset.univ.filter (fun j => r j=i)).card)
+have he : {r : Fin 4 → Fin 6 | ∃ i, {j | r j = i}.ncard ≥ 3} = (s : Set _) := by
+  ext r
+  have ht (i : Fin 6) : {j | r j=i} = ↑(Finset.univ.filter (fun j => r j=i)) := by ext;simp
+  simp only [s,Set.mem_setOf_eq,ht,Set.ncard_coe_finset,Finset.mem_coe,Finset.mem_filter,Finset.mem_univ,true_and,ge_iff_le]
+rw [Nat.card_coe_set_eq,he,Set.ncard_coe_finset,show s.card=126 by decide +kernel]
+norm_num

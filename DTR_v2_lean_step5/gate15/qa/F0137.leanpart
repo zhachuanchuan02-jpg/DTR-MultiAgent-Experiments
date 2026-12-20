@@ -1,0 +1,13 @@
+  have m : Set.MapsTo (fun i : ℕ => (i-1)/2) (s : Set ℕ) (Finset.range 50 : Set ℕ) := by
+    intro i hi
+    have hj := Finset.mem_Icc.mp (h₀ hi)
+    exact Finset.mem_range.mpr (show (i-1)/2 < 50 by omega)
+  obtain ⟨x,hx,y,hy,ne,hxy⟩ := Finset.exists_ne_map_eq_of_card_lt_of_maps_to
+    (s := s) (t := Finset.range 50) (by rw [Finset.card_range,h₁]; decide) m
+  refine ⟨x,hx,y,hy,ne,?_⟩
+  have ax := Finset.mem_Icc.mp (h₀ hx)
+  have ay := Finset.mem_Icc.mp (h₀ hy)
+  change (x-1)/2 = (y-1)/2 at hxy
+  rcases (show y = x + 1 ∨ x = y + 1 by omega) with rfl|rfl
+  · rw [Nat.coprime_self_add_right]; simp
+  · rw [Nat.coprime_self_add_left]; simp

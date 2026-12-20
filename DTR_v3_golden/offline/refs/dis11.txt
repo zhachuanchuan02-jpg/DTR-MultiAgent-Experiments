@@ -1,0 +1,98 @@
+%% F0493 dis
+have he (i : Fin 100) : (x i+2)^2-(x i+1)^2=(x i+1)^2-(x i)^2+2 := by ring
+rw [← Finset.sum_sub_distrib]
+simp_rw [he]
+rw [Finset.sum_add_distrib,Finset.sum_sub_distrib,h]
+norm_num
+%% F1841 dis
+have hs : 0 < ∑ i, a i := Finset.sum_pos (fun i _ => ha i) ⟨⟨0,hn⟩,Finset.mem_univ _⟩
+have he := Finset.sq_sum_div_le_sum_sq_div Finset.univ a (g:=fun i => a i + b i) (fun i _ => add_pos (ha i) (hb i))
+rw [Finset.sum_add_distrib,← h] at he
+apply le_trans _ he
+field_simp
+linarith
+%% F0615 dis
+have hz : a 0 = 1 := by linarith [h 0 0 le_rfl]
+have hd (m : ℕ) : a (2*m) = 4*a m - 2*m-3 := by
+  have he := h m 0 (by omega)
+  simp only [Nat.sub_zero,Nat.add_zero,Nat.mul_zero,Nat.cast_zero,hz] at he
+  linarith
+have hs (k : ℕ) : a k = k^2+k+1 := by
+  induction k using Nat.twoStepInduction with
+  | zero => norm_num [hz]
+  | one => norm_num [ha]
+  | more k ih jh =>
+    have ht := h (k+1) 1 (by omega)
+    rw [hd,hd,ha,Nat.add_sub_cancel] at ht
+    push_cast at *
+    linarith
+rw [hs]
+norm_num
+%% F0863 dis
+have ht (a b : ℕ) : 2*(∑ i ∈ Finset.range a, (i+1)*b) = a*(a+1)*b := by
+  induction a with
+  | zero => simp
+  | succ a ih => rw [Finset.sum_range_succ,mul_add,ih];ring
+have ha := ht m n
+have hb := ht (m^3) (n^3)
+rw [h1] at ha
+rw [h2] at hb
+have hl : m ≤ 15 := by nlinarith [Nat.mul_le_mul_left (m*(m+1)) hn]
+have hmn : (m=1 ∧ n=120) ∨ (m=2 ∧ n=40) ∨ (m=3 ∧ n=20) ∨ (m=4 ∧ n=12) ∨ (m=5 ∧ n=8) ∨ (m=15 ∧ n=1) := by
+  interval_cases m <;> norm_num at ha <;> omega
+rcases hmn with ⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩ <;> norm_num at hb
+decide +kernel
+%% F1655 num
+let s : Finset ℕ := {4,5,9,10}
+have he : {a : ℕ | 1≤a ∧ a≤10 ∧ 5 ∣ (a^2014+a^2015)} = ↑s := by
+  ext a
+  simp only [Set.mem_setOf_eq,Finset.mem_coe]
+  by_cases ha : 1≤a ∧ a≤10
+  · obtain ⟨_,_⟩ := ha
+    interval_cases a <;> decide +kernel
+  · simp [s]
+    omega
+rw [he,Set.encard_coe_eq_coe_finsetCard]
+norm_num [s]
+%% F5145 dis
+have aux (s k : ℕ) (hk : 0<k) :
+    min (Nat.floor (x/k)) s = ∑ j ∈ Icc 1 s, (if k*j ≤ x then 1 else 0 : ℕ) := by
+  have he : (Icc 1 s).filter (fun j => k*j ≤ x) = Icc 1 (min (x/k) s) := by
+    ext i
+    rw [mem_filter,mem_Icc,mem_Icc,le_min_iff,Nat.le_div_iff_mul_le hk,mul_comm]
+    tauto
+  rw [← sum_filter,he,sum_const,Nat.card_Icc]
+  simp
+calc
+  _ = ∑ i ∈ Icc 1 n, ∑ j ∈ Icc 1 m, (if i*j ≤ x then 1 else 0 : ℕ) :=
+    sum_congr rfl (fun i hi => aux m i (mem_Icc.mp hi).1)
+  _ = _ := by
+    rw [sum_comm]
+    apply sum_congr rfl
+    intro j hj
+    rw [aux n j (mem_Icc.mp hj).1]
+    exact sum_congr rfl (fun i _ => by rw [mul_comm])
+%% F0691 dis
+have aux (k : ℕ) (hk : k ≤ n) : (k+1:ℝ)*(∏ i ∈ Icc 1 k, (1+a i)) ≥ 2^k*(1+∑ i ∈ Icc 1 k, a i) := by
+  induction k with
+  | zero => norm_num
+  | succ k ih =>
+    have ht := ha (k+1) (by rw [mem_Icc];omega)
+    have hs : (k:ℝ) ≤ ∑ i ∈ Icc 1 k, a i := by
+      have hh : ∑ _i ∈ Icc 1 k, (1:ℝ) ≤ ∑ i ∈ Icc 1 k, a i :=
+        sum_le_sum (fun i hi => ha i (by have := mem_Icc.mp hi;rw [mem_Icc];omega))
+      simpa [Nat.card_Icc] using hh
+    let S := ∑ i ∈ Icc 1 k, a i
+    have h1 : 0 ≤ (k+2:ℝ)*(1+S)-2*(k+1:ℝ) := by unfold S;nlinarith
+    have h2 : 0 ≤ (k+2:ℝ)*(1+S)*(1+a (k+1))-2*(k+1:ℝ)*(1+S+a (k+1)) := by
+      have hg := mul_nonneg h1 (sub_nonneg.mpr ht)
+      unfold S at *
+      linarith
+    rw [prod_Icc_succ_top (by omega),sum_Icc_succ_top (by omega),pow_succ]
+    push_cast
+    apply le_of_mul_le_mul_left _ (show (0:ℝ)<k+1 by positivity)
+    unfold S at h2
+    have ht' : 0 < a (k+1) := by linarith
+    linarith [mul_le_mul_of_nonneg_right (ih (by omega)) (show (0:ℝ) ≤ (k+2)*(1+a (k+1)) by positivity),mul_nonneg (show (0:ℝ)≤2^k by positivity) h2]
+rw [div_mul_eq_mul_div]
+exact (div_le_iff₀ (by positivity)).mpr (by linarith [aux n le_rfl])

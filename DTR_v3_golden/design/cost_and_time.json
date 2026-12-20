@@ -1,0 +1,619 @@
+{
+  "budgets": [
+    {
+      "all_attempts": 34508,
+      "all_calls": 32864,
+      "all_full_prefix_p90_plus_probe": "1829.36",
+      "all_max_affordable_unit": "0.1353",
+      "all_mean_plus_probe": "1088.08",
+      "all_p90_plus_probe": "1745.36",
+      "all_reserve_10": "3470.80",
+      "all_reserve_16": "5541.28",
+      "all_retry_allowance": 1644,
+      "all_topup_10": "0.00",
+      "all_topup_16": "850.28",
+      "arm_equiv": "1250.6667",
+      "arms": 6,
+      "avg_seconds_limit_3": 60.223,
+      "avg_seconds_limit_4": 80.297,
+      "balance_after_reserve": "2149.56",
+      "full_prefix_p90_plus_probe": "891.92",
+      "hard_reserve_at_016": "2541.44",
+      "heldout": 80,
+      "heldout_calls": 6400,
+      "historical_max_plus_probe": "1299.24",
+      "main_calls": 5184,
+      "mean_plus_probe": "507.76",
+      "n": 72,
+      "p90_plus_probe": "807.92",
+      "plan_attempts": 15759,
+      "plan_max_affordable_unit": "0.2964",
+      "plan_reserve_10": "1595.90",
+      "plan_reserve_16": "2541.44",
+      "plan_topup_10": "0.00",
+      "plan_topup_16": "0.00",
+      "prefix_calls": 2560,
+      "repeat_calls": 864,
+      "repeats": 12,
+      "retry_allowance": 751,
+      "stage2_candidates": 320,
+      "standby_attempts": 202,
+      "standby_calls": 192,
+      "tier": "A",
+      "total_calls": 15008,
+      "whole_416_full_prefix_p90_plus_probe": "1840.70",
+      "whole_416_max_affordable_unit": "0.1345",
+      "whole_416_mean_plus_probe": "1094.32",
+      "whole_416_p90_plus_probe": "1755.44",
+      "whole_416_reserve_10": "3491.00",
+      "whole_416_reserve_16": "5573.60",
+      "whole_416_topup_10": "0.00",
+      "whole_416_topup_16": "882.60"
+    },
+    {
+      "all_attempts": 34508,
+      "all_calls": 32864,
+      "all_full_prefix_p90_plus_probe": "1829.36",
+      "all_max_affordable_unit": "0.1353",
+      "all_mean_plus_probe": "1088.08",
+      "all_p90_plus_probe": "1745.36",
+      "all_reserve_10": "3470.80",
+      "all_reserve_16": "5541.28",
+      "all_retry_allowance": 1644,
+      "all_topup_10": "0.00",
+      "all_topup_16": "850.28",
+      "arm_equiv": "1538.6667",
+      "arms": 6,
+      "avg_seconds_limit_3": 42.971,
+      "avg_seconds_limit_4": 57.294,
+      "balance_after_reserve": "1568.92",
+      "full_prefix_p90_plus_probe": "1073.36",
+      "hard_reserve_at_016": "3122.08",
+      "heldout": 80,
+      "heldout_calls": 6400,
+      "historical_max_plus_probe": "1565.43",
+      "main_calls": 8640,
+      "mean_plus_probe": "620.08",
+      "n": 120,
+      "p90_plus_probe": "989.36",
+      "plan_attempts": 19388,
+      "plan_max_affordable_unit": "0.2409",
+      "plan_reserve_10": "1958.80",
+      "plan_reserve_16": "3122.08",
+      "plan_topup_10": "0.00",
+      "plan_topup_16": "0.00",
+      "prefix_calls": 2560,
+      "repeat_calls": 864,
+      "repeats": 12,
+      "retry_allowance": 924,
+      "stage2_candidates": 320,
+      "standby_attempts": 202,
+      "standby_calls": 192,
+      "tier": "B",
+      "total_calls": 18464,
+      "whole_416_full_prefix_p90_plus_probe": "1840.70",
+      "whole_416_max_affordable_unit": "0.1345",
+      "whole_416_mean_plus_probe": "1094.32",
+      "whole_416_p90_plus_probe": "1755.44",
+      "whole_416_reserve_10": "3491.00",
+      "whole_416_reserve_16": "5573.60",
+      "whole_416_topup_10": "0.00",
+      "whole_416_topup_16": "882.60"
+    },
+    {
+      "all_attempts": 43479,
+      "all_calls": 41408,
+      "all_full_prefix_p90_plus_probe": "2277.92",
+      "all_max_affordable_unit": "0.1074",
+      "all_mean_plus_probe": "1365.76",
+      "all_p90_plus_probe": "2193.92",
+      "all_reserve_10": "4367.90",
+      "all_reserve_16": "6976.64",
+      "all_retry_allowance": 2071,
+      "all_topup_10": "0.00",
+      "all_topup_16": "2285.64",
+      "arm_equiv": "1850.6667",
+      "arms": 8,
+      "avg_seconds_limit_3": 32.794,
+      "avg_seconds_limit_4": 43.725,
+      "balance_after_reserve": "939.96",
+      "full_prefix_p90_plus_probe": "1269.92",
+      "hard_reserve_at_016": "3751.04",
+      "heldout": 80,
+      "heldout_calls": 6400,
+      "historical_max_plus_probe": "1853.81",
+      "main_calls": 11520,
+      "mean_plus_probe": "741.76",
+      "n": 120,
+      "p90_plus_probe": "1185.92",
+      "plan_attempts": 23319,
+      "plan_max_affordable_unit": "0.2003",
+      "plan_reserve_10": "2351.90",
+      "plan_reserve_16": "3751.04",
+      "plan_topup_10": "0.00",
+      "plan_topup_16": "0.00",
+      "prefix_calls": 2560,
+      "repeat_calls": 1728,
+      "repeats": 18,
+      "retry_allowance": 1111,
+      "stage2_candidates": 320,
+      "standby_attempts": 202,
+      "standby_calls": 192,
+      "tier": "C",
+      "total_calls": 22208,
+      "whole_416_full_prefix_p90_plus_probe": "2289.26",
+      "whole_416_max_affordable_unit": "0.1069",
+      "whole_416_mean_plus_probe": "1372.00",
+      "whole_416_p90_plus_probe": "2204.00",
+      "whole_416_reserve_10": "4388.10",
+      "whole_416_reserve_16": "7008.96",
+      "whole_416_topup_10": "0.00",
+      "whole_416_topup_16": "2317.96"
+    }
+  ],
+  "independent_p50": {
+    "240": {
+      "balanced": 0.09236715784944101,
+      "total": 0.5257248029146796
+    },
+    "264": {
+      "balanced": 0.4209258607910448,
+      "total": 0.9381354170909444
+    },
+    "288": {
+      "balanced": 0.7726110067492923,
+      "total": 0.9980954054882227
+    },
+    "320": {
+      "balanced": 0.9638679588057327,
+      "total": 0.9999973378435596
+    },
+    "336": {
+      "balanced": 0.98797866015439,
+      "total": 0.9999999504423124
+    }
+  },
+  "main_hours": {
+    "A": {
+      "optimized": {
+        "1": {
+          "maximum": 15.279,
+          "mean": 14.804,
+          "p90": 15.051
+        },
+        "3": {
+          "maximum": 5.234,
+          "mean": 5.03,
+          "p90": 5.128
+        },
+        "4": {
+          "maximum": 4.128,
+          "mean": 3.93,
+          "p90": 4.024
+        }
+      },
+      "optimized_slow": {
+        "1": {
+          "maximum": 17.72,
+          "mean": 17.174,
+          "p90": 17.458
+        },
+        "3": {
+          "maximum": 6.07,
+          "mean": 5.834,
+          "p90": 5.947
+        },
+        "4": {
+          "maximum": 4.786,
+          "mean": 4.558,
+          "p90": 4.666
+        }
+      },
+      "stress": {
+        "1": {
+          "maximum": 22.589,
+          "mean": 21.996,
+          "p90": 22.304
+        },
+        "3": {
+          "maximum": 7.728,
+          "mean": 7.454,
+          "p90": 7.585
+        },
+        "4": {
+          "maximum": 6.057,
+          "mean": 5.794,
+          "p90": 5.925
+        }
+      },
+      "v2": {
+        "1": {
+          "maximum": 19.517,
+          "mean": 19.042,
+          "p90": 19.288
+        },
+        "3": {
+          "maximum": 6.671,
+          "mean": 6.447,
+          "p90": 6.556
+        },
+        "4": {
+          "maximum": 5.215,
+          "mean": 5.0,
+          "p90": 5.106
+        }
+      }
+    },
+    "B": {
+      "optimized": {
+        "1": {
+          "maximum": 21.346,
+          "mean": 20.743,
+          "p90": 21.042
+        },
+        "3": {
+          "maximum": 7.213,
+          "mean": 7.002,
+          "p90": 7.12
+        },
+        "4": {
+          "maximum": 5.598,
+          "mean": 5.401,
+          "p90": 5.494
+        }
+      },
+      "optimized_slow": {
+        "1": {
+          "maximum": 24.758,
+          "mean": 24.064,
+          "p90": 24.407
+        },
+        "3": {
+          "maximum": 8.366,
+          "mean": 8.123,
+          "p90": 8.259
+        },
+        "4": {
+          "maximum": 6.491,
+          "mean": 6.264,
+          "p90": 6.371
+        }
+      },
+      "stress": {
+        "1": {
+          "maximum": 31.575,
+          "mean": 30.82,
+          "p90": 31.194
+        },
+        "3": {
+          "maximum": 10.65,
+          "mean": 10.386,
+          "p90": 10.541
+        },
+        "4": {
+          "maximum": 8.24,
+          "mean": 7.979,
+          "p90": 8.107
+        }
+      },
+      "v2": {
+        "1": {
+          "maximum": 27.285,
+          "mean": 26.682,
+          "p90": 26.981
+        },
+        "3": {
+          "maximum": 9.202,
+          "mean": 8.987,
+          "p90": 9.108
+        },
+        "4": {
+          "maximum": 7.107,
+          "mean": 6.892,
+          "p90": 6.992
+        }
+      }
+    },
+    "C": {
+      "optimized": {
+        "1": {
+          "maximum": 27.898,
+          "mean": 27.218,
+          "p90": 27.56
+        },
+        "3": {
+          "maximum": 9.443,
+          "mean": 9.189,
+          "p90": 9.305
+        },
+        "4": {
+          "maximum": 7.306,
+          "mean": 7.055,
+          "p90": 7.169
+        }
+      },
+      "optimized_slow": {
+        "1": {
+          "maximum": 32.357,
+          "mean": 31.575,
+          "p90": 31.969
+        },
+        "3": {
+          "maximum": 10.952,
+          "mean": 10.659,
+          "p90": 10.793
+        },
+        "4": {
+          "maximum": 8.472,
+          "mean": 8.183,
+          "p90": 8.314
+        }
+      },
+      "stress": {
+        "1": {
+          "maximum": 41.282,
+          "mean": 40.432,
+          "p90": 40.86
+        },
+        "3": {
+          "maximum": 13.965,
+          "mean": 13.631,
+          "p90": 13.787
+        },
+        "4": {
+          "maximum": 10.766,
+          "mean": 10.435,
+          "p90": 10.578
+        }
+      },
+      "v2": {
+        "1": {
+          "maximum": 35.68,
+          "mean": 35.0,
+          "p90": 35.342
+        },
+        "3": {
+          "maximum": 12.065,
+          "mean": 11.795,
+          "p90": 11.927
+        },
+        "4": {
+          "maximum": 9.29,
+          "mean": 9.018,
+          "p90": 9.133
+        }
+      }
+    }
+  },
+  "other_stages_hours": {
+    "heldout": {
+      "1": {
+        "maximum": 14.664,
+        "mean": 14.204,
+        "p90": 14.418
+      },
+      "3": {
+        "maximum": 4.981,
+        "mean": 4.796,
+        "p90": 4.874
+      },
+      "4": {
+        "maximum": 3.738,
+        "mean": 3.618,
+        "p90": 3.683
+      }
+    },
+    "probe_maximum": {
+      "1": {
+        "maximum": 0.791,
+        "mean": 0.704,
+        "p90": 0.75
+      },
+      "3": {
+        "maximum": 0.307,
+        "mean": 0.264,
+        "p90": 0.286
+      },
+      "4": {
+        "maximum": 0.247,
+        "mean": 0.209,
+        "p90": 0.223
+      }
+    }
+  },
+  "probe": [
+    {
+      "dead_max": 0,
+      "full_prefix_p90": "6.30",
+      "mean": "2.60",
+      "p90": "4.20",
+      "prefix_unsolved": 0,
+      "required_for_pilot_gate": false,
+      "total_calls": 80
+    },
+    {
+      "dead_max": 0,
+      "full_prefix_p90": "7.56",
+      "mean": "3.38",
+      "p90": "5.46",
+      "prefix_unsolved": 1,
+      "required_for_pilot_gate": false,
+      "total_calls": 104
+    },
+    {
+      "dead_max": 0,
+      "full_prefix_p90": "8.82",
+      "mean": "4.16",
+      "p90": "6.72",
+      "prefix_unsolved": 2,
+      "required_for_pilot_gate": false,
+      "total_calls": 128
+    },
+    {
+      "dead_max": 0,
+      "full_prefix_p90": "10.08",
+      "mean": "4.94",
+      "p90": "7.98",
+      "prefix_unsolved": 3,
+      "required_for_pilot_gate": false,
+      "total_calls": 152
+    },
+    {
+      "dead_max": 0,
+      "full_prefix_p90": "11.34",
+      "mean": "5.72",
+      "p90": "9.24",
+      "prefix_unsolved": 4,
+      "required_for_pilot_gate": false,
+      "total_calls": 176
+    },
+    {
+      "dead_max": 1,
+      "full_prefix_p90": "12.60",
+      "mean": "6.50",
+      "p90": "10.50",
+      "prefix_unsolved": 5,
+      "required_for_pilot_gate": true,
+      "total_calls": 200
+    },
+    {
+      "dead_max": 1,
+      "full_prefix_p90": "13.86",
+      "mean": "7.28",
+      "p90": "11.76",
+      "prefix_unsolved": 6,
+      "required_for_pilot_gate": true,
+      "total_calls": 224
+    },
+    {
+      "dead_max": 1,
+      "full_prefix_p90": "15.12",
+      "mean": "8.06",
+      "p90": "13.02",
+      "prefix_unsolved": 7,
+      "required_for_pilot_gate": true,
+      "total_calls": 248
+    },
+    {
+      "dead_max": 1,
+      "full_prefix_p90": "16.38",
+      "mean": "8.84",
+      "p90": "14.28",
+      "prefix_unsolved": 8,
+      "required_for_pilot_gate": true,
+      "total_calls": 272
+    },
+    {
+      "dead_max": 1,
+      "full_prefix_p90": "17.64",
+      "mean": "9.62",
+      "p90": "15.54",
+      "prefix_unsolved": 9,
+      "required_for_pilot_gate": true,
+      "total_calls": 296
+    },
+    {
+      "dead_max": 2,
+      "full_prefix_p90": "18.90",
+      "mean": "10.40",
+      "p90": "16.80",
+      "prefix_unsolved": 10,
+      "required_for_pilot_gate": true,
+      "total_calls": 320
+    }
+  ],
+  "risk_by_percent": {
+    "30": {
+      "balanced": 7.039501044901728e-05,
+      "total": 0.0024301593937669573
+    },
+    "35": {
+      "balanced": 0.016578781774974558,
+      "total": 0.18934105253699973
+    },
+    "40": {
+      "balanced": 0.25981131364760685,
+      "total": 0.8339019568094601
+    },
+    "45": {
+      "balanced": 0.7441875858748972,
+      "total": 0.9972006466124144
+    },
+    "50": {
+      "balanced": 0.9638679588057327,
+      "total": 0.9999973378435596
+    },
+    "55": {
+      "balanced": 0.9977372594093495,
+      "total": 0.9999999998854303
+    }
+  },
+  "settings": {
+    "balance_assumed": 4691,
+    "conditional_unit_caps": [
+      ".10",
+      ".16"
+    ],
+    "per_bucket_retry_fraction": 0.05,
+    "prefix_rounds": 2,
+    "probe_reserved": 20,
+    "replicates": 160,
+    "seats": 4,
+    "seed_base": 20261214,
+    "suffix_rounds": 3
+  },
+  "v2": {
+    "cost": {
+      "maximum": 0.92429932,
+      "mean": 0.39194238,
+      "median": 0.39160129,
+      "n": 454,
+      "p90": 0.6262346
+    },
+    "cost_detail": {
+      "prefix": {
+        "maximum": 0.92429932,
+        "mean": 0.38978286,
+        "median": 0.3729688,
+        "n": 70,
+        "p90": 0.64179256
+      },
+      "suffix": {
+        "maximum": 0.91810395,
+        "mean": 0.39233604,
+        "median": 0.39416292,
+        "n": 384,
+        "p90": 0.62461378
+      }
+    },
+    "inputs": {
+      "calls.csv": "c326e52ae27654aa61135338817eb086a36da6767b0c113e9aa6a18161b860d2",
+      "cost_by_arm.csv": "a35d65210fbb9b5acffad377d57a65a0f9863667eea2e60c0a63936368b67c47"
+    },
+    "non_response_overhead_s_per_round": 12.088951541850221,
+    "per_call": {
+      "maximum": 0.08784092,
+      "mean": 0.03266187,
+      "median": 0.02773992,
+      "n": 5448,
+      "p90": 0.06330032
+    },
+    "round_s": {
+      "prefix": {
+        "maximum": 43.25,
+        "mean": 17.35108571,
+        "median": 14.7645,
+        "n": 210,
+        "p90": 32.0146
+      },
+      "suffix": {
+        "maximum": 53.143,
+        "mean": 19.91338281,
+        "median": 18.2935,
+        "n": 1152,
+        "p90": 34.5681
+      }
+    },
+    "wall_s": 43049.097
+  }
+}

@@ -1,0 +1,131 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>文献、证据与预算 · 多智能体团队重组</title>
+<style>
+:root{font:15px/1.65 "PingFang SC","Noto Sans CJK SC","Microsoft YaHei",Arial,sans-serif;color:#162f41;background:#f4f6f4;--teal:#00675e;--red:#a24a25;--line:#d1dcd8}
+*{box-sizing:border-box}body,h1,h2,h3,p,dl,dd{margin:0} .wrap{width:min(1160px,92%);margin:0 auto}
+a{color:var(--teal);text-underline-offset:4px}header{background:#173b48;color:white;padding:32px 0 0}
+header a{color:#bde6dc} .brand{color:#a8d7cf;font:600 12px Arial;display:flex;justify-content:space-between;align-items:center;gap:1em;letter-spacing:1.6px}
+h1{font-size:clamp(25px,4vw,35px);letter-spacing:.02em;margin:13px 0 5px} .deck{color:#d5e4e4;max-width:62em;font-size:14px}
+nav{display:flex;gap:4px;margin-top:22px}nav a{color:#d8e7e6;padding:.6em 1.25em;border-bottom:4px solid transparent;text-decoration:none;font-weight:600;white-space:nowrap}
+nav a[aria-current]{border-color:#5ac8b5;color:white;background:#ffffff12}nav a:hover{background:#ffffff0e}
+main{padding:24px 0 58px} .tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:18px 0}
+input,select,button{font:inherit;border:1px solid #bccac6;background:white;padding:8px 11px;color:inherit;border-radius:6px;min-width:0}
+input{width:min(390px,100%)}button,summary{cursor:pointer} button:hover{border-color:var(--teal)}
+:focus-visible{outline:3px solid #cb8e3b;outline-offset:3px}#count{margin-left:auto;font-weight:600;color:#22635d;font-variant-numeric:tabular-nums}
+#note{padding:11px 15px;border-left:3px solid #448a7b;background:#e6f0ed;color:#34545a}
+details{background:white;border:1px solid var(--line);border-radius:8px;margin-bottom:9px;overflow:hidden}
+summary{list-style:none;display:grid;grid-template-columns:74px minmax(160px,1.3fr) minmax(144px,1.75fr) 20px;align-items:center;gap:14px;padding:15px 18px}
+summary::-webkit-details-marker{display:none}summary:after{content:"＋";font-size:19px;color:var(--teal)}details[open]>summary:after{content:"−"}details[open]>summary{background:#f6fbf9;border-bottom:1px solid var(--line)}
+summary:hover{background:#f5faf9}.tag{display:inline-block;color:#006159;background:#e4f2ec;padding:3px 7px;font-size:12px;font-weight:650;justify-self:start;border-radius:4px}
+.tag.warn{background:#faeae2;color:#964124}.name{font-weight:650;color:#133749;overflow-wrap:anywhere}.small{color:#526673;font-size:13.5px;overflow-wrap:anywhere}
+.inner{padding:16px 20px 19px}.inner>p{margin-bottom:12px}dl{display:grid;grid-template-columns:1fr 1fr 1fr;gap:11px 26px}dl>div{min-width:0}dt{font-size:12px;color:#5c717a}dd{overflow-wrap:anywhere}
+.jump{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:17px;font-size:14px}.muted{font-size:13px;color:#5d7077}.muted a{margin-left:1em}
+.amarker{display:grid;grid-template-columns:95px 67px 1fr;gap:12px;border-top:1px solid #dfe8e5;align-items:start;padding:8px 0;font-size:14px}
+.amarker.ok{font-weight:600;color:#065f55}.ams-header{font-weight:650;margin:16px 0 5px}
+.numbers{display:grid;grid-template-columns:repeat(4,1fr);margin:16px 0;gap:10px}
+.numbers>div{background:white;padding:14px 20px;border:1px solid var(--line);border-radius:7px}
+.numbers b{display:block;color:#174c55;font:600 25px/1.45 Arial}
+.parameters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;background:white;padding:20px;border:1px solid var(--line);border-radius:8px;margin-top:18px}
+.parameters label{font-size:13px;font-weight:550}.parameters input,.parameters select{width:100%;margin-top:5px}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:right;border:1px solid var(--line);background:white;white-space:nowrap;font-variant-numeric:tabular-nums}
+td,th{padding:12px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}th{background:#214656;color:white;font-size:13.5px}tr:nth-child(even){background:#edf4f1}
+.warning{color:var(--red);margin:14px 0}.reset{font-size:14px;background:#e3efed;align-self:end}footer{margin-top:25px;color:#526b6e;font-size:13px;border-top:1px solid var(--line);padding-top:14px} [hidden]{display:none!important}
+@media(max-width:720px){header{padding-top:21px}.wrap{width:92%}.brand{font-size:10px}.deck{font-size:13px}nav{gap:0;justify-content:space-between}nav a{padding:9px 4px;font-size:14px}main{padding-top:17px}.tools{gap:8px}.tools input{width:100%}.tools select{max-width:64%}
+summary{grid-template-columns:66px 1fr 14px;gap:5px;padding:13px}.small{grid-area:2/1/3/3}.name{font-size:14px}summary:after{grid-area:1/3/2/4}dl,.numbers,.parameters{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.inner{padding:12px;font-size:14px}.amarker{grid-template-columns:66px 48px 1fr;gap:4px;font-size:13px}.numbers>div{padding:9px 10px}.numbers b{font-size:21px}.parameters{padding:12px}.parameters label{font-size:12px}.parameters input,.parameters select{font-size:15px}
+}
+</style></head><body>
+<header><div class="wrap"><div class="brand"><span>DTR　/　RESEARCH INDEX　1.0</span><span>2026.12.14</span></div>
+<h1>团队重组的证据与预算</h1>
+<p class="deck">展开一条记录可查干预、原文和核读范围。页面可离线检索，外部文献链接需联网。</p>
+<nav aria-label="索引页签"><a href="#matrix">查重矩阵</a><a href="#sources">文献来源</a><a href="#ams">AMS 逐题</a><a href="#budget">费用试算</a></nav></div></header>
+<main class="wrap"><p id="note"></p><div class="tools" id="tools"><input type="search" aria-label="搜索记录" id="search"><select id="filter" aria-label="筛选范围"></select><button id="reset">清除</button><span id="count" role="status" aria-live="polite"></span></div>
+<div id="results"></div><footer>检索和核验截至 2026 年 12 月 14 日。文献条目含同一项目不同版本，AMS 标签仅对应仓库判据。所有新研究费用均为假设情景。</footer>
+<noscript>请在允许本地 JavaScript 的浏览器打开。也可直接查阅研究包内的 CSV。</noscript></main>
+<script>
+'use strict';
+const data=__DATA__;
+const node=(tag,txt='',cl='')=>{const e=document.createElement(tag);e.textContent=String(txt);if(cl)e.className=cl;return e};
+const $=s=>document.querySelector(s),output=$('#results'),q=$('#search'),scope=$('#filter');
+let page='matrix';
+const config={
+matrix:['共 26 条先例或相邻设计记录，另列本项目。A2 指直接操纵成员或其历史的局部先例，B 为近邻机制，C 为理论和方法。带问号或待核的条目仅作风险提醒。','搜索作者、剂量、冻结或记忆处理',['全部类别','A2 · 直接相关','B · 机制相关','C · 理论与方法','待核','本方案']],
+sources:['来源清单记录文献版本、出版信息和核读范围。同一项目可有多个版本或入口。获得 PDF 不表示通读全文。','搜索题名、作者、论文号或版本',['全部来源','A2 · 直接相关','B · 机制相关','C · 理论与方法','未留存 PDF','有 PDF 指纹']],
+ams:['每题按仓库档案列序排列，序号不等于墙钟先后。候选比对覆盖全部 86 次开工派单，复核时见过仓库标签，未认证数学证明。','搜索题号、节点、公式或排除理由',['全部题目','最终未通过','当时接受且相符','仅补判后通过','首项即相符','9 月开发集','10 月筛选集']],
+budget:['调整假设后实时重算单设备串行费用。页内没有推理、购买或网络请求。预算不计人工、独立 CPU、存储、额外重试与税费。','',[]]};
+const money=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'});
+const fmt=n=>Number(n).toLocaleString('en-US');
+function anchor(url,label){if(!/^https?:\/\/[^\s]+$/.test(url))return node('span',url,'muted');const l=node('a',label);l.href=url;l.target='_blank';l.rel='noopener noreferrer';return l}
+function jump(d,list){const p=node('div','','jump');for(const [u,t] of list)if(u)p.append(anchor(u,t));d.append(p)}
+function fields(d,pairs){const dl=node('dl');for(const [k,v] of pairs){let cell=node('div');cell.append(node('dt',k),node('dd',v||'未核实'));dl.append(cell)}d.append(dl)}
+function card(tag,title,info,warn){
+ const d=node('details'),bar=node('summary'),b=node('div','','inner');bar.append(node('span',tag,'tag'+(warn?' warn':'')),node('span',title,'name'),node('span',info,'small'));d.append(bar,b);output.append(d);return b
+}
+function matrix(a){const u=a.class,b=card(u,a.source+'　·　'+a.dose,a.coverage_or_gap,u.includes('待核'));fields(b,[['作用单位',a.unit],['触发条件',a.trigger],['冻结状态',a.frozen_state],['固定人数',a.fixed_N],['模型',a.model],['角色',a.roles],['私有记录',a.private_history],['共享记录',a.shared_state],['预算控制',a.cost_axis],['评价终点',a.endpoint],['核查位置',a.reading]]);
+ if(u!=='设计')jump(b,[[a.locator,'查看原始入口 ↗']]);else b.append(node('p','详见报告第 3、4 部分。','muted'))}
+function source(a){
+ let b=card(a.classification,a.title,a.authors+'　·　'+a.copy,a.classification.includes('?'));
+ b.append(node('p','核读范围　'+a.reading_scope));
+ fields(b,[['首版或所查版本',a.first_or_edition],['最近核到',a.latest_seen],['发表状态',a.publication_check],['本报告位置',a.section],['PDF 页数',a.pdf_pages||'未留存'],['索引键',a.key]]);
+ jump(b,[[a.source,'来源 ↗'],[a.published_or_related,'相关版本 ↗'],[a.code_or_data,'代码或数据 ↗']]);
+}
+const allNotes=a=>data.comments.filter(r=>r.month===a.month&&r.problem===a.problem);
+function problem(a){
+ let why=a.live_match==='1'?'当时已接受':a.solved==='1'?'补判后通过':a.verdict==='gap'?'有缺口':'未完成';
+ let b=card(why,a.month+' 月 / '+a.problem+'　·　第 '+a.match_order+' / '+a.teams+' 项相符', a.node+' → '+a.team+'　·　单体任一次 '+a.lone_any+'　直接四人 '+a.one_team+'　完整 '+a.solved,a.solved==='0');
+ fields(b,[['单体首试 / 任一次',a.lone_first+' / '+a.lone_any],['单体次数',a.lone_n],['完整系统日志费用',money.format(Number(a.usd))],['探索节点数',a.nodes],['仓库比答案',a.grade==='hand'?'人工':'模型'],['相符队自报',a.reported]]);
+ b.append(node('p','候选核对理由 · 共 '+a.teams+' 条','ams-header'));
+ let notes=allNotes(a);for(let r of notes){let ok=r.assigned_equivalent==='1',p=node('div','','amarker'+(ok?' ok':''));p.append(anchor(r.state_url,r.node+'→'+r.team),node('span',ok?'相符':'不符'),node('span',r.basis));b.append(p)}
+ jump(b,[[a.source,'相符队状态 ↗'],[notes[0].answer_source,'题库所列论文 ↗']])
+}
+function filter(){
+ let i=scope.selectedIndex,s=q.value.trim().toLowerCase();output.replaceChildren();
+ const found=data[page].filter(a=>{
+  let values=Object.values(a).join(' ');if(page==='ams')values+=' '+allNotes(a).map(r=>r.node+' '+r.basis).join(' ');
+  if(!values.toLowerCase().includes(s))return false;
+  if(page==='ams')return [true,a.solved==='0',a.live_match==='1',a.live_match==='0'&&a.solved==='1',a.match_order==='1',a.month==='09',a.month==='10'][i];
+  const c=a.class||a.classification;if(i<4)return !i||c.startsWith(['','A2','B','C'][i]);
+  return page==='matrix'?(i===4?c.includes('待核'):c==='设计'):(i===4?!a.pdf_sha256:!!a.pdf_sha256)
+ });
+ $('#count').textContent=found.length+' / '+data[page].length;
+ if(page==='ams'&&found.length){
+  let n=node('div','','numbers');for(let [k,v] of [['所选题目',found.length],['首项相符',found.filter(a=>a.match_order==='1').length],['当时接受且相符',found.filter(a=>a.live_match==='1').length],['补判后合计',found.filter(a=>a.solved==='1').length]]){
+  let c=node('div');c.append(node('b',v),node('span',k,'small'));n.append(c)}output.append(n)
+ }
+ found.forEach(({matrix,sources:source,ams:problem})[page]);
+ if(!found.length)output.append(node('p','没有匹配的记录，可更换关键词或清除筛选。','warning'));
+}
+function budget(){
+ const panel=node('section','','parameters'),totals=node('div','','scroll'),warning=node('p','','warning');
+ const fields=[['每调用输入 token',2200,4096],['每调用输出 token',420,1024],['预填充 token / 秒',1000],['生成 token / 秒',40],['每调用其他秒数',1],['美元 / GPU 小时',1.09]];
+ const inputs=fields.map(([label,v,upper],i)=>{let l=node('label',label),f=node('input');f.type='number';f.min=(i===2||i===3)?'0.0001':'0';f.step='any';f.value=v;if(upper)f.max=upper;f.addEventListener('input',calculate);l.append(f);panel.append(l);return f});
+ let l=node('label','无通信组执行方式'),sel=node('select');
+ for(let t of ['通过检查后用两端拼接','实跑匹配掩码'])sel.append(node('option',t));l.append(sel);panel.append(l);sel.addEventListener('change',calculate);
+ let reset=node('button','恢复基准情景','reset');reset.onclick=()=>{inputs.forEach((f,i)=>f.value=fields[i][1]);sel.selectedIndex=0;calculate()};panel.append(reset);
+ output.replaceChildren(panel,warning,totals,node('p','按筛查预算用满、合格目标达标计算。阶段之间独立列账，主域两行分别不含与包含引理交接。四格总数已含主域。工程检查固定做真实混合分支，切换无通信执行方式只调整先导与正式阶段。','muted'));
+ function calculate(){
+  totals.replaceChildren();
+  if(inputs.some(x=>!x.validity.valid||x.value===''||!Number.isFinite(x.valueAsNumber))){warning.textContent='请填写有效值。速度必须大于零，输入与输出分别至多 4,096 和 1,024。';return}
+  const [it,ot,vs,ds,t,rate]=inputs.map(f=>f.valueAsNumber);
+  warning.textContent='每次调用估计 '+(it/vs+ot/ds+t).toFixed(2)+' 秒，按平均 token 计。';
+  let table=node('table'),head=node('tr');for(let t of ['阶段','筛查上限','合格数','模型调用','输入 / 输出（M）','GPU 小时','条件费用'])head.append(node('th',t));table.append(head);
+  let base=data.budget.filter(r=>r.scenario==='base');
+  base.forEach((r,i)=>{
+   let calls=Number(r.calls)+(sel.selectedIndex?[0,0,12*(48*2*3+8*11),600*3*12,600*3*12,600*3*12,2400*3*12][i]:0);
+   let hours=calls*(it/vs+ot/ds+t)/3600;let row=node('tr');
+   for(let t of [['最小检查','Phase 0','Phase 1','主域基本','主域含移交','单个编程格','完整四格'][i],fmt(r.screen_cap),fmt(r.eligible),fmt(calls),(calls*it/1e6).toFixed(2)+' / '+(calls*ot/1e6).toFixed(2),hours.toFixed(2),money.format(hours*rate)])row.append(node('td',t));
+   table.append(row)
+  });totals.append(table)
+ }calculate()
+}
+function init(){
+ let key=location.hash.slice(1);page=Object.hasOwn(config,key)?key:'matrix';
+ document.querySelectorAll('nav a').forEach(n=>{if(n.hash==='#'+page)n.setAttribute('aria-current','page');else n.removeAttribute('aria-current')});
+ let [note,prompt,items]=config[page];$('#note').textContent=note;q.value='';q.placeholder=prompt;scope.replaceChildren(...items.map(t=>node('option',t)));
+ $('#tools').hidden=page==='budget';if(page==='budget')budget();else filter()
+}
+$('#reset').onclick=()=>{q.value='';scope.selectedIndex=0;filter();q.focus()};
+scope.onchange=filter;q.oninput=filter;window.addEventListener('hashchange',init);init();
+</script></body></html>
+

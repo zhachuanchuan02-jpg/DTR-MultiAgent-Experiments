@@ -1,0 +1,127 @@
+%% F3692 dis
+have bound (m n : ℕ) : m*f n ≤ f (m*n) := by
+  induction m with
+  | zero => simp
+  | succ m ih =>
+    rw [Nat.succ_mul,Nat.succ_mul]
+    have h := hfadd (m*n) n
+    omega
+have h1 := bound 660 3
+have h2 := bound 29 3
+have h3 := bound 5 1982
+norm_num at h1 h2 h3
+have h4 := hfadd 1980 2
+have h5 := hfadd 87 2
+have h6 := hfadd 9910 89
+norm_num at h4 h5 h6
+omega
+%% F0200 dis
+obtain ⟨d,hd⟩ := ha
+obtain ⟨r,hr⟩ := hg
+rw [hd 2,hr 2] at h'
+rw [hd 3,hr 3] at h''
+rw [hd 4,hr 4] at h'''
+norm_num at h' h'' h'''
+have he : g 1 * (r-1)^2=1 := by linarith
+have ht : (g 1*(r-1)^2)*(r+2)=0 := by linarith
+rw [he,one_mul] at ht
+have hl : r = -2 := by linarith
+rw [hd 10,hr 10,hl]
+rw [hl] at he h'
+norm_num
+linarith
+%% F2315 dis
+have h3 := h₄ 1 (by decide)
+have h7 := h₄ 2 (by decide)
+have h15 := h₄ 4 (by decide)
+have h31 := h₄ 8 (by decide)
+have h63 := h₄ 16 (by decide)
+have h125 := h₃ 31 (by decide)
+have h250 := h₂ 125 (by decide)
+have h500 := h₂ 250 (by decide)
+have h1000 := h₂ 500 (by decide)
+norm_num at h3 h7 h15 h31 h63 h125 h250 h500 h1000
+rw [h1000,h500,h250,h125,h63,h31,h15,h7,h3,h₁,h₀]
+norm_num
+%% F5367 alg
+rw [hf x y hx hy]
+let t := (x:ℝ)/y+y/x
+let u := (x:ℝ)^2/y^2+(y:ℝ)^2/x^2
+have ht : 2 ≤ t := by unfold t;field_simp;nlinarith [sq_nonneg ((x:ℝ)-y)]
+have hu : 2 ≤ u := by unfold u;field_simp;nlinarith [sq_nonneg ((x:ℝ)^2-y^2)]
+have h : (x:ℝ)^4/y^4+(y:ℝ)^4/x^4 = u^2-2 := by unfold u;field_simp;ring
+rw [h]
+have hu' : (x:ℝ)^2/y^2+(y:ℝ)^2/x^2=u := rfl
+have ht' : (x:ℝ)/y+y/x=t := rfl
+refine ⟨by nlinarith,?_,?_⟩
+· intro he
+  have hu2 : t=2 := by nlinarith
+  unfold t at hu2
+  field_simp at hu2
+  have hxy : (x:ℝ)=y := by nlinarith
+  exact_mod_cast hxy
+· rintro rfl
+  unfold u
+  field_simp
+  ring
+%% F3282 num
+have form (i : ℕ) (hi : 1 ≤ i) : ∃ t : ℤ, a i=1+k*t := by
+  induction i,hi using Nat.le_induction with
+  | base => exact ⟨1,by rw [ha1];ring⟩
+  | succ i hi ih =>
+    obtain ⟨t,ht⟩ := ih
+    refine ⟨2*t+k*t^2-k*t,?_⟩
+    rw [han _ hi,ht]
+    ring
+have aux (m n : ℕ) (hm : 1 ≤ m) (h : m+1 ≤ n) : IsCoprime (a m) (a n) := by
+  have hd : ∃ s : ℤ, a n=k+a m*s := by
+    induction n,h using Nat.le_induction with
+    | base => exact ⟨a m-k,by rw [han _ hm];ring⟩
+    | succ n hn ih =>
+      obtain ⟨s,hs⟩ := ih
+      refine ⟨s*a n,?_⟩
+      rw [han n (by omega),hs]
+      ring
+  obtain ⟨s,hs⟩ := hd
+  obtain ⟨t,ht⟩ := form m hm
+  refine ⟨1+t*s,-t,?_⟩
+  rw [hs,ht];ring
+intro m n hm hn hne
+rcases lt_or_gt_of_ne hne with h|h
+· exact aux m n hm h
+· exact (aux n m hn h).symm
+%% F0280 dis
+have step (i : ℕ) (hi : 1 ≤ i) (hi' : i<100) : a (i+1) * (a i - i) = (i+1:ℝ)*a i := by
+  have ht := h (i+1) (by simp;omega)
+  have hp := ha (i+1) (by simp;omega)
+  push_cast at ht
+  simp only [Nat.add_sub_cancel,add_sub_cancel_right] at ht
+  have hn : a i - i ≠ 0 := by
+    intro he
+    rw [he,div_zero] at ht
+    linarith
+  exact (eq_div_iff hn).mp ht
+have twice (i : ℕ) (hi : 1 ≤ i) (hi' : i+2≤100) : a (i+2)*i = a i*(i+2:ℝ) := by
+  have h1 := step i hi (by omega)
+  have h2 := step (i+1) (by omega) (by omega)
+  push_cast at h2
+  apply mul_right_cancel₀ (show (i:ℝ)+1≠0 by positivity)
+  linear_combination (i+2-a (i+2))*h1+(a i-i)*h2
+have hq := twice 21 (by decide) (by decide)
+have hr := step 20 (by decide) (by decide)
+have ht := ha 20 (by decide)
+norm_num at hq hr
+have hs : a 20=43 := by nlinarith [congrArg (fun t => a 20*t) hq,congrArg (fun t => a 20*t) h']
+have rep (k : ℕ) (hk : k≤40) : a (20+2*k) = (20+2*(k:ℝ))*43/20 := by
+  induction k with
+  | zero => norm_num [hs]
+  | succ k ih =>
+    have he := twice (20+2*k) (by omega) (by omega)
+    rw [ih (by omega)] at he
+    push_cast at he ⊢
+    rw [show 20+2*(k+1)=20+2*k+2 by omega]
+    apply mul_right_cancel₀ (show (20:ℝ)+2*k≠0 by positivity)
+    linarith
+have hres := rep 40 (by decide)
+norm_num at hres
+exact hres

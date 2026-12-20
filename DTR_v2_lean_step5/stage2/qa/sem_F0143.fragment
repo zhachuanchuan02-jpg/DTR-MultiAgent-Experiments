@@ -1,0 +1,1 @@
+theorem unit (n : ℕ) : n ∣ 1 ↔ n = 1 := by simp

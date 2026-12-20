@@ -1,0 +1,86 @@
+%% F5393 dis
+have twice (m : ℕ+) : 2*f m = (m:ℤ)*((m:ℤ)+1) := by
+  induction m using PNat.recOn with
+  | one => norm_num [h₀]
+  | succ m ih =>
+    have h := h₁ m 1
+    simp only [h₀,PNat.add_coe,PNat.val_ofNat,Nat.cast_add,Nat.cast_one] at *
+    linarith
+intro m
+have := twice m
+omega
+%% F0012 num
+apply Set.Infinite.of_image (f := Prod.snd)
+apply Set.infinite_of_forall_exists_gt
+intro k
+let n := 7*(k+1)*(6*k+5)
+let m := 5*n+42*(k+1)
+refine ⟨n,⟨(m,n),?_,rfl⟩,?_⟩
+· change 0 < m ∧ 0 < n ∧ m^2+25*n^2=10*m*n+7*(m+n)
+  refine ⟨by unfold m n; positivity,by unfold n; positivity,?_⟩
+  unfold m n
+  ring
+· unfold n; nlinarith
+%% F4335 num
+apply Set.Infinite.of_image (f := fun p : ℤ×ℤ×ℤ => p.2.1)
+apply Set.infinite_of_forall_exists_gt
+intro k
+let s := |k|+1
+let t := 6*s^2+1
+let y := 2*t*s
+refine ⟨y,⟨(y-t,y,y+t),?_,rfl⟩,?_⟩
+· change (y-t)^2+y^2+(y+t)^2=(y-t-y)*(y-(y+t))*(y+t-(y-t))
+  unfold y t;ring
+· have hs : k<s := by unfold s; linarith [le_abs_self k]
+  have hp : 0<s := by unfold s; positivity
+  have ht : 1 ≤ t := by unfold t; nlinarith
+  unfold y; nlinarith
+%% F4668 num
+apply Set.Infinite.of_image (f := Prod.fst)
+apply Set.infinite_of_forall_exists_gt
+intro n
+have aux (k : ℕ) : ∃ x y : ℕ, k < x ∧ x^2=7*y^2+1 := by
+  induction k with
+  | zero => exact ⟨1,0,by decide,by decide⟩
+  | succ k ih =>
+    obtain ⟨x,y,hx,hy⟩ := ih
+    refine ⟨8*x+21*y,3*x+8*y,by omega,?_⟩
+    nlinarith
+obtain ⟨x,y,hx,hy⟩ := aux n
+refine ⟨x,⟨(x,y),?_,rfl⟩,hx⟩
+change x^2-7*y^2=1
+omega
+%% F5262 dis
+refine ⟨⟨7,7,7,rfl,by decide,by decide,by decide⟩,?_⟩
+rintro n ⟨a,b,c,hn,h1,h2,h3⟩
+omega
+%% F2577 num
+have cubes (x : ℤ) : 3*((x^3-x)/3) = x^3-x := by
+  have h : 3 ∣ x^3-x := by
+    obtain ⟨a,ha⟩ : ∃ a : ℤ, x=3*a ∨ x=3*a+1 ∨ x=3*a-1 := ⟨(x+1)/3,by omega⟩
+    rcases ha with rfl|rfl|rfl
+    · exact ⟨9*a^3-a,by ring⟩
+    · exact ⟨9*a^3+9*a^2+2*a,by ring⟩
+    · exact ⟨9*a^3-9*a^2+2*a,by ring⟩
+  exact Int.mul_ediv_cancel' h
+constructor
+· intro h
+  have z : f 0 = 0 := by linarith [h 0 0 0 (by ring)]
+  have neg (x : ℤ) : f (-x) = -f x := by linarith [h x 0 (-x) (by ring)]
+  have step (x : ℤ) : f (x+1) = f x + f 1 + x*(x+1) := by
+    have ht := h x 1 (-(x+1)) (by ring)
+    rw [neg] at ht
+    linarith
+  refine ⟨f 1,fun x => ?_⟩
+  have hx : 3*f x = x^3-x+3*f 1*x := by
+    induction x using Int.induction_on with
+    | zero => simp [z]
+    | succ n ih => linarith [step n]
+    | pred n ih =>
+      have hm := step (-↑n-1)
+      rw [sub_add_cancel] at hm
+      linarith
+  linarith [cubes x]
+· rintro ⟨t,ht⟩ x y z hz
+  rw [ht,ht,ht,show z = -(x+y) by linarith]
+  linarith [cubes x,cubes y,cubes (-(x+y))]

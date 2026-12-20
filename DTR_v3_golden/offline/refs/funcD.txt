@@ -1,0 +1,108 @@
+%% F3812 fun
+have p := Real.pi_pos
+have hc := Real.cos_nonneg_of_mem_Icc (x:=y) ⟨by linarith [hy.1],hy.2⟩
+have hsin : Real.sin y=1 := by linarith [Real.sin_le_one y]
+have he : y=Real.pi/2 := Real.strictMonoOn_sin.injOn ⟨by linarith [hy.1],hy.2⟩ ⟨by linarith,le_rfl⟩ (hsin.trans Real.sin_pi_div_two.symm)
+linarith
+%% F2166 fun
+have hs := Real.sq_sqrt (by norm_num : (0:ℝ) ≤ 2)
+have hp := Real.sqrt_nonneg 2
+refine ⟨⟨-(Real.pi/4),?_⟩,?_⟩
+· rw [Real.sin_neg,Real.cos_neg,Real.sin_pi_div_four,Real.cos_pi_div_four,abs_of_nonneg (by nlinarith)]
+  ring
+· rintro _ ⟨x,rfl⟩
+  apply le_trans _ (le_abs_self _)
+  have h : (Real.cos x-Real.sin x)^2 ≤ 2 := by nlinarith [Real.sin_sq_add_cos_sq x,sq_nonneg (Real.cos x+Real.sin x)]
+  nlinarith
+%% F0431 fun
+constructor
+· rintro ⟨⟨hl,hr⟩,h⟩
+  have hn : Real.cos x≠0 := by intro he;rw [he] at h;norm_num at h
+  field_simp at h
+  have ht : Real.cos x=1 := by nlinarith
+  rcases hl.eq_or_lt with H|H
+  · exact Or.inl H.symm
+  rcases hr.eq_or_lt with H'|H'
+  · exact Or.inr (Or.inl H')
+  exact Or.inr (Or.inr ((Real.cos_eq_one_iff_of_lt_of_lt (by linarith) H').mp ht))
+· rintro (rfl|rfl|rfl) <;> constructor
+  all_goals first | exact ⟨by linarith [Real.pi_pos],by linarith [Real.pi_pos]⟩ | norm_num [neg_mul,Real.cos_two_pi]
+%% F5495 fun
+have p := Real.pi_pos
+have hs := Real.sin_pos_of_pos_of_lt_pi hθ.1 (by linarith [hθ.2])
+have hs' := Real.sin_pos_of_pos_of_lt_pi (show 0<θ/2 by linarith [hθ.1]) (by linarith [hθ.2])
+have ht : Real.sin θ<1 := by
+  rw [← Real.sin_pi_div_two]
+  exact Real.strictMonoOn_sin ⟨by linarith [hθ.1],hθ.2.le⟩ ⟨by linarith,le_rfl⟩ hθ.2
+have he : Real.cos (θ/2)*Real.sin θ = (1+Real.cos θ)*Real.sin (θ/2) := by
+  have h1 := Real.sin_two_mul (θ/2)
+  have h2 := Real.cos_two_mul (θ/2)
+  rw [show 2*(θ/2)=θ by ring] at h1 h2
+  rw [h1,h2];ring
+rw [Real.cot_eq_cos_div_sin,Real.cot_eq_cos_div_sin]
+field_simp
+linarith [mul_pos (sub_pos.mpr ht) hs']
+%% F2835 fun
+have p := Real.pi_pos
+have c1 := Real.cos_pos_of_mem_Ioo (x:=α) ⟨by linarith [h₀.1],h₀.2⟩
+have c2 := Real.cos_pos_of_mem_Ioo (x:=β) ⟨by linarith [h₁.1],h₁.2⟩
+have s1 := Real.sin_pos_of_pos_of_lt_pi h₀.1 (by linarith [h₀.2])
+have s2 := Real.sin_pos_of_pos_of_lt_pi h₁.1 (by linarith [h₁.2])
+have hs := Real.strictMonoOn_sin ⟨by linarith [h₀.1],h₀.2.le⟩ ⟨by linarith [h₁.1],h₁.2.le⟩ h₂
+have hc := Real.strictAntiOn_cos ⟨h₀.1.le,by linarith [h₀.2]⟩ ⟨h₁.1.le,by linarith [h₁.2]⟩ h₂
+constructor
+· rw [Real.cot_eq_cos_div_sin,Real.cot_eq_cos_div_sin]
+  field_simp
+  exact hs
+· exact lt_trans ((div_lt_one c1).mpr hc) ((one_lt_div h₀.1).mpr h₂)
+%% F3797 fun
+let x := Real.pi/10
+have hp := Real.pi_pos
+have ht : Real.sin x < 1 := by
+  rw [← Real.sin_pi_div_two]
+  exact Real.strictMonoOn_sin ⟨by unfold x;linarith,by unfold x;linarith⟩ ⟨by linarith,le_rfl⟩ (by unfold x;linarith)
+have he : Real.sin (3*x) = Real.cos (2*x) := by
+  rw [show 3*x=Real.pi/2-2*x by unfold x;ring,Real.sin_pi_div_two_sub]
+rw [Real.sin_three_mul,Real.cos_two_mul] at he
+have h : (Real.sin x-1)*(4*Real.sin x^2+2*Real.sin x-1)=0 := by linarith [Real.sin_sq_add_cos_sq x]
+have hu := (mul_eq_zero.mp h).resolve_left (sub_ne_zero.mpr ht.ne)
+change Real.sin x^3+Real.sin x^2=1/8
+linear_combination (Real.sin x/4+1/8)*hu
+%% F5357 fun
+have p := Real.pi_pos
+have hs := Real.sq_sqrt (by norm_num : (0:ℝ) ≤ 2)
+constructor
+· refine ⟨Real.pi/4,⟨by linarith,by linarith⟩,3,by norm_num,?_⟩
+  rw [Real.cos_pi_div_four,Real.sin_pi_div_four,mul_div_assoc',← pow_two,hs]
+  norm_num
+· rintro _ ⟨x,hx,y,hy,rfl⟩
+  have hu : 6≤y+9/y := by field_simp;nlinarith [sq_nonneg (y-3)]
+  let u := Real.sqrt 2*Real.cos x
+  let v := Real.sqrt 2*Real.sin x
+  have ht : u^2+v^2=2 := by
+    unfold u v
+    rw [mul_pow,mul_pow,hs];linarith [Real.sin_sq_add_cos_sq x]
+  have hv : u+v≤2 := by nlinarith [sq_nonneg (u-v)]
+  change 8 ≤ (u-y)^2+(v-9/y)^2
+  have hq : u-y+(v-9/y) ≤ -4 := by linarith
+  nlinarith [sq_nonneg (u-y-(v-9/y))]
+%% F2825 fun
+have hp := Real.pi_pos
+let t := Real.sin (Real.pi/9)
+have ht : 0<t := Real.sin_pos_of_pos_of_lt_pi (by linarith) (by linarith)
+have hu : t≤1/2 := by
+  rw [← Real.sin_pi_div_six]
+  exact Real.strictMonoOn_sin.monotoneOn ⟨by linarith,by linarith⟩ ⟨by linarith,by linarith⟩ (by linarith)
+have he : 3*t-4*t^3=Real.sqrt 3/2 := by
+  unfold t
+  rw [← Real.sin_three_mul,show 3*(Real.pi/9)=Real.pi/3 by ring,Real.sin_pi_div_three]
+have hs := Real.sq_sqrt (by norm_num : (0:ℝ)≤3)
+have ha : (17:ℝ)/10<Real.sqrt 3 := by nlinarith [Real.sqrt_nonneg 3]
+have hb : Real.sqrt 3 < 7/4 := by nlinarith
+rw [show 20*Real.pi/180=Real.pi/9 by ring]
+change 1/3 < t ∧ t < 7/20
+constructor
+· by_contra! h
+  nlinarith [mul_nonneg (sub_nonneg.mpr h) (show 0≤3-4*(t^2+t/3+1/9) by nlinarith)]
+· by_contra! h
+  nlinarith [mul_nonneg (sub_nonneg.mpr h) (show 0≤3-4*(t^2+7*t/20+49/400) by nlinarith)]

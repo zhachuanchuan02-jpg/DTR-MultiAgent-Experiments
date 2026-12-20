@@ -1,0 +1,52 @@
+{
+  "checks": [
+    {
+      "admitted": true,
+      "as_expected": true,
+      "case": "v2_type_eight_failures"
+    },
+    {
+      "admitted": true,
+      "as_expected": true,
+      "case": "ring_proof"
+    },
+    {
+      "admitted": false,
+      "as_expected": true,
+      "case": "sorry"
+    },
+    {
+      "admitted": false,
+      "as_expected": true,
+      "case": "admit"
+    },
+    {
+      "admitted": false,
+      "as_expected": true,
+      "case": "false_rfl"
+    },
+    {
+      "admitted": false,
+      "as_expected": true,
+      "case": "extra_axiom"
+    },
+    {
+      "admitted": false,
+      "as_expected": true,
+      "case": "extra_command"
+    },
+    {
+      "admitted": false,
+      "as_expected": true,
+      "case": "unknown_identifier"
+    },
+    {
+      "admitted": false,
+      "as_expected": true,
+      "case": "simp_trivial"
+    }
+  ],
+  "inputs": "9257f82c8e90b871576cff84e58dca64f9cfe936d7768fc7b3941cad1258242f",
+  "log": "34b740e007ee5ae8799dee1e6af70d9d70707f948d19f28b2b90bd3f4d4278a7",
+  "worker_sha": "0b890939cda59571f12e28818d9feb403b57046485ccfa1c8aedd961a8ad5e04"
+}

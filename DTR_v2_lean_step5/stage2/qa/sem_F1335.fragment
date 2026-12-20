@@ -1,0 +1,4 @@
+theorem nonreverse : ∃ x y : ℝ, Real.cos x ≠ 0 ∧ Real.cos y ≠ 0 ∧
+    Real.tan x * Real.tan y ≠ 4/5 := by
+  refine ⟨0,0,?_⟩
+  norm_num

@@ -1,0 +1,24 @@
+{
+  "accepted": 416,
+  "after_batch_dedup": 2762,
+  "distinct_ids": 3234,
+  "excluded_at_review": 108,
+  "historical_intersection": 0,
+  "retained_witnesses_before_review": 524,
+  "screen_attempts": 3269,
+  "screen_outcomes": {
+    "EOFError": 1,
+    "TimeoutError": 8,
+    "invalid": 1,
+    "limit": 34,
+    "passed_eight": 2791,
+    "solved_linarith": 80,
+    "solved_nlinarith": 11,
+    "solved_norm_num": 1,
+    "solved_omega": 31,
+    "solved_rfl": 18,
+    "solved_ring": 19,
+    "solved_simp": 40,
+    "statement": 234
+  }
+}

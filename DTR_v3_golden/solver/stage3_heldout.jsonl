@@ -1,0 +1,80 @@
+{"binders":"","goal":"{(a, b, c, d) : ℝ × ℝ × ℝ × ℝ | a^3 + c^3 = 2 ∧ a^2 * b + c^2 * d = 0 ∧ b^3 + d^3 = 1 ∧ a * b^2 + c * d^2 = -6} = ∅","opens":""}
+{"binders":"(x y z : ℤ)","goal":"¬(x^6 + x^3 + x^3 * y + y = 147^157 ∧ x^3 + x^3 * y + y^2 + y + z^9 = 157^147)","opens":""}
+{"binders":"","goal":"Set.ncard {p : (ℕ × ℕ) | p.1 ∈ Finset.Icc 1 100 ∧ p.2 ∈ Finset.Icc 101 205 ∧ 10 ∣ 3^p.1 + 7^p.2} = 2625","opens":""}
+{"binders":"(r s t : ℝ) (P : ℝ → ℝ) (hP : P = fun x => x^3 + x^2 - r^2 * x - 2020) (hroots : {r, s, t} = P⁻¹' {0})","goal":"P 1 = -4038","opens":""}
+{"binders":"(x y z : ℝ) (hx : 0 ≤ x) (hy : 0 ≤ y) (hz : 0 ≤ z)","goal":"(x - y) / (x * y + 2 * y + 1) + (y - z) / (y * z + 2 * z + 1) + (z - x) / (z * x + 2 * x + 1) ≥ 0","opens":"open Real"}
+{"binders":"","goal":"IsGreatest {n : ℤ | ∃ x y z : ℤ, n > 0 ∧ x > 0 ∧ y > 0 ∧ z > 0 ∧ n^2 = x^2 + y^2 + z^2 + 2 * x * y + 2 * y * z + 2 * z * x + 3 * x + 3 * y + 3 * z - 6} 8","opens":""}
+{"binders":"(m : ℕ) (a : ℕ → ℝ) (hm : 0 < m) (ha01m : a 0 = 37 ∧ a 1 = 72 ∧ a m = 0) (hak : ∀ k ∈ Finset.Icc 1 m, a (k + 1) = a (k - 1) - 3 / a k)","goal":"m = 889","opens":"open scoped BigOperators"}
+{"binders":"","goal":"range (fun x => arccos (-2 * x ^ 2 + x)) = {y | π ≥ y ∧ y ≥ arccos (1 / 8)}","opens":"open Real Set"}
+{"binders":"(x y : ℝ) (h : (3 * x + y) ^ 5 + x ^ 5 + 4 * x + y = 0)","goal":"4 * x + y = 0","opens":""}
+{"binders":"","goal":"Set.ncard {n : ℕ | 0 < n ∧ 7 ∣ n ∧ 17 < Real.sqrt n ∧ Real.sqrt n < 18} = 5","opens":""}
+{"binders":"","goal":"{n : ℕ | n ∈ Icc 1000 9999 ∧ (Nat.digits 10 n).toFinset.card < 4}.ncard = 4464","opens":"open Finset"}
+{"binders":"{θ : ℝ} (hθ : θ ∈ Ioc 0 (π / 3)) (a : ℝ) (ha : a * cos (θ / 2) ^ 2 + sin (θ / 2) ^ 2 - cos (θ / 2) ^ 2 - a * sin (θ / 2) ^ 2 = a + 1)","goal":"a ≤ -3","opens":"open Real Set\nopen scoped Real"}
+{"binders":"{e f : ℝ} (h₀ : e / f = 3 / 4) (h₁ : Real.sqrt (e ^ 2 + f ^ 2) = 15)","goal":"e * f = 108","opens":""}
+{"binders":"(x y : ℤ) (h : y^2 + 3 * x^2 * y^2 = 30 * x^2 + 517)","goal":"3 * x^2 * y^2 = 588","opens":""}
+{"binders":"","goal":"Set.ncard {S : Finset ℕ | S ⊆ Icc 1 10 ∧ ∀ i ∈ Icc 1 9, (i ∈ S) ∨ ((i + 1) ∈ S)} = 144","opens":"open Finset"}
+{"binders":"(p : ℝ)","goal":"{x | x^2 + (p + 2)*x + 1 = 0} ∩ {x | x > 0} = ∅ ↔ p > -4","opens":"open Real Set\nopen scoped BigOperators"}
+{"binders":"(k a b c : ℝ) (h₀ : 0 < c) (h₁ : c < b) (h₂ : b < a) (h₃ : a < k)","goal":"k^2 - (a + b + c)*k + (a*b + b*c + c*a) > 0","opens":""}
+{"binders":"(m n k : ℤ) (anonHyp1 : 0 < m) (h₀ : 0 < n) (h₁ : 0 < k) (h₂ : m^2 + n = k^2 + k)","goal":"m ≤ n","opens":""}
+{"binders":"","goal":"Set.ncard {⟨A, B⟩ : Finset ℕ × Finset ℕ | A ⊆ Finset.Icc 1 5 ∧ B ⊆ Finset.Icc 1 5 ∧ A.card * B.card = (A ∩ B).card * (A ∪ B).card} = 454","opens":""}
+{"binders":"(x : ℝ)","goal":"Real.sqrt (3 * x ^ 2 + 5 * x + 8) - Real.sqrt (3 * x ^ 2 + 5 * x + 1) = 1 ↔ x = -8 / 3 ∨ x = 1","opens":""}
+{"binders":"(a b c d : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (hd : 0 < d) (h1 : a < 1) (h2 : b < 1) (h3 : c < 1) (h4 : d < 1)","goal":"1 + a * b + b * c + c * d + d * a + a * c + b * d > a + b + c + d","opens":""}
+{"binders":"(a b c d : ℤ) (apos : 0 < a) (bpos : 0 < b) (cpos : 0 < c) (dpos : 0 < d) (h1 : a ^ 5 = b ^ 4) (h2 : c ^ 3 = d ^ 2) (h3 : c - a = 19)","goal":"d - b = 757","opens":""}
+{"binders":"{s : ℕ → ℝ} (h₀ : s 0 = 1) (h₁ : s 1 = 1) (h₂ : ∀ n > 0, s (2 * n) = s n) (h₃ : ∀ n > 0, s (4 * n + 1) = s (2 * n + 1)) (h₄ : ∀ n > 0, s (4 * n - 1) = s (2 * n - 1) + (s (2 * n - 1))^2 / s (n - 1))","goal":"s 1000 = 720","opens":"open Finset"}
+{"binders":"","goal":"Int.ceil (Real.sqrt 27) - Int.floor (Real.sqrt 26) = (1)","opens":""}
+{"binders":"(x y z : ℝ) (h₀ : x * y = 6) (h₁ : x - z = 2) (h₂ : x + y + z = 9)","goal":"x / y - z / x - z ^ 2 / (x * y) = 2","opens":""}
+{"binders":"(x y : ℤ)","goal":"x ^ 3 - y ^ 3 = 2 * x * y + 8 ↔ (x = 2 ∧ y = 0) ∨ (x = 0 ∧ y = -2)","opens":""}
+{"binders":"","goal":"Set.ncard {t : (Fin 3 → ℕ) | t 0 ≤ 23 ∧ t 1 ≤ 59 ∧ t 2 ≤ 59 ∧ t 0 + t 1 = t 2} = 1164","opens":""}
+{"binders":"(x : ℝ)","goal":"2 ≤ abs (x + 5) ∧ abs (x + 5) ≤ 4 ↔ x ∈ Icc (-9) (-7) ∪ Icc (-3) (-1)","opens":"open Real Set"}
+{"binders":"(p t s : ℝ) (h₀ : p + t + s = 1) (h₁ : p = 25 / 100) (h₂ : t / s = 2 / 3)","goal":"p / s = 5 / 9","opens":""}
+{"binders":"","goal":"Set.Infinite {(m, n) : ℕ × ℕ | m > 0 ∧ n > 0 ∧ m^2 + 25 * n^2 = 10 * m * n + 7 * (m + n)}","opens":""}
+{"binders":"{a : ℕ → ℤ} (ha0 : a 0 = 0) (han : ∀ n ≥ 2, a n + a (n - 2) ≥ 2 * a (n - 1))","goal":"∀ n > 0, ∀ k ∈ Finset.Icc 0 n, n * a k ≤ k * a n","opens":""}
+{"binders":"{f : ℝ → ℝ} (hf : f = λ x => 2 ^ (-cos x))","goal":"∀ k : ℤ, MonotoneOn f (Icc (2 * k * π) (2 * k * π + π))","opens":"open Real Set"}
+{"binders":"(x y z : ℂ) (h₀ : x * y = -80 - 320 * .I) (h₁ : y * z = 60) (h₂ : z * x = -96 + 24 * .I) (a b : ℝ) (ha : x + y + z = a + b * .I)","goal":"a ^ 2 + b ^ 2 = 74","opens":"open Complex Filter Function Metric Finset\nopen scoped BigOperators Topology"}
+{"binders":"","goal":"{(n,m) : ℕ × ℕ | n > 0 ∧ m > 0 ∧ n^2 + m^2 = 9364} = {(30, 92), (92, 30)}","opens":""}
+{"binders":"","goal":"(Nat.card {r : Fin 4 → Fin 6 | ∃ i, {j | r j = i}.ncard ≥ 3}) / (6^4 : ℚ) = 7 / 72","opens":"open Finset"}
+{"binders":"{x y : ℝ} (h₁ : x + y = 2 * π / 3) (h₂ : sin x / sin y = 2)","goal":"∃ k : ℤ, x = π / 2 + π * k ∧ y = π / 6 - π * k","opens":"open Real Set\nopen scoped Real"}
+{"binders":"(a b c : ℝ) (ha : |a| < 1) (hb : |b| < 1) (hc : |c| < 1)","goal":"a * b + b * c + c * a + 1 > 0","opens":""}
+{"binders":"(n : ℕ) (hn : 1 < n)","goal":"¬ ∃ m, m^2 = ∑ i ∈ Finset.range n, 10^i","opens":"open BigOperators Real Nat Topology Rat"}
+{"binders":"","goal":"Set.ncard {p : ℕ | 0 < p ∧ -1 < sqrt p - sqrt 100 ∧ sqrt p - sqrt 100 < 1} = 39","opens":"open Real"}
+{"binders":"(x : ℝ)","goal":"x / sqrt (1 + x ^ 2) + (1 - x ^ 2) / (1 + x ^ 2) > 0 ↔ x > -sqrt 3 / 3","opens":"open Real Set\nopen scoped BigOperators"}
+{"binders":"(a x : ℝ) (ha : a ≠ 0) (h : ∃ n, 20 + n = x ∧ 50 + n = a * x ∧ 100 + n = a ^ 2 * x)","goal":"a = 5 / 3","opens":""}
+{"binders":"(a b c : ℕ) (h₀ : 1 ≤ a) (h₁ : 1 ≤ b) (h₂ : 1 ≤ c) (h₃ : a^b ∣ b^c) (h₄ : a^c ∣ c^b)","goal":"a^2 ∣ b * c","opens":""}
+{"binders":"","goal":"{S : Finset ℕ | S ⊆ {1, 2, 3, 4, 5, 6} ∧ S ≠ ∅ ∧ ∀ T ⊆ S, T.sum id ≠ 10}.ncard = 34","opens":"open Finset"}
+{"binders":"{f g : ℝ → ℝ} (hf : f = λ x => sin (-x)) (hg : g = λ x => cos (-2 * x))","goal":"∀ x, f (x - π / 3) = sin (π / 3 - x) ∧ g (x + π / 6) = cos (2 * x + π / 3)","opens":"open Real Set\nopen scoped BigOperators"}
+{"binders":"{t : ℝ} (ht : t^2 - 3 * t + 1 = 0)","goal":"(∀ a : ℚ, ∃ b c : ℚ, (t + a) * (b * t + c) = 1) ∧ (1 / (t^2 + 2)) = (-3 / 19) * t + (10 / 19)","opens":"open Real\nopen scoped BigOperators"}
+{"binders":"{n : ℤ}","goal":"Int.gcd (12 * n + 5) (9 * n + 4) = 1","opens":""}
+{"binders":"(A B C : ℕ) (h₀ : 0 < A) (h₁ : A ≤ 9) (h₂ : B ≤ 9) (h₃ : C ≤ 9) (h₄ : (A * 100 + B * 10 + C) = B ^ C - A)","goal":"A * 100 + B * 10 + C = 127","opens":""}
+{"binders":"(f : ℝ → ℝ) (h : ∀ x y, f (x ^ 2 * y) = f (x * y) + y * f (f x + y))","goal":"∀ y, f y = 0","opens":""}
+{"binders":"(a : ℝ) (ha : 0 < a) (h1 : Int.fract (a⁻¹) = Int.fract (a^2)) (h2 : 2 < a^2 ∧ a^2 < 3)","goal":"a^12 - 144 * a⁻¹ = 233","opens":""}
+{"binders":"(a b c d : ℤ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hc : 0 ≤ c) (hd : 0 ≤ d) (h : (a + b) ^ 2 + 3 * a + 2 * b = (c + d) ^ 2 + 3 * c + 2 * d)","goal":"a = c ∧ b = d","opens":""}
+{"binders":"(f : ℕ → ℕ) (hfadd : ∀ m n, f (m + n) = f m + f n ∨ f (m + n) = f m + f n + 1) (hf2 : f 2 = 0) (hf3 : 0 < f 3) (hf9999 : f 9999 = 3333)","goal":"f 1982 = 660","opens":""}
+{"binders":"(f : ℝ → ℝ) (h₀ : Continuous f) (h₁ : ∀ x y, f (x + y) = f x * f y) (h₂ : f 2 = 5)","goal":"f 5 = 25 * Real.sqrt 5","opens":""}
+{"binders":"(x e : ℂ) (h₀ : x + e = 7) (h₁ : 2 * x + e = 3)","goal":"e = 11 ∧ x = -4","opens":""}
+{"binders":"","goal":"IsLeast {k | ∃ x y : ℤ, x ≥ 1 ∧ y ≥ 1 ∧ x ^ 2 - 29 * y ^ 2 = 1 ∧ x + y = k} 11621","opens":""}
+{"binders":"(n : ℕ) (hn : 0 < n) (x y : Fin n → ℝ) (hx : ∀ i, 0 < x i) (hy : ∀ i, 0 < y i)","goal":"∑ i, 1/(x i * y i) ≥ 4 * n^2 / ∑ i, (x i + y i)^2","opens":"open Real"}
+{"binders":"","goal":"tan (arcsin (3 / 5) + arccos (5 / 13)) = -63 / 16","opens":"open Real"}
+{"binders":"{a b c : ℂ} (h₀ : a^2 + a * b + b^2 = 1 + .I) (h₁ : b^2 + b * c + c^2 = -2) (h₂ : c^2 + c * a + a^2 = 1)","goal":"(a * b + b * c + c * a)^2 = (-11 - 4 * .I) / 3","opens":""}
+{"binders":"(x y : ℤ) (hx : x > 0) (hy : y > 0) (h : x^3 + y^3 = 4 * (x^2 * y + x * y^2 - 5))","goal":"(x, y) = (1, 3) ∨ (x, y) = (3, 1)","opens":"open Nat BigOperators"}
+{"binders":"(f : Fin 100 → ℝ) (h : ∀ i j, f i = f j → i = j)","goal":"∃ i, f i + f ((i + 3) % 100) > f ((i + 1) % 100) + f ((i + 2) % 100)","opens":""}
+{"binders":"(α β : ℝ) (h₀ : α ∈ Ioo 0 (π / 2)) (h₁ : β ∈ Ioo 0 (π / 2)) (h₂ : sin α ^ 2 + sin β ^ 2 = sin (α + β))","goal":"α + β = π / 2","opens":"open Real Set\nopen scoped Real"}
+{"binders":"(a b : ℝ) (ha : 0 < b) (hb : b < a)","goal":"10 ≤ Real.sqrt 2 * a^3 + 3 / (a * b - b^2)","opens":""}
+{"binders":"","goal":"¬∃ n : ℕ, ∃ m : ℕ, n > 0 ∧ m > 0 ∧ (n * (n + 1)) = (m * (m + 2))","opens":""}
+{"binders":"(n : ℕ) (x : Fin n → ℝ) (h₀ : ∑ i : Fin n, x i = 1) (h₁ : ∀ i : Fin n, 0 ≤ x i)","goal":"∑ i : Fin n, x i * (1 - x i) ^ 2 ≤ (1 - 1 / (n : ℝ)) ^ 2","opens":"open Real"}
+{"binders":"(α β : ℝ) (h : sin α * cos β = 1 / 2)","goal":"-1 / 2 ≤ cos α * sin β ∧ cos α * sin β ≤ 1 / 2","opens":"open Real Set\nopen scoped Real"}
+{"binders":"{x y z : ℝ} (h1 : x^2 * y + y^2 * z + z^2 = 0) (h2 : z^3 + z^2 * y + z * y^3 + x^2 * y = (1 / 4) * (x^4 + y^4))","goal":"x = 0 ∧ y = 0 ∧ z = 0","opens":"open Real"}
+{"binders":"","goal":"{n : ℕ | n ≤ 420 ∧ (n % 5) ≠ (n % 6) ∧ (n % 6) ≠ (n % 7) ∧ (n % 7) ≠ (n % 5)}.ncard = 250","opens":"open Finset"}
+{"binders":"{n : ℕ} (hn : 2 ≤ n) (x : ℕ → ℝ) (hx : ∀ i ∈ Icc 1 n, 0 ≤ x i ∧ x i ≤ 1)","goal":"∃ i ∈ Icc 1 (n - 1), x i * (1 - x (i + 1)) ≥ 1 / 4 * x 1 * (1 - x n)","opens":"open Finset Real"}
+{"binders":"{θ : ℝ} (hθ : θ ∈ Ioo 0 (π/2))","goal":"cot (θ/2) - (1 + cot θ) > 0","opens":"open Real Set\nopen scoped Real"}
+{"binders":"(a b c : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c)","goal":"4 * (a^3 + b^3 + c^3 + 3) ≥ 3 * (a + 1) * (b + 1) * (c + 1)","opens":""}
+{"binders":"{n : ℕ} (hn : ∃ k, n^2 = (k+1)^3 - k^3)","goal":"∃ t, n = t^2 + (t+1)^2","opens":""}
+{"binders":"(f : ℕ → ℕ → ℝ) (h₀ : ∀ p q, f p q = if p * q = 0 then 0 else 1 + (1 / 2) * f (p + 1) (q - 1) + (1 / 2) * f (p - 1) (q + 1))","goal":"∀ p q, f p q = p * q","opens":"open Finset"}
+{"binders":"(x : ℝ)","goal":"(4 : ℝ)^(x + 1) - 32 = 0 ↔ x = 3 / 2","opens":""}
+{"binders":"(a b c : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (h : a + b + c ≥ a * b * c)","goal":"a ^ 2 + b ^ 2 + c ^ 2 ≥ a * b * c","opens":""}
+{"binders":"","goal":"IsGreatest {x | ∃ a b c : ℕ, 0 < a ∧ 0 < b ∧ 0 < c ∧ a + b + c = Nat.gcd a b + Nat.gcd b c + Nat.gcd c a + 120 ∧ x = a} 240","opens":""}
+{"binders":"(n : ℕ)","goal":"(3 ≤ n ∧ ∀ a : ℕ → ℝ, (∑ i ∈ range n, a i = 0) → ∑ i ∈ range n, a i * a ((i + 1) % n) ≤ 0) ↔ n = 3 ∨ n = 4","opens":"open Finset Real"}
+{"binders":"","goal":"IsLeast {y : ℝ | ∃ x, y = ((cos x)^2 - 4 * cos x + 5) / (3 - 2 * cos x)} ((1 + sqrt 5) / 2)","opens":"open Real Set"}
+{"binders":"(a : ℝ) (ha : a > 0) (h : a^3 = 6 * (a + 1))","goal":"¬ ∃ x : ℝ, x^2 + a * x + a^2 - 6 = 0","opens":"open Real"}
+{"binders":"","goal":"Set.ncard {x : ℕ | x ∣ 128 ∧ ∃ n, x = n^2 ∧ n > 1} = 3","opens":""}
+{"binders":"","goal":"IsLeast {n | ∃ a b c : ℕ, n = a + b + c ∧ a + b ≥ 14 ∧ b + c ≥ 14 ∧ c + a ≥ 14} 21","opens":""}
+{"binders":"(x : ℝ)","goal":"Tendsto (λ h => (x^2 - (x + h)^2)/h) (𝓝[≠] 0) (𝓝 (-2 * x))","opens":"open Topology Filter Real Complex TopologicalSpace Finset\nopen scoped BigOperators"}

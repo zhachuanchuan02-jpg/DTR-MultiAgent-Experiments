@@ -1,0 +1,32 @@
+%% F2967 num
+refine ⟨⟨by decide,by decide +kernel⟩,?_⟩
+rintro n ⟨hn,he⟩
+by_contra! hu
+have hl := Nat.pow_le_pow_left (show 16 ≤ n by omega) 200
+exact (by decide +kernel : ¬(16:ℕ)^200 < 3^500) (hl.trans_lt he)
+%% F1525 num
+refine ⟨⟨17,by decide,14,by decide⟩,?_⟩
+rintro n ⟨k,hk,m,hm⟩
+have hu : m≤14 := by
+  by_contra! hn
+  have h1 : m+3 < k := by nlinarith
+  have h2 : k < m+4 := by nlinarith
+  omega
+nlinarith
+%% F3032 num
+refine ⟨⟨by decide,18,by decide,6,by decide⟩,?_⟩
+rintro n ⟨hn,k,hk,m,hm⟩
+by_contra! hu
+have h1 : k<18 := by nlinarith
+have h2 : m<6 := by
+  by_contra! hg
+  nlinarith [Nat.pow_le_pow_left hg 3]
+have hh : ∀ i : Fin 18, ∀ j : Fin 6, 0 < i.val → 2*i.val^2 ≠ 3*j.val^3 := by decide +kernel
+exact hh ⟨k,h1⟩ ⟨m,h2⟩ (by change 0 < k;by_contra! h;rw [show k=0 by omega] at hk;omega) (hk.symm.trans hm)
+%% F4847 num
+refine ⟨?_,?_⟩
+· exact ⟨by decide,by decide +kernel,by decide +kernel,by decide +kernel⟩
+· rintro n ⟨hn,h1,h2,h3⟩
+  by_contra! hl
+  have hh : ∀ k : Fin 27, 7 ∈ Nat.digits 10 (k.val^2) → 7 ∈ Nat.digits 10 ((k.val+1)^2) → 7 ∈ Nat.digits 10 ((k.val+2)^2) := by decide +kernel
+  exact h3 (hh ⟨n,hl⟩ h1 h2)

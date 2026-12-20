@@ -1,0 +1,428 @@
+{
+  "available_sources": [
+    "FormalMATH-All",
+    "miniF2F-Valid"
+  ],
+  "by_domain": {
+    "alg": {
+      "difficulty": {
+        "B": 34,
+        "B+": 67,
+        "B++": 3
+      },
+      "domain": {
+        "alg": 104
+      },
+      "excluded_symbols": 0,
+      "kernel_decision_used": 0,
+      "line_bins": {
+        "16-20": 11,
+        "21-26": 3,
+        "27-45": 0,
+        "3": 9,
+        "4-15": 81
+      },
+      "lines": {
+        "max": 23,
+        "median": 8.0,
+        "min": 3,
+        "n": 104,
+        "p90": 17.7
+      },
+      "n": 104,
+      "source": {
+        "FormalMATH-All": 100,
+        "miniF2F-Valid": 4
+      },
+      "statements_with_Finset": 0,
+      "subset": {
+        "aime": 4,
+        "blue_prove": 21,
+        "blue_quant": 8,
+        "miniF2F-Valid": 4,
+        "olympid": 35,
+        "omni": 21,
+        "u-math": 11
+      }
+    },
+    "dis": {
+      "difficulty": {
+        "B": 10,
+        "B+": 74,
+        "B++": 12,
+        "C": 8
+      },
+      "domain": {
+        "dis": 104
+      },
+      "excluded_symbols": 0,
+      "kernel_decision_used": 25,
+      "line_bins": {
+        "16-20": 26,
+        "21-26": 12,
+        "27-45": 8,
+        "3": 4,
+        "4-15": 54
+      },
+      "lines": {
+        "max": 36,
+        "median": 14.0,
+        "min": 3,
+        "n": 104,
+        "p90": 24.7
+      },
+      "n": 104,
+      "source": {
+        "FormalMATH-All": 103,
+        "miniF2F-Valid": 1
+      },
+      "statements_with_Finset": 25,
+      "subset": {
+        "aime": 9,
+        "blue_prove": 15,
+        "blue_quant": 9,
+        "miniF2F-Valid": 1,
+        "olympid": 42,
+        "omni": 26,
+        "u-math": 2
+      }
+    },
+    "fun": {
+      "difficulty": {
+        "B": 18,
+        "B+": 77,
+        "B++": 6,
+        "C": 3
+      },
+      "domain": {
+        "fun": 104
+      },
+      "excluded_symbols": 0,
+      "kernel_decision_used": 0,
+      "line_bins": {
+        "16-20": 16,
+        "21-26": 6,
+        "27-45": 3,
+        "3": 3,
+        "4-15": 76
+      },
+      "lines": {
+        "max": 31,
+        "median": 10.0,
+        "min": 3,
+        "n": 104,
+        "p90": 19.0
+      },
+      "n": 104,
+      "source": {
+        "FormalMATH-All": 101,
+        "miniF2F-Valid": 3
+      },
+      "statements_with_Finset": 0,
+      "subset": {
+        "aime": 1,
+        "blue_prove": 5,
+        "blue_quant": 38,
+        "miniF2F-Valid": 3,
+        "olympid": 18,
+        "omni": 15,
+        "u-math": 24
+      }
+    },
+    "num": {
+      "difficulty": {
+        "B": 13,
+        "B+": 73,
+        "B++": 10,
+        "C": 8
+      },
+      "domain": {
+        "num": 104
+      },
+      "excluded_symbols": 0,
+      "kernel_decision_used": 30,
+      "line_bins": {
+        "16-20": 12,
+        "21-26": 10,
+        "27-45": 8,
+        "3": 1,
+        "4-15": 73
+      },
+      "lines": {
+        "max": 39,
+        "median": 11.0,
+        "min": 3,
+        "n": 104,
+        "p90": 24.4
+      },
+      "n": 104,
+      "source": {
+        "FormalMATH-All": 103,
+        "miniF2F-Valid": 1
+      },
+      "statements_with_Finset": 7,
+      "subset": {
+        "aime": 13,
+        "blue_prove": 12,
+        "blue_quant": 4,
+        "miniF2F-Valid": 1,
+        "olympid": 43,
+        "omni": 31
+      }
+    }
+  },
+  "confirmed_drafts": 524,
+  "cost_cny": 0,
+  "external_model_calls": 0,
+  "extra_exclusions": {
+    "body_outside_3_45": 33,
+    "decide_inconclusive": 4,
+    "near_pool": 25,
+    "near_v2": 13,
+    "niche_named_result": 1,
+    "simplified_or_degenerate": 21,
+    "solvable_by_decide": 9,
+    "solvable_by_kernel_decide": 2
+  },
+  "history": {
+    "comparison_only": [
+      "F1521",
+      "F2537",
+      "F2823",
+      "M162"
+    ],
+    "exclusions_checked": [
+      "id",
+      "decl_sha",
+      "alpha_sha",
+      "skeleton_sha",
+      "src_name",
+      "raw_sha",
+      "type_hash",
+      "type_alpha",
+      "type_shape"
+    ],
+    "extended_hits": 0,
+    "extra_types": 74,
+    "history_ids": 647,
+    "internal_hits": 0,
+    "manifest_four_keys": 187,
+    "manifest_hits": 0,
+    "manifests": 187,
+    "original_types": 569,
+    "proxy_hits": 0,
+    "screen_log_rows": 750,
+    "total_historical_types": 643
+  },
+  "local_only": true,
+  "natural_pairs": 54,
+  "normalized_text_hits": 0,
+  "number_free_text_hits": 0,
+  "pool": {
+    "difficulty": {
+      "B": 75,
+      "B+": 291,
+      "B++": 31,
+      "C": 19
+    },
+    "domain": {
+      "alg": 104,
+      "dis": 104,
+      "fun": 104,
+      "num": 104
+    },
+    "excluded_symbols": 0,
+    "kernel_decision_used": 55,
+    "line_bins": {
+      "16-20": 65,
+      "21-26": 31,
+      "27-45": 19,
+      "3": 17,
+      "4-15": 284
+    },
+    "lines": {
+      "max": 39,
+      "median": 10.0,
+      "min": 3,
+      "n": 416,
+      "p90": 22.0
+    },
+    "n": 416,
+    "source": {
+      "FormalMATH-All": 407,
+      "miniF2F-Valid": 9
+    },
+    "statements_with_Finset": 32,
+    "subset": {
+      "aime": 27,
+      "blue_prove": 53,
+      "blue_quant": 59,
+      "miniF2F-Valid": 9,
+      "olympid": 138,
+      "omni": 93,
+      "u-math": 37
+    }
+  },
+  "similar_pairs_flagged": 237,
+  "similar_vs_old": 175,
+  "splits": {
+    "probe": {
+      "difficulty": {
+        "B+": 16
+      },
+      "domain": {
+        "alg": 4,
+        "dis": 4,
+        "fun": 4,
+        "num": 4
+      },
+      "excluded_symbols": 0,
+      "kernel_decision_used": 1,
+      "line_bins": {
+        "16-20": 0,
+        "21-26": 0,
+        "27-45": 0,
+        "3": 0,
+        "4-15": 16
+      },
+      "lines": {
+        "max": 13,
+        "median": 7.0,
+        "min": 6,
+        "n": 16,
+        "p90": 11.5
+      },
+      "n": 16,
+      "source": {
+        "FormalMATH-All": 15,
+        "miniF2F-Valid": 1
+      },
+      "statements_with_Finset": 2,
+      "subset": {
+        "blue_prove": 3,
+        "blue_quant": 1,
+        "miniF2F-Valid": 1,
+        "olympid": 7,
+        "omni": 2,
+        "u-math": 2
+      }
+    },
+    "stage2_pool": {
+      "difficulty": {
+        "B": 59,
+        "B+": 219,
+        "B++": 26,
+        "C": 16
+      },
+      "domain": {
+        "alg": 80,
+        "dis": 80,
+        "fun": 80,
+        "num": 80
+      },
+      "excluded_symbols": 0,
+      "kernel_decision_used": 42,
+      "line_bins": {
+        "16-20": 51,
+        "21-26": 26,
+        "27-45": 16,
+        "3": 14,
+        "4-15": 213
+      },
+      "lines": {
+        "max": 37,
+        "median": 10.0,
+        "min": 3,
+        "n": 320,
+        "p90": 23.0
+      },
+      "n": 320,
+      "source": {
+        "FormalMATH-All": 314,
+        "miniF2F-Valid": 6
+      },
+      "statements_with_Finset": 22,
+      "subset": {
+        "aime": 21,
+        "blue_prove": 39,
+        "blue_quant": 47,
+        "miniF2F-Valid": 6,
+        "olympid": 100,
+        "omni": 78,
+        "u-math": 29
+      }
+    },
+    "stage3_heldout": {
+      "difficulty": {
+        "B": 16,
+        "B+": 56,
+        "B++": 5,
+        "C": 3
+      },
+      "domain": {
+        "alg": 20,
+        "dis": 20,
+        "fun": 20,
+        "num": 20
+      },
+      "excluded_symbols": 0,
+      "kernel_decision_used": 12,
+      "line_bins": {
+        "16-20": 14,
+        "21-26": 5,
+        "27-45": 3,
+        "3": 3,
+        "4-15": 55
+      },
+      "lines": {
+        "max": 39,
+        "median": 9.0,
+        "min": 3,
+        "n": 80,
+        "p90": 20.1
+      },
+      "n": 80,
+      "source": {
+        "FormalMATH-All": 78,
+        "miniF2F-Valid": 2
+      },
+      "statements_with_Finset": 8,
+      "subset": {
+        "aime": 6,
+        "blue_prove": 11,
+        "blue_quant": 11,
+        "miniF2F-Valid": 2,
+        "olympid": 31,
+        "omni": 13,
+        "u-math": 6
+      }
+    }
+  },
+  "unavailable_offline": [
+    "internlm/Lean-Workbook",
+    "miniF2F-Test"
+  ],
+  "verified": {
+    "axiom_union": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "exact_type_agreements": 416,
+    "independent_proofs": 416,
+    "mandatory_single_failures": 3328,
+    "placeholders": 0,
+    "proof_wall_s": {
+      "max": 48.3016,
+      "median": 0.22945,
+      "min": 0.0316,
+      "n": 416,
+      "p90": 1.1233
+    },
+    "static_A": 416,
+    "static_B": 416,
+    "supplementary_decide_failures": 832,
+    "unapproved_axioms": 0,
+    "unresolved_or_timeout": 0
+  }
+}

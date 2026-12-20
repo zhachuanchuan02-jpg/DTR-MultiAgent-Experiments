@@ -1,0 +1,44 @@
+{
+  "prefix_n": 14,
+  "solved": 11,
+  "keys": 227,
+  "calls": 444,
+  "posted": "11.6113",
+  "arm_results": {
+    "F3746": {
+      "off2": 0,
+      "off4": 0,
+      "placebo": 0,
+      "off0": 0,
+      "on2": 0,
+      "on0": 0,
+      "on4": 0
+    },
+    "F3647": {
+      "off2": 0,
+      "off4": 0,
+      "placebo": 0,
+      "off0": 0,
+      "on2": 0,
+      "on0": 1,
+      "on4": 0
+    },
+    "F2423": {
+      "off2": 0,
+      "off4": 0,
+      "placebo": 0,
+      "off0": 0,
+      "on2": 0,
+      "on0": 0,
+      "on4": 0
+    }
+  },
+  "tokens": {
+    "input_tokens": 276117,
+    "cache_read_tokens": 191232,
+    "output_tokens": 508212,
+    "total_tokens": 975561,
+    "reasoning_tokens": 294618
+  },
+  "all_checks": true
+}

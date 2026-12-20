@@ -1,0 +1,131 @@
+%% F1649 fun
+obtain ⟨l,u⟩ := hθ
+apply Real.strictAntiOn_cos.injOn ⟨l,by linarith [Real.pi_pos]⟩ ⟨by positivity,by linarith [Real.pi_pos]⟩
+rw [Real.cos_pi_div_three,Real.cos_pi_div_four] at h
+rw [Real.cos_pi_div_four]
+apply mul_left_cancel₀ (show Real.sqrt 2 / 2 ≠ 0 by positivity)
+nlinarith [Real.sq_sqrt (show (0:ℝ) ≤ 2 by norm_num)]
+%% F0354 fun
+rw [show Real.pi/12 = Real.pi/3-Real.pi/4 by ring,Real.cos_sub]
+rw [Real.cos_pi_div_three,Real.cos_pi_div_four,Real.sin_pi_div_three,Real.sin_pi_div_four]
+rw [show (6:ℝ) = 3 * 2 by norm_num,Real.sqrt_mul (by norm_num)]
+ring
+%% F0557 fun
+rw [Real.log_div (by norm_num) (by positivity)]
+rw [Real.log_sqrt (by positivity)]
+rw [Real.log_exp]
+%% F5485 fun
+have p := Real.pi_gt_three
+have s : sin x + cos x < π/2 := by
+  nlinarith [Real.sin_sq_add_cos_sq x, sq_nonneg (sin x - cos x)]
+rw [← Real.sin_pi_div_two_sub (sin x)]
+apply Real.strictMonoOn_sin _ _ (show cos x < π/2-sin x by linarith)
+· constructor <;> linarith [Real.neg_one_le_cos x,Real.cos_le_one x]
+· have hx' := Real.sin_pos_of_pos_of_lt_pi hx.1 (by linarith [hx.2])
+  constructor <;> linarith [Real.sin_le_one x]
+%% F5461 fun
+obtain ⟨l,u⟩ := hx
+rw [Real.cos_eq_one_iff]
+constructor
+· rintro ⟨n,hn⟩
+  have h : x = 2 * n := by apply mul_left_cancel₀ Real.pi_ne_zero; linarith
+  have h₁ : (1:ℝ) < n := by linarith
+  have h₂ : (n:ℝ) < 4 := by linarith
+  have h₃ : (1:ℤ) < n := by exact_mod_cast h₁
+  have h₄ : n < 4 := by exact_mod_cast h₂
+  interval_cases n <;> norm_num at h <;> tauto
+· rintro (rfl|rfl)
+  · exact ⟨2, by norm_num; ring⟩
+  · exact ⟨3, by norm_num; ring⟩
+%% F5453 fun
+have hp := Real.pi_pos
+obtain ⟨l,u⟩ := hC
+rw [ha,hb] at hS
+have he : sin C = sin (π/4) := by rw [Real.sin_pi_div_four];linarith
+by_cases h : C ≤ π/2
+· left
+  exact Real.strictMonoOn_sin.injOn ⟨by linarith,h⟩ ⟨by linarith,by linarith⟩ he
+right
+have g : sin (π-C) = sin (π/4) := by rw [Real.sin_pi_sub,he]
+have : π-C = π/4 := Real.strictMonoOn_sin.injOn ⟨by linarith,by linarith⟩ ⟨by linarith,by linarith⟩ g
+linarith
+%% F5427 fun
+obtain ⟨l,u⟩ := hC
+have hs := Real.sin_pos_of_pos_of_lt_pi (show 0 < C/2 by linarith) (by linarith)
+have hc := Real.cos_pos_of_mem_Ioo (show C/2 ∈ Set.Ioo (-(π/2)) (π/2) from ⟨by linarith,by linarith⟩)
+constructor
+· rw [show A+B=π-C by linarith,Real.cos_pi_sub, neg_add_cancel]
+· rw [show (A+B)/2=π/2-C/2 by linarith,Real.tan_eq_sin_div_cos,Real.tan_eq_sin_div_cos,
+    Real.sin_pi_div_two_sub,Real.cos_pi_div_two_sub]
+  field_simp
+%% F5337 fun
+obtain ⟨lx,ux⟩ := hx
+obtain ⟨ly,uy⟩ := hy
+have hπ := Real.pi_pos
+have p : x ∈ Set.Icc (-(π/2)) (π/2) := ⟨by linarith,by linarith⟩
+have q : -(2*y) ∈ Set.Icc (-(π/2)) (π/2) := ⟨by linarith,by linarith⟩
+have ho : Odd (3:ℕ) := ⟨1,rfl⟩
+have hm : StrictMonoOn (fun z : ℝ => z^3 + sin z) (Set.Icc (-(π/2)) (π/2)) :=
+  fun _ h₁ _ h₂ h => add_lt_add (ho.strictMono_pow h) (Real.strictMonoOn_sin h₁ h₂ h)
+have he : x = -(2*y) := by
+  apply hm.injOn p q
+  change x^3 + sin x = (-(2*y))^3 + sin (-(2*y))
+  rw [Real.sin_neg]
+  linarith
+rw [he,neg_add_cancel,Real.cos_zero]
+%% F2848 fun
+obtain ⟨l,u⟩ := h₀
+obtain ⟨v,w⟩ := h₁
+have ha := Real.sin_pos_of_pos_of_lt_pi l (by linarith)
+have hb := Real.sin_pos_of_pos_of_lt_pi v (by linarith)
+have p : α ∈ Set.Icc 0 π := ⟨l.le,by linarith⟩
+have q : π/2-β ∈ Set.Icc 0 π := ⟨by linarith,by linarith⟩
+have p' : α ∈ Set.Icc (-(π/2)) (π/2) := ⟨by linarith,u.le⟩
+have q' : π/2-β ∈ Set.Icc (-(π/2)) (π/2) := ⟨by linarith,by linarith⟩
+rw [Real.sin_add] at h₂
+rcases lt_trichotomy α (π/2-β) with e|e|e
+· have a := Real.strictMonoOn_sin p' q' e
+  have b := Real.strictAntiOn_cos p q e
+  rw [Real.sin_pi_div_two_sub] at a
+  rw [Real.cos_pi_div_two_sub] at b
+  nlinarith
+· linarith
+· have a := Real.strictMonoOn_sin q' p' e
+  have b := Real.strictAntiOn_cos q p e
+  rw [Real.sin_pi_div_two_sub] at a
+  rw [Real.cos_pi_div_two_sub] at b
+  nlinarith
+%% F2847 fun
+obtain ⟨l,u⟩ := h₀
+obtain ⟨v,w⟩ := h₁
+have ha := Real.sin_pos_of_pos_of_lt_pi l (by linarith)
+have hb := Real.sin_pos_of_pos_of_lt_pi v (by linarith)
+have hc := Real.cos_pos_of_mem_Ioo (show β ∈ Set.Ioo (-(π/2)) (π/2) from ⟨by linarith,w⟩)
+have he : cos α ^2 = 1 - sin α^2 := by linarith [Real.sin_sq_add_cos_sq α]
+have hf : sin β ^2 = 1 - cos β^2 := by linarith [Real.sin_sq_add_cos_sq β]
+constructor
+· intro e
+  rw [show α=π/2-β by linarith,Real.sin_pi_div_two_sub,Real.cos_pi_div_two_sub]
+  field_simp
+  linarith [Real.sin_sq_add_cos_sq β]
+· intro e
+  field_simp at e
+  rw [show cos α^4 = (cos α^2)^2 by ring,he,hf] at e
+  have hsq : (sin α^2-cos β^2)^2=0 := by linarith
+  have h : sin α = sin (π/2-β) := by
+    rw [Real.sin_pi_div_two_sub]
+    exact (sq_eq_sq₀ ha.le hc.le).mp (sub_eq_zero.mp (sq_eq_zero_iff.mp hsq))
+  have : α = π/2-β := Real.strictMonoOn_sin.injOn ⟨by linarith,by linarith⟩ ⟨by linarith,by linarith⟩ h
+  linarith
+%% F5450 fun
+obtain ⟨l,u⟩ := hθ
+have h : 1/2 ≤ cos θ := by
+  rw [← Real.cos_pi_div_three]
+  exact Real.strictAntiOn_cos.antitoneOn ⟨l.le,by linarith⟩ ⟨by positivity,by linarith⟩ u
+have e : cos (θ/2)^2-sin (θ/2)^2 = cos θ := by
+  rw [← Real.cos_two_mul',show 2*(θ/2) = θ by ring]
+have he : (a-1)*(cos θ-1)=2 := by
+  rw [← e];linarith
+have h1 := Real.cos_le_one θ
+by_contra! hn
+nlinarith [mul_nonneg (show 0 ≤ a+3 by linarith) (sub_nonneg.mpr h1)]

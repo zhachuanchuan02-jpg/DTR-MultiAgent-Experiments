@@ -1,0 +1,98 @@
+%% F3354 num
+refine ⟨?_, ?_⟩
+· change (0:ℤ) < 890 ∧ 890+10 ∣ 890^3+100
+  decide
+· rintro n ⟨hn,hd⟩
+  have hg : n + 10 ∣ 900 := by
+    rw [show (900:ℤ)=(n+10)*(n^2-10*n+100)-(n^3+100) by ring]
+    exact dvd_sub (dvd_mul_right (n+10) (n^2-10*n+100)) hd
+  have := Int.le_of_dvd (show (0:ℤ) < 900 by decide) hg
+  omega
+%% F4797 num
+have a1 := dvd_mul_of_dvd_left h1 (a^3+b^3+c^3+d^3+a*b*c+a*b*d+a*c*d+b*c*d)
+have a2 := dvd_mul_of_dvd_left h2 (a*b+a*c+a*d+b*c+b*d+c*d)
+rw [show a^4+b^4+c^4+d^4+4*a*b*c*d=(a+b+c+d)*(a^3+b^3+c^3+d^3+a*b*c+a*b*d+a*c*d+b*c*d)-(a^2+b^2+c^2+d^2)*(a*b+a*c+a*d+b*c+b*d+c*d) by ring]
+exact dvd_sub a1 a2
+%% F1362 num
+ext ⟨p,q,r⟩
+simp only [Set.mem_setOf_eq,Set.mem_singleton_iff,Prod.mk.injEq]
+constructor
+· rintro ⟨hp,hq,hr,he⟩
+  have hr2 := hr.two_le
+  have hq2 := hq.two_le
+  have hp2 := hp.two_le
+  have hlt : q < r^2 := by nlinarith
+  have hp' : p = (r^2-q)*(r^2+q) := by
+    zify [hlt.le] at *
+    linarith
+  have hf := (hp.eq_one_or_self_of_dvd (r^2+q) (by rw [hp'];exact dvd_mul_left _ _)).resolve_left (by omega)
+  have h1 : r^2-q = 1 := by
+    apply Nat.eq_of_mul_eq_mul_right (show 0 < r^2+q by omega)
+    rw [one_mul,← hp',hf]
+  have hq' : q = (r-1)*(r+1) := by
+    zify [show 1 ≤ r by omega] at *
+    nlinarith
+  have hh := (hq.eq_one_or_self_of_dvd (r+1) (by rw [hq'];exact dvd_mul_left _ _)).resolve_left (by omega)
+  have ht : r=2 := by nlinarith
+  subst r;norm_num at *;omega
+· rintro ⟨rfl,rfl,rfl⟩; decide
+%% F3836 num
+refine ⟨?_,?_⟩
+· change 0 < (24:ℕ) ∧ 100 ∣ ∑ i ∈ Finset.Icc 1 24, i^2
+  decide +kernel
+· rintro n ⟨hn,hd⟩
+  by_contra! hu
+  have h : ∀ k : Fin 24, 0 < k.val → ¬100 ∣ ∑ i ∈ Finset.Icc 1 k.val, i^2 := by decide +kernel
+  exact h ⟨n,hu⟩ hn hd
+%% F3823 num
+refine ⟨?_,?_⟩
+· change (0:ℕ) < 40 ∧ ¬ Nat.Prime (40^2+40+1*41)
+  norm_num
+· rintro n ⟨_,hn⟩
+  by_contra! hu
+  have hp : ∀ k : Fin 40, Nat.Prime (k.val^2 + k.val + 41) := by decide +kernel
+  exact hn (hp ⟨n,hu⟩)
+%% F4865 num
+refine ⟨?_,?_⟩
+· change (12:ℕ)^2 ∣ 24*35*46*57
+  decide
+· intro n hn
+  change n^2 ∣ 24*35*46*57 at hn
+  have nb := Nat.le_of_dvd (by decide) hn
+  have hu : n < 1485 := by nlinarith
+  have h : ∀ k : Fin 1485, k.val^2 ∣ 24*35*46*57 → k.val ≤ 12 := by decide +kernel
+  exact h ⟨n,hu⟩ hn
+%% F1840 num
+refine ⟨?_,?_⟩
+· change 63 ∣ (4221:ℕ) ∧ Odd (Nat.digits 2 4221).sum
+  rw [Nat.odd_iff]
+  decide +kernel
+· rintro n ⟨⟨q,rfl⟩,ho⟩
+  rw [Nat.odd_iff] at ho
+  by_contra! hu
+  have h : ∀ k : Fin 67, (Nat.digits 2 (63*k.val)).sum % 2 ≠ 1 := by decide +kernel
+  exact h ⟨q,by omega⟩ ho
+%% F0407 num
+refine ⟨?_,?_⟩
+· change (118:ℕ) ≥ 1 ∧ (118 * (118+1) / 2) % 2000 = (1993 * 1994 / 2) % 2000
+  decide
+· rintro n ⟨hn,hm⟩
+  by_contra! hu
+  have h : ∀ k : Fin 118, (k.val*(k.val+1)/2)%2000 ≠ (1993*1994/2)%2000 := by decide +kernel
+  exact h ⟨n,hu⟩ hm
+%% F3600 num
+refine ⟨?_,?_⟩
+· change 1 < (376:ℕ) ∧ (376^2)%1000 = 376%1000
+  decide
+· rintro n ⟨hn,he⟩
+  by_contra! hu
+  have h : ∀ k : Fin 376, 1 < k.val → (k.val^2)%1000 ≠ k.val%1000 := by decide +kernel
+  exact h ⟨n,hu⟩ hn he
+%% F3313 num
+refine ⟨?_,?_⟩
+· change (192:ℕ) > 0 ∧ (192^3)%1000=888
+  decide
+· rintro n ⟨_,he⟩
+  by_contra! hu
+  have h : ∀ k : Fin 192, (k.val^3)%1000 ≠ 888 := by decide +kernel
+  exact h ⟨n,hu⟩ he

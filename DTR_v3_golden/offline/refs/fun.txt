@@ -1,0 +1,89 @@
+%% F0348 fun
+rw [Real.cos_two_mul]
+have h := Real.sin_sq_add_cos_sq θ
+constructor <;> linarith
+%% F5434 fun
+have h₀ := Real.sin_le_one (α + β)
+have h₁ := Real.sin_le_one (α - β)
+rw [Real.sin_add] at h₀
+rw [Real.sin_sub] at h₁
+constructor <;> linarith
+%% F5442 fun
+have h' := Real.cos_two_mul (π/4+x)
+rw [show 2*(π/4+x) = 2*x+π/2 by ring, Real.cos_add_pi_div_two,h] at h'
+linarith
+%% F2612 fun
+by_cases h : sin t = 0
+· simp [h]
+have h' : 1 + cos t ≠ 0 := by
+  intro hz
+  apply h
+  nlinarith [Real.sin_sq_add_cos_sq t]
+field_simp
+nlinarith [Real.sin_sq_add_cos_sq t]
+%% F5445 fun
+have h' := h (-(Real.pi/4))
+rw [Real.tan_neg,Real.tan_pi_div_four] at h'
+rw [h',show 2 * (-(Real.pi/4)) = -(Real.pi/2) by ring]
+simp
+%% F5439 fun
+intro x
+rw [hf,hg]
+dsimp
+rw [add_sub_cancel_right, Real.sin_add_pi_div_two]
+%% F1603 fun
+rw [h]
+norm_num
+%% F4312 fun
+rw [hV,hv]
+norm_num
+%% F2611 fun
+rw [show 8*a = 2*a + 6*a by ring,Real.sin_add,
+    show 6*a = 3*(2*a) by ring,Real.sin_three_mul,Real.cos_three_mul]
+ring
+%% F0043 alg
+obtain ⟨a₁,a₂⟩ := abs_lt.mp ha
+obtain ⟨b₁,b₂⟩ := abs_lt.mp hb
+obtain ⟨c₁,c₂⟩ := abs_lt.mp hc
+have hp : 0 < (1+a)*(1+b)*(1+c) := by
+  exact mul_pos (mul_pos (by linarith) (by linarith)) (by linarith)
+have hn : 0 < (1-a)*(1-b)*(1-c) := by
+  exact mul_pos (mul_pos (by linarith) (by linarith)) (by linarith)
+linarith
+%% F2517 fun
+ext x
+simp only [Set.mem_setOf_eq]
+constructor
+· intro h
+  by_cases l : x < -3
+  · exact Or.inl l
+  right
+  constructor
+  · by_contra! e
+    have h1 := mul_nonpos_of_nonpos_of_nonneg (show 5*(x-7) ≤ 0 by linarith) (show 0 ≤ x+3 by linarith)
+    exact h.not_ge (mul_nonneg_of_nonpos_of_nonpos h1 (sub_nonpos.mpr e))
+  · by_contra! e
+    have hx : 0 ≤ x-7 := by linarith
+    have hy : 0 ≤ x+3 := by linarith
+    have hz : 0 ≤ x-2 := by linarith
+    exact h.not_ge (by positivity)
+· rintro (h|⟨l,u⟩)
+  · exact mul_neg_of_pos_of_neg (mul_pos_of_neg_of_neg (by linarith) (by linarith)) (by linarith)
+  · exact mul_neg_of_neg_of_pos (mul_neg_of_neg_of_pos (by linarith) (by linarith)) (by linarith)
+%% F2701 fun
+ext x
+simp only [Set.mem_setOf_eq,Set.mem_Icc,Set.mem_Ici]
+constructor
+· intro h
+  by_cases l : x ≥ 5
+  · exact Or.inr l
+  left
+  have hx : 0 < -4 * (x-5) := by linarith
+  constructor
+  · by_contra! e
+    exact h.not_gt (mul_pos_of_neg_of_neg (mul_neg_of_pos_of_neg hx (by linarith)) (by linarith))
+  · by_contra! e
+    exact h.not_gt (mul_pos (mul_pos hx (by linarith)) (by linarith))
+· rintro (⟨l,u⟩|h)
+  · exact mul_nonpos_of_nonneg_of_nonpos (mul_nonneg (by linarith) (by linarith)) (by linarith)
+  · exact mul_nonpos_of_nonpos_of_nonneg (mul_nonpos_of_nonpos_of_nonneg (by linarith) (by linarith)) (by linarith)

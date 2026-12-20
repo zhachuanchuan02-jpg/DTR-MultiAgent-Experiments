@@ -1,0 +1,6 @@
+{"binders":"(a b c : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (h : a + b + c = 1)","goal":"(1 + a) * (1 + b) * (1 + c) ≥ 8 * (1 - a) * (1 - b) * (1 - c)","opens":""}
+{"binders":"(a b : ℤ) (h₀ : ¬ 3 ∣ a) (h₁ : ¬ 3 ∣ b)","goal":"3 ∣ a^4 - b^2","opens":""}
+{"binders":"(a : Fin 59 → ℝ) (h₁ : ∀ i, a i ∈ Set.Icc (-2) 17) (h₂ : ∑ i, a i = 0)","goal":"∑ i, (a i)^2 ≤ 2006","opens":""}
+{"binders":"(f : ℝ → ℝ) (h₀ : Continuous f) (h₁ : ∀ x, f (2 * x) = 3 * f x) (h₂ : ∫ x in (0)..1, f x = 1)","goal":"∫ x in (1)..2, f x = 5","opens":"open Real"}
+{"binders":"(N : ℕ) (a : ℕ → ℝ) (h₀ : a 0 = 0) (h₁ : a N = 0) (h₂ : ∀ i ∈ Finset.Icc 1 (N - 1), a (i + 1) - 2 * a i + a (i - 1) = a i ^ 2)","goal":"∀ i ∈ Finset.Icc 1 (N - 1), a i ≤ 0","opens":""}
+{"binders":"(f : ℝ → ℝ) (hf : f = λ x => x^2 + 6 * x + 7)","goal":"IsLeast {y | ∃ x, y = f (f (f (f x)))} 23","opens":"open Real Set\nopen scoped BigOperators"}

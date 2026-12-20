@@ -1,0 +1,69 @@
+%% F0953 num
+apply (Nat.pow_dvd_pow_iff (show b*c≠0 by positivity)).mp
+rw [← pow_mul,mul_pow]
+have h : 2*(b*c) ≤ b*b+c*c := by nlinarith [sq_nonneg ((b:ℤ)-c)]
+apply dvd_trans (pow_dvd_pow a h)
+rw [pow_add, pow_mul a b, pow_mul a c, mul_comm b c, pow_mul b c, mul_comm c b, pow_mul c b]
+exact mul_dvd_mul (pow_dvd_pow_of_dvd h₃ b) (pow_dvd_pow_of_dvd h₄ c)
+%% F1835 num
+have form (k : ℕ) : Nat.choose (2*k) k = (2*k).factorial/(k.factorial*(2*k-k).factorial) :=
+  Nat.choose_eq_factorial_div_factorial (by omega)
+refine ⟨⟨by decide,?_⟩,?_⟩
+· rw [form];decide +kernel
+· rintro k ⟨hk,h⟩
+  by_contra! he
+  rw [form] at h
+  have cert : ∀ j : Fin 25, ¬ 49 ∣ (2*j.val).factorial/(j.val.factorial*(2*j.val-j.val).factorial) := by decide +kernel
+  exact cert ⟨k,he⟩ h
+%% F4077 num
+refine ⟨⟨by decide,by decide⟩,?_⟩
+rintro n ⟨hn,h⟩
+by_contra! he
+have bad : ∀ m : Fin 195, 0 < m.val → (3^m.val)%(143^2)≠1 := by decide +kernel
+exact bad ⟨n,he⟩ hn h
+%% F3482 num
+let t := ((Finset.Icc 1 60) ×ˢ (Finset.Icc 1 60)).filter (fun p : ℕ × ℕ => p.1≤p.2 ∧ p.2%p.1=0 ∧ (p.2+1)%(p.1+1)=0)
+have he : {(a,b) : ℕ × ℕ | 1 ≤ a ∧ a ≤ b ∧ b ≤ 60 ∧ b % a = 0 ∧ (b+1)%(a+1)=0} = ↑t := by
+  ext ⟨a,b⟩
+  simp only [Set.mem_setOf_eq,t,Finset.mem_coe,Finset.mem_filter,Finset.mem_product,Finset.mem_Icc]
+  omega
+rw [he,Set.ncard_coe_finset]
+decide +kernel
+%% F2255 dis
+let d := Nat.divisors 30
+let S := (d ×ˢ d ×ˢ d ×ˢ d).filter (fun p => p.1*p.2.1*p.2.2.1*p.2.2.2>900)
+have he : {(a,b,c,e) : ℕ × ℕ × ℕ × ℕ | a>0 ∧ b>0 ∧ c>0 ∧ e>0 ∧ a ∣ 30 ∧ b ∣ 30 ∧ c ∣ 30 ∧ e ∣ 30 ∧ a*b*c*e>900} = ↑S := by
+  ext ⟨a,b,c,e⟩
+  simp only [Set.mem_setOf_eq,S,d,Finset.mem_coe,Finset.mem_filter,Finset.mem_product,Nat.mem_divisors]
+  constructor
+  · rintro ⟨_,_,_,_,ha,hb,hc,hd,ht⟩
+    exact ⟨⟨⟨ha,by decide⟩,⟨hb,by decide⟩,⟨hc,by decide⟩,hd,by decide⟩,ht⟩
+  · rintro ⟨⟨⟨ha,_⟩,⟨hb,_⟩,⟨hc,_⟩,hd,_⟩,ht⟩
+    have hp (m : ℕ) (h : m ∣ 30) : 0 < m := Nat.pos_of_dvd_of_pos h (by decide)
+    exact ⟨hp _ ha,hp _ hb,hp _ hc,hp _ hd,ha,hb,hc,hd,ht⟩
+rw [he,Set.ncard_coe_finset]
+decide +kernel
+%% F4458 num
+let m : ℕ → ℕ := fun n => 4*(n+1)^2+1
+let d : ℕ → ℕ := fun n => 4*(n+1)^2*n+3*n+2
+let a : ℕ → ℕ := fun n => (m n)^2
+let r : ℕ → ℕ := fun n => m n+d n
+let b : ℕ → ℕ := fun n => r n+d n*a n
+have hm : StrictMono m := by intro i j h; unfold m;gcongr
+have hd : StrictMono d := by intro i j h; unfold d;gcongr
+have ha : StrictMono a := by intro i j h; unfold a;gcongr;exact hm h
+have hb : StrictMono b := by
+  intro i j h
+  unfold b r
+  exact Nat.add_lt_add_of_lt_of_le (Nat.add_lt_add (hm h) (hd h)) (Nat.mul_le_mul (hd h).le (ha h).le)
+refine ⟨a,b,ha,hb,?_⟩
+intro n
+have hr : r n^2+1=a n*((n+1)^2+1) := by unfold r d a m;ring
+have hco : Nat.Coprime (a n) (a n+1) := by simp [Nat.Coprime]
+apply hco.mul_dvd_of_dvd_of_dvd
+· refine ⟨(n+1)^2+1+2*r n*d n+d n^2*a n,?_⟩
+  unfold b
+  linarith
+· refine ⟨1+2*m n*d n+d n^2*(a n+1),?_⟩
+  unfold b r a
+  ring

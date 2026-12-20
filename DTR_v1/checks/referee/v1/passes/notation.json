@@ -1,0 +1,67 @@
+{
+  "pass_id": "notation",
+  "issues": [],
+  "checks": [
+    "复核席位从零计、最低位为 0 号、公开政策与知识实际可用率、预算与进展、旧板的保留区、H3 与统计零假设符号。核查配置文件和脚本字段。"
+  ],
+  "units": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "3.8",
+    "3.9",
+    "3.10",
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6",
+    "4.7",
+    "4.8",
+    "4.9",
+    "4.10",
+    "4.11",
+    "4.12",
+    "4.13",
+    "4.14",
+    "4.15",
+    "4.16",
+    "4.17",
+    "4.18",
+    "4.19",
+    "4.20",
+    "4.21",
+    "4.22",
+    "A.1",
+    "A.2"
+  ],
+  "context": [
+    {
+      "path": "design/prompts.md",
+      "sha256": "392eef891ebc778bde4d3a3584c4be25d2d943ef4e17e2fce8ca1f7f6ebfdd37"
+    },
+    {
+      "path": "design/codebook.md",
+      "sha256": "f81ac2ba28f90c019c46ca3e55a32aa1c9f22b091ec85b8845d9b45fe070772c"
+    },
+    {
+      "path": "design/register.template.json",
+      "sha256": "b8c57da66c7355092856ebdbb5bf306e694caadf2e38a98849575ae8457f03bc"
+    }
+  ],
+  "executor": "coordinator",
+  "method": "self-review",
+  "model_assignment": {
+    "assignment_source": "项目工作约定的默认验收偏好",
+    "requested_model": "gpt-6.2-astra",
+    "requested_reasoning": "medium",
+    "actual_model": null,
+    "actual_reasoning": null,
+    "fallback_reason": "单会话顺序自审。未启动独立会话，运行参数未向本次审查提供可验证的分配记录。"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "schema_version": 2,
+  "claim_id": "DTR_design_v1",
+  "repository": {
+    "commit": "unavailable",
+    "dirty": true
+  },
+  "command": [
+    "python",
+    "-B",
+    "checks/planning.py",
+    "checks/numeric"
+  ],
+  "environment": {
+    "software": [
+      {
+        "name": "runner-python",
+        "version": "3.12.16"
+      },
+      {
+        "name": "Python",
+        "version": "3.12.16"
+      },
+      {
+        "name": "NumPy",
+        "version": "2.5.5"
+      },
+      {
+        "name": "SciPy",
+        "version": "1.18.1"
+      }
+    ],
+    "hardware": "macOS-27.3-arm64-arm-64bit"
+  },
+  "mathematics": {
+    "assertion_tested": "Exact rational checks of OR recomposition, sharp endpoint bounds, AM-GM and two-channel examples on finite grids; paired test sensitivity and resource arithmetic, no model outcomes.",
+    "coefficient_domain": "Integer, rational Fraction, double binomial tails with absolute comparison tolerances 1e-10 or tighter.",
+    "conventions": "N=4; seat zero is least significant bit; k is cleared count; unweighted families. Tail probability P(X>=W). One-sided alpha=1/60 for planning.",
+    "inputs": [
+      "All 2^8 response pairs, 3^8 failure vectors; N=2..8, u,v in {1/4,1/2,3/4}, lambda,eta,c on quarter grids as in checks/planning.py.",
+      "Power grid with d=.2,.3,.4,.5 and delta=.05,.08,.10; price anchor USD 1.09/GPU hour, hypothetical throughput."
+    ],
+    "bounds": {
+      "n_min": 2,
+      "n_max": 8,
+      "max_power_grid": 5000
+    },
+    "non_claims": [
+      "Finite tests do not establish universal results, empirical effects or realized GPU speed."
+    ]
+  },
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  },
+  "run": {
+    "started_at": "2026-12-13T17:42:14.239022+00:00",
+    "runtime_seconds": 1.323099,
+    "exit_status": 0,
+    "status": "completed",
+    "timeout_seconds": 75.0,
+    "max_output_bytes": 4194304,
+    "resource_limits": {
+      "memory_bytes": null,
+      "cpu_seconds": null,
+      "max_cores": null,
+      "max_threads": 1
+    },
+    "missing_results": [],
+    "invalid_results": []
+  },
+  "execution_artifacts": [
+    "checks/planning.py",
+    "design/make_plan.py"
+  ],
+  "input_artifacts": [
+    {
+      "path": "checks/planning.py",
+      "sha256": "55ba4c40efde96f48c1b6a1b1b36cc81eea058ff62e0e3b123067f4f6f26add3",
+      "sha256_after": "55ba4c40efde96f48c1b6a1b1b36cc81eea058ff62e0e3b123067f4f6f26add3"
+    },
+    {
+      "path": "design/make_plan.py",
+      "sha256": "dda3fa7eed5410e8f17b7d30d3aea8c0e2d592d30a494644519e3ce7992e1469",
+      "sha256_after": "dda3fa7eed5410e8f17b7d30d3aea8c0e2d592d30a494644519e3ce7992e1469"
+    }
+  ],
+  "output_directory": "checks/numeric",
+  "declared_results": [
+    "checks/numeric/power.csv",
+    "checks/numeric/costs.csv",
+    "checks/numeric/theory_examples.csv"
+  ],
+  "outputs": [
+    {
+      "path": "checks/numeric/stdout.txt",
+      "sha256": "a45db634e1f648fb25bedd2c57ed3a5f2d413baf29e91ccafcc35193c41e627e",
+      "kind": "log"
+    },
+    {
+      "path": "checks/numeric/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "log"
+    },
+    {
+      "path": "checks/numeric/power.csv",
+      "sha256": "cfd8a137b0bdd4006a440118c4758e5554aadd275c83f47119f9e4baf5db1330",
+      "kind": "result"
+    },
+    {
+      "path": "checks/numeric/costs.csv",
+      "sha256": "46d051ded9edcfa40f33d4293b19493ee536af6ba8ec26b75c557a2f1a97f577",
+      "kind": "result"
+    },
+    {
+      "path": "checks/numeric/theory_examples.csv",
+      "sha256": "fc4f1024c218b18ed6d6b750faef7d923a8271da8e0786e4dd55ac1e1f4d9b25",
+      "kind": "result"
+    }
+  ],
+  "checks": [
+    {
+      "check": "input hashes unchanged",
+      "passed": true
+    },
+    {
+      "check": "process exited successfully within enforced limits",
+      "passed": true
+    },
+    {
+      "check": "declared result files are present and regular",
+      "passed": true
+    }
+  ],
+  "result": "Run completed; mathematical assertion requires interpretation and review.",
+  "residual_risks": [
+    "Command success does not establish the mathematical interpretation.",
+    "Only listed input artifacts are pinned; external dependencies need recorded versions.",
+    "The thread cap uses conventional environment variables; a child program may ignore them."
+  ]
+}

@@ -1,0 +1,2005 @@
+{
+  "stage": "proposal only",
+  "approved": false,
+  "fee": {
+    "pre": {
+      "n": 8,
+      "mean": 0.318075,
+      "median": 0.29345,
+      "p90": 0.46222,
+      "unit": 0.47,
+      "total": 2.5446000000000004
+    },
+    "post": {
+      "n": 24,
+      "mean": 0.31116104166666664,
+      "median": 0.3105,
+      "p90": 0.49912,
+      "unit": 0.5,
+      "total": 7.467865
+    },
+    "all": {
+      "n": 32,
+      "mean": 0.31288953125,
+      "median": 0.30810000000000004,
+      "p90": 0.49753000000000003,
+      "unit": 0.5,
+      "total": 10.012464999999997
+    },
+    "on0": {
+      "n": 4,
+      "mean": 0.311625,
+      "median": 0.2816,
+      "p90": 0.45355,
+      "unit": 0.46,
+      "total": 1.2465
+    },
+    "on2": {
+      "n": 4,
+      "mean": 0.300075,
+      "median": 0.27045,
+      "p90": 0.43836,
+      "unit": 0.44,
+      "total": 1.2003
+    },
+    "on4": {
+      "n": 4,
+      "mean": 0.341675,
+      "median": 0.32925,
+      "p90": 0.48545,
+      "unit": 0.49,
+      "total": 1.3667
+    },
+    "off0": {
+      "n": 4,
+      "mean": 0.27794125000000003,
+      "median": 0.27249999999999996,
+      "p90": 0.3878355,
+      "unit": 0.39,
+      "total": 1.1117650000000001
+    },
+    "off2": {
+      "n": 4,
+      "mean": 0.28426975,
+      "median": 0.28415,
+      "p90": 0.3884953,
+      "unit": 0.39,
+      "total": 1.137079
+    },
+    "off4": {
+      "n": 4,
+      "mean": 0.35138025,
+      "median": 0.33895,
+      "p90": 0.4870547,
+      "unit": 0.49,
+      "total": 1.405521
+    }
+  },
+  "fee_direct_only": {
+    "pre": {
+      "n": 8,
+      "mean": 0.318075,
+      "median": 0.29345,
+      "p90": 0.46222,
+      "unit": 0.47,
+      "total": 2.5446000000000004
+    },
+    "post": {
+      "n": 21,
+      "mean": 0.2899904761904762,
+      "median": 0.2465,
+      "p90": 0.498,
+      "unit": 0.5,
+      "total": 6.089799999999999
+    },
+    "all": {
+      "n": 29,
+      "mean": 0.29773793103448276,
+      "median": 0.2699,
+      "p90": 0.49424,
+      "unit": 0.5,
+      "total": 8.634399999999998
+    },
+    "on0": {
+      "n": 4,
+      "mean": 0.311625,
+      "median": 0.2816,
+      "p90": 0.45355,
+      "unit": 0.46,
+      "total": 1.2465
+    },
+    "on2": {
+      "n": 4,
+      "mean": 0.300075,
+      "median": 0.27045,
+      "p90": 0.43836,
+      "unit": 0.44,
+      "total": 1.2003
+    },
+    "on4": {
+      "n": 4,
+      "mean": 0.341675,
+      "median": 0.32925,
+      "p90": 0.48545,
+      "unit": 0.49,
+      "total": 1.3667
+    },
+    "off0": {
+      "n": 3,
+      "mean": 0.23223333333333332,
+      "median": 0.2207,
+      "p90": 0.30357999999999996,
+      "unit": 0.31,
+      "total": 0.6967
+    },
+    "off2": {
+      "n": 3,
+      "mean": 0.24,
+      "median": 0.2465,
+      "p90": 0.30673999999999996,
+      "unit": 0.31,
+      "total": 0.72
+    },
+    "off4": {
+      "n": 3,
+      "mean": 0.28653333333333336,
+      "median": 0.3282,
+      "p90": 0.3454,
+      "unit": 0.35,
+      "total": 0.8596
+    }
+  },
+  "units": "CNY per 12 completed calls",
+  "unsolved_by_stratum": {
+    "C_of_5": 3,
+    "Bplus_of_3": 1
+  },
+  "gate": 22.22,
+  "current_C_counts_by_domain": {
+    "alg": 13,
+    "number": 7,
+    "discrete": 3,
+    "analysis": 6
+  },
+  "assumptions": "independent per-stratum Jeffreys Beta(0.5,0.5) reference model, 85% planning threshold, batches of 8 candidates, P90 rounded up to cent, no additional percentage premium, cumulative target 250",
+  "options": {
+    "B": {
+      "scheme": "B",
+      "n": 35,
+      "b": 9,
+      "supplement": 0,
+      "m": 104,
+      "groups": 13,
+      "reuse": 29,
+      "reuse_domains": {
+        "alg": 13,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 13
+        },
+        "number": {
+          "C": 6,
+          "Bplus": 13
+        },
+        "discrete": {
+          "C": 10,
+          "Bplus": 13
+        },
+        "analysis": {
+          "C": 20,
+          "Bplus": 0
+        }
+      },
+      "add_C": 36,
+      "add_Bplus": 39,
+      "total_add": 75,
+      "pred": 0.8699093788736979,
+      "point": 0.9998279652751276,
+      "one_less": 0.8268642679199171,
+      "arms": 352,
+      "calls": 5472,
+      "cumulative_p90": 247.1,
+      "cumulative_mean": 164.83,
+      "gate": 22.22,
+      "stage": 224.88,
+      "to_270": 22.9,
+      "to_300": 52.9,
+      "cost_limit_per_arm": 0.56506,
+      "p10": 0.18393693959613253,
+      "p20": 0.6143635726114076,
+      "approved": false
+    },
+    "C": {
+      "scheme": "C",
+      "n": 40,
+      "b": 10,
+      "supplement": 18,
+      "m": 120,
+      "groups": 15,
+      "reuse": 29,
+      "reuse_domains": {
+        "alg": 13,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 2,
+          "Bplus": 15
+        },
+        "number": {
+          "C": 8,
+          "Bplus": 15
+        },
+        "discrete": {
+          "C": 12,
+          "Bplus": 15
+        },
+        "analysis": {
+          "C": 24,
+          "Bplus": 0
+        }
+      },
+      "add_C": 46,
+      "add_Bplus": 45,
+      "total_add": 91,
+      "pred": 0.8748689876775321,
+      "point": 0.9999528831311635,
+      "one_less": 0.8393576699100751,
+      "arms": 336,
+      "calls": 5472,
+      "cumulative_p90": 246.62,
+      "cumulative_mean": 164.94,
+      "gate": 22.22,
+      "stage": 224.4,
+      "to_270": 23.38,
+      "to_300": 53.38,
+      "cost_limit_per_arm": 0.56958,
+      "p10": 0.2170117689988498,
+      "p20": 0.691291318531023,
+      "approved": false
+    }
+  },
+  "comparison": [
+    {
+      "scheme": "B",
+      "n": 24,
+      "b": 6,
+      "supplement": 0,
+      "m": 72,
+      "groups": 9,
+      "reuse": 25,
+      "reuse_domains": {
+        "alg": 9,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 9
+        },
+        "number": {
+          "C": 2,
+          "Bplus": 9
+        },
+        "discrete": {
+          "C": 6,
+          "Bplus": 9
+        },
+        "analysis": {
+          "C": 12,
+          "Bplus": 0
+        }
+      },
+      "add_C": 20,
+      "add_Bplus": 27,
+      "total_add": 47,
+      "pred": 0.8726691059155367,
+      "point": 0.9989449041011879,
+      "one_less": 0.8082563493988945,
+      "arms": 240,
+      "calls": 3744,
+      "cumulative_p90": 176.06,
+      "cumulative_mean": 119.8,
+      "gate": 22.22,
+      "stage": 153.84,
+      "to_270": 93.94,
+      "to_300": 123.94,
+      "cost_limit_per_arm": 0.89142,
+      "p10": 0.113871044281386,
+      "p20": 0.40544915892934913,
+      "approved": false
+    },
+    {
+      "scheme": "C",
+      "n": 24,
+      "b": 6,
+      "supplement": 18,
+      "m": 72,
+      "groups": 9,
+      "reuse": 25,
+      "reuse_domains": {
+        "alg": 9,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 9
+        },
+        "number": {
+          "C": 2,
+          "Bplus": 9
+        },
+        "discrete": {
+          "C": 6,
+          "Bplus": 9
+        },
+        "analysis": {
+          "C": 12,
+          "Bplus": 0
+        }
+      },
+      "add_C": 20,
+      "add_Bplus": 27,
+      "total_add": 47,
+      "pred": 0.8726691059155367,
+      "point": 0.9989449041011879,
+      "one_less": 0.8082563493988945,
+      "arms": 216,
+      "calls": 3456,
+      "cumulative_p90": 164.06,
+      "cumulative_mean": 112.33,
+      "gate": 22.22,
+      "stage": 141.84,
+      "to_270": 105.94,
+      "to_300": 135.94,
+      "cost_limit_per_arm": 0.99046,
+      "p10": 0.113871044281386,
+      "p20": 0.40544915892934913,
+      "approved": false
+    },
+    {
+      "scheme": "B",
+      "n": 25,
+      "b": 7,
+      "supplement": 0,
+      "m": 72,
+      "groups": 9,
+      "reuse": 25,
+      "reuse_domains": {
+        "alg": 9,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 9
+        },
+        "number": {
+          "C": 2,
+          "Bplus": 9
+        },
+        "discrete": {
+          "C": 6,
+          "Bplus": 9
+        },
+        "analysis": {
+          "C": 12,
+          "Bplus": 0
+        }
+      },
+      "add_C": 20,
+      "add_Bplus": 27,
+      "total_add": 47,
+      "pred": 0.8530120535759751,
+      "point": 0.9976306983696984,
+      "one_less": 0.7804744495556646,
+      "arms": 256,
+      "calls": 3936,
+      "cumulative_p90": 184.06,
+      "cumulative_mean": 124.78,
+      "gate": 22.22,
+      "stage": 161.84,
+      "to_270": 85.94,
+      "to_300": 115.94,
+      "cost_limit_per_arm": 0.8357,
+      "p10": 0.11998082158603629,
+      "p20": 0.42674066995270576,
+      "approved": false
+    },
+    {
+      "scheme": "C",
+      "n": 25,
+      "b": 7,
+      "supplement": 18,
+      "m": 72,
+      "groups": 9,
+      "reuse": 25,
+      "reuse_domains": {
+        "alg": 9,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 9
+        },
+        "number": {
+          "C": 2,
+          "Bplus": 9
+        },
+        "discrete": {
+          "C": 6,
+          "Bplus": 9
+        },
+        "analysis": {
+          "C": 12,
+          "Bplus": 0
+        }
+      },
+      "add_C": 20,
+      "add_Bplus": 27,
+      "total_add": 47,
+      "pred": 0.8530120535759751,
+      "point": 0.9976306983696984,
+      "one_less": 0.7804744495556646,
+      "arms": 228,
+      "calls": 3600,
+      "cumulative_p90": 170.06,
+      "cumulative_mean": 116.07,
+      "gate": 22.22,
+      "stage": 147.84,
+      "to_270": 99.94,
+      "to_300": 129.94,
+      "cost_limit_per_arm": 0.93833,
+      "p10": 0.11998082158603629,
+      "p20": 0.42674066995270576,
+      "approved": false
+    },
+    {
+      "scheme": "B",
+      "n": 26,
+      "b": 7,
+      "supplement": 0,
+      "m": 80,
+      "groups": 10,
+      "reuse": 26,
+      "reuse_domains": {
+        "alg": 10,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 10
+        },
+        "number": {
+          "C": 3,
+          "Bplus": 10
+        },
+        "discrete": {
+          "C": 7,
+          "Bplus": 10
+        },
+        "analysis": {
+          "C": 14,
+          "Bplus": 0
+        }
+      },
+      "add_C": 24,
+      "add_Bplus": 30,
+      "total_add": 54,
+      "pred": 0.8841995510823096,
+      "point": 0.9996456720010052,
+      "one_less": 0.8316303427295049,
+      "arms": 264,
+      "calls": 4128,
+      "cumulative_p90": 191.82,
+      "cumulative_mean": 129.81,
+      "gate": 22.22,
+      "stage": 169.6,
+      "to_270": 78.18,
+      "to_300": 108.18,
+      "cost_limit_per_arm": 0.79614,
+      "p10": 0.1260972717738902,
+      "p20": 0.44748979849956255,
+      "approved": false
+    },
+    {
+      "scheme": "C",
+      "n": 26,
+      "b": 7,
+      "supplement": 18,
+      "m": 80,
+      "groups": 10,
+      "reuse": 26,
+      "reuse_domains": {
+        "alg": 10,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 10
+        },
+        "number": {
+          "C": 3,
+          "Bplus": 10
+        },
+        "discrete": {
+          "C": 7,
+          "Bplus": 10
+        },
+        "analysis": {
+          "C": 14,
+          "Bplus": 0
+        }
+      },
+      "add_C": 24,
+      "add_Bplus": 30,
+      "total_add": 54,
+      "pred": 0.8841995510823096,
+      "point": 0.9996456720010052,
+      "one_less": 0.8316303427295049,
+      "arms": 234,
+      "calls": 3768,
+      "cumulative_p90": 176.82,
+      "cumulative_mean": 120.48,
+      "gate": 22.22,
+      "stage": 154.6,
+      "to_270": 93.18,
+      "to_300": 123.18,
+      "cost_limit_per_arm": 0.89821,
+      "p10": 0.1260972717738902,
+      "p20": 0.44748979849956255,
+      "approved": false
+    },
+    {
+      "scheme": "B",
+      "n": 27,
+      "b": 7,
+      "supplement": 0,
+      "m": 80,
+      "groups": 10,
+      "reuse": 26,
+      "reuse_domains": {
+        "alg": 10,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 10
+        },
+        "number": {
+          "C": 3,
+          "Bplus": 10
+        },
+        "discrete": {
+          "C": 7,
+          "Bplus": 10
+        },
+        "analysis": {
+          "C": 14,
+          "Bplus": 0
+        }
+      },
+      "add_C": 24,
+      "add_Bplus": 30,
+      "total_add": 54,
+      "pred": 0.8674609017548242,
+      "point": 0.9991790402364276,
+      "one_less": 0.8085391909877166,
+      "arms": 272,
+      "calls": 4224,
+      "cumulative_p90": 195.82,
+      "cumulative_mean": 132.3,
+      "gate": 22.22,
+      "stage": 173.6,
+      "to_270": 74.18,
+      "to_300": 104.18,
+      "cost_limit_per_arm": 0.77272,
+      "p10": 0.13224984579590043,
+      "p20": 0.4677415455446047,
+      "approved": false
+    },
+    {
+      "scheme": "C",
+      "n": 27,
+      "b": 7,
+      "supplement": 18,
+      "m": 80,
+      "groups": 10,
+      "reuse": 26,
+      "reuse_domains": {
+        "alg": 10,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 10
+        },
+        "number": {
+          "C": 3,
+          "Bplus": 10
+        },
+        "discrete": {
+          "C": 7,
+          "Bplus": 10
+        },
+        "analysis": {
+          "C": 14,
+          "Bplus": 0
+        }
+      },
+      "add_C": 24,
+      "add_Bplus": 30,
+      "total_add": 54,
+      "pred": 0.8674609017548242,
+      "point": 0.9991790402364276,
+      "one_less": 0.8085391909877166,
+      "arms": 240,
+      "calls": 3840,
+      "cumulative_p90": 179.82,
+      "cumulative_mean": 122.34,
+      "gate": 22.22,
+      "stage": 157.6,
+      "to_270": 90.18,
+      "to_300": 120.18,
+      "cost_limit_per_arm": 0.87575,
+      "p10": 0.13224984579590043,
+      "p20": 0.4677415455446047,
+      "approved": false
+    },
+    {
+      "scheme": "B",
+      "n": 28,
+      "b": 7,
+      "supplement": 0,
+      "m": 88,
+      "groups": 11,
+      "reuse": 27,
+      "reuse_domains": {
+        "alg": 11,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 11
+        },
+        "number": {
+          "C": 4,
+          "Bplus": 11
+        },
+        "discrete": {
+          "C": 8,
+          "Bplus": 11
+        },
+        "analysis": {
+          "C": 16,
+          "Bplus": 0
+        }
+      },
+      "add_C": 28,
+      "add_Bplus": 33,
+      "total_add": 61,
+      "pred": 0.8932282946908818,
+      "point": 0.9998819130434908,
+      "one_less": 0.8493089254020417,
+      "arms": 280,
+      "calls": 4416,
+      "cumulative_p90": 203.58,
+      "cumulative_mean": 137.34,
+      "gate": 22.22,
+      "stage": 181.36,
+      "to_270": 66.42,
+      "to_300": 96.42,
+      "cost_limit_per_arm": 0.73721,
+      "p10": 0.1384611668154225,
+      "p20": 0.48753333272058813,
+      "approved": false
+    },
+    {
+      "scheme": "C",
+      "n": 28,
+      "b": 7,
+      "supplement": 18,
+      "m": 88,
+      "groups": 11,
+      "reuse": 27,
+      "reuse_domains": {
+        "alg": 11,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 11
+        },
+        "number": {
+          "C": 4,
+          "Bplus": 11
+        },
+        "discrete": {
+          "C": 8,
+          "Bplus": 11
+        },
+        "analysis": {
+          "C": 16,
+          "Bplus": 0
+        }
+      },
+      "add_C": 28,
+      "add_Bplus": 33,
+      "total_add": 61,
+      "pred": 0.8932282946908818,
+      "point": 0.9998819130434908,
+      "one_less": 0.8493089254020417,
+      "arms": 246,
+      "calls": 4008,
+      "cumulative_p90": 186.58,
+      "cumulative_mean": 126.76,
+      "gate": 22.22,
+      "stage": 164.36,
+      "to_270": 83.42,
+      "to_300": 113.42,
+      "cost_limit_per_arm": 0.83911,
+      "p10": 0.1384611668154225,
+      "p20": 0.48753333272058813,
+      "approved": false
+    },
+    {
+      "scheme": "B",
+      "n": 29,
+      "b": 8,
+      "supplement": 0,
+      "m": 88,
+      "groups": 11,
+      "reuse": 27,
+      "reuse_domains": {
+        "alg": 11,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 11
+        },
+        "number": {
+          "C": 4,
+          "Bplus": 11
+        },
+        "discrete": {
+          "C": 8,
+          "Bplus": 11
+        },
+        "analysis": {
+          "C": 16,
+          "Bplus": 0
+        }
+      },
+      "add_C": 28,
+      "add_Bplus": 33,
+      "total_add": 61,
+      "pred": 0.8787322312917957,
+      "point": 0.9997191268608032,
+      "one_less": 0.8297436335311352,
+      "arms": 296,
+      "calls": 4608,
+      "cumulative_p90": 211.58,
+      "cumulative_mean": 142.31,
+      "gate": 22.22,
+      "stage": 189.36,
+      "to_270": 58.42,
+      "to_300": 88.42,
+      "cost_limit_per_arm": 0.69736,
+      "p10": 0.1447461424807483,
+      "p20": 0.5068932066017796,
+      "approved": false
+    },
+    {
+      "scheme": "C",
+      "n": 29,
+      "b": 8,
+      "supplement": 18,
+      "m": 88,
+      "groups": 11,
+      "reuse": 27,
+      "reuse_domains": {
+        "alg": 11,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 11
+        },
+        "number": {
+          "C": 4,
+          "Bplus": 11
+        },
+        "discrete": {
+          "C": 8,
+          "Bplus": 11
+        },
+        "analysis": {
+          "C": 16,
+          "Bplus": 0
+        }
+      },
+      "add_C": 28,
+      "add_Bplus": 33,
+      "total_add": 61,
+      "pred": 0.8787322312917957,
+      "point": 0.9997191268608032,
+      "one_less": 0.8297436335311352,
+      "arms": 258,
+      "calls": 4152,
+      "cumulative_p90": 192.58,
+      "cumulative_mean": 130.49,
+      "gate": 22.22,
+      "stage": 170.36,
+      "to_270": 77.42,
+      "to_300": 107.42,
+      "cost_limit_per_arm": 0.80008,
+      "p10": 0.1447461424807483,
+      "p20": 0.5068932066017796,
+      "approved": false
+    },
+    {
+      "scheme": "B",
+      "n": 30,
+      "b": 8,
+      "supplement": 0,
+      "m": 88,
+      "groups": 11,
+      "reuse": 27,
+      "reuse_domains": {
+        "alg": 11,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 11
+        },
+        "number": {
+          "C": 4,
+          "Bplus": 11
+        },
+        "discrete": {
+          "C": 8,
+          "Bplus": 11
+        },
+        "analysis": {
+          "C": 16,
+          "Bplus": 0
+        }
+      },
+      "add_C": 28,
+      "add_Bplus": 33,
+      "total_add": 61,
+      "pred": 0.8630619896221147,
+      "point": 0.9993657316619925,
+      "one_less": 0.8087782621796054,
+      "arms": 304,
+      "calls": 4704,
+      "cumulative_p90": 215.58,
+      "cumulative_mean": 144.8,
+      "gate": 22.22,
+      "stage": 193.36,
+      "to_270": 54.42,
+      "to_300": 84.42,
+      "cost_limit_per_arm": 0.67901,
+      "p10": 0.1511117779331567,
+      "p20": 0.525839102597048,
+      "approved": false
+    },
+    {
+      "scheme": "C",
+      "n": 30,
+      "b": 8,
+      "supplement": 18,
+      "m": 88,
+      "groups": 11,
+      "reuse": 27,
+      "reuse_domains": {
+        "alg": 11,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 11
+        },
+        "number": {
+          "C": 4,
+          "Bplus": 11
+        },
+        "discrete": {
+          "C": 8,
+          "Bplus": 11
+        },
+        "analysis": {
+          "C": 16,
+          "Bplus": 0
+        }
+      },
+      "add_C": 28,
+      "add_Bplus": 33,
+      "total_add": 61,
+      "pred": 0.8630619896221147,
+      "point": 0.9993657316619925,
+      "one_less": 0.8087782621796054,
+      "arms": 264,
+      "calls": 4224,
+      "cumulative_p90": 195.58,
+      "cumulative_mean": 132.36,
+      "gate": 22.22,
+      "stage": 173.36,
+      "to_270": 74.42,
+      "to_300": 104.42,
+      "cost_limit_per_arm": 0.78189,
+      "p10": 0.1511117779331567,
+      "p20": 0.525839102597048,
+      "approved": false
+    },
+    {
+      "scheme": "B",
+      "n": 31,
+      "b": 8,
+      "supplement": 0,
+      "m": 96,
+      "groups": 12,
+      "reuse": 28,
+      "reuse_domains": {
+        "alg": 12,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 12
+        },
+        "number": {
+          "C": 5,
+          "Bplus": 12
+        },
+        "discrete": {
+          "C": 9,
+          "Bplus": 12
+        },
+        "analysis": {
+          "C": 18,
+          "Bplus": 0
+        }
+      },
+      "add_C": 32,
+      "add_Bplus": 36,
+      "total_add": 68,
+      "pred": 0.887735604433423,
+      "point": 0.9999048140573717,
+      "one_less": 0.8462107346346072,
+      "arms": 312,
+      "calls": 4896,
+      "cumulative_p90": 223.34,
+      "cumulative_mean": 149.84,
+      "gate": 22.22,
+      "stage": 201.12,
+      "to_270": 46.66,
+      "to_300": 76.66,
+      "cost_limit_per_arm": 0.64955,
+      "p10": 0.15755763091974126,
+      "p20": 0.544379057893876,
+      "approved": false
+    },
+    {
+      "scheme": "C",
+      "n": 31,
+      "b": 8,
+      "supplement": 18,
+      "m": 96,
+      "groups": 12,
+      "reuse": 28,
+      "reuse_domains": {
+        "alg": 12,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 12
+        },
+        "number": {
+          "C": 5,
+          "Bplus": 12
+        },
+        "discrete": {
+          "C": 9,
+          "Bplus": 12
+        },
+        "analysis": {
+          "C": 18,
+          "Bplus": 0
+        }
+      },
+      "add_C": 32,
+      "add_Bplus": 36,
+      "total_add": 68,
+      "pred": 0.887735604433423,
+      "point": 0.9999048140573717,
+      "one_less": 0.8462107346346072,
+      "arms": 270,
+      "calls": 4392,
+      "cumulative_p90": 202.34,
+      "cumulative_mean": 136.77,
+      "gate": 22.22,
+      "stage": 180.12,
+      "to_270": 67.66,
+      "to_300": 97.66,
+      "cost_limit_per_arm": 0.75059,
+      "p10": 0.15755763091974126,
+      "p20": 0.544379057893876,
+      "approved": false
+    },
+    {
+      "scheme": "B",
+      "n": 32,
+      "b": 8,
+      "supplement": 0,
+      "m": 96,
+      "groups": 12,
+      "reuse": 28,
+      "reuse_domains": {
+        "alg": 12,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 12
+        },
+        "number": {
+          "C": 5,
+          "Bplus": 12
+        },
+        "discrete": {
+          "C": 9,
+          "Bplus": 12
+        },
+        "analysis": {
+          "C": 18,
+          "Bplus": 0
+        }
+      },
+      "add_C": 32,
+      "add_Bplus": 36,
+      "total_add": 68,
+      "pred": 0.8740161987933894,
+      "point": 0.9997794151066783,
+      "one_less": 0.8281805010277972,
+      "arms": 320,
+      "calls": 4992,
+      "cumulative_p90": 227.34,
+      "cumulative_mean": 152.33,
+      "gate": 22.22,
+      "stage": 205.12,
+      "to_270": 42.66,
+      "to_300": 72.66,
+      "cost_limit_per_arm": 0.63331,
+      "p10": 0.16407678676282036,
+      "p20": 0.5625122044815951,
+      "approved": false
+    },
+    {
+      "scheme": "C",
+      "n": 32,
+      "b": 8,
+      "supplement": 18,
+      "m": 96,
+      "groups": 12,
+      "reuse": 28,
+      "reuse_domains": {
+        "alg": 12,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 12
+        },
+        "number": {
+          "C": 5,
+          "Bplus": 12
+        },
+        "discrete": {
+          "C": 9,
+          "Bplus": 12
+        },
+        "analysis": {
+          "C": 18,
+          "Bplus": 0
+        }
+      },
+      "add_C": 32,
+      "add_Bplus": 36,
+      "total_add": 68,
+      "pred": 0.8740161987933894,
+      "point": 0.9997794151066783,
+      "one_less": 0.8281805010277972,
+      "arms": 276,
+      "calls": 4464,
+      "cumulative_p90": 205.34,
+      "cumulative_mean": 138.64,
+      "gate": 22.22,
+      "stage": 183.12,
+      "to_270": 64.66,
+      "to_300": 94.66,
+      "cost_limit_per_arm": 0.73428,
+      "p10": 0.16407678676282036,
+      "p20": 0.5625122044815951,
+      "approved": false
+    },
+    {
+      "scheme": "B",
+      "n": 33,
+      "b": 9,
+      "supplement": 0,
+      "m": 96,
+      "groups": 12,
+      "reuse": 28,
+      "reuse_domains": {
+        "alg": 12,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 12
+        },
+        "number": {
+          "C": 5,
+          "Bplus": 12
+        },
+        "discrete": {
+          "C": 9,
+          "Bplus": 12
+        },
+        "analysis": {
+          "C": 18,
+          "Bplus": 0
+        }
+      },
+      "add_C": 32,
+      "add_Bplus": 36,
+      "total_add": 68,
+      "pred": 0.8592991105976613,
+      "point": 0.9995124520684928,
+      "one_less": 0.8089826133755662,
+      "arms": 336,
+      "calls": 5184,
+      "cumulative_p90": 235.34,
+      "cumulative_mean": 157.31,
+      "gate": 22.22,
+      "stage": 213.12,
+      "to_270": 34.66,
+      "to_300": 64.66,
+      "cost_limit_per_arm": 0.60315,
+      "p10": 0.1706571912318201,
+      "p20": 0.5802303328946585,
+      "approved": false
+    },
+    {
+      "scheme": "C",
+      "n": 33,
+      "b": 9,
+      "supplement": 18,
+      "m": 96,
+      "groups": 12,
+      "reuse": 28,
+      "reuse_domains": {
+        "alg": 12,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 12
+        },
+        "number": {
+          "C": 5,
+          "Bplus": 12
+        },
+        "discrete": {
+          "C": 9,
+          "Bplus": 12
+        },
+        "analysis": {
+          "C": 18,
+          "Bplus": 0
+        }
+      },
+      "add_C": 32,
+      "add_Bplus": 36,
+      "total_add": 68,
+      "pred": 0.8592991105976613,
+      "point": 0.9995124520684928,
+      "one_less": 0.8089826133755662,
+      "arms": 288,
+      "calls": 4608,
+      "cumulative_p90": 211.34,
+      "cumulative_mean": 142.37,
+      "gate": 22.22,
+      "stage": 189.12,
+      "to_270": 58.66,
+      "to_300": 88.66,
+      "cost_limit_per_arm": 0.70368,
+      "p10": 0.1706571912318201,
+      "p20": 0.5802303328946585,
+      "approved": false
+    },
+    {
+      "scheme": "B",
+      "n": 34,
+      "b": 9,
+      "supplement": 0,
+      "m": 104,
+      "groups": 13,
+      "reuse": 29,
+      "reuse_domains": {
+        "alg": 13,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 13
+        },
+        "number": {
+          "C": 6,
+          "Bplus": 13
+        },
+        "discrete": {
+          "C": 10,
+          "Bplus": 13
+        },
+        "analysis": {
+          "C": 20,
+          "Bplus": 0
+        }
+      },
+      "add_C": 36,
+      "add_Bplus": 39,
+      "total_add": 75,
+      "pred": 0.882916344982181,
+      "point": 0.9999241104323388,
+      "one_less": 0.8435808238056546,
+      "arms": 344,
+      "calls": 5376,
+      "cumulative_p90": 243.1,
+      "cumulative_mean": 162.34,
+      "gate": 22.22,
+      "stage": 220.88,
+      "to_270": 26.9,
+      "to_300": 56.9,
+      "cost_limit_per_arm": 0.5782,
+      "p10": 0.17728316579291514,
+      "p20": 0.597519801278023,
+      "approved": false
+    },
+    {
+      "scheme": "C",
+      "n": 34,
+      "b": 9,
+      "supplement": 18,
+      "m": 104,
+      "groups": 13,
+      "reuse": 29,
+      "reuse_domains": {
+        "alg": 13,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 13
+        },
+        "number": {
+          "C": 6,
+          "Bplus": 13
+        },
+        "discrete": {
+          "C": 10,
+          "Bplus": 13
+        },
+        "analysis": {
+          "C": 20,
+          "Bplus": 0
+        }
+      },
+      "add_C": 36,
+      "add_Bplus": 39,
+      "total_add": 75,
+      "pred": 0.882916344982181,
+      "point": 0.9999241104323388,
+      "one_less": 0.8435808238056546,
+      "arms": 294,
+      "calls": 4776,
+      "cumulative_p90": 218.1,
+      "cumulative_mean": 146.78,
+      "gate": 22.22,
+      "stage": 195.88,
+      "to_270": 51.9,
+      "to_300": 81.9,
+      "cost_limit_per_arm": 0.67653,
+      "p10": 0.17728316579291514,
+      "p20": 0.597519801278023,
+      "approved": false
+    },
+    {
+      "scheme": "B",
+      "n": 35,
+      "b": 9,
+      "supplement": 0,
+      "m": 104,
+      "groups": 13,
+      "reuse": 29,
+      "reuse_domains": {
+        "alg": 13,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 13
+        },
+        "number": {
+          "C": 6,
+          "Bplus": 13
+        },
+        "discrete": {
+          "C": 10,
+          "Bplus": 13
+        },
+        "analysis": {
+          "C": 20,
+          "Bplus": 0
+        }
+      },
+      "add_C": 36,
+      "add_Bplus": 39,
+      "total_add": 75,
+      "pred": 0.8699093788736979,
+      "point": 0.9998279652751276,
+      "one_less": 0.8268642679199171,
+      "arms": 352,
+      "calls": 5472,
+      "cumulative_p90": 247.1,
+      "cumulative_mean": 164.83,
+      "gate": 22.22,
+      "stage": 224.88,
+      "to_270": 22.9,
+      "to_300": 52.9,
+      "cost_limit_per_arm": 0.56506,
+      "p10": 0.18393693959613253,
+      "p20": 0.6143635726114076,
+      "approved": false
+    },
+    {
+      "scheme": "C",
+      "n": 35,
+      "b": 9,
+      "supplement": 18,
+      "m": 104,
+      "groups": 13,
+      "reuse": 29,
+      "reuse_domains": {
+        "alg": 13,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 13
+        },
+        "number": {
+          "C": 6,
+          "Bplus": 13
+        },
+        "discrete": {
+          "C": 10,
+          "Bplus": 13
+        },
+        "analysis": {
+          "C": 20,
+          "Bplus": 0
+        }
+      },
+      "add_C": 36,
+      "add_Bplus": 39,
+      "total_add": 75,
+      "pred": 0.8699093788736979,
+      "point": 0.9998279652751276,
+      "one_less": 0.8268642679199171,
+      "arms": 300,
+      "calls": 4848,
+      "cumulative_p90": 221.1,
+      "cumulative_mean": 148.65,
+      "gate": 22.22,
+      "stage": 198.88,
+      "to_270": 48.9,
+      "to_300": 78.9,
+      "cost_limit_per_arm": 0.663,
+      "p10": 0.18393693959613253,
+      "p20": 0.6143635726114076,
+      "approved": false
+    },
+    {
+      "scheme": "B",
+      "n": 36,
+      "b": 9,
+      "supplement": 0,
+      "m": 104,
+      "groups": 13,
+      "reuse": 29,
+      "reuse_domains": {
+        "alg": 13,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 13
+        },
+        "number": {
+          "C": 6,
+          "Bplus": 13
+        },
+        "discrete": {
+          "C": 10,
+          "Bplus": 13
+        },
+        "analysis": {
+          "C": 20,
+          "Bplus": 0
+        }
+      },
+      "add_C": 36,
+      "add_Bplus": 39,
+      "total_add": 75,
+      "pred": 0.8560446839388927,
+      "point": 0.9996266249369721,
+      "one_less": 0.8091590864776024,
+      "arms": 360,
+      "calls": 5568,
+      "cumulative_p90": 251.1,
+      "cumulative_mean": 167.32,
+      "gate": 22.22,
+      "stage": 228.88,
+      "to_270": 18.9,
+      "to_300": 48.9,
+      "cost_limit_per_arm": 0.5525,
+      "p10": 0.19060006013133385,
+      "p20": 0.6307431910357842,
+      "approved": false
+    },
+    {
+      "scheme": "C",
+      "n": 36,
+      "b": 9,
+      "supplement": 18,
+      "m": 104,
+      "groups": 13,
+      "reuse": 29,
+      "reuse_domains": {
+        "alg": 13,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 0,
+          "Bplus": 13
+        },
+        "number": {
+          "C": 6,
+          "Bplus": 13
+        },
+        "discrete": {
+          "C": 10,
+          "Bplus": 13
+        },
+        "analysis": {
+          "C": 20,
+          "Bplus": 0
+        }
+      },
+      "add_C": 36,
+      "add_Bplus": 39,
+      "total_add": 75,
+      "pred": 0.8560446839388927,
+      "point": 0.9996266249369721,
+      "one_less": 0.8091590864776024,
+      "arms": 306,
+      "calls": 4920,
+      "cumulative_p90": 224.1,
+      "cumulative_mean": 150.52,
+      "gate": 22.22,
+      "stage": 201.88,
+      "to_270": 45.9,
+      "to_300": 75.9,
+      "cost_limit_per_arm": 0.65,
+      "p10": 0.19060006013133385,
+      "p20": 0.6307431910357842,
+      "approved": false
+    },
+    {
+      "scheme": "B",
+      "n": 37,
+      "b": 10,
+      "supplement": 0,
+      "m": 112,
+      "groups": 14,
+      "reuse": 29,
+      "reuse_domains": {
+        "alg": 13,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 1,
+          "Bplus": 14
+        },
+        "number": {
+          "C": 7,
+          "Bplus": 14
+        },
+        "discrete": {
+          "C": 11,
+          "Bplus": 14
+        },
+        "analysis": {
+          "C": 22,
+          "Bplus": 0
+        }
+      },
+      "add_C": 41,
+      "add_Bplus": 42,
+      "total_add": 83,
+      "pred": 0.8786574761681554,
+      "point": 0.999940004311241,
+      "one_less": 0.8413207129246436,
+      "arms": 376,
+      "calls": 5856,
+      "cumulative_p90": 262.86,
+      "cumulative_mean": 174.84,
+      "gate": 22.22,
+      "stage": 240.64,
+      "to_270": 7.14,
+      "to_300": 37.14,
+      "cost_limit_per_arm": 0.51899,
+      "p10": 0.1972545826437859,
+      "p20": 0.6466405495635639,
+      "approved": false
+    },
+    {
+      "scheme": "C",
+      "n": 37,
+      "b": 10,
+      "supplement": 18,
+      "m": 112,
+      "groups": 14,
+      "reuse": 29,
+      "reuse_domains": {
+        "alg": 13,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 1,
+          "Bplus": 14
+        },
+        "number": {
+          "C": 7,
+          "Bplus": 14
+        },
+        "discrete": {
+          "C": 11,
+          "Bplus": 14
+        },
+        "analysis": {
+          "C": 22,
+          "Bplus": 0
+        }
+      },
+      "add_C": 41,
+      "add_Bplus": 42,
+      "total_add": 83,
+      "pred": 0.8786574761681554,
+      "point": 0.999940004311241,
+      "one_less": 0.8413207129246436,
+      "arms": 318,
+      "calls": 5160,
+      "cumulative_p90": 233.86,
+      "cumulative_mean": 156.79,
+      "gate": 22.22,
+      "stage": 211.64,
+      "to_270": 36.14,
+      "to_300": 66.14,
+      "cost_limit_per_arm": 0.61365,
+      "p10": 0.1972545826437859,
+      "p20": 0.6466405495635639,
+      "approved": false
+    },
+    {
+      "scheme": "B",
+      "n": 38,
+      "b": 10,
+      "supplement": 0,
+      "m": 112,
+      "groups": 14,
+      "reuse": 29,
+      "reuse_domains": {
+        "alg": 13,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 1,
+          "Bplus": 14
+        },
+        "number": {
+          "C": 7,
+          "Bplus": 14
+        },
+        "discrete": {
+          "C": 11,
+          "Bplus": 14
+        },
+        "analysis": {
+          "C": 22,
+          "Bplus": 0
+        }
+      },
+      "add_C": 41,
+      "add_Bplus": 42,
+      "total_add": 83,
+      "pred": 0.8663026528776399,
+      "point": 0.999866541962549,
+      "one_less": 0.825740712268388,
+      "arms": 384,
+      "calls": 5952,
+      "cumulative_p90": 266.86,
+      "cumulative_mean": 177.33,
+      "gate": 22.22,
+      "stage": 244.64,
+      "to_270": 3.14,
+      "to_300": 33.14,
+      "cost_limit_per_arm": 0.50818,
+      "p10": 0.2038839801548802,
+      "p20": 0.6620393488887244,
+      "approved": false
+    },
+    {
+      "scheme": "C",
+      "n": 38,
+      "b": 10,
+      "supplement": 18,
+      "m": 112,
+      "groups": 14,
+      "reuse": 29,
+      "reuse_domains": {
+        "alg": 13,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 1,
+          "Bplus": 14
+        },
+        "number": {
+          "C": 7,
+          "Bplus": 14
+        },
+        "discrete": {
+          "C": 11,
+          "Bplus": 14
+        },
+        "analysis": {
+          "C": 22,
+          "Bplus": 0
+        }
+      },
+      "add_C": 41,
+      "add_Bplus": 42,
+      "total_add": 83,
+      "pred": 0.8663026528776399,
+      "point": 0.999866541962549,
+      "one_less": 0.825740712268388,
+      "arms": 324,
+      "calls": 5232,
+      "cumulative_p90": 236.86,
+      "cumulative_mean": 158.66,
+      "gate": 22.22,
+      "stage": 214.64,
+      "to_270": 33.14,
+      "to_300": 63.14,
+      "cost_limit_per_arm": 0.60228,
+      "p10": 0.2038839801548802,
+      "p20": 0.6620393488887244,
+      "approved": false
+    },
+    {
+      "scheme": "B",
+      "n": 39,
+      "b": 10,
+      "supplement": 0,
+      "m": 112,
+      "groups": 14,
+      "reuse": 29,
+      "reuse_domains": {
+        "alg": 13,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 1,
+          "Bplus": 14
+        },
+        "number": {
+          "C": 7,
+          "Bplus": 14
+        },
+        "discrete": {
+          "C": 11,
+          "Bplus": 14
+        },
+        "analysis": {
+          "C": 22,
+          "Bplus": 0
+        }
+      },
+      "add_C": 41,
+      "add_Bplus": 42,
+      "total_add": 83,
+      "pred": 0.8532028408342309,
+      "point": 0.9997148526805917,
+      "one_less": 0.809312899771853,
+      "arms": 392,
+      "calls": 6048,
+      "cumulative_p90": 270.86,
+      "cumulative_mean": 179.82,
+      "gate": 22.22,
+      "stage": 248.64,
+      "to_270": -0.86,
+      "to_300": 29.14,
+      "cost_limit_per_arm": 0.49781,
+      "p10": 0.21047375540394928,
+      "p20": 0.6769261941598327,
+      "approved": false
+    },
+    {
+      "scheme": "C",
+      "n": 39,
+      "b": 10,
+      "supplement": 18,
+      "m": 112,
+      "groups": 14,
+      "reuse": 29,
+      "reuse_domains": {
+        "alg": 13,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 1,
+          "Bplus": 14
+        },
+        "number": {
+          "C": 7,
+          "Bplus": 14
+        },
+        "discrete": {
+          "C": 11,
+          "Bplus": 14
+        },
+        "analysis": {
+          "C": 22,
+          "Bplus": 0
+        }
+      },
+      "add_C": 41,
+      "add_Bplus": 42,
+      "total_add": 83,
+      "pred": 0.8532028408342309,
+      "point": 0.9997148526805917,
+      "one_less": 0.809312899771853,
+      "arms": 330,
+      "calls": 5304,
+      "cumulative_p90": 239.86,
+      "cumulative_mean": 160.53,
+      "gate": 22.22,
+      "stage": 217.64,
+      "to_270": 30.14,
+      "to_300": 60.14,
+      "cost_limit_per_arm": 0.59133,
+      "p10": 0.21047375540394928,
+      "p20": 0.6769261941598327,
+      "approved": false
+    },
+    {
+      "scheme": "B",
+      "n": 40,
+      "b": 10,
+      "supplement": 0,
+      "m": 120,
+      "groups": 15,
+      "reuse": 29,
+      "reuse_domains": {
+        "alg": 13,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 2,
+          "Bplus": 15
+        },
+        "number": {
+          "C": 8,
+          "Bplus": 15
+        },
+        "discrete": {
+          "C": 12,
+          "Bplus": 15
+        },
+        "analysis": {
+          "C": 24,
+          "Bplus": 0
+        }
+      },
+      "add_C": 46,
+      "add_Bplus": 45,
+      "total_add": 91,
+      "pred": 0.8748689876775321,
+      "point": 0.9999528831311635,
+      "one_less": 0.8393576699100751,
+      "arms": 400,
+      "calls": 6240,
+      "cumulative_p90": 278.62,
+      "cumulative_mean": 184.85,
+      "gate": 22.22,
+      "stage": 256.4,
+      "to_270": -8.62,
+      "to_300": 21.38,
+      "cost_limit_per_arm": 0.47845,
+      "p10": 0.2170117689988498,
+      "p20": 0.691291318531023,
+      "approved": false
+    },
+    {
+      "scheme": "C",
+      "n": 40,
+      "b": 10,
+      "supplement": 18,
+      "m": 120,
+      "groups": 15,
+      "reuse": 29,
+      "reuse_domains": {
+        "alg": 13,
+        "number": 7,
+        "discrete": 3,
+        "analysis": 6
+      },
+      "added": {
+        "alg": {
+          "C": 2,
+          "Bplus": 15
+        },
+        "number": {
+          "C": 8,
+          "Bplus": 15
+        },
+        "discrete": {
+          "C": 12,
+          "Bplus": 15
+        },
+        "analysis": {
+          "C": 24,
+          "Bplus": 0
+        }
+      },
+      "add_C": 46,
+      "add_Bplus": 45,
+      "total_add": 91,
+      "pred": 0.8748689876775321,
+      "point": 0.9999528831311635,
+      "one_less": 0.8393576699100751,
+      "arms": 336,
+      "calls": 5472,
+      "cumulative_p90": 246.62,
+      "cumulative_mean": 164.94,
+      "gate": 22.22,
+      "stage": 224.4,
+      "to_270": 23.38,
+      "to_300": 53.38,
+      "cost_limit_per_arm": 0.56958,
+      "p10": 0.2170117689988498,
+      "p20": 0.691291318531023,
+      "approved": false
+    }
+  ]
+}

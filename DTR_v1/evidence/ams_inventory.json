@@ -1,0 +1,76 @@
+{
+  "checked_blobs": 18727,
+  "pair_recount": {
+    "always_look_at_others": {
+      "correct": 306,
+      "n": 700,
+      "same_wrong": 230
+    },
+    "desk": {
+      "correct": 199,
+      "n": 700,
+      "same_wrong": 79
+    },
+    "look_at_others": {
+      "correct": 227,
+      "n": 700,
+      "same_wrong": 177
+    }
+  },
+  "parse_exceptions": [
+    [
+      "prover/runs/archive/20261120-114856-p1/e4/workspace/agent4_edge_external_search.json",
+      "JSONDecodeError"
+    ],
+    [
+      "prover/runs/archive/20261123-163646-p1040/e1/workspace/agent1_direct_d8_certificate.json",
+      "JSONDecodeError"
+    ],
+    [
+      "prover/runs/archive/20261123-163646-p1041/e2/workspace/agent1_new320_quadratic_K14_closure_hits.json",
+      "JSONDecodeError"
+    ]
+  ],
+  "programlab": {
+    "1x10": 0.404889,
+    "2x5": 0.366944,
+    "n": 18,
+    "one_wins": 14
+  },
+  "revision": "01d0d184fbe47448c908afdca060dee4e1374b6a",
+  "tree": {
+    "_template": {
+      "blobs": 1,
+      "bytes": 1524
+    },
+    "contingency-theory": {
+      ".json": 36,
+      ".jsonl": 352,
+      "blobs": 393,
+      "bytes": 264205711,
+      "values": 236526
+    },
+    "groupthink": {
+      ".json": 2,
+      ".jsonl": 7,
+      "blobs": 77,
+      "bytes": 95913150,
+      "values": 18989
+    },
+    "prover": {
+      ".json": 6058,
+      ".jsonl": 1586,
+      "blobs": 18250,
+      "bytes": 2061035719,
+      "values": 454846
+    },
+    "root": {
+      "blobs": 3,
+      "bytes": 10187
+    },
+    "superstitious-learning": {
+      "blobs": 3,
+      "bytes": 3169
+    }
+  }
+}

@@ -1,0 +1,22 @@
+F0099 (f : Fin 100 → ℝ) (h : ∀ i j, f i = f j → i = j) : ∃ i, f i + f ((i + 3) % 100) > f ((i + 1) % 100) + f ((i + 2) % 100)
+F0107 (n : ℕ) (hn : 2 ≤ n) : ∃ a : Fin n → ℕ, (∀ i j, i ≠ j → a i ≠ a j) ∧ (∀ i j, i ≠ j → Nat.gcd (a i) (a j) ∣ a i + a j)
+F0168 (N : ℕ) (a b c : Fin N → ℤ) (h : ∀ i, Odd (a i) ∨ Odd (b i) ∨ Odd (c i)) : ∃ r s t, {i | Odd (r * a i + s * b i + t * c i)}.ncard ≥ (4 * N : ℝ) / 7
+F0599 (f : ℕ+ → ℕ+) (h : ∀ m n, m ^ 2 + f n ∣ m * f (m) + n) : ∀ n, f n = n
+F0867 (x : Fin 2023 → ℝ) (hx : ∀ i, x i ≠ 0) (h : ∀ k, x k + 1 / x ((k + 1) % 2023) < 0) : {n | 1 ≤ n ∧ n ≤ 2022 ∧ x n > 0}.encard ≤ 1010
+F1329 {n : ℕ} (hn : 3 ≤ n) : (∃ a : Fin (n + 2) → ℝ, ∀ i, a i * a (i + 1) + 1 = a (i + 2)) ↔ 3 ∣ n
+F1353 (f : ℕ+ → ℕ+) (h : ∀ m n, f (m + n) ∣ f m + f n) : ∃ c, 1 < c ∧ ∀ n, c ∣ f n
+F1608 (a : Fin 101 → ℕ) (ha : ∀ i, a i > 0) (h : ∀ i, Even (a i) → a (i + 1) = (a i / 2) + 1) (h' : ∀ i, Odd (a i) → a (i + 1) = ((a i + 1) / 2)) (ha' : a 0 = 16) : a 100 = 2
+F1697 (f : ℤ → ℤ) : (∀ a b, IsSquare (f (f a - b) + b * f (2 * a))) ↔ (∀ n, Even n → f n = 0) ∧ (∀ n, Odd n → ∃ m, m^2 = f n) ∨ (∀ n, f n = n^2)
+F1824 (θ : Polynomial ℤ → ℤ) : (∀ p q : Polynomial ℤ, θ (p + 1) = θ p + 1 ∧ (θ p ≠ 0 → θ p ∣ θ (p * q))) ↔ ∃ c : ℤ, ∀ p : Polynomial ℤ, θ p = p.eval c
+F2411 (f : ℕ+ → ℕ+) (h : ∀ m n, f n ∣ f m - n ↔ n ∣ m) : ∀ n, f n = n
+F2610 (f : ℕ+ → ℕ+ ) (hf : ∀ m n : ℕ+, Nat.gcd (f m) n + Nat.lcm m (f n) = Nat.gcd m (f n) + Nat.lcm (f m) n) : ∀ n : ℕ+, f n = n
+F2856 (p k : ℕ) (hp : 0 < p) (hk : 0 < k) : (∃ f : ℕ+ → ℕ+, ∀ n, f^[p] n = n + k) ↔ p ∣ k
+F2869 {f : ℤ → ℕ} (hf : ∀ m n, 0 < f m ∧ 0 < f n) (h : ∀ m n, f (m - n) ∣ f m - f n) : ∀ m n, f m ≤ f n → f m ∣ f n
+F3188 (f : ℤ → ℤ) : (∀ x y, f (4 * x + 3 * y) = f (3 * x + y) + f (x + 2 * y)) ↔ ∃ a b, ∀ x, 5 ∣ x → f x = a * x / 5 ∧ ¬5 ∣ x → f x = b * x
+F3630 (f : ℕ+ → ℕ+) : (∀ m n, m^2 + f n ∣ m * f m + n) ↔ ∀ n, f n = n
+F3639 {a b : ℤ} (A : ℤ → ℤ) (hA : ∀ x, A x = x^2 + a * x + b) (hp : ∀ p, Prime p → ∃ k : ℤ, p ∣ A k ∧ p ∣ A (k + 1)) : ∃ m : ℤ, A m = 0 ∧ A (m + 1) = 0
+F3767 (f : ℕ+ → ℕ+ → ℕ+) : (∀ x y, f x y = Nat.lcm x y) ↔ (∀ x, f x x = x) ∧ (∀ x y, f x y = f y x) ∧ (∀ x y, (x + y) * f x y = y * f x (x + y))
+F4081 (f : ℤ → ℕ+) (h₀ : ∀ m n, m ≤ n → f m ≤ f n) (h₁ : ∀ m n, IsCoprime m n → f (m * n) = f m * f n) : f 8 * f 13 ≥ (f 10)^2
+F4967 (n : ℕ) (hn : n ≥ 3) (a : Fin n → ℤ) (ha : ∀ i j, a i = a j → i = j) (ha1 : ∀ i, 0 < a i) : ∃ i j, i ≠ j ∧ ¬∃ k, a i + a j ∣ 3 * a k
+F5078 (f : ℤ → ℕ+) (h : ∀ m n, f (m - n) ∣ f m - f n) (m n : ℤ) (hmn : f m ≤ f n) : f m ∣ f n
+F5392 {f : ℤ → ℤ} (hf01 : f 0 = 1 ∧ f 1 = 0) (hfn : ∀ m n, f (m + n) + f (m - n) = 2 * f m * f n) : ∀ n, f n = if Odd n then 0 else (if n % 4 = 0 then 1 else -1)

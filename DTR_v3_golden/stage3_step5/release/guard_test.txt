@@ -1,0 +1,4 @@
+STOPPED ValueError Inspect local status and check the ledger before resuming.
+{"entry": "run_stage3.py --live --resume", "prohibited_attempts": [], "rejections": [["check_live", "dispatch blocked"]]}
+CLI exit=2
+{"entry": "Live, Writer, meter-only", "prohibited_attempts": [], "rejections": [["guard", "closed"], ["check_live", "dispatch blocked"], ["recovery_gate", "not a disconnect stop"], ["guard", "not a disconnect stop"]]}

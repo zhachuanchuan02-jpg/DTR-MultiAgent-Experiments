@@ -1,0 +1,3 @@
+theorem modulus (m x : ℕ) :
+    ((x : ZMod m) = -1) ↔ (((x + 1 : ℕ) : ZMod m) = 0) := by
+  rw [Nat.cast_add, Nat.cast_one, eq_neg_iff_add_eq_zero]

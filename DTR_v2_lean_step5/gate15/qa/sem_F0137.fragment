@@ -1,0 +1,35 @@
+-- Do not use the two truths to prove both sides. Vary the binary predicate.
+theorem adj_forms (R : ℕ → ℕ → Prop) :
+    (∀ a b : ℕ, a + 1 = b → R a b) ↔ (∀ a : ℕ, R a (a + 1)) := by
+  constructor
+  · intro h a
+    exact h a _ rfl
+  · rintro h a b rfl
+    exact h a
+
+theorem public_adj (R : ℕ → ℕ → Prop) (symm : ∀ m n, R m n → R n m) :
+    (∀ m n, m + 1 = n ∨ n + 1 = m → R m n) ↔ (∀ a, R a (a+1)) := by
+  constructor
+  · intro h a
+    exact h a _ (Or.inl rfl)
+  · intro h m n hc
+    rcases hc with rfl | rfl
+    · exact h m
+    · exact symm _ _ (h n)
+
+theorem L13_L32 :
+    (∀ a b : ℕ, a + 1 = b → Nat.Coprime a b) ↔
+    (∀ a : ℕ, Nat.Coprime a (a + 1)) :=
+  adj_forms Nat.Coprime
+
+theorem L32_tip :
+    (∀ m n : ℕ, m + 1 = n ∨ n + 1 = m → Nat.Coprime m n) ↔
+    (∀ a : ℕ, Nat.Coprime a (a + 1)) :=
+  public_adj Nat.Coprime (fun _ _ h => h.symm)
+
+-- Distinct proof roles: preserve the index range predicate, vary R to false.
+theorem range_does_not_encode_adj :
+    ¬ (∀ R : ℕ → ℕ → Prop, (∀ n : ℕ, 1 ≤ n → n ≤ 100 → 1 ≤ (n+1)/2 ∧ (n+1)/2 ≤ 50)
+      ↔ (∀ a : ℕ, R a (a + 1))) := by
+  intro h
+  exact (h (fun _ _ => False)).mp (by intro n hl hu; omega) 0

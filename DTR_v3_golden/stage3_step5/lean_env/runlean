@@ -1,0 +1,19 @@
+#!/bin/bash -p
+set -euo pipefail
+base="$(cd "$(dirname "$0")" && pwd -P)"
+cd "$base"
+tc=/Users/chen/.elan/toolchains/leanprover--lean4---v4.33.1
+ml="$(cd ../../../DTR_v2_lean_step5/lean_env/mathlib && pwd -P)"
+test "$ml" = /Users/chen/cc随手做/DTR_v2_lean_step5/lean_env/mathlib
+test -r "$ml/.lake/build/lib/lean/Mathlib.olean"
+test "$(<"$ml/lean-toolchain")" = leanprover/lean4:v4.33.1
+# Directly import prebuilt modules. No lake build, dependency fetch or module write.
+case "$*" in
+  "--version"|"--run WorkerExact.lean"|"--run CertifyNamed.lean") ;;
+  *) exit 64 ;;
+esac
+lp="$ml/.lake/build/lib/lean"
+for p in "$ml"/.lake/packages/*/.lake/build/lib/lean; do
+  if [[ -d "$p" ]]; then lp="$lp:$p"; fi
+done
+exec /usr/bin/env -i HOME="$base/home" TMPDIR="$base/tmp" PATH="$tc/bin:/usr/bin:/bin" LANG=en_US.UTF-8 LEAN_PATH="$lp" "$tc/bin/lean" -j2 "$@"

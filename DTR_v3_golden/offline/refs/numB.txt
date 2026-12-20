@@ -1,0 +1,93 @@
+%% F4097 num
+letI : Fact (Nat.Prime 2003) := ⟨by norm_num⟩
+have step (x y : ZMod 2003) (h : x*y≠0 ∧ IsSquare (x*y)) :
+    (x^2001+y)*(y^2001+x)≠0 ∧ IsSquare ((x^2001+y)*(y^2001+x)) := by
+  obtain ⟨hn,r,hr⟩ := h
+  have hx := left_ne_zero_of_mul hn
+  have hy := right_ne_zero_of_mul hn
+  have h1 : 1+x*y ≠ 0 := by
+    intro he
+    have hs : IsSquare (-1 : ZMod 2003) := ⟨r,by rw [← hr];linear_combination -he⟩
+    exact (ZMod.exists_sq_eq_neg_one_iff.mp hs) (by decide)
+  have aux (z : ZMod 2003) (hz : z≠0) : z^2001=z⁻¹ := by
+    apply eq_inv_of_mul_eq_one_left
+    rw [← pow_succ]
+    exact ZMod.pow_card_sub_one_eq_one hz
+  rw [aux x hx,aux y hy,show (x⁻¹+y)*(y⁻¹+x)=(1+x*y)^2/(x*y) by field_simp]
+  refine ⟨by exact div_ne_zero (pow_ne_zero _ h1) hn, (1+x*y)/r,?_⟩
+  rw [← pow_two,div_pow,pow_two r,← hr]
+have good (n : ℕ) : (a n:ZMod 2003)*b n≠0 ∧ IsSquare ((a n:ZMod 2003)*b n) := by
+  induction n with
+  | zero => rw [h₀,h₁];exact ⟨by decide,2,by decide⟩
+  | succ n ih => rw [h₂,h₃];push_cast;exact step _ _ ih
+rintro ⟨n,h⟩
+apply (good n).1
+rcases h with he|he
+· rw [(ZMod.natCast_eq_zero_iff _ _).mpr he,zero_mul]
+· rw [(ZMod.natCast_eq_zero_iff _ _).mpr he,mul_zero]
+%% F2610 num
+let c := f 1
+have step (m : ℕ+) : 1 + Nat.lcm m c = Nat.gcd m c + (f m:ℕ) := by
+  simpa [c] using hf m 1
+have hc : (f c:ℕ)=1 := by have h := step c;simp at h;omega
+let d : ℕ+ := ⟨2*(c:ℕ),Nat.mul_pos (by decide) c.prop⟩
+have hd : (d:ℕ)=2*(c:ℕ) := rfl
+have dvd : (c:ℕ) ∣ (d:ℕ) := ⟨2,by rw [hd,mul_comm]⟩
+have hg : Nat.gcd d c=(c:ℕ) := Nat.gcd_eq_right dvd
+have hl : Nat.lcm d c=(d:ℕ) := by
+  have ht := Nat.gcd_mul_lcm d c
+  rw [hg,mul_comm (d:ℕ)] at ht
+  exact Nat.eq_of_mul_eq_mul_left c.prop ht
+have he : (f d:ℕ)=(c:ℕ)+1 := by have ht := step d;rw [hg,hl,hd] at ht;omega
+have g1 : Nat.gcd ((c:ℕ)+1) c=1 := by rw [Nat.gcd_comm,add_comm,Nat.gcd_add_self_right,Nat.gcd_one_right]
+have ht := hf d c
+rw [hc,he,Nat.lcm_one_right,Nat.gcd_one_right,g1,hd] at ht
+have hu := Nat.gcd_mul_lcm ((c:ℕ)+1) c
+rw [g1] at hu
+have hc' : (c:ℕ)=1 := by
+  apply Nat.eq_of_mul_eq_mul_left (show 0<(c:ℕ) from c.prop)
+  linarith
+intro n
+have h := step n
+rw [hc',Nat.lcm_one_right,Nat.gcd_one_right] at h
+apply Subtype.ext
+change (f n:ℕ)=(n:ℕ)
+omega
+%% F3648 num
+obtain ⟨k,hk⟩ := hk
+obtain ⟨m,hm⟩ := hm
+obtain ⟨hab,hbc,hcd⟩ := hord
+obtain ⟨u,hu⟩ := ha
+obtain ⟨v,hv⟩ := hb
+have hle : b+c<a+d := by
+  have h : 0<(b-a)*(c-a) := by exact Nat.mul_pos (by omega) (by omega)
+  zify [hab.le,hab.le.trans hbc.le] at h
+  zify at hmul ⊢
+  nlinarith
+have hmk : m ≤ k := le_of_not_gt fun h => by have := Nat.pow_le_pow_right (by decide : 0<2) h.le;omega
+have hdv : 2^m ∣ (b+a)*(b-a) := by
+  have h1 : 2^m ∣ a*(a+d) := dvd_mul_of_dvd_right (by rw [hk];exact pow_dvd_pow 2 hmk) _
+  have h2 : 2^m ∣ b*(b+c) := dvd_mul_of_dvd_right (by rw [hm]) _
+  rw [show (b+a)*(b-a)=b*(b+c)-a*(a+d) by
+    rw [mul_tsub,mul_add b b,mul_add a a,hmul,Nat.add_sub_add_right]
+    rw [add_mul,add_mul,mul_comm a b]
+    omega]
+  exact Nat.dvd_sub h2 h1
+obtain _|m := m
+· norm_num at hm;omega
+rw [pow_succ] at hm hdv
+have division (x y : ℕ) (hxy : 2^m*2 ∣ x*y) (hx : x%4=2) : 2^m ∣ y := by
+  obtain ⟨w,hw⟩ : ∃ w, x=2*(2*w+1) := ⟨x/4,by omega⟩
+  rw [hw,mul_assoc,mul_comm (2^m) 2] at hxy
+  exact ((show Odd (2*w+1) from ⟨w,rfl⟩).coprime_two_left.pow_left m).dvd_of_dvd_mul_left ((mul_dvd_mul_iff_left (by decide : (2:ℕ)≠0)).mp hxy)
+have hx : b+a=2^m := by
+  rcases (show (b+a)%4=2 ∨ (b-a)%4=2 by omega) with ht|ht
+  · have := Nat.le_of_dvd (show 0<b-a by omega) (division _ _ hdv ht)
+    omega
+  obtain ⟨z,hz⟩ := division (b-a) (b+a) (by rw [mul_comm (b-a)];exact hdv) ht
+  have hp : 0<2^m := by positivity
+  rcases (show z=0 ∨ z=1 ∨ 2≤z by omega) with h|h|h <;> nlinarith
+have ht : a*2^k=2^m*2^m := by rw [← hk,← hx];nlinarith [congrArg (fun t => b*t) hm]
+have hd : a ∣ 2^(m+m) := ⟨2^k,by rw [pow_add,ht]⟩
+have hco := (Nat.Coprime.of_dvd_right hd ((show Odd a from ⟨u,hu⟩).coprime_two_right.pow_right _)).gcd_eq_one
+simpa using hco

@@ -1,0 +1,107 @@
+%% F3472 num
+refine ⟨⟨240,120,120,by decide,by decide,by decide,by decide,rfl⟩,?_⟩
+rintro z ⟨a,b,c,ha,hb,hc,he,hz⟩
+rw [hz]
+have upper (x y z : ℕ) (hx : 0 < x) (hy : 0<y) (hz : 0<z)
+    (h : x+y+z=x.gcd y+y.gcd z+z.gcd x+120) (hu : 240 < x) : x ≤ y := by
+  have t := Nat.gcd_le_left z hy
+  have q := Nat.gcd_le_left x hz
+  have ht : x < 2*x.gcd y := by omega
+  obtain ⟨k,hk⟩ := Nat.gcd_dvd_left x y
+  have h1 : k ≤ 1 := by nlinarith
+  have hg := Nat.gcd_le_right x hy
+  nlinarith
+by_contra! h
+have ab := upper a b c ha hb hc he h
+have ac := upper a c b ha hc hb (by rw [Nat.gcd_comm a c,Nat.gcd_comm c b,Nat.gcd_comm b a];omega) h
+have ba := upper b a c hb ha hc (by rw [Nat.gcd_comm b a,Nat.gcd_comm a c,Nat.gcd_comm c b];omega) (by omega)
+have ca := upper c a b hc ha hb (by omega) (by omega)
+rw [show b=a by omega,show c=a by omega,Nat.gcd_self] at he
+omega
+%% F3058 num
+refine ⟨⟨1,1,5,by decide,by decide,by decide,by decide,by decide⟩,?_⟩
+rintro n ⟨x,y,z,hn,hx,hy,hz,he⟩
+have hu : n < x+y+z+2 := by nlinarith
+have hl : x+y+z≤7 := by
+  by_contra! h
+  have : x+y+z+1 < n := by nlinarith
+  omega
+omega
+%% F2738 num
+ext ⟨a,b,c⟩
+simp only [Set.mem_setOf_eq,Set.mem_insert_iff,Set.mem_singleton_iff,Prod.mk.injEq]
+constructor
+· rintro ⟨ha,hb,hc,hs,hp⟩
+  have ht : ((a:ℤ)-k)^2+((b:ℤ)-k)^2+((c:ℤ)-k)^2=1 := by
+    zify at hs hp
+    linarith [congrArg (fun t : ℤ => t^2) hs,congrArg (fun t : ℤ => k*t) hs]
+  have aux (u v w : ℤ) (hu : u+v+w=1) (hv : u^2+v^2+w^2=1) : u=0 ∨ u=1 := by
+    by_contra! h
+    rcases (show u≤ -1 ∨ 2≤u by omega) with h|h <;> nlinarith [sq_nonneg (v-w)]
+  have hs' : ((a:ℤ)-k)+(b-k)+(c-k)=1 := by omega
+  have ha' := aux _ _ _ hs' ht
+  have hb' := aux ((b:ℤ)-k) (a-k) (c-k) (by linarith) (by linarith)
+  have hc' := aux ((c:ℤ)-k) (a-k) (b-k) (by linarith) (by linarith)
+  omega
+· rintro (⟨rfl,rfl,rfl⟩|⟨rfl,rfl,rfl⟩|⟨rfl,rfl,rfl⟩) <;> refine ⟨by omega,by omega,by omega,by omega,by ring⟩
+%% F0794 dis
+refine ⟨⟨0,10,by decide,by decide,17,0,by decide,by decide⟩,?_⟩
+rintro z ⟨p,q,he,hp,r,s,hg,ht⟩
+omega
+%% F0968 num
+constructor
+· intro h
+  have ht : (x+y)*(x^2-x*y+y^2-x-y)=0 := by linarith
+  rcases mul_eq_zero.mp ht with he|he
+  · omega
+  have hx : 0≤x ∧ x≤2 := by constructor <;> nlinarith [sq_nonneg (2*y-x-1)]
+  have hy : 0 ≤ y ∧ y≤2 := by constructor <;> nlinarith [sq_nonneg (2*x-y-1)]
+  obtain ⟨_,_⟩ := hx
+  obtain ⟨_,_⟩ := hy
+  interval_cases x <;> interval_cases y <;> norm_num at *
+· rintro (⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨_,rfl⟩) <;> ring
+%% F5334 dis
+obtain ⟨hu,hu'⟩ := h₁
+obtain ⟨hv,hv'⟩ := h₂
+obtain ⟨hx,hx'⟩ := h₃
+obtain ⟨hy,hy'⟩ := h₄
+have ht : u*y ≥ 67 := by
+  have : 0 < x*v := by positivity
+  omega
+have hs : u*v ≥ 39 := by omega
+have hu8 : 8 ≤ u := by nlinarith
+have hy8 : 8 ≤ y := by nlinarith
+have hv5 : 5 ≤ v := by nlinarith
+have hl : x*v ≤ 15 := by
+  have : u*y ≤ 81 := by nlinarith
+  omega
+have hx3 : x ≤ 3 := by nlinarith
+interval_cases u <;> interval_cases y <;> interval_cases x <;> omega
+%% F5194 num
+constructor
+· rintro ⟨h1,h2⟩
+  have ht : (3-x)*(3-y)*(3-z)=8 := by
+    rw [show z=3-x-y by omega] at h2 ⊢
+    linarith
+  have h (a b c : ℤ) (he : (3-a)*(3-b)*(3-c)=8) : -5 ≤ a ∧ a ≤ 11 := by
+    have hd : 3-a ∣ 8 := ⟨(3-b)*(3-c),by rw [← mul_assoc];exact he.symm⟩
+    have hu := Int.le_of_dvd (show (0:ℤ)<8 by decide) hd
+    have hl := Int.le_of_dvd (show (0:ℤ)<8 by decide) (neg_dvd.mpr hd)
+    omega
+  have hx := h x y z ht
+  have hy := h y x z (by rw [mul_comm (3-y)];exact ht)
+  have hh : ∀ a b : Fin 17, ∀ c : ℤ, c=3-((a.val:ℤ)-5)-((b.val:ℤ)-5) →
+      ((a.val:ℤ)-5)^3+((b.val:ℤ)-5)^3+c^3=3 →
+      (a.val=6 ∧ b.val=6) ∨ (a.val=0 ∧ b.val=9) ∨ (a.val=9 ∧ b.val=0) ∨ (a.val=9 ∧ b.val=9) := by
+    intro a b c hc
+    rw [hc]
+    have hg : ∀ i j : Fin 17, let u : ℤ := i.val-5; let v : ℤ := j.val-5;
+        u^3+v^3+(3-u-v)^3=3 → (i.val=6 ∧ j.val=6) ∨ (i.val=0 ∧ j.val=9) ∨ (i.val=9 ∧ j.val=0) ∨ (i.val=9 ∧ j.val=9) := by decide +kernel
+    exact hg a b
+  let a : Fin 17 := ⟨(x+5).toNat,by omega⟩
+  let b : Fin 17 := ⟨(y+5).toNat,by omega⟩
+  have ha : (a.val:ℤ)-5=x := by unfold a;simp;omega
+  have hb : (b.val:ℤ)-5=y := by unfold b;simp;omega
+  have he := hh a b z (by omega) (by rw [ha,hb];exact h2)
+  omega
+· rintro (⟨rfl,rfl,rfl⟩|⟨rfl,rfl,rfl⟩|⟨rfl,rfl,rfl⟩|⟨rfl,rfl,rfl⟩) <;> decide

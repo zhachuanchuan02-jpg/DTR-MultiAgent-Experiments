@@ -1,0 +1,121 @@
+%% F0147 num
+refine ⟨-2,3,?_⟩
+ring
+%% F5101 num
+rintro ⟨x,y,hx,hy,h⟩
+rcases le_or_gt y x with h'|h'
+· nlinarith
+· nlinarith
+%% F3297 num
+have ho : Odd (5:ℕ) := by exact ⟨2,rfl⟩
+apply ho.pow_inj.mp
+rw [← hn]
+norm_num
+%% F2225 num
+refine ⟨345,184,by decide,by decide,⟨23,?_⟩,⟨391,?_⟩,⟨6877,?_⟩⟩
+all_goals norm_num
+%% F0100 num
+rintro ⟨x,y,h⟩
+have p := congrArg (fun t : ℤ => (t:ZMod 13)) h
+push_cast at p
+have aux : ∀ u v : ZMod 13, u^3+v^4 ≠ 7 := by decide
+exact aux x y p
+%% F3303 num
+obtain ⟨a,d,h₀,h₁,h₂⟩ := hk
+have he : d^2 = (4:ℤ)^2 := by linarith
+rcases sq_eq_sq_iff_eq_or_eq_neg.mp he with rfl|h
+· have : a = 31 := by linarith
+  rw [this] at h₀
+  linarith
+· rw [h] at h₁
+  have : a = -31 := by linarith
+  rw [this] at h₀
+  linarith
+%% F3274 num
+have e : (x*y-16)*(x*y-55)=0 := by linear_combination x*y*h1-h2
+rcases mul_eq_zero.mp e with l|r
+· nlinarith [mul_nonneg (show 0 ≤ x-1 by omega) (show 0 ≤ y-1 by omega)]
+· have s : x+y = 16 := by linarith
+  linarith [congrArg (fun z : ℤ => z^2) s]
+%% F2503 num
+have e : (x+y)*(7*x*y-(x+y)^2) = 20 := by linarith
+have hd : x+y ∣ 20 := ⟨_,e.symm⟩
+have l : 2 ≤ x+y := by omega
+have u : x+y ≤ 20 := Int.le_of_dvd (by decide) hd
+have hs : x+y = 4 := by
+  interval_cases x+y <;> first | rfl | (norm_num at hd;done) | (ring_nf at e;omega) | nlinarith [sq_nonneg (x-y)]
+rw [hs] at e
+have : (x-1)*(x-3)=0 := by nlinarith [congrArg (fun t : ℤ => x*t) hs]
+rcases mul_eq_zero.mp this with h|h
+· left; exact Prod.ext (by simp;omega) (by simp;omega)
+· right; exact Prod.ext (by simp;omega) (by simp;omega)
+%% F3390 num
+have h' : (1+3*x^2)*(y^2-10) = 507 := by linarith
+have hy : 10 < y^2 := by
+  by_contra! he
+  have := mul_nonpos_of_nonneg_of_nonpos (show 0 ≤ 1+3*x^2 by positivity) (show y^2-10 ≤ 0 by omega)
+  linarith
+have hl : 16 ≤ y^2 := by
+  by_cases e : y ≥ 4
+  · nlinarith
+  by_cases f : y ≤ -4
+  · nlinarith
+  nlinarith
+have hu := mul_le_mul_of_nonneg_left (show 6 ≤ y^2-10 by omega) (show 0 ≤ 1+3*x^2 by positivity)
+have a : -5 ≤ x := by nlinarith
+have b : x ≤ 5 := by nlinarith
+have h0 : x ≠ 0 := by
+  rintro rfl
+  by_cases hh : y ≥ 23
+  · nlinarith
+  by_cases hh' : y ≤ -23
+  · nlinarith
+  nlinarith
+interval_cases x <;> norm_num at h ⊢ <;> omega
+%% F4457 num
+constructor
+· intro h
+  have e : (16*(x+y)-45)*(x+y)^2+(16*(x+y)-15)*(x-y)^2 = 60 := by linarith
+  have l : 1 ≤ x+y := by
+    by_contra! hl
+    have h₁ := mul_nonpos_of_nonpos_of_nonneg (show 16*(x+y)-45 ≤ 0 by omega) (sq_nonneg (x+y))
+    have h₂ := mul_nonpos_of_nonpos_of_nonneg (show 16*(x+y)-15 ≤ 0 by omega) (sq_nonneg (x-y))
+    linarith
+  have u : x+y ≤ 3 := by
+    by_contra! hu
+    have h₁ := mul_le_mul_of_nonneg_right (show 19 ≤ 16*(x+y)-45 by omega) (sq_nonneg (x+y))
+    have h₂ := mul_nonneg (show 0 ≤ 16*(x+y)-15 by omega) (sq_nonneg (x-y))
+    nlinarith
+  have keep : x = (x+y)-y := by ring
+  interval_cases x+y
+  · by_cases t : x-y ≥ 10
+    · nlinarith
+    by_cases t' : x-y ≤ -10 <;> nlinarith
+  · ring_nf at e;omega
+  · have h' : (x-y)^2 = (1:ℤ)^2 := by linarith
+    rcases sq_eq_sq_iff_eq_or_eq_neg.mp h' with w|w <;> omega
+· rintro (⟨rfl,rfl⟩|⟨rfl,rfl⟩) <;> norm_num
+%% F3404 num
+constructor
+· intro h
+  have e : (x-y+2)*(x-y)^2+(3*(x-y)-2)*(x+y)^2 = 32 := by linarith
+  have l : 1 ≤ x-y := by
+    by_contra! hl
+    have hh := mul_nonpos_of_nonpos_of_nonneg (show 3*(x-y)-2 ≤ 0 by omega) (sq_nonneg (x+y))
+    by_cases g : x-y ≤ -2
+    · linarith [mul_nonpos_of_nonpos_of_nonneg (show x-y+2 ≤ 0 by omega) (sq_nonneg (x-y))]
+    have ht : -1 ≤ x-y := by omega
+    interval_cases x-y <;> linarith
+  have u : x-y ≤ 2 := by
+    by_contra! hu
+    have h₁ := mul_le_mul_of_nonneg_right (show 5 ≤ x-y+2 by omega) (sq_nonneg (x-y))
+    have h₂ := mul_nonneg (show 0 ≤ 3*(x-y)-2 by omega) (sq_nonneg (x+y))
+    nlinarith
+  have keep : x = (x-y)+y := by ring
+  interval_cases x-y
+  · by_cases t : x+y ≥ 6
+    · nlinarith
+    by_cases t' : x+y ≤ -6 <;> nlinarith
+  · have h' : (x+y)^2 = (2:ℤ)^2 := by linarith
+    rcases sq_eq_sq_iff_eq_or_eq_neg.mp h' with w|w <;> omega
+· rintro (⟨rfl,rfl⟩|⟨rfl,rfl⟩) <;> norm_num

@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "manuscript_sha256": "b773712c84d9d16c1983521034fc9bc24ad3c4af62dc47159b8381bafa578f4d",
+  "source_files_sha256": "147c7a403630902215789874a9aff6197d01c22f5883a2bea9ff1d7737d294ca",
+  "contract_sha256": "72180693b4d5ed7dd29bd38bc37b08d7596631af3c56b9dfcc51a78c80cb4402",
+  "entries": [
+    {
+      "finding_id": "corr-F001",
+      "disposition": "conditional",
+      "reason": "分离转移和共同随机数足以推出逐路径拼接。实际后端隔离、前缀缓存、工具反馈和限额尚未检验。",
+      "checked_locations": [
+        "src/04_protocol.md:153 §4.8"
+      ],
+      "specialist_artifacts": [],
+      "final_concern_id": "C1"
+    },
+    {
+      "finding_id": "adv-F001",
+      "disposition": "retained",
+      "reason": "最优端点可以随题变化，最大化和对题平均不交换。汇总曲线的严格内峰不证明存在组织互补。",
+      "checked_locations": [
+        "src/03_proposal.md:96 §3.4"
+      ],
+      "specialist_artifacts": [],
+      "final_concern_id": "C2"
+    },
+    {
+      "finding_id": "claims-F001",
+      "disposition": "retained",
+      "reason": "已有直接先例且两项高风险近邻尚不完整。未确认同构研究不能推出优先权。",
+      "checked_locations": [
+        "src/01_core.md:190 §1.11"
+      ],
+      "specialist_artifacts": [],
+      "final_concern_id": "C3"
+    },
+    {
+      "finding_id": "L1",
+      "disposition": "dismissed",
+      "reason": "有关误读风险已在原稿限定。候选覆盖与复审口径支持这一观察。在线口径为 17 题，18 题不等于独立数学认证。",
+      "checked_locations": [
+        "src/01_ams.md §1.15"
+      ],
+      "specialist_artifacts": [],
+      "final_concern_id": null
+    },
+    {
+      "finding_id": "L2",
+      "disposition": "merged",
+      "reason": "保留为可证伪经验假设。无通信反例已经排除由曲线本身推断合作的强解释。",
+      "checked_locations": [
+        "src/03_proposal.md §3.4"
+      ],
+      "specialist_artifacts": [],
+      "final_concern_id": "C2"
+    },
+    {
+      "finding_id": "L3",
+      "disposition": "dismissed",
+      "reason": "有关误读风险已在原稿限定。等价要求可见状态、环境和转移核不受句柄影响。若名字进入输入，已是另一个处理。",
+      "checked_locations": [
+        "src/03_proposal.md §3.3"
+      ],
+      "specialist_artifacts": [],
+      "final_concern_id": null
+    }
+  ],
+  "concerns": [
+    {
+      "id": "C1",
+      "evidence_status": "conditional",
+      "lane": "correctness",
+      "title": "确定性拼接仍需后端验证",
+      "location": "src/04_protocol.md:153 §4.8",
+      "quote": "逐 token 重放只在已验证的确定性实现中成立。",
+      "severity": "major",
+      "confidence": 0.99,
+      "analysis": "分离转移和共同随机数足以推出逐路径拼接。实际后端隔离、前缀缓存、工具反馈和限额尚未检验。",
+      "suggested_fix": "同掩码实跑对照，逐席比对轨迹。失败时改为实跑无通信分支并重算成本。",
+      "finding_ids": [
+        "corr-F001"
+      ],
+      "provenance": {
+        "executor": "coordinator",
+        "method": "self-review",
+        "checked_artifacts": [
+          "src/04_protocol.md"
+        ]
+      }
+    },
+    {
+      "id": "C2",
+      "evidence_status": "refuted",
+      "lane": "adversarial",
+      "title": "不能从每类题的结论推出全题均值形状",
+      "location": "src/03_proposal.md:96 §3.4",
+      "quote": "每类都单调，团队成员从未交流。",
+      "severity": "major",
+      "confidence": 0.99,
+      "analysis": "最优端点可以随题变化，最大化和对题平均不交换。汇总曲线的严格内峰不证明存在组织互补。",
+      "suggested_fix": "预设无通信曲线、配对交互、未重置席与端点组合诊断，并报告损失。",
+      "finding_ids": [
+        "adv-F001",
+        "L2"
+      ],
+      "provenance": {
+        "executor": "coordinator",
+        "method": "self-review",
+        "checked_artifacts": [
+          "src/03_proposal.md"
+        ]
+      }
+    },
+    {
+      "id": "C3",
+      "evidence_status": "gap",
+      "lane": "claims",
+      "title": "组合创新性仍受未读全文限制",
+      "location": "src/01_core.md:190 §1.11",
+      "quote": "原站要求浏览器验证，未取得正文",
+      "severity": "major",
+      "confidence": 0.99,
+      "analysis": "已有直接先例且两项高风险近邻尚不完整。未确认同构研究不能推出优先权。",
+      "suggested_fix": "仅陈述已核材料的差异，投稿前按矩阵重查高风险近邻。",
+      "finding_ids": [
+        "claims-F001"
+      ],
+      "provenance": {
+        "executor": "coordinator",
+        "method": "self-review",
+        "checked_artifacts": [
+          "src/01_core.md"
+        ]
+      }
+    }
+  ],
+  "executor": "coordinator",
+  "method": "self-review",
+  "model_assignment": {
+    "assignment_source": "项目工作约定的默认验收偏好",
+    "requested_model": "gpt-6.2-astra",
+    "requested_reasoning": "medium",
+    "actual_model": null,
+    "actual_reasoning": null,
+    "fallback_reason": "单会话顺序自审。未启动独立会话，运行参数未向本次审查提供可验证的分配记录。"
+  }
+}

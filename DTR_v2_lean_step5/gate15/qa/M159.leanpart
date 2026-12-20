@@ -1,0 +1,7 @@
+  constructor
+  · exact ⟨6, by decide, by decide⟩
+  · rintro g ⟨n, _, rfl⟩
+    have d : Nat.gcd (n+7) (2*n+1) ∣ 2*(n+7) - (2*n+1) :=
+      Nat.dvd_sub (dvd_mul_of_dvd_right (Nat.gcd_dvd_left _ _) _) (Nat.gcd_dvd_right _ _)
+    rw [show 2*(n+7) - (2*n+1) = 13 by omega] at d
+    exact Nat.le_of_dvd (by decide) d

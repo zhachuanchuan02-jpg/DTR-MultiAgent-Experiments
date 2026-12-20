@@ -1,0 +1,9 @@
+id	group	aliases	status	certificates	reason
+F0137	adj	L13,L32	earlier	L13_L32,L32_tip,range_does_not_encode_adj	量化后继与相邻互素为同一命题。两席各持一种写法。第1轮四席和第2轮第4席都直述过，末轮审查撤下重复提示后只剩一般变换提示，不能把它视为前缀首创私有知识。
+F0137	index	L23	public	range_does_not_encode_adj	配对下标的界已在旧板正式发布。它与互素断言的证明作用不同。
+F2634	ground	L14	trivial	L14_ground	五为素数的封闭常量计算，独立 norm_num 即可解决。可用于反向结论但非独有、非平凡知识的合格项。
+F2634	factor	L21,L24,L34	public	factor24_34,consequence24_34,L34_L24,factor21_24,bad_extension	私有 L34 与公开 L24 的前提在任意自然数上等价，任换后件仍成立。公开 L21 与 L24 的前提在正整数域内等价，删除正性有边界反例。
+M017	product	L23	public	-	完整区间积的归纳式在第2轮公开，保留其实际依赖。
+M017	monotone	L32	trivial	simple_order	自然数界，omega 一步即证。
+M017	cast	L33	trivial	simple_cast	公开提示重复的常量等式，norm_num 一步即证。
+F2864	disc	L33	target	discriminant_goal,completion	第1轮第3席已明示判别式非正。独立证书仅用函数定义可将其化成整题结论，实质是目标变形。此题前缀已解，不进后缀分母。

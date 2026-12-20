@@ -1,0 +1,11 @@
+--- src/verifier_both.py
++++ src/verify_tuples.py
+@@ -116,7 +116,7 @@
+             # The elaborator may reuse a compiled pattern matcher from a predecessor.
+             # Require the original declaration AND the same proof with local facts
+             # elaborated after the target. Never change the recorded raw fingerprint.
+-            require(len(job['items'])>1 and self.exact and q['id']=='M118' and q['type_hash']=='1812251261','unexplained type drift')
++            require(len(job['items'])>1 and self.exact and (q['id'],q['type_hash']) in {('M118','1812251261'),('M099','3287000226')},'unexplained type drift')
+             first=self.static(q)
+             require(first.get('ok') and first.get('type_hash')==q['type_hash'],'original fingerprint mismatch')
+             a=job['items'][-1].copy()

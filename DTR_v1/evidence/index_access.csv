@@ -1,0 +1,7 @@
+source,url,HTTP_code,byte_length
+scholar,https://scholar.google.com/scholar?hl=en&q=%22agent%20turnover%22%20LLM%20multi-agent%20reasoning,403,2272
+s2,"https://api.semanticscholar.org/graph/v1/paper/search?limit=30&fields=title,year,url,externalIds&query=agent%20turnover%20LLM%20multi%20agent%20teams",429,174
+arxiv,https://export.arxiv.org/api/query?max_results=25&search_query=all%3A%22agent%20turnover%22%20OR%20all%3A%22team%20turnover%22,200,5161
+openalex,https://api.openalex.org/works?per_page=25&search=%22agent%20turnover%22%20AND%20%22LLM%22,429,826
+openreview,https://api2.openreview.net/notes/search?limit=10&term=Isolating%20Handover%20Value%20in%20Stalled%20Agents,200,27447
+crossref,https://api.crossref.org/works?rows=10&query.bibliographic=Evaluating%20Convention%20Resilience%20in%20LLM-Based%20Agentic%20Systems%20under%20Memory%20Disruption%20and%20Agent%20Turnover,200,106794

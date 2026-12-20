@@ -1,0 +1,44 @@
+--- leanpool.py
++++ leanpool_steady.py
+@@ -6,7 +6,8 @@
+ class Pool:
+     def __init__(self,n=2):self.n=n;self.workers=Queue();self.lock=threading.Lock()
+     def open_one(self,i):
+-        w=Worker()
++        from timeout_diagnostic import LongerWait
++        w=LongerWait()
+         try:
+             w.start()
+             with self.lock:append(LOG/'workers.jsonl',dict(slot=i,pid=w.proc.pid,ready=utctime()))
+--- engine_checked.py
++++ engine_steady.py
+@@ -1,7 +1,7 @@
+ """Three independent problems at most. A question stays in its lane through its final arm."""
+ from protocol import *
+ from ledger_checked import Guard,boundary,AUTH,CLOSED,STOP,BudgetStop
+-from leanpool import Pool
++from leanpool_steady import Pool
+ from concurrent.futures import ThreadPoolExecutor,as_completed
+ import sys,threading
+ def freeze_path(p):return DATA/'frozen'/(p+'.json')
+@@ -137,6 +137,9 @@
+     boundary()
+     import echo_guard
+     echo_guard.lock_check()
++    extra=EV/'io_read_limit.json'
++    require(fhash(extra)==(EV/'io_read_limit.sha256').read_text().split()[0],'additional I/O record')
++    for key,value in read(extra)['files'].items():require(fhash(ROOT/key)==value,'I/O record mismatch')
+     plan=read(AUTH)
+     require(fhash(AUTH)==(DATA/'plan.sha256').read_text().split()[0] and sha(manifest())==sha(plan['body'])==plan['sha'],'plan drift')
+     require(not (EV/'inference_complete.json').exists(),'complete')
+--- resume_checked.py
++++ resume_steady.py
+@@ -13,7 +13,7 @@
+             if open_items:
+                 require(all(z['status']=='unknown' and z['attempt']<4 for z in open_items) and nf<=max(10,n//20),'review delivery')
+                 subprocess.run([ROOT/'py',ROOT/'src/reconcile.py'],check=True)
+-            result=subprocess.run([ROOT/'py',ROOT/'src/engine_checked.py','main'],stdout=logfile,stderr=subprocess.STDOUT)
++            result=subprocess.run([ROOT/'py',ROOT/'src/engine_steady.py','main'],stdout=logfile,stderr=subprocess.STDOUT)
+             if result.returncode==0:
+                 require((ROOT/'DISPATCH_STOPPED').exists(),'missing gate')
+                 signal('completed within authorized quota');return

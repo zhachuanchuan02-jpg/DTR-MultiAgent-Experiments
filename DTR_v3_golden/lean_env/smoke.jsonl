@@ -1,0 +1,9 @@
+{"opens": "", "proof": "", "op": "screen", "binders": "(k x : ℝ) (h₀ : x = (13 - Real.sqrt 131) / 4) (h₁ : 2 * x ^ 2 - 13 * x + k = 0)", "goal": "k = (19 / 4)"}
+{"opens": "", "proof": "by\n  ring", "op": "proof", "binders": "(x : ℝ)", "goal": "x+1=1+x"}
+{"opens": "", "proof": "by\n  sorry", "op": "proof", "binders": "(x : ℝ)", "goal": "x+1=x"}
+{"opens": "", "proof": "by\n  admit", "op": "proof", "binders": "(x : ℝ)", "goal": "x+1=x"}
+{"opens": "", "proof": "by\n  rfl", "op": "proof", "binders": "(x : ℝ)", "goal": "x+1=x"}
+{"opens": "", "proof": "by\n  native_decide", "op": "proof", "binders": "", "goal": "1+1=2"}
+{"opens": "", "proof": "by\n  exact True.intro\naxiom unwanted : False", "op": "proof", "binders": "", "goal": "True"}
+{"opens": "", "proof": "", "op": "type", "binders": "(x : ℕ)", "goal": "z = x"}
+{"opens": "", "proof": "", "op": "screen", "binders": "(x : ℝ)", "goal": "x = x"}

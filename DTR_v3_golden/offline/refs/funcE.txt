@@ -1,0 +1,135 @@
+%% F2160 fun
+have ht : Tendsto (fun h : ℝ => -(2*x+h)) (nhdsWithin (0:ℝ) ({0}ᶜ)) (nhds (-2*x)) := by
+  have hh : Continuous (fun h : ℝ => -(2*x+h)) := by fun_prop
+  simpa [neg_mul] using (hh.continuousWithinAt (x:=0) (s:={(0:ℝ)}ᶜ)).tendsto
+apply ht.congr'
+filter_upwards [self_mem_nhdsWithin] with h hh
+change h ≠ 0 at hh
+field_simp
+ring
+%% F2178 fun
+have h := intervalIntegral.integral_comp_mul_left (a:=0) (b:=1) f (by norm_num : (2:ℝ)≠0)
+simp_rw [h₁] at h
+rw [intervalIntegral.integral_const_mul,h₂,smul_eq_mul,mul_zero,mul_one] at h
+have he := intervalIntegral.integral_add_adjacent_intervals (h₀.intervalIntegrable 0 1) (h₀.intervalIntegrable 1 2) (μ:=MeasureTheory.volume)
+rw [h₂] at he
+linarith
+%% F2172 fun
+have hi : Continuous (fun x : ℝ => x^2) := by fun_prop
+rw [intervalIntegral.integral_add (hi.intervalIntegrable _ _) (continuous_const.intervalIntegrable _ _),
+  integral_pow,intervalIntegral.integral_const,smul_eq_mul] at h₁
+norm_num at h₁
+have he : a*(a^2-3)=0 := by linarith
+have ht := (mul_eq_zero.mp he).resolve_left h₀.ne'
+nlinarith [Real.sq_sqrt (by norm_num : (0:ℝ)≤3),Real.sqrt_nonneg 3]
+%% F0852 fun
+have h2 : ∀ x, deriv (deriv f) x = 0 := by
+  intro x
+  simpa [iteratedDeriv_succ] using hfn' x
+let c := deriv f 0
+have hc (x : ℝ) : deriv f x=c := is_const_of_deriv_eq_zero hfn h2 x 0
+have hd (x : ℝ) : HasDerivAt (fun t => f t-c*t) 0 x := by
+  convert! (hf x).hasDerivAt.sub ((hasDerivAt_id' x).const_mul c) using 1
+  rw [hc];ring
+have hh (x : ℝ) : f x-c*x=f 0-c*0 :=
+  is_const_of_deriv_eq_zero (fun y => (hd y).differentiableAt) (fun y => (hd y).deriv) x 0
+have he : c=80 := by linarith [hh 1]
+funext x
+rw [← he]
+linarith [hh x]
+%% F0598 fun
+subst f a
+have ht := (((hasDerivAt_id' (3:ℝ)).const_mul 20).sub (((hasDerivAt_id' (3:ℝ)).pow 2).const_mul 2))
+have h1 : HasDerivAt (fun x : ℝ => 20*x-2*x^2) _ 3 := ht
+rw [h1.deriv]
+norm_num
+%% F0553 fun
+have lt : Tendsto (fun t : ℝ => Real.log (1+t)/t) (nhdsWithin (0:ℝ) ({0}ᶜ)) (nhds 1) := by
+  simpa [smul_eq_mul,div_eq_mul_inv,mul_comm] using (Real.hasDerivAt_log (by norm_num : (1:ℝ)≠0)).tendsto_slope_zero
+have h0 : Tendsto (fun x : ℝ => x) (nhdsWithin (0:ℝ) ({0}ᶜ)) (nhds 0) := nhdsWithin_le_nhds
+have ht : Tendsto (fun x : ℝ => x^2+x^4) (nhdsWithin (0:ℝ) ({0}ᶜ)) (nhdsWithin (0:ℝ) ({0}ᶜ)) := by
+  rw [tendsto_nhdsWithin_iff]
+  refine ⟨by simpa using (h0.pow 2).add (h0.pow 4),?_⟩
+  filter_upwards [self_mem_nhdsWithin] with x hx
+  change x≠0 at hx
+  change x^2+x^4≠0
+  positivity
+have hu := (lt.comp ht).mul ((tendsto_const_nhds (x:=(1:ℝ))).add (h0.pow 2))
+norm_num at hu
+apply hu.congr'
+filter_upwards [self_mem_nhdsWithin] with x hx
+change x≠0 at hx
+rw [← Real.log_mul (by nlinarith [sq_nonneg (2*x+1)]) (by nlinarith [sq_nonneg (2*x-1)]),
+  show (1+x+x^2)*(1-x+x^2)=1+(x^2+x^4) by ring]
+field_simp
+%% F1356 fun
+have hs : Tendsto (fun u : ℝ => Real.sin u/u) (nhdsWithin (0:ℝ) ({0}ᶜ)) (nhds 1) := by
+  simpa [smul_eq_mul,div_eq_mul_inv,mul_comm] using (Real.hasDerivAt_sin 0).tendsto_slope_zero
+have h0 : Tendsto (fun x : ℝ => x) (nhdsWithin (0:ℝ) ({0}ᶜ)) (nhds 0) := nhdsWithin_le_nhds
+have ht : Tendsto (fun x : ℝ => x/2) (nhdsWithin (0:ℝ) ({0}ᶜ)) (nhdsWithin (0:ℝ) ({0}ᶜ)) := by
+  rw [tendsto_nhdsWithin_iff]
+  refine ⟨by simpa using h0.div_const 2,?_⟩
+  filter_upwards [self_mem_nhdsWithin] with x hx
+  change x≠0 at hx
+  exact div_ne_zero hx (by norm_num)
+have hu := tendsto_const_nhds (x:=(2:ℝ)) |>.mul (((hs.comp ht).inv₀ (by norm_num)).pow 2)
+norm_num at hu
+apply hu.congr'
+filter_upwards with x
+have he : 1-Real.cos x=2*Real.sin (x/2)^2 := by
+  have h := Real.cos_two_mul (x/2)
+  rw [show 2*(x/2)=x by ring] at h
+  linarith [Real.sin_sq_add_cos_sq (x/2)]
+simp only [Function.comp_apply,inv_div,he,div_pow]
+ring
+%% F5379 fun
+by_cases hz : ∀ x, f x=0
+· exact Or.inr hz
+push Not at hz
+obtain ⟨a,ha⟩ := hz
+have hp (x : ℝ) : 0<f x := by
+  have hn : f x ≠ 0 := by
+    intro h
+    apply ha
+    rw [show a=x+(a-x) by ring,hfg,h,zero_mul]
+  have hh : 0≤f x := by
+    rw [show x=x/2+x/2 by ring,hfg]
+    exact mul_self_nonneg _
+  exact hh.lt_of_ne hn.symm
+have hadd (x y : ℝ) : Real.log (f (x+y)) = Real.log (f x)+Real.log (f y) := by
+  rw [hfg,Real.log_mul (hp _).ne' (hp _).ne']
+let g : ℝ →+ ℝ := { toFun := fun x => Real.log (f x), map_zero' := by have ht := hadd 0 0;rw [zero_add] at ht;linarith, map_add' := hadd }
+have hg : Continuous g := hf.log (fun x => (hp x).ne')
+left
+refine ⟨f 1,hp 1,?_⟩
+intro x
+apply Real.log_injOn_pos (hp x) (Real.rpow_pos_of_pos (hp 1) x)
+rw [Real.log_rpow (hp 1)]
+simpa [g,smul_eq_mul] using map_real_smul g hg x 1
+%% F5001 fun
+let F : ℝ → ℝ := fun t => t^2*Real.log t/2-t^2/4
+have hu (t : ℝ) (ht : t ∈ Set.uIcc 1 y) : 0<t := by
+  rw [Set.uIcc_of_le hy.le] at ht
+  linarith [ht.1]
+have hd (t : ℝ) (h : t ∈ Set.uIcc 1 y) : HasDerivAt F (t*Real.log t) t := by
+  have hp := (hu t h).ne'
+  have hs := (hasDerivAt_id' t).pow 2
+  convert! ((hs.mul (Real.hasDerivAt_log hp)).div_const 2).sub (hs.div_const 4) using 1
+  simp only [Pi.pow_apply]
+  field_simp
+  ring
+have hi : IntervalIntegrable (fun x : ℝ => x*Real.log x) MeasureTheory.volume 1 y :=
+  (continuousOn_id.mul (continuousOn_id.log (fun t ht => (hu t ht).ne'))).intervalIntegrable
+rw [intervalIntegral.integral_eq_sub_of_hasDerivAt hd hi]
+simp only [F,one_pow,Real.log_one,mul_zero,zero_div,zero_sub,sub_neg_eq_add]
+constructor
+· intro h
+  have hp : 0<y := by linarith
+  have ht : y^2*(2*Real.log y-1)=0 := by linarith
+  have he := (mul_eq_zero.mp ht).resolve_left (pow_ne_zero _ hp.ne')
+  apply Real.log_injOn_pos hp (by change 0<Real.sqrt _;positivity)
+  rw [Real.log_sqrt (by positivity),Real.log_exp]
+  linarith
+· rintro rfl
+  rw [Real.log_sqrt (by positivity),Real.log_exp]
+  ring

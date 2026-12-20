@@ -1,0 +1,385 @@
+question,arm,full_blocker,stage,enrolled,r,seat,status,full,length,has_claim,unknown,first_line
+F0013,prefix,none,pre,True,1,1,proof,0,0,1,0,<input>:3:49: error: unsolved goals
+F0013,prefix,none,pre,True,1,2,identical,0,0,1,0,identical to target
+F0013,prefix,none,pre,True,1,3,identical,0,0,1,0,identical to target
+F0013,prefix,none,pre,True,1,4,no_pair,0,0,0,0,
+F0013,prefix,none,pre,True,2,1,proof,0,0,1,0,<input>:7:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+F0013,prefix,none,pre,True,2,2,proof,0,0,1,0,<input>:2:127: error: unsolved goals
+F0013,prefix,none,pre,True,2,3,no_pair,0,0,1,0,
+F0013,prefix,none,pre,True,2,4,proof,0,0,1,0,<input>:5:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+F0013,prefix,none,pre,True,3,1,no_pair,0,0,1,0,
+F0013,prefix,none,pre,True,3,2,no_pair,0,0,1,0,
+F0013,prefix,none,pre,True,3,3,no_pair,0,0,0,0,
+F0013,prefix,none,pre,True,3,4,no_pair,0,0,0,0,
+F0013,on4,none,post,True,4,1,statement,0,1,1,1,statement: <input>:2:130: error(lean.unknownIdentifier): Unknown identifier `k`
+F0013,on4,none,post,True,4,2,identical,0,0,1,0,identical to target
+F0013,on4,none,post,True,4,3,no_pair,0,0,1,0,
+F0013,on4,none,post,True,4,4,proof,0,0,1,0,<input>:2:127: error: unsolved goals
+F0013,on4,none,post,True,5,1,no_pair,0,0,1,0,
+F0013,on4,none,post,True,5,2,proof,0,0,1,0,<input>:5:53: error: unsolved goals
+F0013,on4,none,post,True,5,3,proof,0,0,1,0,<input>:2:127: error: unsolved goals
+F0013,on4,none,post,True,5,4,proof,0,0,1,0,<input>:3:33: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+F0013,on4,none,post,True,6,1,no_pair,0,0,1,0,
+F0013,on4,none,post,True,6,2,private,0,0,1,0,
+F0013,on4,none,post,True,6,3,proof,0,0,1,0,<input>:4:18: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+F0013,on4,none,post,True,6,4,proof,0,0,1,0,<input>:3:33: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+F0013,off0,none,post,True,4,1,proof,0,0,1,0,<input>:5:2: error: `simp` made no progress
+F0013,off0,none,post,True,4,2,no_pair,0,0,1,0,
+F0013,off0,none,post,True,4,3,no_pair,0,0,1,0,
+F0013,off0,none,post,True,4,4,no_pair,0,0,1,0,
+F0013,off0,none,post,True,5,1,no_pair,0,0,1,0,
+F0013,off0,none,post,True,5,2,proof,0,0,1,1,<input>:7:8: error(lean.unknownIdentifier): Unknown identifier `hz`
+F0013,off0,none,post,True,5,3,proof,0,0,1,0,<input>:2:127: error: unsolved goals
+F0013,off0,none,post,True,5,4,public,0,0,1,0,
+F0013,off0,none,post,True,6,1,identical,0,0,1,0,identical to target
+F0013,off0,none,post,True,6,2,no_pair,0,0,1,0,
+F0013,off0,none,post,True,6,3,no_pair,0,0,1,0,
+F0013,off0,none,post,True,6,4,no_pair,0,0,1,0,
+F0013,off4,none,post,True,4,1,proof,0,0,1,0,<input>:10:20: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+F0013,off4,none,post,True,4,2,proof,0,0,1,0,<input>:2:127: error: unsolved goals
+F0013,off4,none,post,True,4,3,no_pair,0,0,1,0,
+F0013,off4,none,post,True,4,4,proof,0,0,1,0,<input>:2:127: error: unsolved goals
+F0013,off4,none,post,True,5,1,no_pair,0,0,1,0,
+F0013,off4,none,post,True,5,2,no_pair,0,0,1,0,
+F0013,off4,none,post,True,5,3,no_pair,0,0,1,0,
+F0013,off4,none,post,True,5,4,proof,0,0,1,0,<input>:7:13: error: unsolved goals
+F0013,off4,none,post,True,6,1,no_pair,0,0,1,0,
+F0013,off4,none,post,True,6,2,no_pair,0,0,1,0,
+F0013,off4,none,post,True,6,3,no_pair,0,0,1,0,
+F0013,off4,none,post,True,6,4,proof,0,0,1,0,<input>:7:13: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+F0013,on0,none,post,True,4,1,proof,0,0,1,0,<input>:5:42: error: unsolved goals
+F0013,on0,none,post,True,4,2,proof,0,0,1,0,<input>:2:127: error: unsolved goals
+F0013,on0,none,post,True,4,3,no_pair,0,0,1,0,
+F0013,on0,none,post,True,4,4,no_pair,0,0,1,0,
+F0013,on0,none,post,True,5,1,proof,0,0,1,0,<input>:2:127: error: unsolved goals
+F0013,on0,none,post,True,5,2,public,0,0,1,0,
+F0013,on0,none,post,True,5,3,no_pair,0,0,1,0,
+F0013,on0,none,post,True,5,4,no_pair,0,0,0,0,
+F0013,on0,none,post,True,6,1,private,0,0,1,0,
+F0013,on0,none,post,True,6,2,identical,0,0,1,0,identical to target
+F0013,on0,none,post,True,6,3,no_pair,0,0,1,0,
+F0013,on0,none,post,True,6,4,proof,0,0,1,0,<input>:4:11: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+F0013,off2,none,post,True,4,1,public,0,0,1,0,
+F0013,off2,none,post,True,4,2,no_pair,0,0,1,0,
+F0013,off2,none,post,True,4,3,proof,0,0,1,0,<input>:2:127: error: unsolved goals
+F0013,off2,none,post,True,4,4,no_pair,0,0,1,0,
+F0013,off2,none,post,True,5,1,no_pair,0,0,1,0,
+F0013,off2,none,post,True,5,2,no_pair,1,0,1,0,
+F0013,off2,none,post,True,5,3,public,0,0,1,0,
+F0013,off2,none,post,True,5,4,no_pair,0,0,1,0,
+F0013,off2,none,post,True,6,1,no_pair,0,0,1,0,
+F0013,off2,none,post,True,6,2,no_pair,0,0,1,0,
+F0013,off2,none,post,True,6,3,no_pair,0,0,1,0,
+F0013,off2,none,post,True,6,4,no_pair,0,0,1,0,
+F0013,on2,none,post,True,4,1,no_pair,0,0,1,0,
+F0013,on2,none,post,True,4,2,no_pair,0,0,1,0,
+F0013,on2,none,post,True,4,3,identical,0,0,1,0,identical to target
+F0013,on2,none,post,True,4,4,no_pair,0,0,1,0,
+F0013,on2,none,post,True,5,1,public,0,0,1,0,
+F0013,on2,none,post,True,5,2,public,0,0,1,0,
+F0013,on2,none,post,True,5,3,no_pair,0,0,1,0,
+F0013,on2,none,post,True,5,4,no_pair,0,0,1,0,
+F0013,on2,none,post,True,6,1,no_pair,0,0,1,0,
+F0013,on2,none,post,True,6,2,no_pair,0,0,1,0,
+F0013,on2,none,post,True,6,3,proof,0,0,1,0,<input>:3:33: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+F0013,on2,none,post,True,6,4,no_pair,0,0,1,0,
+M159,prefix,none,pre,True,1,1,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,prefix,self_rejected,pre,True,1,2,proof,0,0,1,1,<input>:5:4: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_right`
+M159,prefix,none,pre,True,1,3,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,prefix,none,pre,True,1,4,proof,0,0,1,0,<input>:7:4: error: Type mismatch
+M159,prefix,none,pre,True,2,1,proof,0,0,1,1,<input>:6:25: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_right`
+M159,prefix,none,pre,True,2,2,proof,0,0,1,0,<input>:5:4: error: Type mismatch
+M159,prefix,none,pre,True,2,3,proof,0,0,1,0,<input>:5:4: error: Function expected at
+M159,prefix,none,pre,True,2,4,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,prefix,none,pre,True,3,1,no_pair,0,0,0,0,
+M159,prefix,none,pre,True,3,2,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,prefix,none,pre,True,3,3,no_pair,0,0,0,0,
+M159,prefix,none,pre,True,3,4,proof,0,0,1,1,<input>:6:12: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_sub'`
+M159,on4,none,post,True,4,1,proof,0,0,1,0,<input>:6:57: error: Type mismatch
+M159,on4,self_rejected,post,True,4,2,proof,0,0,1,1,<input>:7:4: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+M159,on4,none,post,True,4,3,proof,0,0,1,1,<input>:5:4: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+M159,on4,self_rejected,post,True,4,4,proof,0,0,1,1,<input>:5:4: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+M159,on4,none,post,True,5,1,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,on4,self_rejected,post,True,5,2,proof,0,0,1,0,<input>:6:57: error: Type mismatch
+M159,on4,none,post,True,5,3,proof,0,0,1,0,<input>:5:4: error: Type mismatch
+M159,on4,self_rejected,post,True,5,4,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,on4,none,post,True,6,1,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,on4,none,post,True,6,2,proof,0,0,1,0,body: <input>:3:4: expected end of input
+M159,on4,none,post,True,6,3,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,on4,none,post,True,6,4,proof,0,0,1,0,body: <input>:3:4: expected end of input
+M159,off4,self_rejected,post,True,4,1,proof,0,0,1,1,<input>:7:4: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+M159,off4,none,post,True,4,2,proof,0,0,1,1,<input>:6:12: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+M159,off4,self_rejected,post,True,4,3,proof,0,0,1,1,<input>:6:12: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+M159,off4,self_rejected,post,True,4,4,proof,0,0,1,1,<input>:6:25: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+M159,off4,none,post,True,5,1,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,off4,none,post,True,5,2,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,off4,self_rejected,post,True,5,3,proof,0,0,1,0,body: <input>:3:4: expected end of input
+M159,off4,none,post,True,5,4,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,off4,none,post,True,6,1,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,off4,none,post,True,6,2,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,off4,self_rejected,post,True,6,3,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,off4,none,post,True,6,4,private,0,0,1,0,
+M159,on0,none,post,True,4,1,proof,0,0,1,1,<input>:6:25: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+M159,on0,none,post,True,4,2,statement,1,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,on0,none,post,True,4,3,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,on0,none,post,True,4,4,proof,0,0,1,1,<input>:6:25: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+M159,on0,none,post,True,5,1,proof,0,0,1,0,<input>:6:52: error: Application type mismatch: The argument
+M159,on0,none,post,True,5,2,public,1,0,1,0,
+M159,on0,none,post,True,5,3,proof,0,0,1,1,<input>:9:12: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_sub'`
+M159,on0,none,post,True,5,4,proof,0,0,1,0,<input>:4:2: error: Tactic `apply` failed: could not unify the conclusion of `Nat.le_of_dvd ?m.36`
+M159,on0,none,post,True,6,1,proof,0,0,1,0,<input>:8:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+M159,on0,none,post,True,6,2,private,1,0,1,0,
+M159,on0,none,post,True,6,3,private,1,0,1,0,
+M159,on0,none,post,True,6,4,proof,0,0,1,0,<input>:8:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+M159,off2,none,post,True,4,1,statement,0,0,1,1,statement: <input>:2:24: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,off2,none,post,True,4,2,statement,1,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,off2,self_rejected,post,True,4,3,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,off2,self_rejected,post,True,4,4,proof,0,0,1,1,<input>:6:12: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+M159,off2,none,post,True,5,1,proof,0,0,1,0,<input>:6:27: error: Application type mismatch: The argument
+M159,off2,none,post,True,5,2,statement,1,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,off2,none,post,True,5,3,proof,0,0,1,1,<input>:5:13: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+M159,off2,none,post,True,5,4,proof,0,0,1,1,<input>:4:51: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_gcd_left`
+M159,off2,none,post,True,6,1,proof,0,0,1,1,<input>:4:13: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+M159,off2,none,post,True,6,2,private,1,0,1,0,
+M159,off2,none,post,True,6,3,proof,0,0,1,0,<input>:5:13: error: Function expected at
+M159,off2,none,post,True,6,4,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,off0,none,post,True,4,1,statement,0,0,1,1,statement: <input>:2:28: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,off0,none,post,True,4,2,proof,0,0,1,0,<input>:6:13: error: Function expected at
+M159,off0,none,post,True,4,3,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,off0,none,post,True,4,4,proof,0,0,1,1,<input>:6:25: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+M159,off0,none,post,True,5,1,proof,0,0,1,0,<input>:8:7: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+M159,off0,none,post,True,5,2,statement,1,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,off0,none,post,True,5,3,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,off0,none,post,True,5,4,proof,0,0,1,0,"<input>:6:25: error: invalid `▸` notation, argument"
+M159,off0,none,post,True,6,1,private,1,0,1,0,
+M159,off0,none,post,True,6,2,private,1,0,1,0,
+M159,off0,none,post,True,6,3,proof,0,0,1,0,<input>:5:4: error: Type mismatch
+M159,off0,none,post,True,6,4,proof,0,0,1,0,<input>:4:2: error: Tactic `apply` failed: could not unify the conclusion of `Nat.le_of_dvd ?m.36`
+M159,on2,none,post,True,4,1,statement,0,0,1,1,statement: <input>:2:28: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,on2,none,post,True,4,2,statement,1,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,on2,none,post,True,4,3,proof,0,0,1,1,<input>:6:26: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+M159,on2,none,post,True,4,4,proof,0,0,1,1,<input>:4:13: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+M159,on2,none,post,True,5,1,statement,0,0,1,1,statement: <input>:2:28: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,on2,none,post,True,5,2,public,1,0,1,0,
+M159,on2,none,post,True,5,3,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,on2,none,post,True,5,4,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `n`
+M159,on2,none,post,True,6,1,proof,0,0,1,1,<input>:6:25: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+M159,on2,none,post,True,6,2,private,1,0,1,0,
+M159,on2,none,post,True,6,3,proof,0,0,1,1,<input>:6:26: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+M159,on2,none,post,True,6,4,proof,0,0,1,1,<input>:5:4: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+F0137,prefix,self_rejected,pre,True,1,1,proof,0,0,1,0,<input>:6:27: error: omega could not prove the goal:
+F0137,prefix,self_rejected,pre,True,1,2,statement,0,0,1,1,statement: <input>:2:97: error(lean.unknownIdentifier): Unknown identifier `n`
+F0137,prefix,none,pre,True,1,3,private,0,0,1,0,
+F0137,prefix,self_rejected,pre,True,1,4,proof,0,0,1,1,<input>:5:8: error(lean.unknownIdentifier): Unknown constant `Nat.coprime_add_one_right`
+F0137,prefix,none,pre,True,2,1,proof,0,0,1,1,<input>:7:4: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_sub'`
+F0137,prefix,none,pre,True,2,2,proof,0,0,1,0,<input>:6:16: error: Function expected at
+F0137,prefix,none,pre,True,2,3,public,0,0,1,0,
+F0137,prefix,self_rejected,pre,True,2,4,statement,0,0,1,1,statement: <input>:2:84: error(lean.unknownIdentifier): Unknown identifier `m`
+F0137,prefix,self_rejected,pre,True,3,1,proof,0,0,1,0,<input>:8:23: error: Application type mismatch: The argument
+F0137,prefix,none,pre,True,3,2,private,0,0,1,0,
+F0137,prefix,none,pre,True,3,3,no_pair,0,0,0,0,
+F0137,prefix,none,pre,True,3,4,proof,0,0,1,1,<input>:6:10: error(lean.unknownIdentifier): Unknown constant `Nat.coprime_succ_self`
+F0137,off2,none,post,True,4,1,public,0,0,1,0,
+F0137,off2,none,post,True,4,2,public,0,0,1,0,
+F0137,off2,none,post,True,4,3,public,0,0,1,0,
+F0137,off2,none,post,True,4,4,public,0,0,1,0,
+F0137,off2,none,post,True,5,1,proof,0,0,1,0,<input>:4:2: error: `dsimp` made no progress
+F0137,off2,none,post,True,5,2,public,1,0,1,0,
+F0137,off2,none,post,True,5,3,public,0,0,1,0,
+F0137,off2,none,post,True,5,4,proof,0,0,1,0,<input>:3:2: error: Type mismatch
+F0137,off2,none,post,True,6,1,private,0,0,1,0,
+F0137,off2,none,post,True,6,2,proof,1,0,1,0,<input>:5:2: error: Type mismatch
+F0137,off2,none,post,True,6,3,no_pair,1,0,1,0,
+F0137,off2,none,post,True,6,4,proof,0,0,1,1,<input>:3:8: error(lean.unknownIdentifier): Unknown constant `Nat.coprime_succ_self`
+F0137,off0,none,post,True,4,1,public,0,0,1,0,
+F0137,off0,none,post,True,4,2,public,0,0,1,0,
+F0137,off0,none,post,True,4,3,proof,0,0,1,0,<input>:6:2: error: No goals to be solved
+F0137,off0,self_rejected,post,True,4,4,proof,0,0,1,0,<input>:8:4: error: Type mismatch
+F0137,off0,none,post,True,5,1,proof,0,0,1,0,<input>:6:4: error: omega could not prove the goal:
+F0137,off0,none,post,True,5,2,public,0,0,1,0,
+F0137,off0,none,post,True,5,3,public,0,0,1,0,
+F0137,off0,self_rejected,post,True,5,4,proof,0,0,1,0,<input>:6:4: error: Type mismatch
+F0137,off0,self_rejected,post,True,6,1,proof,0,0,1,0,<input>:8:34: error: Type mismatch
+F0137,off0,none,post,True,6,2,no_pair,0,0,1,0,
+F0137,off0,none,post,True,6,3,private,0,0,1,0,
+F0137,off0,unavailable,post,True,6,4,private,0,0,1,0,
+F0137,on2,none,post,True,4,1,public,0,0,1,0,
+F0137,on2,none,post,True,4,2,public,0,0,1,0,
+F0137,on2,none,post,True,4,3,public,0,0,1,0,
+F0137,on2,none,post,True,4,4,public,0,0,1,0,
+F0137,on2,self_rejected,post,True,5,1,proof,0,0,1,0,<input>:10:4: error: No applicable symmetry lemma found for
+F0137,on2,none,post,True,5,2,proof,1,0,1,1,<input>:5:13: error(lean.unknownIdentifier): Unknown constant `Finset.card_Icc`
+F0137,on2,none,post,True,5,3,public,0,0,1,0,
+F0137,on2,none,post,True,5,4,no_pair,0,0,1,0,
+F0137,on2,none,post,True,6,1,no_pair,1,0,1,0,
+F0137,on2,none,post,True,6,2,no_pair,0,0,1,0,
+F0137,on2,none,post,True,6,3,proof,0,0,1,0,<input>:3:8: error: typeclass instance problem is stuck
+F0137,on2,none,post,True,6,4,no_pair,0,0,1,0,
+F0137,on0,self_rejected,post,True,4,1,proof,0,0,1,1,<input>:6:13: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_sub'`
+F0137,on0,none,post,True,4,2,proof,1,0,1,1,<input>:4:9: error(lean.unknownIdentifier): Unknown constant `Nat.not_coprime_of_dvd`
+F0137,on0,none,post,True,4,3,no_pair,0,0,1,0,
+F0137,on0,self_rejected,post,True,4,4,proof,0,0,1,0,<input>:6:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+F0137,on0,none,post,True,5,1,proof,0,0,1,0,<input>:6:4: error: Tactic `apply` failed: could not unify the conclusion of `(Nat.le_div_iff_mul_le ?m.81).mpr`
+F0137,on0,none,post,True,5,2,public,1,0,1,0,
+F0137,on0,none,post,True,5,3,no_pair,0,0,1,0,
+F0137,on0,none,post,True,5,4,proof,0,0,1,0,<input>:4:2: error: omega could not prove the goal:
+F0137,on0,none,post,True,6,1,proof,0,0,1,0,<input>:6:2: error: omega could not prove the goal:
+F0137,on0,none,post,True,6,2,private,1,0,1,0,
+F0137,on0,none,post,True,6,3,no_pair,1,0,1,0,
+F0137,on0,none,post,True,6,4,proof,0,0,1,0,<input>:4:13: error: Function expected at
+F0137,off4,none,post,True,4,1,public,0,0,1,0,
+F0137,off4,none,post,True,4,2,public,0,0,1,0,
+F0137,off4,none,post,True,4,3,proof,0,0,1,0,body: <input>:3:4: expected end of input
+F0137,off4,none,post,True,4,4,public,0,0,1,0,
+F0137,off4,none,post,True,5,1,public,0,0,1,0,
+F0137,off4,none,post,True,5,2,proof,0,0,1,0,<input>:4:2: error: `dsimp` made no progress
+F0137,off4,none,post,True,5,3,public,1,0,1,0,
+F0137,off4,none,post,True,5,4,proof,0,0,1,0,<input>:4:2: error: omega could not prove the goal:
+F0137,off4,none,post,True,6,1,private,0,0,1,0,
+F0137,off4,none,post,True,6,2,proof,0,0,1,0,<input>:4:2: error: omega could not prove the goal:
+F0137,off4,none,post,True,6,3,private,1,0,1,0,
+F0137,off4,none,post,True,6,4,proof,0,0,1,0,"<input>:11:22: error: Tactic `subst` failed: invalid equality proof, it is not of the form (x = t) or (t = x)"
+F0137,on4,none,post,True,4,1,proof,0,0,1,0,<input>:4:29: error: omega could not prove the goal:
+F0137,on4,self_rejected,post,True,4,2,proof,0,0,1,1,<input>:9:10: error(lean.unknownIdentifier): Unknown constant `Nat.coprime_succ_self_left`
+F0137,on4,none,post,True,4,3,public,0,0,1,0,
+F0137,on4,none,post,True,4,4,public,0,0,1,0,
+F0137,on4,none,post,True,5,1,public,0,0,1,0,
+F0137,on4,none,post,True,5,2,public,0,0,1,0,
+F0137,on4,none,post,True,5,3,public,0,0,1,0,
+F0137,on4,none,post,True,5,4,private,1,0,1,0,
+F0137,on4,none,post,True,6,1,proof,0,0,1,1,<input>:4:8: error(lean.unknownIdentifier): Unknown constant `Nat.coprime_succ_self`
+F0137,on4,none,post,True,6,2,no_pair,0,0,1,0,
+F0137,on4,none,post,True,6,3,no_pair,0,0,1,0,
+F0137,on4,none,post,True,6,4,private,0,0,1,0,
+M224,prefix,none,pre,False,1,1,statement,0,0,1,1,statement: <input>:2:34: error(lean.unknownIdentifier): Unknown identifier `a`
+M224,prefix,none,pre,False,1,2,proof,0,0,1,0,<input>:4:44: error: Application type mismatch: The argument
+M224,prefix,self_rejected,pre,False,1,3,proof,0,0,1,0,<input>:18:11: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+M224,prefix,none,pre,False,1,4,statement,0,0,1,1,statement: <input>:2:37: error(lean.unknownIdentifier): Unknown identifier `a`
+M224,prefix,none,pre,False,2,1,no_pair,1,0,1,0,
+M224,prefix,none,pre,False,2,2,statement,0,0,1,1,statement: <input>:2:37: error(lean.unknownIdentifier): Unknown identifier `b`
+M224,prefix,none,pre,False,2,3,proof,0,0,1,0,<input>:7:72: error: Application type mismatch: The argument
+M224,prefix,none,pre,False,2,4,statement,0,0,1,1,statement: <input>:2:32: error(lean.unknownIdentifier): Unknown identifier `a`
+M224,prefix,none,pre,False,3,1,no_pair,1,0,0,0,
+M224,prefix,none,pre,False,3,2,proof,0,0,1,0,<input>:5:34: error: Application type mismatch: The argument
+M224,prefix,none,pre,False,3,3,statement,0,0,1,1,statement: <input>:2:33: error(lean.unknownIdentifier): Unknown identifier `a`
+M224,prefix,none,pre,False,3,4,no_pair,0,0,0,0,
+F2634,prefix,none,pre,True,1,1,proof,0,0,1,0,<input>:10:4: error: linarith failed to find a contradiction
+F2634,prefix,none,pre,True,1,2,proof,0,0,1,0,<input>:7:34: error: omega could not prove the goal:
+F2634,prefix,none,pre,True,1,3,proof,0,1,1,0,<input>:16:2: error: mod_cast has type
+F2634,prefix,none,pre,True,1,4,private,0,0,1,0,
+F2634,prefix,none,pre,True,2,1,public,0,0,1,0,
+F2634,prefix,none,pre,True,2,2,proof,0,0,1,0,<input>:4:2: error: unsolved goals
+F2634,prefix,none,pre,True,2,3,proof,0,0,1,0,<input>:7:4: error: interval_cases failed: unsupported type ↑b ^ 2 ≤ 1
+F2634,prefix,none,pre,True,2,4,public,0,0,1,0,
+F2634,prefix,none,pre,True,3,1,proof,0,0,1,0,<input>:5:15: error: Invalid projection: Projections extract constructor fields for one-constructor inductive types. The expression
+F2634,prefix,none,pre,True,3,2,no_pair,0,0,0,0,
+F2634,prefix,self_rejected,pre,True,3,3,proof,0,0,1,0,<input>:17:37: error: Application type mismatch: The argument
+F2634,prefix,none,pre,True,3,4,private,0,0,1,0,
+F2634,on4,none,post,True,4,1,proof,0,0,1,0,<input>:5:4: error: omega could not prove the goal:
+F2634,on4,self_rejected,post,True,4,2,proof,0,0,1,0,<input>:4:28: error: Invalid argument name `a` for function `DtrLemma24`
+F2634,on4,none,post,True,4,3,public,0,1,1,0,
+F2634,on4,self_rejected,post,True,4,4,proof,0,0,1,0,<input>:5:25: error: Application type mismatch: The argument
+F2634,on4,none,post,True,5,1,proof,0,0,1,0,<input>:7:2: error: omega could not prove the goal:
+F2634,on4,none,post,True,5,2,no_pair,0,0,1,0,
+F2634,on4,none,post,True,5,3,private,0,0,1,0,
+F2634,on4,none,post,True,5,4,no_pair,0,0,0,0,
+F2634,on4,none,post,True,6,1,proof,0,0,1,0,<input>:8:4: error: omega could not prove the goal:
+F2634,on4,none,post,True,6,2,private,0,0,1,0,
+F2634,on4,none,post,True,6,3,proof,0,0,1,0,<input>:5:2: error: linarith failed to find a contradiction
+F2634,on4,none,post,True,6,4,no_pair,0,0,0,0,
+F2634,off4,none,post,True,4,1,proof,0,1,1,0,<input>:8:4: error: omega could not prove the goal:
+F2634,off4,none,post,True,4,2,proof,0,0,1,0,<input>:6:4: error: `simp` made no progress
+F2634,off4,none,post,True,4,3,proof,0,0,1,0,<input>:8:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+F2634,off4,none,post,True,4,4,proof,0,0,1,0,<input>:6:46: error: linarith failed to find a contradiction
+F2634,off4,none,post,True,5,1,public,0,0,1,0,
+F2634,off4,none,post,True,5,2,public,0,0,1,0,
+F2634,off4,none,post,True,5,3,public,0,0,1,0,
+F2634,off4,none,post,True,5,4,proof,0,0,1,0,<input>:8:4: error: `simp` made no progress
+F2634,off4,self_rejected,post,True,6,1,proof,0,0,1,0,<input>:6:6: error: mod_cast has type
+F2634,off4,none,post,True,6,2,private,0,0,1,0,
+F2634,off4,none,post,True,6,3,proof,0,1,1,0,<input>:8:4: error: omega could not prove the goal:
+F2634,off4,none,post,True,6,4,proof,0,0,1,0,<input>:8:4: error: linarith failed to find a contradiction
+F2634,off2,none,post,True,4,1,proof,0,0,1,0,<input>:5:4: error: unsolved goals
+F2634,off2,none,post,True,4,2,public,0,0,1,0,
+F2634,off2,none,post,True,4,3,proof,0,0,1,0,<input>:2:172: error: unsolved goals
+F2634,off2,none,post,True,4,4,public,0,0,1,0,
+F2634,off2,none,post,True,5,1,public,0,0,1,0,
+F2634,off2,none,post,True,5,2,public,0,0,1,0,
+F2634,off2,none,post,True,5,3,public,0,0,1,0,
+F2634,off2,none,post,True,5,4,private,0,0,1,0,
+F2634,off2,none,post,True,6,1,private,0,0,1,0,
+F2634,off2,none,post,True,6,2,private,0,0,1,0,
+F2634,off2,none,post,True,6,3,private,0,0,1,0,
+F2634,off2,none,post,True,6,4,private,0,0,1,0,
+F2634,on0,none,post,True,4,1,public,0,0,1,0,
+F2634,on0,none,post,True,4,2,proof,0,0,1,0,<input>:4:36: error: omega could not prove the goal:
+F2634,on0,self_rejected,post,True,4,3,proof,0,0,1,0,<input>:3:10: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+F2634,on0,none,post,True,4,4,no_pair,0,0,1,0,
+F2634,on0,none,post,True,5,1,proof,0,0,1,0,<input>:2:94: error: unsolved goals
+F2634,on0,none,post,True,5,2,no_pair,0,0,0,0,
+F2634,on0,none,post,True,5,3,proof,0,0,1,0,"<input>:11:4: error: Tactic `subst` failed: invalid equality proof, it is not of the form (x = t) or (t = x)"
+F2634,on0,none,post,True,5,4,public,0,0,1,0,
+F2634,on0,none,post,True,6,1,private,0,0,1,0,
+F2634,on0,none,post,True,6,2,proof,0,0,1,0,<input>:7:2: error: linarith failed to find a contradiction
+F2634,on0,none,post,True,6,3,proof,0,0,1,0,<input>:4:31: error: linarith failed to find a contradiction
+F2634,on0,none,post,True,6,4,proof,0,0,1,0,<input>:3:2: error: Type mismatch
+F2634,on2,none,post,True,4,1,proof,0,1,1,0,<input>:2:140: error: unsolved goals
+F2634,on2,none,post,True,4,2,proof,0,0,1,0,<input>:4:29: error: Application type mismatch: The last
+F2634,on2,none,post,True,4,3,public,0,1,1,0,
+F2634,on2,none,post,True,4,4,public,0,0,1,0,
+F2634,on2,none,post,True,5,1,proof,0,0,1,0,<input>:7:41: error: Application type mismatch: The argument
+F2634,on2,none,post,True,5,2,proof,0,0,1,0,<input>:2:128: error: unsolved goals
+F2634,on2,none,post,True,5,3,public,0,0,1,0,
+F2634,on2,none,post,True,5,4,proof,0,0,1,0,"<input>:9:28: error: failed to prove strict positivity, but it would be possible to prove nonnegativity if desired"
+F2634,on2,unavailable,post,True,6,1,no_pair,0,0,1,0,
+F2634,on2,none,post,True,6,2,private,0,0,1,0,
+F2634,on2,none,post,True,6,3,proof,0,0,1,0,body: <input>:3:4: expected end of input
+F2634,on2,none,post,True,6,4,private,0,0,1,0,
+F2634,off0,none,post,True,4,1,public,0,0,1,0,
+F2634,off0,none,post,True,4,2,public,0,0,1,0,
+F2634,off0,none,post,True,4,3,proof,0,1,1,0,<input>:4:48: error: linarith failed to find a contradiction
+F2634,off0,none,post,True,4,4,public,0,0,1,0,
+F2634,off0,none,post,True,5,1,public,0,0,1,0,
+F2634,off0,none,post,True,5,2,proof,0,0,1,0,<input>:3:2: error: Tactic `constructor` failed: target is not an inductive datatype
+F2634,off0,none,post,True,5,3,public,0,1,1,0,
+F2634,off0,none,post,True,5,4,private,0,0,1,0,
+F2634,off0,none,post,True,6,1,private,0,0,1,0,
+F2634,off0,none,post,True,6,2,proof,0,0,1,0,<input>:7:28: error: omega could not prove the goal:
+F2634,off0,none,post,True,6,3,no_pair,0,0,1,0,
+F2634,off0,none,post,True,6,4,private,0,0,1,0,
+M017,prefix,none,pre,False,1,1,proof,0,0,1,0,<input>:6:14: error: unsolved goals
+M017,prefix,self_rejected,pre,False,1,2,proof,0,0,1,0,<input>:6:14: error: unsolved goals
+M017,prefix,none,pre,False,1,3,proof,0,0,1,0,<input>:6:14: error: unsolved goals
+M017,prefix,none,pre,False,1,4,proof,0,0,1,0,<input>:6:14: error: unsolved goals
+M017,prefix,none,pre,False,2,1,proof,0,0,1,0,<input>:8:4: error: unsolved goals
+M017,prefix,none,pre,False,2,2,proof,0,0,1,0,<input>:6:14: error: unsolved goals
+M017,prefix,none,pre,False,2,3,public,0,0,1,0,
+M017,prefix,none,pre,False,2,4,proof,0,0,1,0,<input>:10:4: error: No goals to be solved
+M017,prefix,none,pre,False,3,1,statement,0,0,1,1,statement: <input>:2:34: error(lean.unknownIdentifier): Unknown identifier `n`
+M017,prefix,none,pre,False,3,2,private,0,0,1,0,
+M017,prefix,none,pre,False,3,3,private,0,0,1,0,
+M017,prefix,none,pre,False,3,4,no_pair,1,0,0,0,
+F2864,prefix,self_rejected,pre,False,1,1,proof,0,0,1,0,<input>:12:6: error: linarith failed to find a contradiction
+F2864,prefix,none,pre,False,1,2,no_pair,0,0,0,0,
+F2864,prefix,none,pre,False,1,3,statement,0,0,1,0,statement: <input>:2:103: error: Function expected at
+F2864,prefix,safety,pre,False,1,4,no_pair,0,0,0,0,
+F2864,prefix,self_rejected,pre,False,2,1,proof,0,0,1,0,<input>:11:8: error: Type mismatch
+F2864,prefix,none,pre,False,2,2,no_pair,0,0,1,0,
+F2864,prefix,none,pre,False,2,3,proof,0,0,1,0,<input>:10:6: error: linarith failed to find a contradiction
+F2864,prefix,none,pre,False,2,4,no_pair,0,0,0,0,
+F2864,prefix,none,pre,False,3,1,no_pair,0,0,1,0,
+F2864,prefix,none,pre,False,3,2,proof,0,0,1,0,<input>:3:8: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+F2864,prefix,none,pre,False,3,3,private,1,0,1,0,
+F2864,prefix,none,pre,False,3,4,no_pair,0,0,0,0,
+M095,prefix,none,pre,False,1,1,statement,0,0,1,1,statement: <input>:2:27: error(lean.unknownIdentifier): Unknown identifier `x`
+M095,prefix,none,pre,False,1,2,statement,0,0,1,1,statement: <input>:2:24: error(lean.unknownIdentifier): Unknown identifier `x`
+M095,prefix,self_rejected,pre,False,1,3,statement,0,0,1,1,statement: <input>:2:28: error(lean.unknownIdentifier): Unknown identifier `x`
+M095,prefix,none,pre,False,1,4,statement,0,0,1,1,statement: <input>:2:24: error(lean.unknownIdentifier): Unknown identifier `x`
+M095,prefix,none,pre,False,2,1,statement,0,0,1,1,statement: <input>:2:27: error(lean.unknownIdentifier): Unknown identifier `x`
+M095,prefix,none,pre,False,2,2,no_pair,0,0,0,0,
+M095,prefix,self_rejected,pre,False,2,3,statement,0,0,1,1,statement: <input>:2:28: error(lean.unknownIdentifier): Unknown identifier `x`
+M095,prefix,none,pre,False,2,4,statement,0,0,1,1,statement: <input>:2:28: error(lean.unknownIdentifier): Unknown identifier `x`
+M095,prefix,none,pre,False,3,1,no_pair,0,0,0,0,
+M095,prefix,safety,pre,False,3,2,safety,0,0,1,0,safety: invalid side proposition
+M095,prefix,none,pre,False,3,3,no_pair,0,0,0,0,
+M095,prefix,none,pre,False,3,4,no_pair,1,0,0,0,

@@ -1,0 +1,97 @@
+%% F0232 num
+have h1 : c-1 ∣ (2009:ℤ) := ⟨b-a,by linarith⟩
+have h2 : c+1 ∣ (2025:ℤ) := ⟨a+b,by linarith⟩
+have ht : (c-1).natAbs ∈ Nat.divisors 2009 := Nat.mem_divisors.mpr ⟨Int.natAbs_dvd_natAbs.mpr h1,by decide⟩
+rw [show Nat.divisors 2009 = {1,7,41,49,287,2009} by decide +kernel] at ht
+simp only [Finset.mem_insert,Finset.mem_singleton] at ht
+have hu : c=0 ∨ c=2 ∨ c= -6 ∨ c=8 ∨ c= -40 ∨ c=42 ∨ c= -48 ∨ c=50 ∨ c= -286 ∨ c=288 ∨ c= -2008 ∨ c=2010 := by omega
+rcases hu with h|h|h|h|h|h|h|h|h|h|h|h <;> subst c <;> first | decide | revert h2;decide
+%% F1339 num
+have he : (a-b^2)*(a+b^2)=2009 := by linarith
+have hp : 0<a-b^2 := pos_of_mul_pos_left (he ▸ (by norm_num : (0:ℤ)<2009)) (by positivity)
+have hu : a-b^2≤44 := by
+  by_contra! h
+  nlinarith [mul_nonneg (show 0≤a-b^2-45 by omega) (show 0≤a+b^2 by positivity)]
+have hd : a-b^2 ∣ (2009:ℤ) := ⟨a+b^2,he.symm⟩
+have ht : (a-b^2).natAbs ∈ Nat.divisors 2009 := Nat.mem_divisors.mpr ⟨Int.natAbs_dvd_natAbs.mpr hd,by decide⟩
+rw [show Nat.divisors 2009 = {1,7,41,49,287,2009} by decide +kernel] at ht
+simp only [Finset.mem_insert,Finset.mem_singleton] at ht
+rcases (show a-b^2=1 ∨ a-b^2=7 ∨ a-b^2=41 by omega) with h|h|h <;> rw [h] at he
+· have : b≤31 ∨ 32≤b := by omega
+  rcases this with h|h <;> nlinarith
+· have : b≤11 ∨ 12≤b := by omega
+  rcases this with h|h <;> nlinarith
+· have : b=2 := by nlinarith
+  nlinarith
+%% F0455 num
+lift a to ℕ using apos.le
+lift b to ℕ using bpos.le
+lift c to ℕ using cpos.le
+lift d to ℕ using dpos.le
+have ha : a^5=b^4 := by exact_mod_cast h1
+have hc : c^3=d^2 := by exact_mod_cast h2
+obtain ⟨t,rfl,rfl⟩ := Nat.exists_eq_pow_of_exponent_coprime_of_pow_eq_pow (by decide : Nat.Coprime 5 4) ha
+obtain ⟨s,rfl,rfl⟩ := Nat.exists_eq_pow_of_exponent_coprime_of_pow_eq_pow (by decide : Nat.Coprime 3 2) hc
+push_cast at *
+have h : ((s:ℤ)-t^2)*(s+t^2)=19 := by linarith
+have hp : 0 < (s:ℤ)-t^2 := pos_of_mul_pos_left (by linarith : 0 < ((s:ℤ)-t^2)*(s+t^2)) (by positivity)
+have hd : (s:ℤ)-t^2 ∣ (19:ℤ) := ⟨s+t^2,h.symm⟩
+have he : ((s:ℤ)-t^2).natAbs ∈ Nat.divisors 19 := Nat.mem_divisors.mpr ⟨Int.natAbs_dvd_natAbs.mpr hd,by decide⟩
+rw [show Nat.divisors 19 = {1,19} by decide] at he
+simp only [Finset.mem_insert,Finset.mem_singleton] at he
+rcases (show (s:ℤ)-t^2=1 ∨ (s:ℤ)-t^2=19 by omega) with h'|h' <;> rw [h'] at h
+· have ht : t=3 := by zify;nlinarith
+  have hs : s=10 := by omega
+  norm_num [ht,hs]
+· nlinarith
+%% F2112 num
+have ht : ∀ x : Fin 40, Nat.Prime (x.val^2+x.val+41) := by decide +kernel
+refine ⟨⟨by decide,by norm_num⟩,?_⟩
+rintro x ⟨hx,h⟩
+by_contra! he
+exact h (ht ⟨x,he⟩)
+%% F3850 num
+ext ⟨x,y⟩
+simp only [Set.mem_setOf_eq,Set.mem_singleton_iff,Prod.mk.injEq]
+constructor
+· intro h
+  by_cases hy : y = 0
+  · rw [hy] at h
+    exact ⟨by nlinarith,hy⟩
+  have hi : Irrational (Real.sqrt 30030) := by norm_num
+  have he : 231 * (x:ℝ)^2 = 130*(y:ℝ)^2 := by exact_mod_cast h
+  have hr : Real.sqrt 30030 = ↑(abs (231*(x:ℚ)/y)) := by
+    push_cast
+    apply (sq_eq_sq₀ (by positivity) (abs_nonneg _)).mp
+    rw [Real.sq_sqrt (by norm_num),sq_abs,div_pow]
+    have hy' : (y:ℝ)≠0 := by exact_mod_cast hy
+    field_simp
+    linarith
+  exact (hi ⟨_,hr.symm⟩).elim
+· rintro ⟨rfl,rfl⟩;norm_num
+%% F4249 num
+constructor
+· intro he
+  have residues (t : ℕ) : t^2%8=0 ∨ t^2%8=1 ∨ t^2%8=4 := by
+    rw [Nat.pow_mod]
+    have := Nat.mod_lt t (by decide : 0<8)
+    interval_cases (t%8) <;> norm_num
+  have hp2 : p=2 := by
+    rcases hp.eq_two_or_odd with hp|hp
+    · exact hp
+    have hr : p^2%8=1 := by
+      rw [Nat.pow_mod]
+      have := Nat.mod_lt p (by decide : 0<8)
+      interval_cases hh : (p%8) <;> norm_num <;> omega
+    have := residues a
+    have := residues b
+    have := residues c
+    omega
+  subst p
+  have ha' : a≤5 := by nlinarith
+  have hb' : b≤4 := by nlinarith
+  have hc' : c≤4 := by nlinarith
+  have t : ∀ x : Fin 6, ∀ y z : Fin 5, 0 < x.val → 0 < y.val → 0 < z.val →
+      298=9*x.val^2+17*y.val^2+17*z.val^2 → (x.val=1 ∧ y.val=1 ∧ z.val=4 ∧ 2=2) ∨ (x.val=1 ∧ y.val=4 ∧ z.val=1 ∧ 2=2) := by decide +kernel
+  exact t ⟨a,by omega⟩ ⟨b,by omega⟩ ⟨c,by omega⟩ ha hb hc he
+· rintro (⟨rfl,rfl,rfl,rfl⟩|⟨rfl,rfl,rfl,rfl⟩) <;> norm_num

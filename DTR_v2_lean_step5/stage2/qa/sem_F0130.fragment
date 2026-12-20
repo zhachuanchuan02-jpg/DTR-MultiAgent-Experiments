@@ -1,0 +1,6 @@
+theorem witness : Nat.Prime 3 ∧ 3 ≠ 2 ∧
+    ¬ (3:ℕ) ∣ (2 ^ (1 + 1 * 3 * (3-1)) - (1 + 1 * 3 * (3-1))) := by decide
+theorem difference (a b : ℕ) (h : a ∣ b) : a-b = a ∨ a-b = 0 := by
+  by_cases e : b = 0
+  · exact Or.inl (by simp [e])
+  · exact Or.inr (Nat.sub_eq_zero_of_le (Nat.le_of_dvd (by omega) h))

@@ -1,0 +1,60 @@
+{
+  "pass_id": "adv",
+  "issues": [
+    {
+      "id": "adv-F001",
+      "unit_id": "sha256:1c20de634e32c16246b8c85a4c2c91c15cf19c7c1ad0ba64402b67c4f4cadec1:1",
+      "reviewer": "adv",
+      "type": "non-uniformity",
+      "lane": "adversarial",
+      "title": "不能从每类题的结论推出全题均值形状",
+      "location": "src/03_proposal.md:96 §3.4",
+      "quote": "每类都单调，团队成员从未交流。",
+      "severity": "major",
+      "confidence": 0.99,
+      "analysis": "最优端点可以随题变化，最大化和对题平均不交换。汇总曲线的严格内峰不证明存在组织互补。",
+      "suggested_fix": "预设无通信曲线、配对交互、未重置席与端点组合诊断，并报告损失。"
+    }
+  ],
+  "checks": [
+    "反例检验包括交换两类题、奇偶校验向量、共享工具或动态预算、双端均胜但混合参照失败。双败救回只是一类变化。",
+    "python -B checks/test_design.py 与 python -B checks/test_allocation.py 检查全平局、平台、单调、错误名单、重复行、无通信模式、缺失边界及迁移对照。仅为合成数据。"
+  ],
+  "units": [
+    "3.3",
+    "3.4",
+    "3.6",
+    "3.7",
+    "3.8",
+    "3.9",
+    "3.10",
+    "4.14",
+    "4.18",
+    "5.1",
+    "5.5"
+  ],
+  "context": [
+    {
+      "path": "checks/test_design.py",
+      "sha256": "4ede91123b8f6d000efc1f79be85fd690a30a13a7e7eee0dcf6af466ec7a50de"
+    },
+    {
+      "path": "checks/test_allocation.py",
+      "sha256": "b1af3a6d38d7a813d03d22bdbf8127cd1a12fc193cc666cf61a4a3aa4ced70f8"
+    },
+    {
+      "path": "design/missing_bounds.py",
+      "sha256": "3baf1821af904a86bfbedfc00fd625bb8cbba3ecc4e8618b0599bd92b98ba7bf"
+    }
+  ],
+  "executor": "coordinator",
+  "method": "self-review",
+  "model_assignment": {
+    "assignment_source": "项目工作约定的默认验收偏好",
+    "requested_model": "gpt-6.2-astra",
+    "requested_reasoning": "medium",
+    "actual_model": null,
+    "actual_reasoning": null,
+    "fallback_reason": "单会话顺序自审。未启动独立会话，运行参数未向本次审查提供可验证的分配记录。"
+  }
+}

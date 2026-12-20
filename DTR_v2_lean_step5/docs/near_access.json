@@ -1,0 +1,88 @@
+{
+  "AMS": {
+    "url": "https://agent-sciences.org/blog/ams/",
+    "utc": "2026-12-13T18:35:25.761633+00:00",
+    "status": 200,
+    "length": 826268,
+    "sha256": "222439529601805b3d11c14c8ac4fe3375be52089f35f51ed766622cee6939ac",
+    "content_type": "text/html",
+    "title": "Agent Management Science: The New Science of Managing Agents · ASRI Research",
+    "pdf_links": [
+      "https://doi.org/10.1145/3706598.3713581",
+      "https://arxiv.org/pdf/2512.08296v3"
+    ]
+  },
+  "CASCON": {
+    "url": "https://conf.researchr.org/details/cascon-2026/cascontechnical-papers2026/1/Evaluating-Convention-Resilience-in-LLM-Based-Agentic-Systems-under-Memory-Disruption",
+    "utc": "2026-12-13T18:35:25.762695+00:00",
+    "status": 200,
+    "length": 78021,
+    "sha256": "0d25812716b83f810f3d3d37a46dc7f4b558242fc6e7e41df9e5173fc499f4da",
+    "content_type": "text/html",
+    "title": "Evaluating Convention Resilience in LLM-Based Agentic Systems under Memory Disruption and Agent Turnover (CASCON 2026 - Technical Papers) - CASCON 2026",
+    "pdf_links": []
+  },
+  "OR": {
+    "url": "https://openreview.net/forum?id=rBf29ZC7f7",
+    "utc": "2026-12-13T18:35:25.762799+00:00",
+    "status": 200,
+    "length": 4787,
+    "sha256": "0d771e928705201fafdb595d0a61037fb84b454bc364792e69cb882c4956ef57",
+    "content_type": "text/html",
+    "title": "Verifying your browser | OpenReview",
+    "pdf_links": []
+  },
+  "ORpdf": {
+    "url": "https://openreview.net/pdf?id=rBf29ZC7f7",
+    "utc": "2026-12-13T18:35:25.762917+00:00",
+    "status": 403
+  },
+  "ORapi": {
+    "url": "https://api2.openreview.net/notes?id=rBf29ZC7f7",
+    "utc": "2026-12-13T18:35:25.763044+00:00",
+    "status": 403
+  },
+  "RRindex": {
+    "url": "https://acceptodds.com/papers/iclr2027-35809",
+    "utc": "2026-12-13T18:35:26.742957+00:00",
+    "status": 200,
+    "length": 215967,
+    "sha256": "b5a4d36de60f7b95c1edea464b4e22bc7740a3034299f5aad617cd4724b70957",
+    "content_type": "text/html",
+    "title": "Replace or Repair? Isolating Handover Value in Stalled Agents · potentialpaper",
+    "pdf_links": [
+      "https://openreview.net/pdf?id=rBf29ZC7f7",
+      "https://openreview.net/pdf?id=rBf29ZC7f7",
+      "https://openreview.net/pdf?id=rBf29ZC7f7",
+      "https://openreview.net/pdf?id=rBf29ZC7f7"
+    ]
+  },
+  "AtfCrossref": {
+    "url": "https://api.crossref.org/works?query.title=Evaluating%20Convention%20Resilience%20in%20LLM-Based%20Agentic%20Systems%20under%20Memory%20Disruption%20and%20Agent%20Turnover&rows=5&select=title,DOI,link",
+    "utc": "2026-12-13T18:35:26.744083+00:00",
+    "status": 200,
+    "length": 1737,
+    "sha256": "a0704068c7847fbb7f33a5188314c6bc46d96d3506fa58b8f373126c66837387",
+    "content_type": "application/json",
+    "matches": []
+  },
+  "AtfOpenAlex": {
+    "url": "https://api.openalex.org/works?filter=title.search:Evaluating%20Convention%20Resilience%20in%20LLM-Based%20Agentic%20Systems%20under%20Memory%20Disruption%20and%20Agent%20Turnover&per_page=5",
+    "utc": "2026-12-13T18:35:27.753843+00:00",
+    "status": 429
+  },
+  "RRCrossref": {
+    "url": "https://api.crossref.org/works?query.title=Replace%20or%20Repair%3F%20Isolating%20Handover%20Value%20in%20Stalled%20Agents&rows=5&select=title,DOI,link",
+    "utc": "2026-12-13T18:35:27.858000+00:00",
+    "status": 200,
+    "length": 2380,
+    "sha256": "617eb4984ce66ab8404612778f343b89d49b255ca41d92c9c841b037ac46cced",
+    "content_type": "application/json",
+    "matches": []
+  },
+  "RROpenAlex": {
+    "url": "https://api.openalex.org/works?filter=title.search:Replace%20or%20Repair%3F%20Isolating%20Handover%20Value%20in%20Stalled%20Agents&per_page=5",
+    "utc": "2026-12-13T18:35:28.038525+00:00",
+    "status": 429
+  }
+}

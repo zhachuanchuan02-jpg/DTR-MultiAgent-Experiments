@@ -1,0 +1,43 @@
+{
+  "checks": [
+    "budget",
+    "unplanned",
+    "four parallel waves",
+    "16 seats held",
+    "busy",
+    "owned",
+    "same seat races",
+    "restart holds",
+    "not a confirmed failure",
+    "3 of 4 barrier",
+    "late charge exactly once",
+    "conflicting receipt",
+    "one paid retry",
+    "release after four receipts",
+    "full settlement",
+    "retry budget",
+    "frozen",
+    "overage retained"
+  ],
+  "external_requests": 0,
+  "final_ledger": {
+    "cap": 160000,
+    "digest": "3cf808976a3816eb262fc8cce239a07543bb5db7f2614466b01274c91165c3cc",
+    "free": 170000,
+    "future": 0,
+    "held": 0,
+    "id": 1,
+    "lanes": 4,
+    "lanes_used": {},
+    "money": 3360000,
+    "paused": 0,
+    "reserve": 0,
+    "retries": 0,
+    "spent": 3190000,
+    "waves": {
+      "DONE": 5
+    }
+  },
+  "network_clients": 0,
+  "simulation_only": true
+}

@@ -1,0 +1,108 @@
+{
+  "version": "1.0",
+  "status": "DRAFT_NO_RUN",
+  "models": {
+    "main": {
+      "id": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "enable_thinking": false
+    },
+    "replication": {
+      "id": "microsoft/phi-4",
+      "revision": "2db69c1c3e91a05d2c64a3185acfbaf36f744e25"
+    }
+  },
+  "decode": {
+    "precision": "bf16",
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1,
+    "max_new_tokens": 1024,
+    "n": 1,
+    "input_cap": 4096,
+    "prefix_caching": false
+  },
+  "study": {
+    "seed_root": "DTR-v1.0-20261214",
+    "seats": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "pre_rounds": 3,
+    "post_rounds": 3,
+    "primary_cell": "FormalMATH-All x Qwen3-8B",
+    "alpha": 0.05,
+    "bootstrap": 10000,
+    "seed_boot": 20261214,
+    "planned_meaningful_difference": 0.05,
+    "planning_difference": 0.08,
+    "planning_discordance": 0.3,
+    "permutation": "exact paired binary sign counts, Fisher sharp null, actual arms only"
+  },
+  "prototype": {
+    "dataset": "google-deepmind/miniF2F",
+    "revision": "f0a20e14c1eeccd859d51bb4c2b3ee487889c303",
+    "lean": "v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "lake_manifest_sha256": "cad92c205de4f395f68f2a2e5e13807f85c0bb5c53cd4a473fde91bea07ae40b"
+  },
+  "verifier": {
+    "cpu_cores": 1,
+    "max_gib": 8,
+    "wall_s": 15,
+    "cpu_s": 10,
+    "max_heartbeats": 400000,
+    "allow_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "internet": false
+  },
+  "phase2_lock_before_start": {
+    "trial_id": null,
+    "registration_date": null,
+    "budget_approved_usd": null,
+    "verifier_image": null,
+    "environment_hash": null,
+    "task_manifest_sha256": null,
+    "storage_policy": null,
+    "model_files_sha256": null,
+    "analysis_sha256": null,
+    "cost_calibration": null,
+    "task_screen_cap": null,
+    "eligible_n": null,
+    "composition_allowed": null,
+    "registered_replicates": null
+  },
+  "allocation": {
+    "when": "after pre-fork roster freeze, before any post-fork output",
+    "generator": "secrets.SystemRandom",
+    "unit": "family",
+    "masks": "uniform per k per block with shared anchors",
+    "queue": "independent uniform permutation within family",
+    "commit_before_post": {
+      "frozen_csv_sha256": null,
+      "allocation_body_sha256": null,
+      "external_record": null
+    }
+  },
+  "main_candidates": {
+    "source": "SphereLab/FormalMATH-All",
+    "revision": "8eea2550f174ce8b95444334da18a7473c2d169c",
+    "file": "FormalMATH_all.json",
+    "sha256": "4497c68a209c0591b58283257156876873ea800ab10649965c071c25100a22c9",
+    "semantic_review": "pending",
+    "authorized_fields": "reviewed environment and fixed target only"
+  },
+  "replication_candidates": {
+    "source": "livecodebench/code_generation_lite",
+    "revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+    "loader_tag": "release_v6",
+    "files": "evidence/dataset_files.csv",
+    "local_tests_checked": false
+  }
+}

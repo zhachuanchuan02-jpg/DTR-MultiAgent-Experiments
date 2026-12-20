@@ -1,0 +1,136 @@
+%% F0070 dis
+classical
+rw [← G.coe_edgeFinset,Set.ncard_coe_finset]
+have h := G.card_edgeFinset_le_card_choose_two
+simpa [Nat.choose_two_right] using h
+%% F1630 dis
+have he : {n : ℤ | (5 / 7 : ℝ) < n ∧ n < (28 / 3 : ℝ)} = ↑(Finset.Icc (1:ℤ) 9) := by
+  ext n
+  simp only [Set.mem_setOf_eq, Finset.mem_coe,Finset.mem_Icc]
+  constructor
+  · rintro ⟨l,u⟩
+    have h1 : (0:ℝ) < n := by linarith
+    have h2 : (n:ℝ) < 10 := by linarith
+    have a : (0:ℤ) < n := by exact_mod_cast h1
+    have b : n < 10 := by exact_mod_cast h2
+    omega
+  · rintro ⟨l,u⟩
+    have a : (1:ℝ) ≤ n := by exact_mod_cast l
+    have b : (n:ℝ) ≤ 9 := by exact_mod_cast u
+    constructor <;> linarith
+rw [he, Set.ncard_coe_finset]
+decide
+%% F1613 dis
+have he : {x : ℤ | sqrt 15 < x ∧ x < sqrt 50} = ↑(Finset.Icc (4:ℤ) 7) := by
+  ext n
+  simp only [Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_Icc]
+  constructor
+  · rintro ⟨l,u⟩
+    have a : (3:ℝ) < n := lt_trans (Real.lt_sqrt_of_sq_lt (by norm_num)) l
+    have b : (n:ℝ) < 8 := lt_trans u ((Real.sqrt_lt' (by norm_num)).mpr (by norm_num))
+    have c : (3:ℤ) < n := by exact_mod_cast a
+    have d : n < 8 := by exact_mod_cast b
+    omega
+  · rintro ⟨l,u⟩
+    have a : (4:ℝ) ≤ n := by exact_mod_cast l
+    have b : (n:ℝ) ≤ 7 := by exact_mod_cast u
+    exact ⟨lt_of_lt_of_le ((Real.sqrt_lt' (by norm_num)).mpr (by norm_num)) a,lt_of_le_of_lt b (Real.lt_sqrt_of_sq_lt (by norm_num))⟩
+rw [he, Set.encard_coe_eq_coe_finsetCard]
+norm_num [Int.card_Icc,Int.toNat]
+%% F4462 dis
+obtain ⟨c,hc⟩ := h
+have h1 := (hc 1 (by decide)).1 rfl
+have h2 := (hc 2 (by decide)).2.1 rfl
+have h3 := (hc 3 (by decide)).2.2 rfl
+omega
+%% F2863 alg
+obtain ⟨a,b⟩ := hx
+obtain ⟨c,d⟩ := hy
+obtain ⟨e,f⟩ := hz
+have h := mul_pos (mul_pos (sub_pos.mpr b) (sub_pos.mpr d)) (sub_pos.mpr f)
+linarith [mul_pos (mul_pos a c) e]
+%% F3019 num
+let s := (Finset.Icc 1 99).filter (fun n => Nat.gcd n 200 = 1)
+have h : {n : ℕ | 1 ≤ n ∧ n < 100 ∧ Nat.gcd n 200 = 1} = (s : Set ℕ) := by
+  ext n
+  simp only [s,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,Finset.mem_Icc]
+  omega
+rw [h,Set.encard_coe_eq_coe_finsetCard]
+have e : s.card = 40 := by decide +kernel
+rw [e]
+norm_num
+%% F3566 dis
+let t := Finset.Icc (1:ℤ) 3
+let s := (t ×ˢ t).filter (fun p => p.1^2+p.2^2 < 16 ∧ p.1^2+p.2^2 < 8*p.1 ∧ p.1^2+p.2^2 < 8*p.2)
+have h : {p : ℤ × ℤ | p.1 ^ 2 + p.2 ^ 2 < 16 ∧ p.1 ^ 2 + p.2 ^ 2 < 8 * p.1 ∧ p.1 ^ 2 + p.2 ^ 2 < 8 * p.2} = (s : Set _) := by
+  ext ⟨a,b⟩
+  simp only [s,t,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,Finset.mem_product,Finset.mem_Icc]
+  constructor
+  · rintro ⟨h₁,h₂,h₃⟩
+    refine ⟨⟨⟨?_,?_⟩,⟨?_,?_⟩⟩,h₁,h₂,h₃⟩ <;> nlinarith
+  · exact fun h => h.2
+rw [h,Set.encard_coe_eq_coe_finsetCard]
+have e : s.card = 6 := by decide +kernel
+rw [e]
+norm_num
+%% F3844 dis
+let s := (Finset.Icc (-4:ℤ) 4 ×ˢ Finset.Icc (-3:ℤ) 3).filter (fun p => p.1^2+2*p.2^2 < 25)
+have h : {(x,y) : ℤ × ℤ | x^2+2*y^2<25} = (s : Set _) := by
+  ext ⟨x,y⟩
+  simp only [s,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,Finset.mem_product,Finset.mem_Icc]
+  constructor
+  · intro h
+    refine ⟨⟨⟨?_,?_⟩,⟨?_,?_⟩⟩,h⟩ <;> nlinarith
+  · exact fun h => h.2
+rw [h,Set.ncard_coe_finset]
+decide +kernel
+%% F2231 num
+let s := (Finset.range 421).filter fun n => n%5≠n%6 ∧ n%6≠n%7 ∧ n%7≠n%5
+have h : {n : ℕ | n ≤ 420 ∧ (n % 5) ≠ (n % 6) ∧ (n % 6) ≠ (n % 7) ∧ (n % 7) ≠ (n % 5)} = (s : Set _) := by
+  ext n
+  simp only [s,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,Finset.mem_range,Nat.lt_succ_iff]
+rw [h,Set.ncard_coe_finset]
+decide +kernel
+%% F1664 num
+have e : {x : ℕ | x ∣ 128 ∧ ∃ n, x = n^2 ∧ n > 1} = ({4,16,64} : Set ℕ) := by
+  ext x
+  simp only [Set.mem_setOf_eq,Set.mem_insert_iff,Set.mem_singleton_iff]
+  constructor
+  · rintro ⟨h,n,rfl,hn⟩
+    have h' := Nat.le_of_dvd (by decide) h
+    have u : n ≤ 11 := by nlinarith
+    interval_cases n <;> norm_num at *
+  · rintro (rfl|rfl|rfl)
+    · exact ⟨by decide,2,by decide,by decide⟩
+    · exact ⟨by decide,4,by decide,by decide⟩
+    · exact ⟨by decide,8,by decide,by decide⟩
+rw [e]
+norm_num
+%% F1045 num
+have h : {a : ℤ | 0 < a ∧ ∃ x : ℤ, x^2 - a*x+a = 0} = {4} := by
+  ext a
+  simp only [Set.mem_setOf_eq,Set.mem_singleton_iff]
+  constructor
+  · rintro ⟨ha,x,hx⟩
+    have hp : 1 < x := by
+      by_contra! e
+      have h1 := mul_nonneg ha.le (show 0 ≤ 1-x by omega)
+      have h2 : x = 0 := by nlinarith
+      subst x;linarith
+    have eq : (x-1)*(a-x-1) = 1 := by linarith
+    have h' : x-1 ∣ 1 := ⟨_,eq.symm⟩
+    have he : x-1 ≤ 1 := Int.le_of_dvd (by decide) h'
+    rw [show x=2 by omega] at hx;linarith
+  · rintro rfl
+    exact ⟨by decide,2,by decide⟩
+rw [h];simp
+%% F4468 num
+let s := (Finset.Icc 290 323).filter fun n => 7 ∣ n
+have h : {n : ℕ | 0 < n ∧ 7 ∣ n ∧ 17 < Real.sqrt n ∧ Real.sqrt n < 18} = (s : Set ℕ) := by
+  ext n
+  simp only [s,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,Finset.mem_Icc,
+    Real.lt_sqrt (by norm_num : (0:ℝ) ≤ 17),Real.sqrt_lt' (by norm_num : (0:ℝ) < 18)]
+  norm_num
+  omega
+rw [h,Set.ncard_coe_finset]
+decide

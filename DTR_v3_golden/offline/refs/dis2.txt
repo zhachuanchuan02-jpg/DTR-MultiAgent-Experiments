@@ -1,0 +1,139 @@
+%% F4679 dis
+have aux (i : Fin n) : x i ≤ ((x i)^3 + 2)/3 := by
+  have hl := (abs_le.mp (hx i)).1
+  linarith [mul_nonneg (sq_nonneg (x i-1)) (show 0 ≤ x i+2 by linarith)]
+calc
+  _ ≤ ∑ i, ((x i)^3+2)/3 := Finset.sum_le_sum (fun i _ => aux i)
+  _ = _ := by rw [← Finset.sum_div,Finset.sum_add_distrib,h];simp;ring
+%% F4676 dis
+have aux (i : Fin n) : 240*x i ≤ 243*(x i)^5+128 := by
+  have hl := (hx i).1
+  have hq : 0 ≤ 27*(x i)^2 + 9*x i + 27 := by nlinarith [sq_nonneg (6*x i+1)]
+  have hc : 0 ≤ 27*(x i)^3+36*(x i)^2+36*x i+32 := by
+    linarith [mul_nonneg (show 0 ≤ x i+1 by linarith) hq]
+  linarith [mul_nonneg (sq_nonneg (3*x i-2)) hc]
+have hs := Finset.sum_le_sum (s := Finset.univ) (fun i _ => aux i)
+rw [← Finset.mul_sum,Finset.sum_add_distrib,← Finset.mul_sum,h] at hs
+simp at hs
+linarith
+%% F1400 dis
+have aux (i : Fin n) : 30*(a i)^3 ≤ 9*(a i)^5 + 25*a i := by
+  linarith [mul_nonneg (h₀ i).le (sq_nonneg (3*(a i)^2-5))]
+have hs := Finset.sum_le_sum (s := Finset.univ) (fun i _ => aux i)
+rw [← Finset.mul_sum,Finset.sum_add_distrib,← Finset.mul_sum,← Finset.mul_sum,h₁,h₂] at hs
+linarith
+%% F3512 dis
+rw [Finset.sum_sub_distrib, hsum] at hsum'
+rw [Finset.sum_add_distrib, hsum]
+linarith
+%% F0398 dis
+rintro ⟨x,hx,hs⟩
+have hmod (i : Fin 6) : (x i)^2 ≡ 1 [ZMOD 8] := by
+  obtain ⟨k,hk⟩ := hx i
+  rw [hk,Int.modEq_iff_dvd]
+  rcases Int.even_or_odd k with ⟨j,hj⟩|⟨j,hj⟩
+  · rw [hj]; exact ⟨-2*j^2-j,by ring⟩
+  · rw [hj]; exact ⟨-2*j^2-3*j-1,by ring⟩
+have h : (∑ i, x i ^ 2) ≡ ∑ _i : Fin 6, (1:ℤ) [ZMOD 8] :=
+  Int.ModEq.sum fun i _ => hmod i
+rw [hs] at h
+norm_num at h
+%% F0942 dis
+intro i hi
+obtain ⟨j,hj,hm⟩ := Finset.exists_max_image (Finset.Icc 0 N) a
+  ⟨0,Finset.mem_Icc.mpr ⟨by omega,by omega⟩⟩
+rw [Finset.mem_Icc] at hi hj
+have hi' := hm i (Finset.mem_Icc.mpr ⟨by omega,by omega⟩)
+by_cases p : j = 0
+· rw [p,h₀] at hi';exact hi'
+by_cases t : j = N
+· rw [t,h₁] at hi';exact hi'
+have hd := h₂ j (Finset.mem_Icc.mpr ⟨by omega,by omega⟩)
+have hr := hm (j+1) (Finset.mem_Icc.mpr ⟨by omega,by omega⟩)
+have hl := hm (j-1) (Finset.mem_Icc.mpr ⟨by omega,by omega⟩)
+nlinarith
+%% F5248 dis
+intro n hn
+induction n, hn using Nat.le_induction with
+| base => norm_num [ha1]
+| succ n hn ih =>
+  have p := han (n+1) (by omega)
+  rw [Finset.sum_Icc_succ_top (by omega),han n hn,ih] at p
+  push_cast at p ⊢
+  have h0 : (0:ℝ) < n := by exact_mod_cast hn
+  field_simp at p ⊢
+  nlinarith
+%% F5242 dis
+have he : ∀ k : ℕ, a (k+1) = 2*(k+1:ℝ)/(k+2:ℝ) := by
+  intro k
+  induction k with
+  | zero => norm_num [h₀]
+  | succ k ih =>
+    have p := h₁ (k+1)
+    rw [ih] at p
+    push_cast
+    field_simp at p ⊢
+    linarith
+intro n
+induction n with
+| zero => simp
+| succ n ih =>
+  rw [Finset.prod_Icc_succ_top (by omega),ih,he,pow_succ]
+  push_cast
+  field_simp
+  ring
+%% F5233 dis
+have hs := Real.sq_sqrt (show (0:ℝ) ≤ 3 by norm_num)
+have hn : sqrt 3 ≠ 0 := by positivity
+intro n
+induction n using Nat.twoStepInduction with
+| zero =>
+  rw [ha0]
+  norm_num
+  field_simp
+  ring
+| one =>
+  rw [ha1]
+  norm_num
+  field_simp
+  linear_combination -2 * sqrt 3 * hs
+| more n ih jh =>
+  rw [han,ih,jh]
+  rw [show n+2+2 = (n+2)+2 by omega,show n+1+2=n+2+1 by omega]
+  rw [pow_add,pow_add (1-sqrt 3),pow_succ,pow_succ (1-sqrt 3)]
+  linear_combination (((1-sqrt 3)^(n+2) - (1+sqrt 3)^(n+2)) / (4 * sqrt 3)) * hs
+%% F2943 dis
+have b1 := hbn 1 (by decide)
+have b2 := hbn 2 (by decide)
+have b3 := hbn 3 (by decide)
+have b4 := hbn 4 (by decide)
+have b5 := hbn 5 (by decide)
+have b6 := hbn 6 (by decide)
+have b7 := hbn 7 (by decide)
+have g1 := hgn 1 (by decide)
+have g2 := hgn 2 (by decide)
+have g3 := hgn 3 (by decide)
+have g4 := hgn 4 (by decide)
+have g5 := hgn 5 (by decide)
+have g6 := hgn 6 (by decide)
+have g7 := hgn 7 (by decide)
+norm_num at *
+linarith
+%% F0359 dis
+have e2 := hxn 2 (by decide)
+have e3 := hxn 3 (by decide)
+have e4 := hxn 4 (by decide)
+have e5 := hxn 5 (by decide)
+have e6 := hxn 6 (by decide)
+have e7 := hxn 7 (by decide)
+have e8 := hxn 8 (by decide)
+norm_num at e2 e3 e4 e5 e6 e7 e8
+rw [Finset.prod_Icc_succ_top (a:=1) (b:=7) (by decide)]
+rw [Finset.prod_Icc_succ_top (a:=1) (b:=6) (by decide)]
+rw [Finset.prod_Icc_succ_top (a:=1) (b:=5) (by decide)]
+rw [Finset.prod_Icc_succ_top (a:=1) (b:=4) (by decide)]
+rw [Finset.prod_Icc_succ_top (a:=1) (b:=3) (by decide)]
+rw [Finset.prod_Icc_succ_top (a:=1) (b:=2) (by decide)]
+rw [Finset.prod_Icc_succ_top (a:=1) (b:=1) (by decide)]
+rw [Finset.prod_Icc_succ_top (a:=1) (b:=0) (by decide)]
+norm_num [e8,e7,e6,e5,e4,e3,e2,hx1]

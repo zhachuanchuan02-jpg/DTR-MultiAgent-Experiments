@@ -1,0 +1,42 @@
+--- engine_receipts.py
++++ engine_cooldown.py
+@@ -1,9 +1,17 @@
+ """Three independent problems at most. A question stays in its lane through its final arm."""
+ from protocol import *
+-from ledger_receipts import Guard,boundary,AUTH,CLOSED,STOP,BudgetStop
++from ledger_receipts import Guard as ReceiptGuard,boundary,AUTH,CLOSED,STOP,BudgetStop
+ from leanpool_both import Pool
+ from concurrent.futures import ThreadPoolExecutor,as_completed
+ import sys,threading
++class Guard(ReceiptGuard):
++    def __enter__(self):
++        z=super().__enter__()
++        throttle=rows(LOG/'throttle.jsonl') if (LOG/'throttle.jsonl').exists() else []
++        if throttle and throttle[-1]['limit']==2:
++            self.cool_count=0;self.cool_until=time.monotonic()+100;self.burst=0
++            append(LOG/'cool_resume.jsonl',dict(utc=utctime(),after_wave=throttle[-1]['wave'],limit=2,min_successful_batches=6,wait_seconds=100))
++        return z
+ def freeze_path(p):return DATA/'frozen'/(p+'.json')
+ def arm_path(p,a):return DATA/'blocks'/p/(a+'.json')
+ def round_path(p,a,r):return DATA/'rounds'/p/a/('%d.json'%r)
+@@ -146,6 +154,9 @@
+     record=EV/'empty_policy.json'
+     require(fhash(record)==(EV/'empty_policy.sha256').read_text().split()[0],'receipt record')
+     for key,value in read(record)['files'].items():require(fhash(ROOT/key)==value,'receipt policy drift')
++    cooldown=EV/'cooldown_policy.json'
++    require(fhash(cooldown)==(EV/'cooldown_policy.sha256').read_text().split()[0],'cooldown record')
++    for key,value in read(cooldown)['files'].items():require(fhash(ROOT/key)==value,'cooldown update')
+     plan=read(AUTH)
+     require(fhash(AUTH)==(DATA/'plan.sha256').read_text().split()[0] and sha(manifest())==sha(plan['body'])==plan['sha'],'plan drift')
+     require(not (EV/'inference_complete.json').exists(),'complete')
+--- resume_receipts.py
++++ resume_cooldown.py
+@@ -17,7 +17,7 @@
+                     subprocess.run([ROOT/'py',ROOT/'src/empty_check.py'],check=True)
+                     subprocess.run([ROOT/'py',ROOT/'src/record_empty.py'],check=True)
+                 else:subprocess.run([ROOT/'py',ROOT/'src/reconcile_receipts.py'],check=True)
+-            result=subprocess.run([ROOT/'py',ROOT/'src/engine_receipts.py','main'],stdout=logfile,stderr=subprocess.STDOUT)
++            result=subprocess.run([ROOT/'py',ROOT/'src/engine_cooldown.py','main'],stdout=logfile,stderr=subprocess.STDOUT)
+             if result.returncode==0:
+                 require((ROOT/'DISPATCH_STOPPED').exists(),'missing gate')
+                 signal('completed within authorized quota');return

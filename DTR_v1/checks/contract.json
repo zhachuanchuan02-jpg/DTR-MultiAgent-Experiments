@@ -1,0 +1,43 @@
+{
+  "claim_id": "DTR_design_v1",
+  "mathematics": {
+    "assertion_tested": "Exact rational checks of OR recomposition, sharp endpoint bounds, AM-GM and two-channel examples on finite grids; paired test sensitivity and resource arithmetic, no model outcomes.",
+    "coefficient_domain": "Integer, rational Fraction, double binomial tails with absolute comparison tolerances 1e-10 or tighter.",
+    "conventions": "N=4; seat zero is least significant bit; k is cleared count; unweighted families. Tail probability P(X>=W). One-sided alpha=1/60 for planning.",
+    "inputs": [
+      "All 2^8 response pairs, 3^8 failure vectors; N=2..8, u,v in {1/4,1/2,3/4}, lambda,eta,c on quarter grids as in checks/planning.py.",
+      "Power grid with d=.2,.3,.4,.5 and delta=.05,.08,.10; price anchor USD 1.09/GPU hour, hypothetical throughput."
+    ],
+    "bounds": {
+      "n_min": 2,
+      "n_max": 8,
+      "max_power_grid": 5000
+    },
+    "non_claims": [
+      "Finite tests do not establish universal results, empirical effects or realized GPU speed."
+    ]
+  },
+  "execution_artifacts": [
+    "checks/planning.py",
+    "design/make_plan.py"
+  ],
+  "software": [
+    {
+      "name": "Python",
+      "version": "3.12.16"
+    },
+    {
+      "name": "NumPy",
+      "version": "2.5.5"
+    },
+    {
+      "name": "SciPy",
+      "version": "1.18.1"
+    }
+  ],
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  }
+}

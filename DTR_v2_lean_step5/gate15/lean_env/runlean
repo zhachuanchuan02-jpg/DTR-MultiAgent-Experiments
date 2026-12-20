@@ -1,0 +1,6 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")"
+export LEAN_PATH="$(pwd)/mathlib/.lake/build/lib/lean"
+for p in "$PWD"/mathlib/.lake/packages/*/.lake/build/lib/lean; do LEAN_PATH="$LEAN_PATH:$p"; done
+exec /usr/bin/env -i HOME="$PWD" TMPDIR="$PWD/tmp" PATH="$HOME/.elan/toolchains/leanprover--lean4---v4.33.1/bin:/usr/bin:/bin" LANG=en_US.UTF-8 LEAN_PATH="$LEAN_PATH" "$HOME/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean" -j2 "$@"

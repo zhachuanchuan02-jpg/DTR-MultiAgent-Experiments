@@ -1,0 +1,12 @@
+  constructor
+  · refine ⟨2,2,by norm_num, le_rfl, ?_⟩
+    norm_num [Real.logb]
+  · rintro y ⟨a,b,hb,hba,rfl⟩
+    have ha := lt_of_lt_of_le hb hba
+    have a0 : 0 < a := by linarith
+    have b0 : 0 < b := by linarith
+    have hla := Real.log_pos ha
+    have hlb := Real.log_pos hb
+    rw [Real.logb, Real.logb, Real.log_div a0.ne' b0.ne', Real.log_div b0.ne' a0.ne']
+    field_simp
+    nlinarith [sq_nonneg (Real.log a - Real.log b)]

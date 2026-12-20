@@ -1,0 +1,134 @@
+F0005 (k : ℤ) (hk : k > 0) (A : ℝ) (hA : A = k + 1 / 2 + Real.sqrt (k ^ 2 + 1 / 4)) : ∀ n : ℕ, n > 0 → k ∣ ⌊A ^ n⌋
+F0081 (n : ℕ) (h₀ : 0 < n) : ∃ N, (Nat.digits 10 N).length = n ∧ (∀ d ∈ (Nat.digits 10 N), d ≠ 0) ∧ N % ((Nat.digits 10 N).sum : ℤ) = 0
+F0104 (p : ℕ) (hp : Odd p ∧ Nat.Prime p) (n : ℕ) (hn : n = (2^(2*p) - 1)/3) : 2^(n - 1) ≡ 1 [MOD n]
+F0113 (m n k : ℕ) (h₀ : 0 < m) (h₁ : 0 < n) (h₂ : 0 < k) (h₃ : Nat.lcm (m + k) m = Nat.lcm (n + k) n) : m = n
+F0118 {a b c d : ℤ} (h : a * d - b * c > 1) : ¬(a * d - b * c ∣ a ∧ a * d - b * c ∣ b ∧ a * d - b * c ∣ c ∧ a * d - b * c ∣ d)
+F0124 {a n : ℤ} (ha : a ≠ 1 ∧ a ≠ -1) (hn : n ≠ 1 ∧ n ≠ -1) (hab : a.gcd n = 1) : Set.Finite {k | n^k ∣ (a^k - 1)}
+F0125 {n : ℕ} (hn : n > 1) (hne : ¬ 2 ∣ n) (m : ℕ) (hm : 0 < m) : ¬ n ∣ m^(n - 1) + 1
+F0131 (k l : ℕ) (hk : 0 < k) (hl : 0 < l) : ∀ n, ∃ m : ℕ, m > n ∧ Nat.Coprime (choose m k) l
+F0138 {m n : ℕ} (hmn : m ≥ n ∧ n ≥ 1) : ∃ k, (m.gcd n) * choose m n = k * m
+F0141 (a b c d : ℕ) (h₀ : 0 < a) (h₁ : 0 < b) (h₂ : 0 < c) (h₃ : 0 < d) (h₄ : a * b = c * d) : ¬ Nat.Prime (a + b + c + d)
+F0143 {m n : ℤ} (hmpos : 0 < m) (hnpos : 0 < n) (hdiv : m * n ∣ m^2 + n^2) : m = n
+F0153 (m n : ℕ) (hmpos : 0 < m) (hnpos : 0 < n) (hmgt2 : m > 2) : ¬(2 ^ m - 1 ∣ 2 ^ n + 1)
+F0185 {n : ℕ} (hn : ∃ a b, n = a^2 + b^2) (hrel : Nat.Coprime a b) (hp : ∀ p, Nat.Prime p → p ≤ sqrt n → p ∣ a * b) : n = 2 ∨ n = 5 ∨ n = 13
+F0218 (p q r A : ℕ) (hpqr : p.Prime ∧ q.Prime ∧ r.Prime) (hqr : q ≠ r) (hpr : p ≠ r) (hqr' : q ≠ p) (hA : A > 0) (h1 : 2 * p * q * r + 50 * p * q = A) (h2 : 7 * p * q * r + 55 * p * r = A) (h3 : 8 * p * q * r + 12 * q * r = A) : A = 1980
+F0302 (r s : ℤ) (h₀ : 0 < r) (h₁ : 0 < s) (h₂ : r.gcd s = 1) (h₃ : r / s = 2 * (sqrt 2 + sqrt 10) / (5 * sqrt (3 + sqrt 5))) : r = 4 ∧ s = 5
+F0453 (x y : ℕ) (hx : 0 < x) (hy : 0 < y) (hxy : ∀ a b, 0 < a → 0 < b → a ∣ x^3 + y^3 → b ∣ x^3 + y^3 → Nat.gcd a b = 1 → (a + b - 1) ∣ x^3 + y^3) : ∃ k : ℕ, (x, y) = (2^k, 2^k) ∨ (x, y) = (2 * 3^k, 3^k) ∨ (x, y) = (3^k, 2 * 3^k)
+F0459 {n k : ℕ} (hkn : k ≤ n) : ∃ m : ℤ, Nat.doubleFactorial n / (Nat.doubleFactorial k * Nat.doubleFactorial (n - k)) = m ↔ (k = 0 ∨ k = n ∨ Even n ∧ Even k ∨ (n, k) = (2, 1))
+F0513 {p q r : ℕ} (hpqr : p.Prime ∧ q.Prime ∧ r.Prime) : (p / q : ℚ) - 4 / (r + 1) = 1 ↔ (p = 7 ∧ q = 3 ∧ r = 2) ∨ (p = 5 ∧ q = 3 ∧ r = 5) ∨ (p = 3 ∧ q = 2 ∧ r = 7)
+F0571 {a b c : ℤ} (ha : 1 < a) (hb : a < b) (hc : b < c) (h : (a - 1) * (b - 1) * (c - 1) ∣ a * b * c - 1) : (a = 2 ∧ b = 4 ∧ c = 8) ∨ (a = 3 ∧ b = 5 ∧ c = 15)
+F0589 (x p : ℕ) (hx : x > 0) (hp : Nat.Prime p) (hxp : x ≤ 2 * p) (hdiv : x ^ (p - 1) ∣ (p - 1) ^ x + 1) : (x, p) = (2, 2) ∨ (x, p) = (3, 3) ∨ (x, p) = (1, p)
+F0642 (a b c p : ℕ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (hp : Nat.Prime p) (h : 2^a * p^b = (p + 2)^c + 1) : (a = 1 ∧ b = 1 ∧ c = 1 ∧ p = 3)
+F0787 (p : ℕ) (hp : Nat.Prime p) (h : 5 < p) : ∃ q n, Nat.Prime q ∧ q < p ∧ p ∣ (n ^ 2 - q)
+F0843 (p q r : ℕ) (hpqr : p.Prime ∧ q.Prime ∧ r.Prime) (h : 2 * p + 3 * q = 6 * r) : p + q + r = 7
+F0947 {m n : ℕ} (hm : 0 < m) (hn : 0 < n) : m * n - 1 ∣ n ^ 3 - 1 ↔ ∃ r, (m = 1 ∧ n = r) ∨ (m = r ^ 2 ∧ n = r) ∨ (m = r ∧ n = r ^ 2)
+F0953 (a b c : ℕ) (h₀ : 1 ≤ a) (h₁ : 1 ≤ b) (h₂ : 1 ≤ c) (h₃ : a^b ∣ b^c) (h₄ : a^c ∣ c^b) : a^2 ∣ b * c
+F0971 (n : ℕ) (hn : 1 ≤ n) : {d : ℕ | d ≥ 1 ∧ d ∣ 3 * n ^ 2 ∧ ∃ k : ℕ, k ^ 2 = n ^ 2 + d} = {3 * n ^ 2}
+F0979 {x : ℝ} (hx : 0 < x ∧ x < 1) (y : ℝ) (hy : ∀ n, (Nat.floor (10 ^ n * y)) % 10 = (Nat.floor (10 ^ (2 * n) * x)) % 10) (hxq : ∃ q : ℚ, x = q) : ∃ q : ℚ, y = q
+F1015 (k n : ℕ) : k > 0 ∧ n > 0 ∧ 7^k - 3^n ∣ k^4 + n^2 ↔ (k = 2 ∧ n = 4)
+F1027 (p : ℕ) (hp : Nat.Prime p) (h : p > 7) (h1 : p % 6 = 1) (m : ℕ) (hm : m = 2 ^ p - 1) : 127 * m ∣ 2 ^ (m - 1) - 1
+F1038 (n : ℕ) (hn : Odd n) : ∃ f : Fin (3 * n) → Fin (3 * n) → Fin (3 * n), (∀ x y, x ≠ y → ∃! z, f x y = z) ∧ (∀ A B C, A ≠ B ∧ A ≠ C ∧ B ≠ C → f A B = C → f A C = B)
+F1040 (n m : ℕ) (hm : Odd m) (hn : 1 ≤ n) : Nat.Coprime (2 ^ m - 1) (2 ^ n + 1)
+F1133 (p h e : ℕ) (hp : Nat.Prime p) (himp : Odd p) (he : e = 1 ∨ e = 2) (hn : h < p) (h1 : (h * p ^ e + 1) ∣ 2 ^ ((h * p ^ e + 1) - 1) - 1) (h2 : ¬(h * p ^ e + 1) ∣ 2 ^ h - 1) : Nat.Prime (h * p ^ e + 1)
+F1158 (p n : ℕ) (hp : p.Prime) (hn : 0 < n) (q : ℕ) (hq : q ∣ (n + 1)^p - n^p) : p ∣ q - 1
+F1172 (a b : ℤ) (h : ¬ 3 ∣ a + b) : ¬∃ f : ℤ → Fin 3, ∀ n, f n ≠ f (n + a) ∧ f n ≠ f (n + b) ∧ f (n + a) ≠ f (n + b)
+F1175 (n p : ℕ) (hn : n > 0) (hp : Nat.Prime p) (hnp : ∃ k, n + p = n ^ k) : (n, p) = (2, 2)
+F1177 (x y z : ℕ) (hx : x ≠ 0) (hy : y ≠ 0) (h : x + y^2 + z^3 = x * y * z) (hz : z = Nat.gcd x y) : (x = 4 ∧ y = 2) ∨ (x = 4 ∧ y = 6) ∨ (x = 5 ∧ y = 2) ∨ (x = 5 ∧ y = 3)
+F1181 (P Q : ℝ[X]) (hP : P.degree > 0) (hQ : Q.degree > 0) (hPQ : IsCoprime P Q) : Set.ncard {l | ∃ R : ℝ[X], P + l * Q = R ^ 2} ≤ 3
+F1184 {p q : ℕ} (hp : p.Prime) (hq : q.Prime) (h : p ≥ 7) (h' : q ≥ 7) : ((p^2012 + q^2016)/120 - ⌊((p^2012 + q^2016)/120 : ℝ)⌋ = 1/60)
+F1197 (n m k l : ℕ) (hpos : 0 < n ∧ 0 < m ∧ 0 < k ∧ 0 < l) (hn1 : n ≠ 1) (hdiv : n^k + m * n^l + 1 ∣ n^(k + l) - 1) : (m = 1 ∧ l = 2 * k) ∨ (l ∣ k ∧ m = (n^(k - l) - 1) / (n^l - 1))
+F1208 (a b : ℕ) (h₀ : 0 < a) (h₁ : 0 < b) (h₂ : Nat.Coprime (4 * a + 1) (4 * b - 1)) (h₃ : a + b ∣ 16 * a * b + 1) : b = 3 * a - 1 ∨ a = 3 * b + 1
+F1269 {p q : ℕ} (hp : p.Prime) (hq : q.Prime) (h : p > q) : ((p + q) ^ (p + q) * (p - q) ^ (p - q) - 1) % ((p + q) ^ (p - q) * (p - q) ^ (p + q) - 1) = 0 ↔ (p, q) = (3, 2)
+F1292 (t : ℕ) (ht : t ≠ 0) : ∃ n : ℕ, 1 < n ∧ Nat.Coprime n t ∧ ∀ k ≥ 1, ¬∃ m r : ℕ, 1 ≤ m ∧ r ≥ 2 ∧ n ^ k + t = m ^ r
+F1345 {n : ℕ} (hn : 2 ≤ n) (d : ℕ) (hd : d ∣ n ∧ d ≠ n) (hdb : ∀ m, m ∣ n → m ≤ d) (hd1 : 1 < d) : ¬∃ k, (n + d) = 2 ^ k
+F1354 (a b : ℕ) (h₀ : 0 < a) (h₁ : 0 < b) (h₂ : a ≠ b) (h₃ : (3^b + 2) ∣ (3^a + 2)) : a > b^2
+F1378 {p q : ℕ} (hp : p.Prime) (hq : q.Prime) : 3 * p ^ (q - 1) + 1 ∣ 11 ^ p + 17 ^ p ↔ (p, q) = (3, 3)
+F1422 (N : ℕ) (h0 : N > 0) (h1 : N^2 ≡ N [MOD 10000]) (h2 : N % 10000 = 1000 * a + 100 * b + 10 * c + d) (ha : a ≠ 0) : (100 * a + 10 * b + c) = 937
+F1754 (a b : ℤ) (h₀ : 0 < a) (h₁ : 0 < b) (h₂ : (a * b + 1) ∣ (a ^ 2 + b ^ 2)) : ∃ c, 0 < c ∧ c ^ 2 = (a ^ 2 + b ^ 2) / (a * b + 1)
+F1763 (p : ℕ) (hp : Nat.Prime p) (h1 : 100 < p) (h2 : p < 500) (e : ℕ) (he : e = 2016 % (p - 1)) (h3 : e > 100) (h4 : e - (p - 1) / 2 = 21) : p = 211
+F1777 (α : ℚ) (hα : α > 0) (hα1 : α.den > 0) (hα2 : α.num > α.den) (hα3 : Int.gcd α.num α.den = 1) : ∀ m ∈ {x | ∃ n : ℕ, x = ⌊(n * α)⌋}, ¬(α.num ∣ m + 1)
+F1817 (a b : ℕ) (ha : 0 < a) (hb : 0 < b) (h : ∀ N, ∃ m n : ℕ, m > N ∧ n > N ∧ IsSquare (m^2 + a * n + b) ∧ IsSquare (n^2 + a * m + b)) : a ∣ 2 * b
+F1823 (a b : ℕ) (ha : 0 < a) (hb : 0 < b) : a * b ∣ a ^ 2017 + b ↔ (a = 1 ∧ b = 1) ∨ (a = 2 ∧ b = 2 ^ 2017)
+F1871 {P Q : ℝ[X]} (hrel : IsCoprime P Q) (hP : P.degree > 0) (hQ : Q.degree > 0) : Set.ncard {l | ∃ R : ℝ[X], (P + l * Q) = R ^ 2} ≤ 3
+F1912 {P : Polynomial ℤ} (hPodd : Odd P.degree) (hP : ∀ n : ℕ, ∃ x y : ℤ, x ≠ y ∧ x * P.eval x = y * P.eval y ∧ n < x) : ∃ x : ℤ, P.eval x = 0
+F1931 (p : ℕ) (hp : Nat.Prime p) (s : ℤ) (hs : 0 < s ∧ s < p) : ∃ m n : ℕ, 0 < m ∧ m < n ∧ n < p ∧ (s * m / p : ℝ) % 1 < (s * n / p : ℝ) % 1 ∧ (s * n / p : ℝ) % 1 < s / p ↔ ¬(s ∣ p - 1)
+F1932 {S : Set ℕ} (h1 : ∃ a ∈ S, ∃ b ∈ S, 1 < a ∧ 1 < b ∧ Nat.gcd a b = 1) (h2 : ∀ x ∈ S, ∀ y ∈ S, y ≠ 0 → (x * y ∈ S ∧ x % y ∈ S)) : ∀ n : ℕ, n ∈ S
+F1945 (r : ℕ) (hr : r ≠ 0) : ∀ p : Polynomial ℤ, p ≠ 0 → (∀ n : ℕ, |p.coeff n| < r) → ¬(∃ f : Polynomial ℤ, f = X^2 - r * X - 1 ∧ f ∣ p)
+F1949 {S : Set ℤ} (hS1 : ∃ a b : ℤ, a ∈ S ∧ b ∈ S ∧ Int.gcd a b = 1 ∧ Int.gcd (a - 2) (b - 2) = 1) (hS2 : ∀ x ∈ S, ∀ y ∈ S, x ^ 2 - y ∈ S) : S = ⊤
+F1963 {f : Polynomial ℂ} (n : ℕ) (hn : n > 0) (h : (X - 1) ∣ f.comp (X ^ n)) : (X ^ n - 1) ∣ f.comp (X ^ n)
+F2055 {P : Polynomial ℝ} (hP : P.Monic) : (P.comp (X + 1)) ∣ (P ^ 2 - 1) ↔ P = 1 ∨ ∃ c, P = X - c
+F2067 (a : ℕ) (ha : ∀ n, ∃ d, d > 1 ∧ d ∣ (n ^ 2 * a - 1) ∧ (n ^ 2 * a - 1) % d = 1) : ∃ x, a = x ^ 2
+F2099 {a b : ℕ} (hab0 : a ∣ b^2) (hab1 : b ∣ a^2) (hab2 : a + 1 ∣ b^2 + 1) : ∃ t : ℕ, a = t^2 ∧ b = t ∨ a = t^2 ∧ b = t^3 ∨ a = t^2 * (t^2 - 1) ∧ b = t * (t^2 - 1)^2
+F2103 {n : ℕ} (hn : Odd n) (hφ : ∃ k, Nat.totient n = 2 ^ k) (hφ' : ∃ m, Nat.totient (n + 1) = 2 ^ m) : ∃ p, n + 1 = 2 ^ p ∨ n = 5
+F2136 (p q : ℕ) (hp : p.Prime) (hq : q.Prime) (h1 : ∃ m, m^2 = p + q) (h2 : ∃ n, n^2 = p + 7 * q) : p = 2
+F2183 (p q r : ℕ) (hpqr : p.Prime ∧ q.Prime ∧ r.Prime) (h : p * q * r = 101 * (p + q + r) ∨ p + q + r = 101 * (p * q * r)) : p = 2 ∧ q = 101 ∧ r = 103
+F2273 (a b c : ℕ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (h : a + b + c = a.gcd b + b.gcd c + c.gcd a + 120) : a ≤ 240 ∧ ∃ b0 c0 : ℕ, 0 < b0 ∧ 0 < c0 ∧ a = 240 ∧ a + b0 + c0 = a.gcd b0 + b0.gcd c0 + c0.gcd a + 120
+F2340 (m n : ℕ) (h₀ : 0 < m) (h₁ : 0 < n) (h₂ : Nat.gcd m n = 1) : (2^m - 2^n).gcd (2^(m^2 + m * n + n^2) - 1) = 1 ∨ (2^m - 2^n).gcd (2^(m^2 + m * n + n^2) - 1) = 7
+F2346 (p q r : ℤ) (h₀ : 1 < p) (h₁ : p < q) (h₂ : q < r) (h₃ : (p - 1) * (q - 1) * (r - 1) ∣ (p * q * r - 1)) : (p, q, r) = (2, 4, 8) ∨ (p, q, r) = (3, 5, 15)
+F2354 (m : ℤ) (mpos : m > 0) : ∀ n : ℕ, ∃ x y : ℤ, x > n ∧ y > n ∧ IsCoprime x y ∧ y ∣ x^2 + m ∧ x ∣ y^2 + m
+F2389 (p q n : ℕ) (hp : p.Prime) (hq : q.Prime) (h : p / (p + 1 : ℚ) + (q + 1) / q = 2 * n / (n + 2)) : q - p = 2 ∨ q - p = 3 ∨ q - p = 5
+F2413 {p : ℕ} (hp : p.Prime) (hp2 : 10 < p) : ∃ m n : ℕ, 0 < m ∧ 0 < n ∧ m + n < p ∧ p ∣ 5^m * 7^n - 1
+F2419 (n : ℤ) (hn : n > 0) : ∃ a b : ℤ, a > 0 ∧ b > 0 ∧ n ∣ 4 * a^2 + 9 * b^2 - 1
+F2440 (a b c d : ℕ) (h₀ : 0 < |(a * d : ℤ) - b * c| ∧ |(a * d : ℤ) - b * c| < min c d) : ∀ x y : ℕ, 1 < x → 1 < y → x.Coprime y → ¬((x ^ c + y ^ d) ∣ (x ^ a + y ^ b))
+F2448 (p : ℕ) (hp : Nat.Prime p) : ¬∃ a b c : ℕ, 1 ≤ a ∧ 1 ≤ b ∧ 1 ≤ c ∧ a^p + b^p = p^c
+F2452 (p : ℕ) (hp : Nat.Prime p) (a b c : ℕ) (ha : 1 ≤ a) (hb : 1 ≤ b) (hc : 1 ≤ c) : a^p + b^p = p^c ↔ p = 3 ∧ ∃ u, a = 2 * 3^u ∧ b = 3^u ∧ c = 2 + 3 * u
+F2472 (m n p : ℕ) (hp : Nat.Prime p) : m * (4 * m ^ 2 + m + 12) = 3 * (p ^ n - 1) ↔ (m = 0 ∧ n = 0 ∧ p.Prime) ∨ (m = 12 ∧ n = 4 ∧ p = 7)
+F2473 (m n : ℤ) (hmnpos : m > 0 ∧ n > 0) (hdiv : 5 * m + n ∣ 5 * n + m) : m ∣ n
+F2488 (n : ℕ) (hn : n > 0) (a b c : ℤ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (h : (a + b * c) * (b + a * c) = 19 ^ n) : Even n
+F2493 (x n p : ℕ) (hx : 0 < x) (hn : 0 < n) (hp : Nat.Prime p) (h : x^3 + 3 * x + 14 = 2 * p^n) : (x = 1 ∧ n = 2 ∧ p = 3) ∨ (x = 3 ∧ n = 2 ∧ p = 5)
+F2513 {p x y : ℕ} (hp : Nat.Prime p) (hxy : x ≠ y) (h : x ^ 4 - y ^ 4 = p * (x ^ 3 - y ^ 3)) : (p, x, y) = (p, p, 0) ∨ (p, x, y) = (p, 0, p)
+F2516 (n : ℕ) : n ≥ 1 ∧ ∃ a b : ℕ, a > 0 ∧ b > 0 ∧ ¬∃ p : ℕ, Nat.Prime p ∧ p^3 ∣ a^2 + b + 3 ∧ n = (a * b + 3 * b + 8) / (a^2 + b + 3) ↔ n = 2
+F2566 (a b : ℕ) (ha : 0 < a) (hb : 0 < b) (h1 : b^619 ∣ a^1000 + 1) (h2 : a^619 ∣ b^1000 + 1) : (a, b) = (1, 1)
+F2622 (p x y : ℕ) (hp : Nat.Prime p) (hx : 0 < x) (hy : 0 < y) (h1 : ∃ m, x^(p - 1) + y = p^m) (h2 : ∃ n, x + y^(p - 1) = p^n) : (p, x, y) = (3, 2, 5) ∨ (p, x, y) = (3, 5, 2) ∨ ∃ k, (p, x, y) = (2, n, 2^k - n) ∧ 0 < n ∧ n < 2^k
+F2630 {k : ℕ} (hk : 2 ≤ k) : (∀ m n : ℕ, 0 < m → 0 < n → m ≠ n → m ≤ k → n ≤ k → ¬(k ∣ n^(n - 1) - m^(m - 1))) ↔ k = 2 ∨ k = 3
+F2653 {a b : ℕ} (ha : 0 < a) (hb : 0 < b) (hab1 : a + b + Nat.gcd a b ^ 2 = Nat.lcm a b) (hab2 : Nat.lcm a b = 2 * Nat.lcm (a - 1) b) : (a, b) = (2, 3) ∨ (a, b) = (6, 15)
+F2654 (f : ℕ → Fin 2) : (∀ m n, f m = f n → f (m + n) = 0) ↔ ∀ n, Even n → f n = 0
+F2656 {p q : ℕ} (hp : p.Prime) (hq : q.Prime) (h1 : q < 2005) (h2 : p < 2005) (h3 : q ∣ p ^ 2 + 4) (h4 : p ∣ q ^ 2 + 4) : (p = 2 ∧ q = 2) ∨ (p = 5 ∧ q = 29) ∨ (p = 29 ∧ q = 5)
+F2664 (p q a b : ℕ) (hp : p.Prime) (hq : q.Prime) (ha : 1 < a) (h : p ^ a = 1 + 5 * q ^ b) : (p = 2 ∧ q = 3 ∧ a = 4 ∧ b = 1) ∨ (p = 3 ∧ q = 2 ∧ a = 4 ∧ b = 4)
+F2688 {a b p n : ℕ} (ha : a > 0) (hb : b > 0) (hp : Nat.Prime p) (hn : n > 0) (h : a^2013 + b^2013 = p^n) : ∃ k, a = 2^k ∧ b = 2^k ∧ p = 2 ∧ n = 2013 * k + 1
+F2901 (A : Set ℕ) (hA : ∀ x ∈ A, 0 < x) (hA1 : A.ncard ≥ 3) (hA2 : ∀ a ∈ A, ∀ x, x ∣ a → x ∈ A) (hA3 : ∀ a ∈ A, ∀ b ∈ A, 1 < a ∧ a < b → (1 + a * b) ∈ A) : A = {x | 0 < x}
+F2989 {p q r : ℕ} (hpqr : p.Prime ∧ q.Prime ∧ r.Prime) (hqr : q < r) (hpr : p < q) (h : p * q * r = 989 * 1001 * 1007 + 320) : p = 991 ∧ q = 997 ∧ r = 1009
+F3077 {n : ℕ} (hn : n = 1536) : (∀ d, d ∣ n → (Nat.digits 2 d).sum ≤ 2) ∧ (∀ m, m < 2012 → (∀ d, d ∣ m → (Nat.digits 2 d).sum ≤ 2) → m ≤ n)
+F3310 (a b : ℤ) (h : (X^2 - X - 1 : ℤ[X]) ∣ (C a*X^17 + C b*X^16 + C 1 : ℤ[X])) : a = 987
+F3334 {m n : ℕ} (hm : 0 < m) (hn : 0 < n) : Nat.gcd (Nat.fib m) (Nat.fib n) = Nat.fib (Nat.gcd m n)
+F3422 {x y : ℕ} (hx : x.Prime) (hy : y.Prime) : x ^ y - y ^ x = x * y ^ 2 - 19 ↔ (x = 2 ∧ y = 3) ∨ (x = 2 ∧ y = 7)
+F3643 (n : ℕ) (hn : 2 ≤ n) (p : ℕ) (hp : Nat.Prime p) (hnp : n ∣ p - 1) (hpn : p ∣ n ^ 3 - 1) : IsSquare (4 * p - 3)
+F3646 (a b c n p : ℕ) (hp : Nat.Prime p) (hdiv1 : p ∣ a^2 + a * b + b^2) (hdiv2 : p ∣ a^n + b^n + c^n) (hn : 2 ≤ n) (hne : ¬p ∣ a + b + c) : ¬Nat.Coprime n (p - 1)
+F3648 {a b c d : ℕ} (ha : Odd a) (hb : Odd b) (hc : Odd c) (hd : Odd d) (hord : a < b ∧ b < c ∧ c < d) (hmul : a * d = b * c) (hk : ∃ k, a + d = 2 ^ k) (hm : ∃ m, b + c = 2 ^ m) : a = 1
+F3790 (p : ℕ) (hp : Nat.Prime p) : ∃ q : ℕ, Nat.Prime q ∧ ∀ n : ℤ, ¬(n ^ p ≡ p [ZMOD q])
+F3827 (n : ℕ) (hn : n = 120) : (∀ m ≥ 5, n ∣ m^5 - 5 * m^3 + 4 * m) ∧ ¬(∃ k > n, (∀ m ≥ 5, k ∣ m^5 - 5 * m^3 + 4 * m))
+F4092 (n : ℕ) (h₀ : n > 0) (h₁ : ∃ k, n = k^3) (h₂ : ¬10 ∣ n) (h₃ : ∃ m, m^3 = n / 1000) : n = 1331 ∨ n = 1728
+F4121 (k : ℝ) (hk : 1 ≤ k) (h : ∀ m n, m % n = 0 → ⌊m * k⌋ % ⌊n * k⌋ = 0) : ∃ j : ℤ, k = j
+F4159 (m n k : ℕ) (hm : 0 < m) (hn : 0 < n) (hk : Odd k) (h : (2 + Real.sqrt 3)^k = 1 + m + n * Real.sqrt 3) : IsSquare m
+F4178 (n : ℕ) (hn : n > 0) (h : ∀ a b : ℕ, a > 0 → b > 0 → ¬(n ∣ 2^a * 3^b + 1)) : ∀ c d : ℕ, c > 0 → d > 0 → ¬(n ∣ 2^c + 3^d)
+F4236 (p a b c : ℤ) (hp : Odd p ∧ Prime p) (h1 : p ∣ a^2023 + b^2023) (h2 : p ∣ b^2024 + c^2024) (h3 : p ∣ c^2025 + a^2025) : p ∣ a ∧ p ∣ b ∧ p ∣ c
+F4249 (a b c p : ℕ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (hp : Nat.Prime p) : 73 * p^2 + 6 = 9 * a^2 + 17 * b^2 + 17 * c^2 ↔ (a = 1 ∧ b = 1 ∧ c = 4 ∧ p = 2) ∨ (a = 1 ∧ b = 4 ∧ c = 1 ∧ p = 2)
+F4288 (n : ℕ) : n > 0 ∧ ∃ p : ℕ, Nat.Prime p ∧ ∃ a : ℕ, a > 0 ∧ p^n - (p - 1)^n = 3^a ↔ n = 2
+F4352 (k : ℕ) (hk : k > 0) : (∃ m, m^2 = k + 9) ∧ (∀ p, Nat.Prime p → p ∣ k → p = 2 ∨ p = 3) ↔ k = 16 ∨ k = 27 ∨ k = 72 ∨ k = 216 ∨ k = 432 ∨ k = 2592
+F4373 {p q r : ℕ} (hpqr : p.Prime ∧ q.Prime ∧ r.Prime) (h : p / q - 4 / (r + 1 : ℚ) = 1) : (p = 3 ∧ q = 2 ∧ r = 7) ∨ (p = 5 ∧ q = 3 ∧ r = 5) ∨ (p = 7 ∧ q = 3 ∧ r = 2)
+F4423 (n : ℕ) (hn : 1 < n) (p : ℕ) (hp : Nat.Prime p) (h1 : n ∣ (p - 1)) (h2 : p ∣ (n ^ 6 - 1)) : IsSquare (p - n) ∨ IsSquare (p + n)
+F4428 (a b c : ℤ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (h1 : b > 2 * a) (h2 : c > 2 * b) : ∃ t : ℝ, (1 / 3 < (t * a) % 1 ∧ (t * a) % 1 ≤ 2 / 3) ∧ (1 / 3 < (t * b) % 1 ∧ (t * b) % 1 ≤ 2 / 3) ∧ (1 / 3 < (t * c) % 1 ∧ (t * c) % 1 ≤ 2 / 3)
+F4436 (A : Set ℕ) (hA : A ≠ ∅) (hA1 : 1 ∈ A) (hA2 : ∃ m ∈ A, m ≠ 1) (hA3 : ∀ m ∈ A, ∀ n ∈ A, m ≠ n → (m + 1) / Nat.gcd (m + 1) (n + 1) ∈ A) : A = {x | 0 < x}
+F4445 (p a : ℤ) (hp : Prime p) (h : ∀ n, ¬(p ∣ n^2 - 5)) : ∀ N, ∃ m, m > N ∧ p ∣ m^5 + a
+F4452 (M : ℝ) : ∃ (a d : ℕ), a > 0 ∧ d > 0 ∧ ¬(10 ∣ d) ∧ ∀ n, (Nat.digits 10 (a + d * n)).sum > M
+F4478 (x y : ℕ) (hx : 0 < x) (hy : 0 < y) (h1 : ∃ m, m^2 = 3 * x + 4 * y) (h2 : ∃ n, n^2 = 4 * x + 3 * y) : 7 ∣ x ∧ 7 ∣ y
+F4497 (n : ℕ) (hn : 0 < n) : ∃ m, 0 < m ∧ (Nat.digits 10 m).length = n ∧ (Nat.digits 10 m).all (fun d => d ≠ 0) ∧ m % ((Nat.digits 10 m).sum : ℤ) = 0
+F4526 {a b : ℕ} (ha : a > 0) (hb : b > 0) (h : a^2 * b^2 + 208 = 4 * (Nat.lcm a b + Nat.gcd a b)^2) : (a = 2 ∧ b = 12) ∨ (a = 4 ∧ b = 6) ∨ (a = 6 ∧ b = 4) ∨ (a = 12 ∧ b = 2)
+F4528 (a b : ℤ) (h₀ : 0 < a) (h₁ : 0 < b) (h₂ : 2 * a + 1 ∣ 3 * b - 1) (h₃ : 2 * b + 1 ∣ 3 * a - 1) : (a = 2 ∧ b = 2) ∨ (a = 12 ∧ b = 17) ∨ (a = 17 ∧ b = 12)
+F4575 {x y : ℕ} (hx : x > 0) (hy : y > 0) (hxy : x = 10 * (y % 10) + (y / 10)) (hdiff : ∃ n, n^2 = x^2 - y^2) : x = 65 ∧ y = 56
+F4578 (a b c : ℕ) (hrel : Nat.Coprime a b ∧ Nat.Coprime b c ∧ Nat.Coprime a c) (hodd : Odd a ∧ Odd c) (hsquare : a^2 + b^2 = c^2) : IsSquare (b + c)
+F4581 (a k : ℕ) (h₀ : 0 < a) (h₁ : 0 < k) (h₂ : (a ^ 2 + k) ∣ (a - 1) * a * (a + 1)) : a ≤ k
+F4590 (p q : ℕ) (hp : p > 0) (hq : Odd q) (h : Nat.Coprime p q) : ∃ n k : ℕ, n > 0 ∧ k > 0 ∧ p / q = n / (2 ^ k - 1)
+F4671 (m n : ℤ) (hmpos : 0 < m) (hnpos : 0 < n) : 83 ∣ 25 * m + 3 * n ↔ 83 ∣ 3 * m + 7 * n
+F4705 {p q : ℕ} (hp : p.Prime) (hq : q.Prime) (hne : p ≠ q) (hord1 : p < 2 * q) (hord2 : q < 2 * p) : ∃ n : ℕ, n > 0 ∧ ((n.primeFactors.max = p ∧ (n + 1).primeFactors.max = q) ∨ (n.primeFactors.max = q ∧ (n + 1).primeFactors.max = p))
+F4731 (p : ℕ) (hp : Nat.Prime p) (m c : ℕ) (hm : 0 < m) (hc : 0 < c) : ∀ N, ∃ n : ℕ, n > N ∧ (Nat.factorization (n !) p) ≡ c [ZMOD m]
+F4752 {B : Set ℕ} (hB : Infinite B) (hB1 : ∀ a ∈ B, ∀ b ∈ B, a > b → (a - b) / Nat.gcd a b ∈ B) : ∀ n, 0 < n → n ∈ B
+F4755 (n : ℕ) (h : 3 ≤ n) (h1 : Nat.Prime (4 * n + 1)) : (4 * n + 1) ∣ (n ^ (2 * n) - 1)
+F4797 (n : ℤ) (hn : n > 0) (a b c d : ℤ) (h1 : n ∣ a + b + c + d) (h2 : n ∣ a^2 + b^2 + c^2 + d^2) : n ∣ a^4 + b^4 + c^4 + d^4 + 4 * a * b * c * d
+F4803 (n : ℕ) : n > 0 ∧ 2^2015 ∣ n^(n - 1) - 1 ∧ ¬2^2016 ∣ n^(n - 1) - 1 ↔ ∃ v, n = 2^2014 * v - 1
+F4913 (r s : ℕ) (h₀ : 0 < r) (h₁ : 0 < s) (h₂ : r.Coprime s) (h₃ : r/s = 2*(sqrt 2+sqrt 10)/(5*sqrt (3+sqrt 5))) : r = 4 ∧ s = 5
+F4963 {n : ℕ} {p : ℕ} (hn : n > 0) (hp : Nat.Prime p) {a b c : ℤ} (h : a^n + p * b = b^n + p * c) (h' : b^n + p * c = c^n + p * a) : a = b ∧ b = c
+F5129 (n : ℕ) (hn : n ≠ 0) (h1 : ∃ k, k^2 = 2 * n + 1) (h2 : ∃ m, m^2 = 3 * n + 1) : ¬ Nat.Prime (5 * n + 3)
+F5212 {p : ℕ} (hp : Odd p ∧ Nat.Prime p) : {(x, y) : ℕ × ℕ | x > 0 ∧ y > 0 ∧ p^x - y^p = 1} = if p = 3 then {(2, 2)} else ∅
+F5236 {N : ℝ} (hN : N = (sqrt 2 + sqrt 3)^2004) : (Nat.floor N) % 10 = 7 ∧ (Nat.floor (10 * N)) % 10 = 9
+F5522 (n k : ℕ) (hn : 0 < n) (hk : 0 < k) (h : n ≥ k) : (X ^ k + X + 1 : Polynomial ℤ) ∣ (X ^ n + X + 1) ↔ (n = k ∧ k > 0) ∨ (∃ m : ℕ, 0 < m ∧ n = 3 * m + 2 ∧ k = 2)

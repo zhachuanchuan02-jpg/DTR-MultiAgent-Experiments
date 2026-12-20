@@ -1,0 +1,4 @@
+#!/bin/bash -p
+set -eu
+# Selected only for this test by the shebang's PATH. Same isolated venv as run_stage3.py.
+exec "$PWD/../../DTR_v2_lean_step5/.venv/bin/python3" -I -B "$PWD/release/deny.py" "$@"

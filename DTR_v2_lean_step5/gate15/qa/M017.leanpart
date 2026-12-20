@@ -1,0 +1,9 @@
+  have h (N : ℕ) : ∏ k ∈ Finset.Icc 1 N, ((4:ℝ)*k+4)/(4*k) = (N:ℝ) + 1 := by
+    induction N with
+    | zero => norm_num
+    | succ n ih =>
+      rw [Finset.prod_Icc_succ_top (show 1 ≤ n+1 by omega), ih]
+      push_cast
+      field_simp
+  rw [h]
+  norm_num

@@ -1,0 +1,30 @@
+  have hn0 : (n : ℝ) ≠ 0 := by exact_mod_cast hn.ne'
+  have ha : a * n = ∑ i, x i := by
+    apply (eq_div_iff hn0).mp
+    simpa only [Finset.sum_div] using h
+  let y : Fin n → ℝ := fun i => x i - a
+  have hy : ∑ i, y i = 0 := by
+    dsimp [y]
+    rw [Finset.sum_sub_distrib, Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul, ← ha, mul_comm, sub_self]
+  let t := ∑ i, |y i|
+  have bound (i : Fin n) : |y i| ≤ t / 2 := by
+    have hp := Finset.single_le_sum (s := Finset.univ) (f := fun j => |y j| + y j)
+      (fun j _ => by linarith [neg_le_abs (y j)]) (Finset.mem_univ i)
+    have hm := Finset.single_le_sum (s := Finset.univ) (f := fun j => |y j| - y j)
+      (fun j _ => sub_nonneg.mpr (le_abs_self _)) (Finset.mem_univ i)
+    rw [Finset.sum_add_distrib, hy, add_zero] at hp
+    rw [Finset.sum_sub_distrib, hy, sub_zero] at hm
+    dsimp [t]
+    rcases le_total 0 (y i) with hi|hi
+    · rw [abs_of_nonneg hi] at hp ⊢
+      linarith
+    · rw [abs_of_nonpos hi] at hm ⊢
+      linarith
+  change ∑ i, y i ^ 2 ≤ 1 / 2 * t ^ 2
+  calc
+    _ ≤ ∑ i, |y i| * (t / 2) := by
+      apply Finset.sum_le_sum
+      intro i _
+      rw [← sq_abs (y i), pow_two]
+      exact mul_le_mul_of_nonneg_left (bound i) (abs_nonneg _)
+    _ = _ := by rw [← Finset.sum_mul]; change t * (t / 2) = _; ring

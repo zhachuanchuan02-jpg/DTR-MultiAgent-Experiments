@@ -1,0 +1,99 @@
+--- ledger_checked.py
++++ ledger_receipts.py
+@@ -134,6 +134,14 @@
+         else:self.start=json.loads(rec[0])
+         self.peak=max(D(r[0]) for r in self.db.execute('SELECT used FROM meters'))
+         require(D(self.start['summary_total'])-D(self.start['used'])>=HARD+BALANCE_FLOOR,'insufficient opening balance')
++        self.no_choice=int(self.db.execute("select v from state where k='empty_total'").fetchone()[0])
++        failures=self.db.execute("select count(*) from seats where status='failed' and json_extract(answer,'$.failure')='IndexError'").fetchone()[0]
++        evidence=set()
++        for row in self.db.execute("select v from state where k like 'no_choice.%'"):
++            e=json.loads(row[0]);path=EV/('empty_'+str(e['ids'][0])+'.json')
++            require(fhash(path)==e['evidence'] and read(path)['ids']==e['ids'],'no-choice evidence')
++            evidence.update(e['ids'])
++        require(len(evidence)==failures==self.no_choice,'no-choice count')
+         self.match('open')
+         return self
+     def __exit__(self,*_):
+@@ -159,10 +167,10 @@
+         exposure=delta+unposted*D('1.30')+D('.10')
+         require(delta<HARD and D(x['summary_total'])-self.peak>=BALANCE_FLOOR,'hard budget')
+         outstanding=self.db.execute("SELECT count(*) FROM seats WHERE status IN ('reserved','inflight','unknown')").fetchone()[0]
+-        require(dc['success_calls']<=n+outstanding and dc['total_calls']<=n+f+outstanding,'unattributed request')
++        require(dc['success_calls']<=n+self.no_choice+outstanding and dc['total_calls']<=n+f+outstanding,'unattributed request')
+         rejected=self.db.execute("select rate_rejections from totals where id=1").fetchone()[0]
+         # Probe established that some gateway 429s are absent from provider counters.
+-        match=(dc['success_calls']==n and 0<=f-dc['failed_calls']<=rejected and server==v)
++        match=(dc['success_calls']==n+self.no_choice and 0<=f-self.no_choice-dc['failed_calls']<=rejected and server==v)
+         return dict(idx=idx,high=delta,held=D(held)/1000000,accrual=exposure,ok=match,n=n,f=f,dc=dc,expected=v,posted=server,observed=x)
+     def match(self,label):
+         with self.lock:
+--- reconcile.py
++++ reconcile_receipts.py
+@@ -14,9 +14,11 @@
+             require(rec['failure'] in ('URLError','TimeoutError','ConnectionResetError','ConnectionAbortedError','RemoteDisconnected','SSLError','BrokenPipeError') and rec['http']==0 and not rec['valid'] and 'usage' not in rec and sha(rec)==e['response_sha'] and sha(json.loads(e['request']))==rec['request_sha']==e['reqsha'],'ambiguous result')
+         start=json.loads(db.execute('select body from meters order by id limit 1').fetchone()[0])
+         totals=db.execute('select * from totals where id=1').fetchone()
+-        exp=list(totals)[3:8];n=totals['n'];fail=totals['f']
++        exp=list(totals)[3:8]
++        empty=int(db.execute("select v from state where k='empty_total'").fetchone()[0])
++        n=totals['n']+empty;fail=totals['f']-empty
+         actual=list(db.execute("select count(*),sum(prompt-cached),sum(cached),sum(completion),sum(reasoning),sum(total) from seats join usage using(id) where status='ok'").fetchone())
+-        require(actual==[n]+exp,'usage totals wrong')
++        require(actual==[n-empty]+exp,'usage totals wrong')
+         readings=[];ids=[e['id'] for e in u]
+         for j,delay in enumerate((0,17,20,20,20,20,21,32,52,64,90,100)):
+             if delay:time.sleep(delay)
+--- engine_both.py
++++ engine_receipts.py
+@@ -1,6 +1,6 @@
+ """Three independent problems at most. A question stays in its lane through its final arm."""
+ from protocol import *
+-from ledger_checked import Guard,boundary,AUTH,CLOSED,STOP,BudgetStop
++from ledger_receipts import Guard,boundary,AUTH,CLOSED,STOP,BudgetStop
+ from leanpool_both import Pool
+ from concurrent.futures import ThreadPoolExecutor,as_completed
+ import sys,threading
+@@ -67,7 +67,7 @@
+     put(arm_path(p,arm),doc,locked=True)
+ 
+     return doc
+-from ledger_checked import price,DB
++from ledger_receipts import price,DB
+ def update(g,tag):
+     with g.lock:
+         n,f,v,held=g.local()
+@@ -143,6 +143,9 @@
+     matcher=EV/'matcher_boundary.json'
+     require(fhash(matcher)==(EV/'matcher_boundary.sha256').read_text().split()[0],'matcher record')
+     for key,value in read(matcher)['files'].items():require(fhash(ROOT/key)==value,'matcher update')
++    record=EV/'empty_policy.json'
++    require(fhash(record)==(EV/'empty_policy.sha256').read_text().split()[0],'receipt record')
++    for key,value in read(record)['files'].items():require(fhash(ROOT/key)==value,'receipt policy drift')
+     plan=read(AUTH)
+     require(fhash(AUTH)==(DATA/'plan.sha256').read_text().split()[0] and sha(manifest())==sha(plan['body'])==plan['sha'],'plan drift')
+     require(not (EV/'inference_complete.json').exists(),'complete')
+--- resume_both.py
++++ resume_receipts.py
+@@ -6,14 +6,18 @@
+         fcntl.flock(fd,fcntl.LOCK_EX|fcntl.LOCK_NB)
+         while True:
+             require(not (ROOT/'MAIN_STEP5_CLOSED').exists() and not (ROOT/'DISPATCH_STOPPED').exists(),'closed')
+-            db=dbopen();open_items=[dict(x) for x in db.execute("select id,attempt,status from seats where status not in ('failed','ok')")]
++            db=dbopen();open_items=[dict(x) for x in db.execute("select id,attempt,status,json_extract(answer,'$.failure') why from seats where status not in ('failed','ok')")]
+             n=db.execute('select n from totals').fetchone()[0]
+             nf=db.execute("select count(*) from usage where code=0").fetchone()[0]
+             db.close()
+             if open_items:
+                 require(all(z['status']=='unknown' and z['attempt']<4 for z in open_items) and nf<=max(10,n//20),'review delivery')
+-                subprocess.run([ROOT/'py',ROOT/'src/reconcile.py'],check=True)
+-            result=subprocess.run([ROOT/'py',ROOT/'src/engine_both.py','main'],stdout=logfile,stderr=subprocess.STDOUT)
++                if all(v['why']=='IndexError' for v in open_items):
++                    require(len(list(EV.glob('empty_*.json')))<=7,'persistent empty responses')
++                    subprocess.run([ROOT/'py',ROOT/'src/empty_check.py'],check=True)
++                    subprocess.run([ROOT/'py',ROOT/'src/record_empty.py'],check=True)
++                else:subprocess.run([ROOT/'py',ROOT/'src/reconcile_receipts.py'],check=True)
++            result=subprocess.run([ROOT/'py',ROOT/'src/engine_receipts.py','main'],stdout=logfile,stderr=subprocess.STDOUT)
+             if result.returncode==0:
+                 require((ROOT/'DISPATCH_STOPPED').exists(),'missing gate')
+                 signal('completed within authorized quota');return

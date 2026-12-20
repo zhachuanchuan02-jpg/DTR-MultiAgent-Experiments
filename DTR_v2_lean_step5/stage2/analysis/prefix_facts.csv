@@ -1,0 +1,110 @@
+id,alias,public,goal,proof_sha
+F5020,L11,0,n = 2 * (n / 2),771600f3e4bf31ef1e4b812faa2a86321f30414c66cd5b22dc40493e2b72b85d
+F5020,L13,0,"∀ m : ℕ, Nat.totient m ≤ m",892fa0d342890b81364609dd1ef7cbc5dcdba16aaaf0e60f031334a54a77567b
+F5020,L14,0,n % 2 = 0,e16db94e83be18f70c15297f46a9946130b907174bf32011c3aa596ad4a9619c
+F5020,L23,1,"∀ m : ℕ, Odd m → Nat.totient (2 * m) ≤ m",e6482fb229d50312a735559d9f084ea5d34cd2a871b28120603f6e9fe5cb832a
+F5020,L24,1,n % 2 = 0,d71c542d066ba7e9a0230683f0d14e58786a964848eda2df5e56706896d8450b
+M021,L11,0,"∀ x : ℕ, x ∈ S → x < 1000",c934bb198c91164bbec414fb2ce88f62a58ec1139114969da201ec1691f9d939
+M021,L14,0,S = (Finset.range 1000).filter (fun x : ℕ => 0 < x ∧ x < 1000 ∧ x.divisors.card = 3),a3ec135ee996ae0e0e2f781bcf45d9b55ffd104711c73907d4beebeca42228d6
+M021,L21,1,"∀ x : ℕ, x ∈ S → x < 1000",60e00b2e9dbed02f38226f6e338ee70a007c7654586b422f9ae67d139db8af9c
+M021,L32,0,"({4, 9, 25, 49, 121, 169, 289, 361, 529, 841, 961} : Finset ℕ).card = 11",863bef7a5d34e058c41c63674a806686bd0b5e10870b0a7bfd4dbf7eef11aeb9
+F0025,L13,0,"∀ a : Fin 2011 → ℝ, (∀ i, 0 < a i) → ∀ i j : Fin 2011, i < j → ((1 + a i) * (1 + a j)) / 2010 ≤ a j - a i → 1 / 2010 ≤ a j / (1 + a j) - a i / (1 + a i)",61d0219611592d0694ac754c8bb636c5c0af030af22f60c0a8fda4dc4dcca52e
+F0996,L13,0,"∀ x y z : ℝ, |x - y| ≤ 1 + ((x - y) ^ 2 + (y - z) ^ 2 + (z - x) ^ 2) / 6",56a6189a7deb48099c1aa5fe84fe3286a29ca70be21145cf7c5bbc3766c15cfa
+F0996,L23,1,"∀ a b c : ℝ, |a - b| ≤ 1 + ((a - b) ^ 2 + (b - c) ^ 2 + (c - a) ^ 2) / 6",6837d953b931b1bb9b4d6b86d9dc0b6533ead39ac54f70234dd604374da9b45d
+F0996,L24,1,"∀ x y z : ℝ, |x - y| ≤ 1 + ((x - z) ^ 2 + (y - z) ^ 2 + (x - y) ^ 2) / 6",402bfe82cd4ea4fcfb6101dd5fb8b51e79dabda75105545539003b2b7fe79f36
+F0996,L31,0,a * b + b * c + c * a + 1 + (1 / 6) * ((a - b) ^ 2 + (b - c) ^ 2 + (c - a) ^ 2) ≤ 1 + (1 / 3) * (a + b + c) ^ 2,a3c50b0a3503645878f92cd564211dbe85dd7e3c67c23d228b6ddd0e05441c08
+F0996,L33,0,1 + (1 / 3) * (a + b + c) ^ 2 - (a * b + b * c + c * a) = 1 + ((a - b) ^ 2 + (b - c) ^ 2 + (c - a) ^ 2) / 6,23576245fe59534450bd50f0d9de12ed71337a55a75a11e87aa9fed174c61e47
+F2742,L14,0,"∀ i j : ℕ, 2 ^ i < 2 ^ j → 2 ^ i * 2 ≤ 2 ^ j",59d933d9afa291ad2efdb9d753a8985ae7cc9468f0415ee987fa7fdd0c1cfc21
+F2742,L24,1,"∀ i j : ℕ, i < j → 2 ^ i * 2 ≤ 2 ^ j",e56293d5a31e64371bb6c9e0784eb3740f482f5fde9722eab505d280cc876fef
+F0686,L14,0,(a + b) * (b + c) * (c + a) = a * a * b + a * b * b + b * b * c + b * c * c + c * c * a + c * a * a + 2 * a * b * c,72d8a4b7a463027236d8d2757c2002fa15e29a2cf1f55ee353e9ab28348727ef
+F0686,L21,1,a * b * c = 1,9c916f16ab3de2933bd6da81e9806766bebdc243b5cc8f1c9a2f0bdf4cab7b4a
+F0686,L22,1,(a + b) * (b + c) * (c + a) = (a + b + c) * (a * b + b * c + c * a) - a * b * c,246a3e2881fef234f14213108c7fa38cf1fb98dd78d3e6c2cdcc5ee0616aad90
+F4755,L12,0,((4 * n : ℕ) : ZMod (4 * n + 1)) = -1,b7362f43c983804793807505c445d6844d2bd8727685c622f3cbf4d614f5f311
+M044,L12,0,"∀ x : ℝ, Real.cos x ^ 2 + Real.cos (2 * x) ^ 2 + Real.cos (3 * x) ^ 2 - 1 = 2 * Real.cos x ^ 2 * (4 * Real.cos x ^ 2 - 3) * (2 * Real.cos x ^ 2 - 1)",0c20d979504222c39b8bcdfd3a7438dedcdad0d9b6dd15ef9258b3f76858f214
+M044,L21,1,"∀ x : ℝ, Real.cos x ^ 2 + Real.cos (2 * x) ^ 2 + Real.cos (3 * x) ^ 2 = 1 ↔ 2 * Real.cos x ^ 2 * (4 * Real.cos x ^ 2 - 3) * (2 * Real.cos x ^ 2 - 1) = 0",65cbf62d5731663b15006cf9973189d8f4cbbb909322ee2ee448a780cd30d2a6
+M044,L22,1,"∀ x : ℝ, Real.cos x ^ 2 + Real.cos (2 * x) ^ 2 + Real.cos (3 * x) ^ 2 - 1 = 2 * Real.cos x ^ 2 * (4 * Real.cos x ^ 2 - 3) * (2 * Real.cos x ^ 2 - 1)",05891326a470a6c2ff90cf0114640d2be268778a55fddd7770e8c4a268a5574f
+M044,L32,0,"∀ x : ℝ, Real.cos (2 * x) = 0 → Real.cos x ^ 2 = 1 / 2",63e1098c065d6701db60f995fa20e2843d1dc2dc9bf567ea4d0b3c2c6db0da40
+M044,L34,0,"∀ x : ℝ, Real.cos x ^ 2 = 1 / 2 ↔ Real.cos (2 * x) = 0",5cf339a88f3eeceec8333be30f3ca6f58d1eda964d5b7d55c0fbaa0481674999
+F3576,L11,0,"∀ a : ℕ → ℝ, (∀ n ≥ 1, a (n + 1) = a n + a (n + 2) / 2) → ∀ n ≥ 1, a (n + 8) = 16 * a n",f52c532802d0ffb5e3b39a9515dbdb26f9e99dd8ac4f84a445730a3243016f70
+F3576,L12,0,"∀ n ≥ 1, a (n + 4) = -4 * a n",67412930707b307aadd508b2da4624f2ce204ee344f09afe1fada44016491f11
+F3576,L14,0,"∀ n ≥ 1, a (n + 4) = -4 * a n",3ddfa9c97441c21fe3105af1edde83724bc71cb82efdd7bc58255a5109cc11e4
+F3576,L22,1,"∀ k : ℕ, a (4 * k + 4) = (-4 : ℝ) ^ (k + 1)",d1755921f4d45f61619c830f24533c0a0fde257cddce117fe48b3869425dae93
+F3576,L23,1,"∀ n ≥ 1, a (n + 2) = 2 * a (n + 1) - 2 * a n",6fea25a024385fff885188d9eb3328a3d410acbe82364ea2f34b228aee3a084f
+F3576,L31,0,a 2004 = (-4 : ℝ) ^ 501,8148b04d57893272df4495f4a51f9e95636be3acb0f745e0ac3b5223562fe54c
+F2339,L14,0,"∀ a b c : ℝ, 0 ≤ a → 0 ≤ b → 0 ≤ c → 2*(a*b+a*c+b*c)-4*(a^2*b+b^2*c+c^2*a)-2*(a^2+b^2+c^2) ≤ 0",1a2296833c4062b67f7424c24b15711f9fb6efbc2d350f3a3c12edf98611e36b
+F2339,L21,1,2 * (x ^ 2 * y ^ 2 + y ^ 2 * z ^ 2 + z ^ 2 * x ^ 2) ≤ x ^ 4 + y ^ 4 + z ^ 4 + (x ^ 2 * y ^ 2 + y ^ 2 * z ^ 2 + z ^ 2 * x ^ 2),5ad497ae60155b8b3447a926543599a5893197b5f417811a5c3cc580d759cfdf
+F2339,L31,0,"∀ a : ℝ, (a ^ 2 + 1) / (2 * a ^ 2 + 1) ≥ 0",3c1cdd0e08d583ad462626e5f139bd84575d96e7c9dfd52e61aeb70aeea1552d
+F2339,L33,0,0 ≤ (2 * y ^ 2 + 1) / (2 * (2 * x ^ 2 + 1)),646755befcfeb9b24306d5b9f296ae7b48cecae3ce77d5ca7ab43d5138c1d772
+F5129,L11,0,Nat.Prime 28603,d64cc8065071426a2aacd99a87199bc1178fe13580dbe7c08b7688362b276b1a
+F1517,L11,0,n ≥ 6,c20779e4515a0a0d8e1823b4c0c81990b143a25de83d9910704b7e3383c9d98b
+F2453,L22,1,"∀ a : ℝ, a * a = 1 → a * a = a → a = 1",bb0be0fc0ed1b8b98e2720b97a82b556e1039a388a9e412088e4f035ff059076
+F0738,L11,0,(x.1 * y.1 + x.2 * y.2 - 1) ^ 2 - (x.1 ^ 2 + x.2 ^ 2 - 1) * (y.1 ^ 2 + y.2 ^ 2 - 1) = (1 - (x.1 ^ 2 + x.2 ^ 2)) * (y.1 ^ 2 + y.2 ^ 2 - 1) + (x.1 * y.1 + x.2 * y.2 - 1) ^ 2,88d7cd4c4b3ed7aba2b4a6e774877e2c999127f1272355a23210459810936b93
+F0738,L14,0,(x.1 * y.2 - x.2 * y.1) ^ 2 ≥ 0,6dbeb15347f7f4408e27b85407c8bd695969063ac3ed320ba1cf638e16f4b6f0
+F0738,L24,1,(x.1 * y.2 - x.2 * y.1) ^ 2 ≥ 0,9b558d5bb7722d023a56a396075502872aaced4ea4f06f771c6491bb31596fe6
+M202,L11,0,"∀ a : ℝ, Real.sin a ≠ 0 → Real.sin (2 * a) ≠ 0 → 1 / Real.sin (2 * a) = 1 / Real.tan a - 1 / Real.tan (2 * a)",816e44fa45cb1e8add2f5480abcd90c15ba3af448a2953abfbee481ee95efa08
+M202,L12,0,"∀ (a : ℝ), Real.sin a ≠ 0 → Real.sin (2 * a) ≠ 0 → 1 / Real.sin (2 * a) = Real.cot a - Real.cot (2 * a)",8e9bc9a7a383d93d1601cb3c10ed0c88962330c2311b377576ae609a382e4310
+M202,L14,0,"∀ (y : ℝ), Real.sin y ≠ 0 → Real.sin (2 * y) ≠ 0 → 1 / Real.tan y - 1 / Real.tan (2 * y) = 1 / Real.sin (2 * y)",c36726326149d5c889bd51c9f67dea8191fc04f985b5538815be49b2cb458a44
+M202,L21,1,"∀ a : ℝ, Real.sin a ≠ 0 → Real.sin (2 * a) ≠ 0 → 1 / Real.sin (2 * a) = 1 / Real.tan a - 1 / Real.tan (2 * a)",2a407bc8f68b1b2ed8bfe4a8a5cdfa82a11b98a443d30a785d70f8aaee9059fc
+M202,L22,1,"∀ (a : ℝ), Real.sin a ≠ 0 → Real.sin (2 * a) ≠ 0 → 1 / Real.sin (2 * a) = Real.cot a - Real.cot (2 * a)",7a5e3521b73c77cdb3458cc9e7fb1865a02e7a18b77f291938cb3dcca83010e1
+M202,L32,0,"∀ (n : ℕ) (x : ℝ), (∀ t : ℕ, t ≤ n → ∀ k : ℤ, x ≠ k * π / 2 ^ t) → 0 < n → Real.cos (2 ^ (n - 1) * x) ≠ 0",5b4d4fa43c062dacde369850493a24f37d5bf81d3d127b93de172cd2317ce086
+M202,L33,0,"∀ a : ℝ, Real.sin a ≠ 0 → Real.sin (2 * a) ≠ 0 → Real.cos a ≠ 0",fb0b1445340bf204d4689abe437877196c1af7096579c0efb23f70dc7f4d19f3
+F3643,L21,1,n ≥ 2,db34039a89ee384144c92c8713ed2d149267cfd1f24b07f84b6dcea86e07a0dd
+F3643,L23,1,n ^ 2 + n + 1 = n * (n + 1) + 1,ff70763c8a702b0508ea854932bbc89f78acbe42fe7abc41f9258f591a169b99
+F0917,L14,0,"∀ x : ℝ, 0 < x → 0 < x ^ (2 * 1 + 1)",dd859d9ed02489cfe711dadfd6f835126db4b88988f7b326d710422e1dd6508f
+F0917,L34,0,"∀ a : ℝ, 0 ≤ a → a ≤ 1 → ∀ m n : ℕ, m ≤ n → a ^ n ≤ a ^ m",437fb426ca54d0d026082258612f29eddb10b89abe16c845a708144c464c7d29
+F4577,L13,0,"∀ x y : ℝ, 0 ≤ x → 0 ≤ y → (x + y) / (1 + (x + y)) ≤ x / (1 + x) + y / (1 + y)",35e8401b6ada214952b152f2667b12313655f57b3a4345ce24a93ef48643f2db
+F4577,L22,1,"∀ x y : ℝ, 0 ≤ x → 0 ≤ y → (x + y) / (1 + (x + y)) ≤ x / (1 + x) + y / (1 + y)",858f5d99025cfaf187bb83c93a6acd26d4e2d018e213ee4e23f823523ae41eaf
+F4577,L24,1,"∀ x y : ℝ, 0 ≤ x → 0 ≤ y → (x + y) / (1 + (x + y)) ≤ x / (1 + x) + y / (1 + y)",4bfed1001c5ccd05010f43bc3f4520292e94ebfbb1b77d8f26a91cc4adc2fc12
+F0129,L21,1,"n = 1 → ∃ k, ∀ i ∈ Finset.range n, ∃ m, 1 < m ∧ m ^ 2 ∣ (k + i)",18b66060fe0c5a63c1ab89792ebc0eb4b453b5df2e75fbe03ba4f50343456461
+F1335,L12,0,Real.tan x * Real.tan y = 4 / 5,48860af73ece1ff9235341ba0b1c95561f1cf57a41303e5835ec70110e4f7773
+F1335,L21,1,Real.tan x * Real.tan y = 4 / 5,30d4646f0829d09f9dc7dd414915341e0245ec30fd0e7653149535d1b27a93d0
+F1335,L24,1,Real.tan x * Real.tan y = 4 / 5,dcc892db21313274fdfef3716d3dd2ad21c4034707e3cecb01228699ea920e02
+F1335,L31,0,Real.cos x ≠ 0 ∧ Real.cos y ≠ 0,6ba3941ca0b4538d3baef58c272457590e288398a844b87d300b25949832cefc
+M073,L12,0,"∀ x y : ℝ, 1 ≤ (x * y - 1) ^ 2 + (x + y) ^ 2",3f9f86a8c2e40c94456d41750ead907ce2f805d50cd6c3ce9c862c1acb5c044a
+M073,L13,0,"∀ x y : ℝ, 1 ≤ (x * y - 1) ^ 2 + (x + y) ^ 2",b774c6505830f9b84e641d15dea7347376572ff3d6b56715243218dd1714453f
+M073,L22,1,"∀ x y : ℝ, 1 ≤ (x * y - 1) ^ 2 + (x + y) ^ 2",44324e3fa1a5afcd3be380ecb7d1134389e937b23f65f0dd751a029c397f482e
+M073,L23,1,"∀ x y : ℝ, 1 ≤ (x * y - 1) ^ 2 + (x + y) ^ 2",588c1e2811cd97b379b0e728d795b9db88a1bd81e550313679e212a6587aeed0
+M073,L24,1,"∀ x y : ℝ, 1 ≤ (x * y - 1) ^ 2 + (x + y) ^ 2",a5d547434c1b5d8ae475a3aed3659607b187aad913e4f7aa9fbc600a3a6f8b0e
+M073,L32,0,"∀ x y : ℝ, 1 ≤ (x * y - 1) ^ 2 + (x + y) ^ 2",3dae8cb2c1afada469472d2ac907303c6891cb62cab9ed7cf5860e4da17a3e39
+F0141,L12,0,4 ≤ a + b + c + d,cad23b308068c0fb74edaeac9848dd56020b02ad741d188a4c532383b7ee5f92
+F0141,L31,0,"∀ x y z g : ℕ, 0 < x → 0 < y → 0 < z → 0 < g → 1 < g + z ∧ 1 < x + y",6b9ce03f52d28e33aa4181bc31e0377348a09422454c7580d792b5b502c44c19
+F0960,L34,0,"∀ a b : ℝ, 4 * a * b ^ 3 ≤ a ^ 4 + 3 * b ^ 4",11992ffb798b12d35a2aae03f27fe7a4117c96b7489dd86595f413110870a862
+F1097,L11,0,"∀ n ∈ (10 ^ 2020).divisors, (Nat.factorization n 2) % 2 < 2 ∧ (Nat.factorization n 5) % 2 < 2",604f034ef2b1d48096c741ac215fc15ffac804b78adc935c3c07597020dbfd23
+F1097,L12,0,"∀ a b : ℕ, a % 2 = b % 2 → Even (a + b)",e1722f0023d6ab0316174ba39a80798a331231dbff30ce582c8fde6c1dd2abc6
+F1097,L31,0,"∀ p : ℕ, p.Prime → p ∣ 10 → p = 2 ∨ p = 5",4e5d03d7400f0370ea073904ec44e87d113f1051fbc067ba98ce560e04f624d9
+F2070,L11,0,1 + Real.cos x ^ 2 + Real.sin x ^ 4 = 1 + Real.sin x ^ 2 + Real.cos x ^ 4,49c8185ce606f44f0232a2976f1c5d888a4ec5267c5c94b941d26ff577b73c1b
+F2070,L13,0,Real.sin x ^ 2 + Real.cos x ^ 2 = 1,3dfc925cff867dd3b88f128286a7c00561d7493ed685bfc397a7ff456774efca
+F2070,L14,0,Real.sin x ^ 2 + Real.cos x ^ 2 = 1,501002a4f90a4068c0638b5ef2aade76202381ad289f17c9eff9009ac550c270
+F2070,L23,1,Real.sin x ^ 2 + Real.cos x ^ 2 = 1,6b4a7c89a024165677292886ec78dca15180c2d22a44524987c91c2b6261707c
+F2070,L33,0,Real.sin x ^ 2 + Real.cos x ^ 2 = 1,7b97ba2f205c8baa90e4319bfd60e40e9e448d40392a5965b4ae5631944e5f83
+F4581,L13,0,a ^ 2 + k > 0,b5ed24567238ad55bca952324714ec8fdcf46e3a52537762072a0ff67e543b52
+F4581,L21,1,(a : ℤ) - 1 = ((a - 1 : ℕ) : ℤ),2c753649cb11c9b48d72a7dc170b3d2c650a499b5953ff6107305f624f360230
+F2351,L11,0,"∀ x y z : ℝ, 0 ≤ z → x + y + z ≤ 2 → 0 ≤ x → 0 ≤ y → x * y * (x + y) ≤ 2",6fa6172eb86a7db3cfb1c55dda8e277d9d7ff541a3f5eec53eab8ba4aec9816a
+F2351,L13,0,"∀ x y : ℝ, 0 ≤ x → 0 ≤ y → x + y ≤ 2 → x * y * (x + y) ≤ 2",2937eae67d22e9f6c462cee6efe4f1d7137d668835520f1e0c1a861c9d8b95b0
+F2351,L21,0,"∀ x y z : ℝ, 0 ≤ z → x + y + z ≤ 2 → 0 ≤ x → 0 ≤ y → x * y * (x + y) ≤ 2",526fb757af2e89f561a11271fa9c5983a61a7379e1f679775a6aab06240ccb90
+F2351,L23,1,"∀ x y : ℝ, 0 ≤ x → 0 ≤ y → x + y ≤ 2 → x * y * (x + y) ≤ 2",fb0694c4a7f6ed987e80e5c55bdff5fbf458c7a54583d7a676c2ff3bb8450eae
+F2351,L31,0,"∀ x y z : ℝ, (0 ≤ x ∧ x ≤ 2) → (0 ≤ y ∧ y ≤ 2) → (0 ≤ z ∧ z ≤ 2) → y ≤ x → z ≤ y → (x - y) * (y - z) * (x - z) ≤ 2",5eaeb70577ef9f24b58092fd438a08f4f8575c059e935483559fdb157dc457eb
+F0130,L21,1,p * (p - 1) ≥ 1,03707c5afdb677e6b9b69780041b27a0a99977bbedd7ff6d5cfd7ffbed1f2666
+F0130,L32,0,"∀ a b : ℕ, a ∣ b → a ∣ a - b",b025cf7acf1b4d6b8f678048840c0dd1651f07787fbeb3df7a19a6bdd54c7318
+F0149,L11,0,"∀ x y : ℕ, 0 < x → 0 < y → x < y → x + y ∉ ({x, y} : Finset ℕ)",916cbd6fee8eb65c673cff37b69eb2742f182056eedc19f6343db68d51dfd74e
+F0149,L13,0,"∀ x : ℕ, 0 < x → ∀ a ∈ ({x} : Finset ℕ), ∀ b ∈ ({x} : Finset ℕ), a + b ∉ ({x} : Finset ℕ)",e15fe536c0689db13a3ec3cc9d2279b2cbcfb69c864cc3556df6893c0d657088
+F0149,L14,0,"∀ x y : ℕ, x % 2 = 1 → y % 2 = 1 → (x + y) % 2 = 0",c61cc67afe133021758a78ab83ecc983b2d1d18489d02746109bfcc047684f4e
+F0149,L22,1,"∀ x : ℕ, 0 < x → x + x ≠ x",10100a117ecf36c03c55351b2caff5b0b50d6050448146b05b17ace618f7cb22
+F0149,L23,1,"∀ x : ℕ, 0 < x → ∀ a ∈ ({x} : Finset ℕ), ∀ b ∈ ({x} : Finset ℕ), a + b ∉ ({x} : Finset ℕ)",c7cf11511ee3fae770a15885fbf129e11553e75f0ac53763388e36062076f840
+F0149,L24,1,"∀ x y : ℕ, x % 2 = 1 → y % 2 = 1 → (x + y) % 2 = 0",5a7af5a404cc484bc0e3e32e5f2c5628b84d342522f3993713cd7165dfbadeb7
+F0143,L14,0,0 ≤ 1,f8a01dce5b22aeecf57afe3981d81228b695abe0a6e19c58ab873b09bab58e25
+F0143,L24,1,0 ≤ 1,af6bb2a00138899cc9e4f49bb8dd8ddca1419c7139c41dcbbe35d6d8d8114ec8
+F0143,L32,0,"∀ a b : ℕ, Nat.Coprime a b → a ∣ b ^ 2 → a = 1",22073609e9e8e9326cf2cf8067194826c18d57f12ad5c424cbb53bb9af6a5a17
+M139,L12,0,(3 * (x * Real.sin x) - 2) ^ 2 ≥ 0,18d65bbef33e4eb9621446f92f63d18845bea0792b3d361b837e49d977aff388
+M139,L13,0,"∀ z : ℝ, 0 < z → z < Real.pi → 12 ≤ (9 * (z ^ 2 * Real.sin z ^ 2) + 4) / (z * Real.sin z)",ec2877d1769dfeced1a29f2a2e3810a77292d4e4154e76927b4a2b376c3e68b3
+M139,L14,0,"∀ x : ℝ, 0 < x → x < Real.pi → 12 ≤ (9 * (x ^ 2 * Real.sin x ^ 2) + 4) / (x * Real.sin x)",e467f216e692f227709c5512abc9c342968cdea4d3d5cb0f01fbdaadef577bf5
+M139,L21,1,(2 : ℝ) / 3 < Real.sin (Real.pi / 2),b6ad0d1677fdd84a2bb635cbd5cddce88dae25a9566a1b2bf8156eed6edbf8b0
+M139,L22,1,(3 * (x * Real.sin x) - 2) ^ 2 ≥ 0,ea6f5e5b20d5138fbe865855b2d7946589b8749abb179cd9b3e3baa96a19dd59
+M139,L23,1,"∀ z : ℝ, 0 < z → z < Real.pi → 12 ≤ (9 * (z ^ 2 * Real.sin z ^ 2) + 4) / (z * Real.sin z)",64d9f2a276ab54458c979e7c57306f0d2f1711cc1298c688bbbab9928e791198
+M139,L24,1,"∀ x : ℝ, 0 < x → x < Real.pi → 12 ≤ (9 * (x ^ 2 * Real.sin x ^ 2) + 4) / (x * Real.sin x)",fb9b94358f69566df008639d77801082716cdc0cfb1e9909b8c93dab746c91ce
+M139,L34,0,ContinuousOn (fun c : ℝ => c * Real.sin c) (Set.Icc 0 (Real.pi / 2)),62e72f901c45bcfe7baa33ce289870e8fbb10fd73874d50222a099c449d7f1b7
+M047,L14,0,"∏ i ∈ Finset.range n, (a i : ℝ) = 1",3d3674eea0037cedf70d0906a07294066923a9c8374b455cadae8bc7f2c9c3dd
+M047,L21,1,"∀ i ∈ Finset.range n, a i ≠ 0",43e662e5c47b411f37b75f9a41a07902fef47837e5973aef38d5a5c06d6a7009
+M047,L24,1,"∏ i ∈ Finset.range n, (a i : ℝ) = 1",1746599c0fe7c1f68ea41eef26f3006d12ea0207b81c157d64f882272c909413
+M047,L33,0,"∀ i ∈ Finset.range n, 0 < a i",5a2b68f27b124c154066ee777bb5ba9cbc8d932570dcdfad4217b54c2b99a252
+M047,L34,0,"∏ i ∈ Finset.range n, (a i : ℝ) = 1",c95170ee8f6eeea853d701fb94614399abb9d48097337f3a0679dc40ccca76ec

@@ -1,0 +1,133 @@
+"""Offline only. Validate §1 before extracting or publishing anything."""
+from common import *
+from plan import *
+from verifier import lean_version
+from independent_design import verify_design
+
+BASELINE = {
+    "pool/SHA256SUMS": "ce6a230781ed103937408b819ec085d8f7340599ca866df2a63a0c747c28f31a",
+    "pool/main_pool_120.jsonl": "d9c07bb4a6b037ea81506fa139489d7787f08277a4b5002637e35b030a8e1fd9",
+    "pool/probe_20.jsonl": "325074b2a0a52b958d61e8fde70fa574e5c19f9d2c5aec609ed8a1fd9d7361d1",
+    "pool/manifest.csv": "6587b30ff8fe69c8371fcf7725c2c249ddb68a4ff47e9abbecebc2c724a1e8a1",
+    "audit/stage0.json": "7c01aa0447a1ddb7856310a8b404a65e4bbc526ae078e8aad4b0782fad1eac25",
+    "audit/provenance_private.jsonl": "17ab0f256bfd421a82c346e921cee5293db7b506c7a6bdb322cffa7a92b47d2f",
+    "lean_env/runlean": "24eb7d269099d3cbc33bcebd7467f3465dec1f7350d558839c563d54883d00b1",
+    "lean_env/WorkerExact.lean": "760590e3ca6f0e8bae87eed180eb0e1e729e057ae8f2f0b2fbc59c2177c593ec",
+    "host/stage.json": "fd6578345d7ad2d1ff696d0c9aab1a5431274fc803b91d3e84a54bbefd236189",
+    "host/selection.json": "9214b22b0c592943d4d9cfcb5e9f289861295e7783c500dca86b14f1e3636a03",
+    "PHASE1_PROBE_REPORT.md": "611a30f0982717ef79f05df8ea38e960750bae2f351ee8b4a1d598e2b4707e49",
+    "audit/independent_certification.json": "8bfe33d3672a6d67bd6dc2fe83f3ca449cf6dda0c635a2e08f8e1e11bcf0b7c5"
+}
+
+def verify_old():
+    require(fhash(ROOT/'STAGE2_PLAN_B_HANDOFF.md')==HANDOFF,'handoff drift')
+    for name,digest in BASELINE.items():
+        require(fhash(ROOT/name)==digest,'§1 byte drift '+name)
+    for line in (ROOT/'pool/SHA256SUMS').read_text().splitlines():
+        digest,name=line.split()
+        require(name in ('probe_20.jsonl','main_pool_120.jsonl','manifest.csv') and
+                fhash(ROOT/'pool'/name)==digest,'pool sums drift')
+    return_map={}
+    import json,hashlib,pathlib
+    P=lambda p: ROOT/p
+    def read(f):return json.loads((ROOT/f).read_bytes())
+    def sha(x):return hashlib.sha256(x if isinstance(x,bytes) else json.dumps(x,sort_keys=True,ensure_ascii=False,separators=(',',':'),allow_nan=False).encode()).hexdigest()
+    stage=read('host/stage.json');cert=read('audit/independent_certification.json')
+    require(cert['completed'] and cert['ok'] and cert['report_sha']==sha(P('PHASE1_PROBE_REPORT.md').read_bytes()),'§1 baseline mismatch')
+    require(len(stage['scripts'])==8 and all(sha(P(s+'.py').read_bytes())==v for s,v in stage['scripts'].items()),'§1 baseline mismatch')
+    calls={}
+    for d in P('host/calls').iterdir():
+     require(d.is_dir() and not d.is_symlink(),'§1 baseline mismatch')
+     a=read(d/'request.json');b=read(d/'receipt.json')
+     require(sha(a['identity'])==b['request_sha'] and a['started']==b['started'] and b['key']==a['identity']['key']==d.name and all(sha((d/f).read_bytes())==b[k] for f,k in [('events.jsonl','events_sha'),('stderr.txt','stderr_sha')]),'§1 baseline mismatch')
+     calls[d.name]=b
+    events=[]
+    for ids,arms,turns in [([f'V4P{i:02}' for i in range(1,21)],['prefix'],[1,2]),(read('host/selection.json')['selected'],stage['arms'],[3,4,5])]:
+     for q in ids:
+      for arm in arms:
+       for t in turns:
+        e=read(f'host/rounds/{q}-{arm}-{t}.json')['events'];require([a['seat'] for a in e]==[1,2,3,4],'§1 baseline mismatch');events.extend(e)
+    require(len(calls)==892 and len(events)==880,'§1 baseline mismatch')
+    for key,o,digest in [('protocol_sha',stage,'90d40910c234c74651726e71083a541aa39e16185a08d6346df42b6d4b7d3a7d'),('calls_sha',calls,'6b7113c29c41ce8d73ace0d2f3639b75cc58b5572d2f1d7312fca593ee66ba38'),('events_sha',events,'4912d615ff704ccb7edb4b420d4ee022d9e69d488ec5da83078ec80f0736df1d')]:
+     require(sha(o)==cert[key]==digest,'§1 baseline mismatch')
+     return_map[key]=sha(o)
+    return return_map
+
+def code_hashes():
+    files=[*BASE.glob('*.py'),*BASE.glob('tests/*.py'),BASE/'lean_env/WorkerExact.lean',
+           BASE/'lean_env/runlean',BASE/'README.md']
+    return {str(p.relative_to(BASE)):fhash(p) for p in sorted(files)}
+
+def material(inputs,objects,lean):
+    qs=pool_rows()
+    p=dict(version=VERSION,hand_off_sha=HANDOFF,pool=POOL,index=schedule(qs,inputs['sources']),
+        slots=allocation(),model=MODEL,effort='low',protocol_version=3,roles='pool row j=0..119, seat i=1..4, 1+((i-1+j//4+j%4)%4)',
+        conventions='pair string 12..34, copy 1-based, domain code, primary/repeat, seat order sorted by H(arm/seat ...), repeat blocks slot ascending',
+        arms=list(ARMS),argv=argv(),heartbeat=argv(True),limits=LIMITS,
+        dispatch=dict(lanes=4,cap=16,lean_workers=4,stagger_ms=450,interval_s=600,credit=[32,120,16],
+            checkpoint='pause on dispatch credit, drain, sample. 4 prefix questions max; <=120 suffix attempts',
+            retries=3,cooldown=[15,30,60],reserve_pp=1,forecast_margin_pp=2,all_start_max=5,
+            ramp=[16,12,8],previous_reset=PREVIOUS_RESET,timeout_s=[600,180]),
+        inputs_sha=sha(inputs),origin_files=BASELINE,objects=objects,lean=lean,
+        code=code_hashes(),statistics=stats_plan(),coverage=inputs['shield']['coverage'])
+    verify_design(p,inputs)
+    return p
+
+def qualification(p):
+    code=sha(p['code'])
+    path='tests/qualification-'+code[:16]+'.json'
+    s=Store()
+    require(s.has(path),'run offline acceptance on this code before freezing')
+    evidence=check_sha(s.get(path),'qualification')
+    require(evidence['code_sha']==code and evidence['baseline']==p['objects'] and
+        evidence['lean']==p['lean'] and evidence['workers']==4 and evidence['real_calls']==0 and
+        evidence['synthetic']['differences']==0 and evidence['synthetic']['formal']==10904,
+        'offline acceptance mismatch')
+    return sha(evidence)
+
+def load_plan(store=None):
+    s=store or Store()
+    data=s.get('locks/A.json')
+    plan=check_sha(data,'A')
+    inputs=s.get('config/blind_index.json')
+    require(plan['inputs_sha']==sha(inputs) and plan['code']==code_hashes(),'lock A source/input drift')
+    require(plan['version']==VERSION and plan['pool']==POOL and plan['hand_off_sha']==HANDOFF==fhash(ROOT/'STAGE2_PLAN_B_HANDOFF.md'),'plan identity')
+    require(plan['origin_files']==BASELINE and plan['limits']==LIMITS and
+        plan['argv']==argv() and plan['heartbeat']==argv(True) and plan['statistics']==stats_plan(),'frozen specification')
+    for name in ('lean_env/runlean','lean_env/WorkerExact.lean','audit/stage0.json','pool/main_pool_120.jsonl'):
+        require(fhash(ROOT/name)==BASELINE[name],'environment drift '+name)
+    require(s.raw('locks/A.sha256')==(sha(s.raw('locks/A.json'))+'  A.json\n').encode(),'A file hash')
+    verify_design(plan,inputs)
+    if not s.synthetic:require(plan.get('offline_qualification')==qualification(plan),'offline evidence drift')
+    return plan,inputs
+
+def freeze(s):
+    old=verify_old()
+    inputs=prepare_inputs()
+    p=material(inputs,old,'synthetic fixture only' if s.synthetic else lean_version())
+    if not s.synthetic:p['offline_qualification']=qualification(p)
+    for path in s.files('locks/*'):
+        require(path in ('locks/A.sha256','locks/A.json','locks/B.json','locks/B_enrollment.json','locks/C.json'),'conflicting registration '+path,Amendment)
+    if s.has('locks/A.json'):
+        require(s.get('locks/A.json')==sealed(p),'existing preregistration differs',Amendment)
+        require(s.has('config/blind_index.json') and s.get('config/blind_index.json')==inputs,'missing input seal')
+    else:
+        require(not any(s.files(x+'/**/*') for x in ('calls','rounds','frozen','quota','state','locks')),'state without plan',Amendment)
+    s.put('config/blind_index.json',inputs)
+    s.put('locks/A.json',sealed(p))
+    s.write('locks/A.sha256',sha(s.raw('locks/A.json'))+'  A.json\n')
+    require(load_plan(s)==(p,inputs),'plan round trip')
+    return p
+
+def main():
+    parser=Parser(description='Offline, immutable plan A')
+    parser.add_argument('--freeze-plan',action='store_true',required=True)
+    parser.parse_args()
+    s=Store()
+    with s.lock():
+        p=freeze(s)
+        print('A object',sha(p),'file',sha(s.raw('locks/A.json')))
+        print('120 indexed, 72 slots, 36+36, repeat slots',[x['slot'] for x in p['slots'] if x['repeat']])
+        print('No dispatch. No B/C or budget initialized.')
+
+if __name__=='__main__':sys.exit(command(main))

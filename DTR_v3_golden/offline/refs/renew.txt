@@ -1,0 +1,190 @@
+%% F2933 dis
+let s := (Finset.range 2013).filter (fun n => 7 ∣ (3^(n+1)-1)/2)
+have he : {n : ℕ | n ≤ 2012 ∧ 7 ∣ (3^(n+1)-1)/2} = ↑s := by
+  ext n
+  simp only [s, Finset.mem_range, Set.mem_setOf_eq, Finset.mem_coe, Finset.mem_filter]
+  omega
+rw [he, Set.encard_coe_eq_coe_finsetCard]
+norm_num [show s.card = 335 by decide +kernel]
+%% F4005 num
+refine ⟨⟨by decide, by decide +kernel⟩, ?_⟩
+rintro n ⟨hn,h⟩
+by_contra! he
+have bad : ∀ m : Fin 797, 0 < m.val → (2^m.val + 5^m.val - m.val)%1000 ≠ 0 := by decide +kernel
+exact bad ⟨n,he⟩ hn h
+%% F4541 num
+refine ⟨⟨by decide, by decide +kernel⟩, ?_⟩
+rintro x ⟨hx,hd⟩
+by_contra! he
+have ht : (23:ℕ)^90 ∣ (2000:ℕ).factorial := dvd_trans (pow_dvd_pow 23 (by omega : 90 ≤ 6+x)) hd
+exact (by decide +kernel : ¬(23:ℕ)^90 ∣ (2000:ℕ).factorial) ht
+%% F1673 num
+have h₁ : 3^x ≤ 225 := by rw [← h]; exact Nat.le_mul_of_pos_right _ (by positivity)
+have h₂ : 5^y ≤ 225 := by rw [← h]; exact Nat.le_mul_of_pos_left _ (by positivity)
+have hx' : x < 5 := by by_contra! hi; exact absurd (le_trans (Nat.pow_le_pow_right (by decide : 0 < 3) hi) h₁) (by decide)
+have hy' : y < 4 := by by_contra! hi; exact absurd (le_trans (Nat.pow_le_pow_right (by decide : 0 < 5) hi) h₂) (by decide)
+interval_cases x <;> interval_cases y <;> norm_num at *
+%% F3067 num
+have he : {a : ℕ | a > 0 ∧ ∃ n : ℤ, (n^2 - a * n + a) = 0} = {4} := by
+  ext a
+  constructor
+  · rintro ⟨ha,n,hn⟩
+    have h : (n-1)*(a-n-1) = (1:ℤ) := by linarith
+    rcases Int.eq_one_or_neg_one_of_mul_eq_one h with h'|h'
+    · have : n = 2 := by omega
+      subst n
+      norm_num at hn
+      exact Set.mem_singleton_iff.mpr (by omega)
+    · have : n = 0 := by omega
+      subst n
+      norm_num at hn
+      omega
+  · rintro rfl
+    exact ⟨by decide, 2, by norm_num⟩
+rw [he,Set.ncard_singleton]
+%% F3585 num
+ext ⟨x,y⟩
+simp only [Set.mem_setOf_eq,Set.mem_insert_iff,Set.mem_singleton_iff,Prod.mk.injEq]
+constructor
+· rintro ⟨hx,hy,h⟩
+  have a : x < 97 := by nlinarith
+  have b : y < 97 := by nlinarith
+  have hc : ∀ u v : Fin 97, u.val^2 + v.val^2 = 9364 → (u.val = 30 ∧ v.val = 92) ∨ (u.val = 92 ∧ v.val = 30) := by decide +kernel
+  exact hc ⟨x,a⟩ ⟨y,b⟩ h
+· rintro (⟨rfl,rfl⟩ | ⟨rfl,rfl⟩) <;> decide
+%% F3773 num
+ext ⟨a,b,c⟩
+simp only [Set.mem_setOf_eq,Set.mem_singleton_iff,Prod.mk.injEq]
+constructor
+· rintro ⟨hab,hbc,h⟩
+  have ha : a < 13 := by
+    by_contra! hi
+    have he := Nat.pow_le_pow_left hi 3
+    omega
+  have hc : ∀ x y z : Fin 13, x.val ≥ y.val → y.val ≥ z.val → 1*x.val^3+9*y.val^2+9*z.val+7=1997 → x.val=10 ∧ y.val=10 ∧ z.val=10 := by decide +kernel
+  exact hc ⟨a,ha⟩ ⟨b,by omega⟩ ⟨c,by omega⟩ hab hbc h
+· rintro ⟨rfl,rfl,rfl⟩
+  decide
+%% F1793 num
+let s := ((Finset.Icc (-4:ℤ) 4) ×ˢ (Finset.Icc (-3:ℤ) 3)).filter (fun p => p.1^2 + 2*p.2^2 < 25)
+have he : {p : ℤ × ℤ | p.1^2 + 2*p.2^2 < 25} = ↑s := by
+  ext ⟨x,y⟩
+  simp only [s,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,Finset.mem_product,Finset.mem_Icc]
+  exact ⟨fun h => ⟨⟨⟨by nlinarith,by nlinarith⟩,⟨by nlinarith,by nlinarith⟩⟩,h⟩,fun h => h.2⟩
+rw [he, Set.ncard_coe_finset]
+decide +kernel
+%% F3804 num
+let s := (Finset.Icc 1 2013).filter (fun n : ℕ => n ^ n ≡ 1 [MOD 10])
+have he : {k : ℕ | 1 ≤ k ∧ k ≤ 2013 ∧ k ^ k ≡ 1 [MOD 10]} = ↑s := by
+  ext n
+  simp only [s,Finset.mem_Icc,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,and_assoc]
+rw [he,Set.ncard_coe_finset]
+decide +kernel
+%% F1301 num
+induction n using Nat.strong_induction_on with
+| h n ih =>
+  by_cases hl : n ≤ 4
+  · interval_cases n
+    · exact ⟨1,1,by norm_num⟩
+    · exact ⟨0,4,by norm_num⟩
+  obtain ⟨x,y,h⟩ := ih (n-2) (by omega) (by omega)
+  refine ⟨2*x,2*y,?_⟩
+  conv_rhs => rw [show n = n-2+2 by omega,pow_add,← h]
+  ring
+%% F2329 num
+refine ⟨by decide +kernel,?_⟩
+intro n hd
+change (2^n : ℤ) ∣ 3^512 - 1 at hd
+by_contra! hi
+have h := dvd_trans (pow_dvd_pow (2:ℤ) (by omega : 12 ≤ n)) hd
+exact (by decide +kernel : ¬ (2^12 : ℤ) ∣ 3^512 - 1) h
+%% F4831 num
+let t := Finset.Ico 1 10
+let s := (t ×ˢ (t ×ˢ t)).filter (fun p : ℕ × ℕ × ℕ => 20 ∣ p.1*p.2.1*p.2.2)
+have he : {(a,b,c) : ℕ × ℕ × ℕ | a ∈ Ico 1 10 ∧ b ∈ Ico 1 10 ∧ c ∈ Ico 1 10 ∧ 20 ∣ a * b * c} = ↑s := by
+  ext ⟨a,b,c⟩
+  simp [s,t, and_assoc]
+rw [he,Set.ncard_coe_finset]
+decide +kernel
+%% F3510 num
+let s := (Finset.Icc 10 99).filter (fun n => Even (Nat.divisors n).card)
+have he : {n : ℕ | n ∈ Finset.Icc 10 99 ∧ Even (Nat.divisors n).card} = ↑s := by
+  ext n
+  simp [s]
+rw [he,Set.ncard_coe_finset]
+decide +kernel
+%% F4929 num
+let s := (Finset.range 1998).filter (fun n => Nat.Coprime n 1547)
+have he : {n : ℕ | n < 1998 ∧ Nat.Coprime n 1547} = ↑s := by
+  ext n
+  simp [s]
+rw [he,Set.ncard_coe_finset]
+decide +kernel
+%% F1942 num
+intro a b h
+have p := congrArg (fun t : ℤ => (t:ZMod 49)) h
+push_cast at p
+have aux : ∀ u v : ZMod 49, u^3+5*v^3 ≠ 2016 := by decide +kernel
+exact aux a b p
+%% F3081 num
+let u := Nat.divisors 360
+let s := (u ×ˢ u ×ˢ u).filter (fun t => t.1 * t.2.1 * t.2.2 ∣ 360)
+have he : {(d1, d2, d3) : ℕ × ℕ × ℕ | d1 ∣ 360 ∧ d2 ∣ 360 ∧ d3 ∣ 360 ∧ d1*d2*d3 ∣ 360} = ↑s := by
+  ext ⟨a,b,c⟩
+  simp [s,u,Nat.mem_divisors,and_assoc]
+rw [he,Set.ncard_coe_finset]
+decide +kernel
+%% F1579 num
+let u := Finset.range 32
+let s := ((u ×ˢ u).filter (fun t => Nat.Prime t.1 ∧ Nat.Prime t.2 ∧ t.1 ≠ t.2 ∧ t.1^2 * t.2^2 < 1000)).image (fun t => t.1^2 * t.2^2)
+have he : {n : ℕ | ∃ p q : ℕ, p.Prime ∧ q.Prime ∧ p ≠ q ∧ n = p^2 * q^2 ∧ n < 1000} = ↑s := by
+  ext n
+  simp only [Set.mem_setOf_eq, s,u,Finset.mem_coe, Finset.mem_image, Finset.mem_filter,Finset.mem_product,Finset.mem_range]
+  constructor
+  · rintro ⟨p,q,hp,hq,hne,rfl,hl⟩
+    have h₁ := Nat.le_mul_of_pos_right (p^2) (pow_pos hq.pos 2)
+    have h₂ := Nat.le_mul_of_pos_left (q^2) (pow_pos hp.pos 2)
+    exact ⟨(p,q),⟨⟨by dsimp; nlinarith, by dsimp; nlinarith⟩,hp,hq,hne,hl⟩, rfl⟩
+  · rintro ⟨⟨a,b⟩,⟨_,ha,hb,hab,hl⟩,rfl⟩
+    exact ⟨a,b,ha,hb,hab,rfl,hl⟩
+rw [he,Set.ncard_coe_finset]
+decide +kernel
+%% F3323 num
+rintro (_|n) hn
+· omega
+let f : ℕ → ℕ × ℕ × ℕ := fun k => (3*5^n*(k+1)^(n+1), 4*5^n*(k+1)^(n+1), (5*(k+1))^2)
+have hi : Function.Injective f := by
+  intro a b h
+  have e := congrArg (fun t : ℕ × ℕ × ℕ => t.2.2) h
+  dsimp [f] at e
+  nlinarith
+apply (Set.infinite_range_of_injective hi).mono
+rintro _ ⟨k,rfl⟩
+simp only [f, Set.mem_setOf_eq]
+refine ⟨by positivity,by positivity,by positivity,?_⟩
+conv_rhs => rw [← pow_mul, mul_comm 2 (n+1), pow_mul, mul_pow, pow_succ (5:ℕ)]
+ring
+%% F3314 num
+let s := (Finset.Icc (1:ℤ) 1000).filter (fun n => n%4 ≠ 2)
+have sq : ∀ a : ℤ, (a^2)%4 = 0 ∨ (a^2)%4 = 1 := by
+  intro a
+  rw [pow_two, Int.mul_emod]
+  have h₁ : 0 ≤ a%4 := by omega
+  have h₂ : a%4 < 4 := by omega
+  interval_cases a%4 <;> decide
+have he : {n : ℤ | n ∈ Set.Icc 1 1000 ∧ ∃ a b, a^2 - b^2 = n} = ↑s := by
+  ext n
+  simp only [s, Set.mem_setOf_eq, Set.mem_Icc, Finset.mem_coe, Finset.mem_filter,Finset.mem_Icc]
+  refine and_congr_right fun _ => ⟨?_,?_⟩
+  · rintro ⟨a,b,rfl⟩
+    have := sq a
+    have := sq b
+    omega
+  · intro h
+    by_cases he : n%4=0
+    · refine ⟨n/4+1,n/4-1,?_⟩
+      linarith [show n = 4*(n/4) by omega]
+    · refine ⟨n/2+1,n/2,?_⟩
+      linarith [show n = 2*(n/2)+1 by omega]
+rw [he,Set.ncard_coe_finset]
+decide +kernel

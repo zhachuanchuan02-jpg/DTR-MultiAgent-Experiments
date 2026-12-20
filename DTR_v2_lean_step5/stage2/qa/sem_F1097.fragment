@@ -1,0 +1,11 @@
+theorem parity (a b : ℕ) : a % 2 = b % 2 ↔ Even (a + b) := by
+  rw [Nat.even_iff]
+  omega
+theorem primeSupport (S : ℕ → Prop) :
+    (∀ p : ℕ, p.Prime → p ∣ 10 → S p) ↔
+    (∀ n : ℕ, n ∣ 10 ^ 2020 → ∀ p : ℕ, p.Prime → p ∣ n → S p) := by
+  constructor
+  · intro h n hn p hp hd
+    exact h p hp (hp.dvd_of_dvd_pow (dvd_trans hd hn))
+  · intro h p hp hd
+    exact h 10 (dvd_pow_self 10 (by decide : 2020 ≠ 0)) p hp hd

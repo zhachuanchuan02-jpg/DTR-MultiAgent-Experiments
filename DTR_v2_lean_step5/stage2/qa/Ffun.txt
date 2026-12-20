@@ -1,0 +1,64 @@
+F0057 (a b : ℝ) (ha : 0 < a) (hb : a < b) : (log b - log a) / (b - a) < 1 / sqrt (a * b)
+F0060 (A : Fin 29 → Set ℕ) (hA : ∀ i j, A i = A j → i = j) (hA' : ∀ i, ∀ x > 0, {y | y ∈ A i ∧ y ≤ x}.ncard ≥ x / exp 1) : ∃ i j, i ≠ j ∧ {y | y ∈ A i ∧ y ∈ A j ∧ y ≤ 1988}.ncard > 200
+F0408 (x a : ℝ) (hx : 0 < x) (ha : 0 < a) (hxy : x ≠ 1) (hax : a ≠ 1) : deriv (fun x => logb x a) x = -log a / (x * (log x) ^ 2)
+F0410 (x y : ℝ) (hx : 0 < x) (hy : 0 < y) : log (x^4 * y) = 4 * log x + log y
+F0450 {x : ℝ} (hx : x ≠ 9) : 3 / logb 2 10 - logb 10 (x - 9) = logb 10 44 ↔ x = 101 / 11
+F0472 (t : ℝ) (ht : t ≠ 0) (z : ℝ) (hz : z = exp (1 - t ^ ((1 : ℝ) / 3) * t ^ 3)) : deriv (fun t => exp (1 - t ^ ((1 : ℝ) / 3) * t ^ 3)) t = -(10 * exp 1) / 3 * exp (-t ^ 3 * (t ^ ((1 : ℝ) / 3))) * t ^ 2 * (t ^ ((1 : ℝ) / 3))
+F0543 (x : ℝ) : sin (4 * x) ^ 2 + cos x ^ 2 = 2 * sin (4 * x) * cos x ^ 4 ↔ ∃ n : ℤ, x = π / 2 + n * π
+F0593 (x : ℝ) : tan (π/4 + x) + tan (π/4 - x) = 2 ↔ ∃ n : ℤ, x = π * n
+F0870 {x : ℝ} (hx : 1 < x) (h : logb 2 (logb 4 x) + logb 4 (logb 16 x) + logb 16 (logb 2 x) = 0) : logb 2 (logb 16 x) + logb 16 (logb 4 x) + logb 4 (logb 2 x) = -1 / 4
+F1178 (x : ℝ) : (cos x)^2 + (cos (2 * x))^2 + (cos (3 * x))^2 = 1 ↔ ∃ m : ℤ, x = π / 2 + m * π ∨ x = π / 4 + m * π / 2 ∨ x = π / 6 + m * π / 3
+F1324 (θ : ℝ) (x y : ℝ) (hx : 0 < x) (hy : 0 < y) (hθ : ∀ n : ℤ, θ ≠ π/2 * n) (h1 : sin θ / x = cos θ / y) (h2 : (cos θ)^4 / x^4 + (sin θ)^4 / y^4 = 97 * sin (2*θ) / (x^3*y + y^3*x)) : x/y + y/x = 4
+F1335 {x y : ℝ} (h₀ : Real.tan x + Real.tan y = 4) (h₁ : 1 / Real.tan x + 1 / Real.tan y = 5) : Real.tan (x + y) = 20
+F1429 (x y z : ℝ) (hx : 0 < x) (hy : 0 < y) (hz : 0 < z) (h1 : logb 2 (x * y * z - 3 + logb 5 x) = 5) (h2 : logb 3 (x * y * z - 3 + logb 5 y) = 4) (h3 : logb 4 (x * y * z - 3 + logb 5 z) = 4) : abs (logb 5 x) + abs (logb 5 y) + abs (logb 5 z) = 265
+F1438 (z w : ℂ) (hz : z^13 = w) (hw : w^11 = z) (m n : ℕ) (hmn : m.Coprime n) (hm : 0 < m) (hn : m < n) (hsin : z.im = sin (m * π / n)) : n = 71
+F1441 (x y z : ℝ) (hx : 0 < x) (hy : 0 < y) (hz : 0 < z) (hxyz : x * y * z = 10^81) (hlog : logb 10 x * logb 10 (y * z) + logb 10 y * logb 10 z = 468) : sqrt ((logb 10 x)^2 + (logb 10 y)^2 + (logb 10 z)^2) = 75
+F1465 (a b c : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (h₁ : a^(logb 3 7) = 27) (h₂ : b^(logb 7 11) = 49) (h₃ : c^(logb 11 25) = √11) : a^((logb 3 7)^2) + b^((logb 7 11)^2) + c^((logb 11 25)^2) = 469
+F1466 (x y : ℝ) (h₁ : sin x / sin y = 3) (h₂ : cos x / cos y = 1 / 2) (r : ℚ) (hr : r = sin (2 * x) / sin (2 * y) + cos (2 * x) / cos (2 * y)) : r.num + r.den = 107
+F1521 (A B C : ℝ × ℝ) (h₀ : A = (p, q)) (h₁ : B = (12, 19)) (h₂ : C = (23, 20)) (h₃ : (MeasureTheory.volume (convexHull ℝ {A, B, C})).toReal = 70) (h₄ : deriv (λ x => -5 * x + (p + q)) (midpoint ℝ B C).1 = -5) : p + q ≤ 47
+F1536 (n : ℤ) : n > 0 ∧ arctan (1 / 3) + arctan (1 / 4) + arctan (1 / 5) + arctan (1 / n) = π / 4 ↔ n = 47
+F1750 (a b : ℝ) (ha : 0 < a) (hb : 0 < b) (h1 : a * 2^b = 8) (h2 : a^b = 2) : a^(Real.logb 2 a) * 2^(b^2) = 128
+F1815 (x y z : ℝ) (hx : 1 < x) (hy : 1 < y) (hz : 1 < z) (h₁ : x ^ logb y z = 2) (h₂ : y ^ logb z x = 4) (h₃ : z ^ logb x y = 8) : logb x y = Real.sqrt 3
+F2070 (x : ℝ) (h : Real.sin (1 + Real.cos x ^ 2 + Real.sin x ^ 4) = 13 / 14) : Real.cos (1 + Real.sin x ^ 2 + Real.cos x ^ 4) = -3 * Real.sqrt 3 / 14
+F2130 (a b c : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (h : logb a b + logb b c + logb c a = 0) : (logb a b)^3 + (logb b c)^3 + (logb c a)^3 = 3
+F2219 {x : ℝ} (hx : x > 1) (h : logb 2 (logb 4 x) + logb 4 (logb 16 x) + logb 16 (logb 2 x) = 0) : logb 2 (logb 16 x) + logb 16 (logb 4 x) + logb 4 (logb 2 x) = -1 / 4
+F2382 {a : ℚ} (ha : 0 < a ∧ a < 1) (h : Real.cos (3 * Real.pi * a) + 2 * Real.cos (2 * Real.pi * a) = 0) : a = 2 / 3
+F2511 (x : ℝ) (hx : 0 ≤ x) : deriv (fun x => -4 * x ^ (sqrt (5 * x))) x = -(4 * sqrt 5 / sqrt x + 2 * sqrt 5 * log x / sqrt x) * x ^ (sqrt 5 * sqrt x)
+F2537 {θ : ℝ} (h : Real.tan θ = Real.sqrt (x ^ 2 - 1)) : 1 / Real.cos θ + Real.tan θ = x + Real.sqrt (x ^ 2 - 1)
+F2557 (x y : ℝ) (hx : 0 < x) (hy : 0 < y) : logb 4 ((x * y) ^ ((1 : ℝ) / 3) / 64) = -3 + (1 / 3) * logb 4 x + (1 / 3) * logb 4 y
+F2571 (x : ℝ) : (cosh x + sinh x = exp x) ∧ (cosh x - sinh x = exp (-x))
+F2679 (y : ℝ) (hy : 0 < y ∧ y ≠ 1) : log (y * sqrt (y / (1 - y))) = 3 / 2 * log y - 1 / 2 * log (1 - y)
+F2713 (x : ℝ) : 2 * ((sin x)^6 + (cos x)^6) - 3 * ((sin x)^4 + (cos x)^4) = -1
+F2735 (x : ℝ) : tan x + tan (π / 4 + x) = -2 ↔ ∃ n : ℤ, x = -π / 3 + π * n ∨ x = π / 3 + n * π
+F2771 {θ : ℝ} (x : ℝ) (hx : x = sin θ) : cot (arcsin x) = sqrt (1 - x ^ 2) / x
+F2823 {α : ℝ} {n : ℕ} (hn : n ≠ 1) (hsin : sin α ≠ 0) : (X^2 - 2*X*cos α + 1) ∣ (X^n * sin α - X*sin (n*α) + sin ((n-1)*α))
+F2879 {a x y : ℝ} (ha : 0 < a ∧ a < 1) (hxy : x^2 + y = 0) : logb a (a^x + a^y) ≤ logb a 2 + 1 / 8
+F3110 (x y z : ℝ) (hx : 1 < x) (hy : 1 < y) (hz : 1 < z) (h₁ : x ^ logb y z = 2) (h₂ : y ^ logb z x = 4) (h₃ : z ^ logb x y = 8) : logb x y = sqrt 3
+F3185 (a b c : ℝ) (ha : a = 14) (hb : b = 48) (hc : c = 50) : (1/2) * a * b * sin (arccos ((a^2 + b^2 - c^2)/(2*a*b))) = 336
+F3236 {a x : ℝ} (ha : 1 < a) (hx : 1 < x) (h1 : logb a (logb a (logb a 2) + logb a 24 - 128) = 128) (h2 : logb a (logb a x) = 256) : x % 1000 = 896
+F3262 (r : ℝ) (hr : r = tan (π / 12)) (a b c : ℕ) (ha : a > 0) (hb : b > 0) (hc : c > 0) (hdiv : ¬∃ p, p.Prime ∧ p ^ 2 ∣ c) (hsum : 12 * π * r ^ 2 = π * (a - b * sqrt c)) : a + b + c = 135
+F3265 (x : ℝ) (r : ℚ) (h₁ : 1 / cos x + tan x = 22 / 7) (h₂ : 1 / sin x + cot x = r) : r.num + r.den = 44
+F3317 (a b c : ℕ) (apos : 0 < a) (bpos : 0 < b) (cpos : 0 < c) (hinc : a < b ∧ b < c) (hge : ∃ r : ℚ, b = a * r ∧ c = b * r) (hdiff : ∃ m : ℕ, m^2 = b - a) (hlog : logb 6 a + logb 6 b + logb 6 c = 6) : a + b + c = 111
+F3318 {x : ℝ} (hx : x > 0) (hx2 : logb 8 x > 0) (h : logb 2 (logb 8 x) = logb 8 (logb 2 x)) : (logb 2 x) ^ 2 = 27
+F3338 {a b : ℝ} (ha : 0 < a) (hb : 0 < b) (h1 : logb 8 a + logb 4 (b ^ 2) = 5) (h2 : logb 8 b + logb 4 (a ^ 2) = 7) : a * b = 512
+F3339 {x₁ x₂ y₁ y₂ : ℝ} (hx₁ : 0 < x₁) (hy₁ : 0 < y₁) (hx₂ : 0 < x₂) (hy₂ : 0 < y₂) (h₁ : logb 225 x₁ + logb 64 y₁ = 4) (h₂ : logb x₁ 225 - logb y₁ 64 = 1) (h₃ : logb 225 x₂ + logb 64 y₂ = 4) (h₄ : logb x₂ 225 - logb y₂ 64 = 1) : logb 30 (x₁ * y₁ * x₂ * y₂) = 12
+F3348 {x y : ℝ} (htan : tan x + tan y = 25) (hcot : cot x + cot y = 30) : tan (x + y) = 150
+F3368 (x y z : ℝ) (hx : 1 < x) (hy : 1 < y) (hz : 1 < z) (w : ℝ) (hw : 0 < w) (h₁ : logb x w = 24) (h₂ : logb y w = 40) (h₃ : logb (x * y * z) w = 12) : logb z w = 60
+F3950 {a t : ℝ} (ha : 0 < a ∧ a ≠ 1) : logb a t + logb (2 * a) t = log (2 * a ^ 2) / log (2 * a) ↔ t = a
+F3988 (x : ℝ) (hx : logb (2^x) 3^20 = logb (2^(x + 3)) 3^2020) : ∃ m n : ℕ, x = m / n ∧ Nat.Coprime m n ∧ m + n = 103
+F4004 (x b : ℝ) (hx : x > 1) (hb : 2 ≤ b) (h1 : 3 * logb b (sqrt x * log x) = 56) (h2 : logb (log x) x = 54) : b = 216
+F4050 (l₁ l₂ h : ℝ) (hl₁ : l₁ = log 3) (hl₂ : l₂ = log 192) (hh : h = log 16) (p q : ℕ) (hp : p > 0) (hq : q > 0) (hperim : l₁ + l₂ + 2 * sqrt ((l₂ - l₁)^2 / 4 + h^2) = log (2 ^ p * 3 ^ q)) : p + q = 18
+F4067 (b n : ℝ) (hb : 0 < b ∧ b ≠ 1) (hn : 0 < n) (h₁ : √(logb b n) = logb b (√n)) (h₂ : b * logb b n = logb b (b * n)) (j k : ℕ) (hjk : j.Coprime k) (hn' : n = j/k) : j + k = 881
+F4822 (x y z : ℝ) (h₀ : x + y + z = 1) (h₁ : arctan x + arctan y + arctan z = π / 4) : ∀ n > 0, x ^ (2 * n + 1) + y ^ (2 * n + 1) + z ^ (2 * n + 1) = 1
+F4961 (x y : ℝ) (hy : 0 ≤ y ∧ y ≤ Real.pi / 2) (h₁ : x + Real.sin y = 2008) (h₂ : x + 2008 * Real.cos y = 2007) : x + y = 2007 + Real.pi / 2
+F5346 {x : ℝ} (hx : 0 < x) : (logb 10 x)^2 - ⌊logb 10 x⌋ - 2 = 0 ↔ logb 10 x = -1 ∧ x = 1 / 10 ∨ logb 10 x = sqrt 3 ∧ x = 10 ^ sqrt 3 ∨ logb 10 x = 2 ∧ x = 100
+F5372 {a b : ℝ} (ha : logb 2 a + a - 3 = 0) (hb : 2 ^ b + b - 3 = 0) : a + b = 3 ∧ logb 2 a + 2 ^ b = 3
+F5399 (α β : ℝ) (hsin : sin α + sin β = 3 / 5) (hcos : cos α + cos β = 4 / 5) : cos (α - β) = -1 / 2 ∧ sin (α + β) = 24 / 25
+F5411 {x1 x2 : ℝ} (hx : x1^2 + 6 * x1 + 7 = 0 ∧ x2^2 + 6 * x2 + 7 = 0) (hx12 : x1 ≠ x2) : arctan x1 + arctan x2 = -3 * π / 4
+F5440 {a b c : ℝ} (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (h : 2 * b = a + c) : 0 < arccos ((a ^ 2 + c ^ 2 - b ^ 2) / (2 * a * c)) ∧ arccos ((a ^ 2 + c ^ 2 - b ^ 2) / (2 * a * c)) ≤ π / 3
+F5449 (a b c : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (h : 2 * log (a ^ 2 + b ^ 2 - c ^ 2) = log 2 + 2 * log a + 2 * log b) (h1 : (a ^ 2 + b ^ 2 - c ^ 2) ^ 2 = 2 * a ^ 2 * b ^ 2) : arccos ((a ^ 2 + b ^ 2 - c ^ 2) / (2 * a * b)) = π / 4
+F5452 {a b c : ℝ} (h₀ : 0 < a ∧ 0 < b ∧ 0 < c) (h₁ : b = 2 * (7 * sqrt 3 / 3) * sin (60 * π / 180)) (h₂ : (1 / 2) * a * c * sin (60 * π / 180) = 10 * sqrt 3) (h₃ : a^2 + c^2 - 2 * a * c * cos (60 * π / 180) = b^2) : a = 5 ∧ b = 7 ∧ c = 8
+F5472 (x₁ x₂ : ℝ) (hx₁ : x₁^2 - 6 * x₁ + 7 = 0) (hx₂ : x₂^2 - 6 * x₂ + 7 = 0) : arctan x₁ + arctan x₂ = 3 * π / 4
+F5479 {a b : ℝ} (hab : (a + 1) * (b + 1) = 2) : arctan a + arctan b = π / 4 ∨ arctan a + arctan b = -3 * π / 4
+F5483 {a b c : ℝ} (ha : a = sin (-1)) (hb : b = cos (-1)) (hc : c = tan (-1)) : c < a ∧ a < b
+F5540 {α : ℚ} (hcos : ∃ q : ℚ, cos (α * π) = q) : cos (α * π) = 0 ∨ cos (α * π) = 1 / 2 ∨ cos (α * π) = -1 / 2 ∨ cos (α * π) = 1 ∨ cos (α * π) = -1

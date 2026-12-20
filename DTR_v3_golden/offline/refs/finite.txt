@@ -1,0 +1,35 @@
+%% F1264 dis
+let s := (Finset.univ : Finset (Fin 5 → Fin 5)).filter (fun f => ∀ x, f (f x) = f x)
+have he : {f : Fin 5 → Fin 5 | ∀ x, f (f x) = f x} = (s : Set _) := by
+  ext f
+  simp [s]
+rw [he,Set.ncard_coe_finset]
+decide +kernel
+%% F1120 dis
+let s := (Finset.Icc 1 10).powerset.filter (fun A => ∀ x ∈ A, ∀ y ∈ A, x ≠ y → x+y ≠ 11)
+have he : {A : Finset ℕ | A ⊆ Finset.Icc 1 10 ∧ ∀ x ∈ A, ∀ y ∈ A, x ≠ y → x+y ≠ 11} = (s : Set _) := by
+  ext A
+  simp only [s,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,Finset.mem_powerset]
+rw [he,Set.ncard_coe_finset]
+decide +kernel
+%% F3975 dis
+let s := (Finset.Icc 1 10).powerset.filter (fun A => (A.filter (fun i => i+1 ∈ A)).card = 1)
+have he : {A : Finset ℕ | A ⊆ Finset.Icc 1 10 ∧ ∃! x, x ∈ A ∧ x+1 ∈ A} = (s : Set _) := by
+  ext A
+  simp only [s,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,Finset.mem_powerset,Finset.card_eq_one_iff_existsUnique]
+rw [he,Set.ncard_coe_finset]
+decide +kernel
+%% F1864 dis
+let s := (Finset.univ : Finset ((Fin 3 → Bool) → Bool)).filter (fun f => ∀ a b : Fin 3 → Bool, (∀ i, a i ≥ b i) → f a ≥ f b)
+have he : {f : (Fin 3 → Bool) → Bool | ∀ a b : Fin 3 → Bool, (∀ i : Fin 3, a i ≥ b i) → f a ≥ f b} = (s : Set _) := by
+  ext f
+  simp only [s,Set.mem_setOf_eq,Finset.mem_coe,Finset.mem_filter,Finset.mem_univ,true_and]
+rw [he,Set.ncard_coe_finset]
+decide +kernel
+%% F4028 dis
+let s := (Finset.univ : Finset (Fin 5 → Fin 5)).filter (fun f => ∀ x, f (f x) = f (f (f x)))
+have he : {f : Fin 5 → Fin 5 | ∀ x, f (f x) = f (f (f x))} = (s : Set _) := by
+  ext f
+  simp [s]
+rw [he,Set.ncard_coe_finset]
+decide +kernel

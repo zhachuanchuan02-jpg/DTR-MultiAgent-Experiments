@@ -1,0 +1,37 @@
+{
+  "started_at": "2026-12-15T13:01:20.121079+00:00",
+  "elapsed_ns": 1164499917,
+  "argv": [
+    "codex",
+    "exec",
+    "-m",
+    "gpt-6.3-astra",
+    "-c",
+    "model_reasoning_effort=\"low\"",
+    "--ephemeral",
+    "--ignore-user-config",
+    "--ignore-rules",
+    "--skip-git-repo-check",
+    "--json",
+    "-s",
+    "read-only",
+    "-C",
+    "/Users/chen/cc随手做/DTR_v3_golden/probe_astra63_low/empty_cwd",
+    "-"
+  ],
+  "prompt": "Do not use any tools, shell, commands, files, network, MCP or Lean. This is a formatting smoke test only. Reply directly in plain text with exactly the following five lines and nothing else:\n<STRATEGY>direct</STRATEGY>\n<NEW_FACT>NONE</NEW_FACT>\n<LEMMA_NAME>NONE</LEMMA_NAME>\n<LEMMA_PROOF>NONE</LEMMA_PROOF>\n<PROOF>trivial</PROOF>",
+  "exit_code": 1,
+  "stderr": "WARNING: proceeding, even though we could not create PATH aliases: Operation not permitted (os error 1)\nError: failed to initialize in-process app-server client: Operation not permitted (os error 1)\n",
+  "events": [],
+  "errors": [],
+  "tool_events": [],
+  "unknown": [],
+  "usage": {
+    "input_tokens": null,
+    "cached_input_tokens": null,
+    "output_tokens": null,
+    "reasoning_output_tokens": null
+  },
+  "exact_format": false,
+  "passed": false
+}

@@ -1,0 +1,160 @@
+F0003 (n : ℕ) : ∑ k in Finset.Icc 1 n, (Nat.divisors k).card = ∑ k in Finset.Icc 1 n, ⌊(n / k : ℝ)⌋
+F0006 (p : ℕ) (hp : Nat.Prime p) (h : 3 ≤ p) : p ∣ ∑ k in Finset.Icc 1 (p - 1), k^(k^2 - k + 1)
+F0007 (n : ℕ) (hn : 2 < n) : n ∣ ∑ i ∈ Finset.Icc 1 n, if Nat.Coprime i n then i^3 else 0
+F0027 (S : Finset ℕ) (hS : S = Finset.Icc 1 100) (B : Finset ℕ) (hB : B ⊆ S) (n : ℕ) (hn : n = B.card) : 2 ≤ n ∧ n ≤ 100 → ∃ i ∈ B, ∃ j ∈ B, 0 < i - j ∧ i - j < 100 / (n - 1)
+F0028 (k : ℕ) (hk : 0 < k) : ∃ s1 s2 : Finset ℕ, s1 ∪ s2 = Finset.Icc 0 (2^(k + 1) - 1) ∧ s1 ∩ s2 = ∅ ∧ (∀ m ∈ Finset.Icc 1 k, ∑ i ∈ s1, i^m = ∑ i ∈ s2, i^m)
+F0040 (n : ℕ) (hn : n > 0) : ∑ k in Finset.Icc 0 n, 2 ^ k * Nat.choose n k * Nat.choose (n - k) ⌊(n - k) / 2⌋₊ = Nat.choose (2 * n + 1) n
+F0072 (s1 s2 : Finset ℕ) (h₀ : s1 ∪ s2 = {1, 2, 3, 4, 5}) (h₁ : s1 ∩ s2 = ∅) : ∃ m ∈ s1, ∃ n ∈ s1, |(m : ℤ) - n| = m ∨ |(m : ℤ) - n| = n ∨ ∃ m ∈ s2, ∃ n ∈ s2, |(m : ℤ) - n| = m ∨ |(m : ℤ) - n| = n
+F0076 (A : Finset.Icc 1 30 → Set ℕ) (hA : ∀ i, A i ⊆ Finset.Icc 1 2010 ∧ (A i).ncard ≥ 335) : ∃ i j, i ≠ j ∧ i < j ∧ (A i ∩ A j).ncard ≥ 47
+F0087 (M : Finset ℕ) (hM : M.card = 48) (hM1 : ∀ m ∈ M, ∀ p ∈ Nat.primeFactors m, p ≤ 30) : ∃ w x y z : ℕ, w ∈ M ∧ x ∈ M ∧ y ∈ M ∧ z ∈ M ∧ w ≠ x ∧ w ≠ y ∧ w ≠ z ∧ x ≠ y ∧ x ≠ z ∧ y ≠ z ∧ IsSquare (w * x * y * z)
+F0092 {n : ℕ} (hn : 1 ≤ n) : ∑ k in Finset.Icc 0 ⌊(n - 1) / 2⌋₊, (-1 : ℤ)^k * Nat.choose (n + 1) k * Nat.choose (2 * n - 2 * k - 1) n = (n * (n + 1)) / 2
+F0093 (n : ℕ) (hn : n > 0) : ∑ i in Finset.Icc 0 n, Nat.choose (2 * n + 1) (2 * i) * Nat.choose (2 * i) i * 2^(2 * n - 2 * i + 1) = Nat.choose (4 * n + 2) (2 * n + 1)
+F0108 (n : ℕ) (hn : n > 0) : ∃ a b, a > 0 ∧ b > 0 ∧ a - b = n ∧ (Nat.primeFactors a).card = (Nat.primeFactors b).card
+F0116 (n : ℕ) (hn : n ≥ 4) (a : Finset ℕ) (ha : a ⊆ Finset.Ico 1 (2 * n)) (hdist : a.card = n) : ∃ t ⊆ a, ∑ i ∈ t, i ≡ 0 [ZMOD 2 * n]
+F0129 (n : ℕ) (hn : 0 < n) : ∃ k, ∀ i ∈ Finset.range n, ∃ m, 1 < m ∧ m^2 ∣ (k + i)
+F0146 (n : ℕ) (hn : n > 0) : Nat.gcd (Nat.factorial n + 1) (Nat.factorial (n + 1) + 1) = 1
+F0148 (n : ℕ) (hn : 2 ≤ n) : ∃ s : Finset ℕ, s.card = n ∧ (∀ m ∈ s, 0 < m) ∧ (∀ x ∈ s, ∀ y ∈ s, x ≠ y → Nat.Coprime x y) ∧ (∀ t ⊆ s, 2 ≤ t.card ∧ t.card ≤ n → ¬Prime (∑ m ∈ t, m))
+F0149 (n : ℕ) (hn : n ≥ 2) (A : Finset ℕ) (hA : A.card = n) (hA1 : ∀ x ∈ A, x > 0) : ∃ B ⊆ A, B.card > n / 3 ∧ ∀ x ∈ B, ∀ y ∈ B, x + y ∉ B
+F0152 {n : ℕ} (hn : 2 ≤ n) : ∃ s : Finset ℕ, s.card = n ∧ (∀ x ∈ s, 0 < x) ∧ (∀ x ∈ s, ∀ y ∈ s, x ≠ y → (x + y) ∣ ∏ z ∈ s, z)
+F0154 (k : ℕ) (hk : Odd k ∧ k ≥ 1) (n : ℕ) (hn : 0 < n) : ¬(n + 2) ∣ ∑ i in Finset.Icc 1 n, i^k
+F0162 (S : Set (ℤ × ℤ)) (hS : S.Nonempty) (v : Finset (ℤ × ℤ)) (hv : ∀ x ∈ v, x ≠ 0) (h : ∀ p ∈ S, {q : ℤ × ℤ | q ∈ S ∧ ∃ x ∈ v, q = p + x}.ncard > {q : ℤ × ℤ | q ∉ S ∧ ∃ x ∈ v, q = p + x}.ncard) : Infinite S
+F0165 (n : ℕ) (hn : n > 0) (h : ∀ s : Finset ℕ, s ⊆ Finset.Icc 1 1988 ∧ s.card = n → ∃ a d : ℕ, a ∈ s ∧ d ≠ 0 ∧ {x | ∃ k : ℕ, x = a + d * k ∧ x ∈ s}.encard = 29) : n > 1788
+F0219 (S : Finset ℕ) (hS : ∀ x ∈ S, Nat.Prime x) (hS1 : ∑ x ∈ S, x = 27 * S.card) : S.max = 139
+F0233 (k : ℕ) (hk : 0 < k ∧ k < 202) : k ∈ ({1, 100, 101, 201} : Set ℕ) ↔ ∃ n : ℕ, 0 < n ∧ ∑ i in Finset.Icc 1 k, (i * n / 202 : ℝ) % 1 = k / 2
+F0356 (x : ℝ) : (∑' n : ℕ, (1 / (x - 3)^(2*n - 1) - 1 / (x - 2)^(2*n - 1))) = (x - 3) / ((x - 3)^2 - 1) - (x - 2) / ((x - 2)^2 - 1)
+F0362 (x : ℝ) : ∑' n : ℕ, x^(4 * n - 3) / (4 * n - 3) = (log ((abs (x + 1)) / (abs (x - 1))) / 4) + (arctan x / 2)
+F0387 (m : ℕ) (hm : 2 ≤ m) : (∀ n, m / 3 ≤ n ∧ n ≤ m / 2 → n ∣ Nat.choose n (m - 2 * n)) ↔ Nat.Prime m
+F0538 {n : ℕ} (hn : n > 1) (P : Polynomial ℝ) : (∀ x : ℝ, ∏ i ∈ Finset.Icc 1 n, P.eval (x ^ i) = P.eval (x ^ ((n * (n + 1)) / 2))) ↔ (∃ k : ℕ, P = X ^ k ∧ Even n) ∨ (∃ k : ℕ, P = -X ^ k ∧ Odd n)
+F0687 (n : ℕ) (hn : 0 < n) : (∑ i in Finset.Icc 1 n, (1 / (2 * i - 1))) / (n + 1) ≥ (∑ i in Finset.Icc 1 n, (1 / (2 * i))) / n
+F0719 (a b : ℝ) (ha : 0 < a) (hb : 0 < b) (n : ℕ) (hn : 2 ≤ n) : ∑ i ∈ Finset.Icc 1 n, (1 / (a + i * b)) < n / sqrt (a * (a + n * b))
+F0726 (n : ℕ) (hn : 0 < n) : ∑ j in Finset.Icc 1 n, (2 * j + 1) / (j ^ 2 : ℝ) > n * ((n + 1) ^ (2 / n) - 1)
+F0781 (n : ℕ) (hn : 1 < n) (S : Finset (Finset ℕ)) (hS : S.card = Nat.choose (2 * n) n / 2) (hS1 : ∀ s ∈ S, s ⊆ Finset.Icc 1 (2 * n) ∧ s.card = n) : ∃ A ∈ S, ∃ B ∈ S, A ≠ B ∧ (A ∩ B).card ≤ 1
+F0838 (θ : ℝ) (hcos : cos θ = 1 / 5) : ∑' n : ℕ, cos (n * θ) / 2 ^ n = 6 / 7
+F0875 {n : ℕ} (hn : n ≠ 0) (h : (n ^ 2).divisors.card / n.divisors.card = 3) : (n ^ 7).divisors.card / n.divisors.card = 29
+F0917 (a : ℝ) (ha : 0 < a) (n : ℕ) (hn : 1 ≤ n) : a ^ n / ∑ i ∈ Finset.range (2 * n + 1), a ^ i < 1 / (2 * n)
+F0963 (s : Finset ℚ) (h₀ : ∀ x ∈ s, ∃ n : ℕ, 0 < n ∧ x = 1 / n) (h₁ : ∑ x ∈ s, x ≤ 99 + 1 / 2) : ∃ t : Finset (Finset ℚ), t.card ≤ 100 ∧ (∀ u ∈ t, ∑ x ∈ u, x ≤ 1)
+F0974 {x : ℝ} {n : ℕ} : ∑ k in Finset.range (n + 1), Nat.choose n k * (tan (x / 2))^(2*k) * (1 + 2^k / (1 - tan (x / 2)^2)^k) = 1 / cos (x / 2)^(2*n) + 1 / cos x^n
+F0980 {n : ℕ} (hn : n ≥ 1) (hnpow : ∃ k : ℕ, ∑ d in n.divisors, d = 2^k) : ∃ m : ℕ, n.divisors.card = 2^m
+F1052 (s : Finset ℕ) (h₁ : s.card = 1008) (h₂ : ∀ n ∈ s, 1 ≤ n ∧ n ≤ 2014) : (∃ a ∈ s, ∃ b ∈ s, ∃ c ∈ s, Nat.gcd a b ∣ c) ∧ (∃ a ∈ s, ∃ b ∈ s, ∃ c ∈ s, ¬Nat.gcd a b ∣ c)
+F1064 (n : ℤ) (hn : 0 < n) (s : Finset ℤ) (hs : s.card = 2 * n + 1) (h : ∀ x ∈ s, -2 * n + 1 ≤ x ∧ x ≤ 2 * n - 1) : ∃ x ∈ s, ∃ y ∈ s, ∃ z ∈ s, x ≠ y ∧ y ≠ z ∧ z ≠ x ∧ x + y + z = 0
+F1068 (X : Finset ℕ) (hX : ∀ x ∈ X, x > 0) (hX1 : X.card ≥ 2) (hX2 : ∀ a ∈ X, ∀ b ∈ X, a > b → (b ^ 2 / (a - b)) ∈ X) : ∃ a, X = {a, 2 * a}
+F1084 (P : Finset (ℝ × ℝ)) (hP : P.card = 4) (hP1 : ∀ p ∈ P, p.1^2 + p.2^2 = 36) (hP2 : ∀ p ∈ P, p.2 = p.1^2 - 7) : ∑ p ∈ P, p.1^2 = 26
+F1090 (n : ℕ) : (∑ i ∈ Finset.Icc 1 n, (Nat.digits 10 i).sum = 10000 ↔ n = 799)
+F1097 (s : Finset ℕ) (h₀ : s ⊆ (10 ^ 2020).divisors) (h₁ : s.card = 5) : ∃ m ∈ s, ∃ n ∈ s, m ≠ n ∧ IsSquare (m * n)
+F1115 (s : Finset ℕ) (hs : s ⊆ (Nat.divisors (10^2020)) ∧ s.card = 5) : ∃ m ∈ s, ∃ n ∈ s, m ≠ n ∧ IsSquare (m * n)
+F1127 (m n : ℕ) (hm : 2 ≤ m) (hn : 2 ≤ n) (h : ∀ a ∈ Finset.Icc 1 n, a ^ n ≡ 1 [MOD m]) : Nat.Prime m ∧ n = m - 1
+F1194 {n : ℕ} {S : Finset ℕ} (hn : 3 ≤ n) (hS : S.card = n - 1) (hS' : ∃ a ∈ S, ∃ b ∈ S, a ≠ b ∧ ¬(n ∣ a - b)) : ∃ T ⊆ S, T ≠ ∅ ∧ n ∣ ∑ t ∈ T, t
+F1200 {f : Polynomial ℤ} (hf : f.degree > 0) : ∃ n : ℤ, (Nat.primeFactors (f.eval n).natAbs).card ≥ 2004
+F1224 {n : ℕ} (hn : n > 0) (h : ∑ d in n.divisors.erase n, d + n.divisors.card = n) : ∃ m, n = 2 * m ^ 2
+F1279 (m : ℕ) (hm : 0 < m) (A : Finset ℕ) (hA : A ⊆ Finset.Icc 0 (5 ^ m)) (hA1 : A.card = 4 * m + 1) : ∃ a ∈ A, ∃ b ∈ A, ∃ c ∈ A, a < b ∧ b < c ∧ c + 2 * a > 3 * b
+F1283 (k : ℕ) (hk : 0 < k) : ∀ N, ∃ n : ℕ, n > N ∧ (n.primeFactors.card = k) ∧ (∀ a b : ℕ, 0 < a → 0 < b → n = a + b → ¬(n.divisors.card ∣ (a ^ 2 + b ^ 2).divisors.card))
+F1309 (m n : ℕ) (A : Finset ℕ) (hA : A ⊆ Finset.Icc 1 n) (hA' : ∀ a ∈ A, ∀ b ∈ A, a + b ≤ n → a + b ∈ A) (hA'' : A.card = m) : (∑ a ∈ A, a) / m ≥ (n + 1) / 2
+F1332 (n : ℕ) (hn : 0 < n) : ∃ s : Finset ℕ, s ⊆ Finset.Icc 1 (2^n) ∧ s.card ≥ 2^(n - 1) + n ∧ ∀ x ∈ s, ∀ y ∈ s, x ≠ y → ¬(x + y ∣ x * y)
+F1387 (p q : ℕ) (hp : p.Prime) (hq : q.Prime) (hne : p ≠ q) : ∑ k ∈ Finset.range q, ⌊(k * p / q : ℝ)⌋ = ((p - 1) * (q - 1)) / 2
+F1495 (S : Set ℝ) (hS : S = {x : ℝ | ∃ a b c : ℕ, x = (a * 100 + b * 10 + c) / 999 ∧ a ≠ b ∧ a ≠ c ∧ b ≠ c}) : ∑ᶠ x ∈ S, x = 360
+F1517 (n : ℕ) (hn : n ≥ 6) (h : {s : Finset (Fin n) | s.card = 6}.ncard = 6 * {s : Finset (Fin n) | s.card = 3}.ncard) : n = 13
+F1518 (A : Finset ℕ) (hA : A = {1, 2, 3, 4, 5, 6, 7}) : ((Finset.univ : Finset (A → A)).filter (fun f => ∃ c, ∀ x, f (f x) = c)).card % 1000 = 399
+F1531 (S : Finset ℕ) (hS : S = {n : ℕ | n ∈ Finset.Icc 1 (2^40) ∧ (Nat.digits 2 n).sum = 2}) (p q : ℕ) (hp : p > 0) (hq : q > 0) (hrelprime : Nat.Coprime p q) (hprob : (p : ℚ) / q = (S.filter (fun n => 9 ∣ n)).card / S.card) : p + q = 913
+F1540 (n : ℕ) (hn : 1 ≤ n) : (∀ S ⊆ Finset.Icc 4 n, S.card = 10 → ∃ a ∈ S, ∃ b ∈ S, ∃ c ∈ S, a ≠ b ∧ b ≠ c ∧ c ≠ a ∧ a + b > c ∧ b + c > a ∧ c + a > b ∧ (1/2) * a * b * sin (arccos ((a^2 + b^2 - c^2)/(2*a*b))) > 0) ↔ n ≤ 253
+F1554 (S : Finset ℝ) (hS : ∀ x ∈ S, ∀ y ∈ S, x ≠ y) (hS1 : (S.sum id + 1) / (S.card + 1) = (S.sum id) / S.card - 13) (hS2 : (S.sum id + 2001) / (S.card + 1) = (S.sum id) / S.card + 27) : (S.sum id) / S.card = 651
+F1732 {A B : Finset ℕ} (h₀ : A ∪ B = Finset.Icc 1 9) (h₁ : A ∩ B = ∅) : ∃ x ∈ A, ∃ y ∈ A, ∃ z ∈ A, x + z = 2 * y ∨ ∃ x ∈ B, ∃ y ∈ B, ∃ z ∈ B, x + z = 2 * y
+F1734 (A : Finset ℕ) (hA : ∀ x ∈ A, ∀ y ∈ A, |(x : ℤ) - y| ≥ x * y / 25) (hA' : ∀ x ∈ A, x > 0) : A.card ≤ 9
+F1749 (E : Finset ℕ) (G : Finset ℕ) (hE : E = Finset.Icc 1 200) (hG : G ⊆ E) (hG1 : ∀ x ∈ G, ∀ y ∈ G, x ≠ y → x + y ≠ 201) (hG2 : ∑ x ∈ G, x = 10080) : 4 ∣ {x | Odd x ∧ x ∈ G}.ncard ∧ ∃ c, ∑ x ∈ G, x^2 = c
+F1752 {n : ℕ} (hn : n ≠ 0) : Nat.totient n = n * ∏ i ∈ n.primeFactors, (1 - (1 : ℚ)/i)
+F1764 (n m k : ℕ) (h₀ : m ≥ n) (h₁ : ∑ i in Finset.Icc 1 n, i = m * k) : ∃ s : Finset (Finset ℕ), s.card = k ∧ ∀ t ∈ s, ∑ i in t, i = m
+F1774 {A : Set ℕ} (hA : Infinite A) (hA' : ∀ a ∈ A, a.primeFactors.card ≤ 1990) : ∃ B : Set ℕ, Infinite B ∧ B ⊆ A ∧ ∃ k : ℕ, ∀ m ∈ B, ∀ n ∈ B, m ≠ n → Nat.gcd m n = k
+F1784 (A : Finset.Icc 1 30 → Set ℕ) (hA : ∀ i, A i ⊆ Finset.Icc 1 2003 ∧ (A i).ncard ≥ 660) : ∃ i j, i ≠ j ∧ (A i ∩ A j).ncard ≥ 203
+F1787 {p : ℕ} (hp : Nat.Prime p) (hp1 : 5 ≤ p) : (Set.ncard {x | x ∈ Finset.Icc 1 (p-1) ∧ ¬(x^(p-1) ≡ 1 [MOD p^2])}) ≥ (p-1)/2
+F1794 {n : ℕ} (hn : 15 ≤ n) (A B : Finset ℕ) (hA : A ⊂ Finset.Icc 1 n) (hB : B ⊂ Finset.Icc 1 n) (hAB : A ∩ B = ∅) (hAUB : A ∪ B = Finset.Icc 1 n) : ∃ m ∈ A, ∃ p ∈ A, m ≠ p ∧ IsSquare (m + p) ∨ ∃ m ∈ B, ∃ p ∈ B, m ≠ p ∧ IsSquare (m + p)
+F1809 (n m : ℕ) (hnm : n ≥ m ∧ m ≥ 1) : ∑ k in Finset.Icc m n, (1/k^2 + 1/k^3 : ℝ) ≥ m * (∑ k in Finset.Icc m n, 1/k^2 : ℝ)^2
+F1825 (s : Set ℝ) (hs : s = {t : ℝ | ∃ x y : ℝ, t = x ^ 2 + y ^ 2 ∧ x ^ 3 = 3 * x + y ∧ y ^ 3 = 3 * y + x}) : ∑ᶠ x ∈ s, x = 15
+F1850 {a r : ℚ} (hr : r ≠ 0) (h₀ : ∑' n : ℕ, a * r ^ n = 10) (h₁ : ∑' n : ℕ, (a + 4) * r ^ n = 15) : r = 1 / 5
+F1961 (n : ℕ) (hn : 2 ≤ n) : ∃ S : Finset ℤ, S.card = n ∧ ∀ a ∈ S, ∀ b ∈ S, a ≠ b → (a - b)^2 ∣ a * b
+F1966 (t : ℝ) (p : ℝ) (ht : t = 2016) (hp : p = log 2) : ∑' k : ℕ, ((1 - ∑ n in Finset.range k, exp (-t) * t ^ n / Nat.factorial n) * (1 - p) ^ (k - 1) * p) = 1 - (1 / 2) ^ 2016
+F2017 {n : ℕ} (hn : 0 < n) (a : Fin n → ℂ) (h : ∀ I : Finset (Fin n), I ≠ ∅ → ‖∏ j ∈ I, (1 + a j) - 1‖ ≤ 1 / 2) : ∑ j : Fin n, ‖a j‖ ≤ 3
+F2054 (n : ℕ) (hn : 0 < n) : n * ((n + 1) ^ ((1 : ℝ) / n) - 1) ≤ ∑ i ∈ Finset.Icc 1 n, (1 : ℝ) / i ∧ ∑ i ∈ Finset.Icc 1 n, (1 : ℝ) / i ≤ n - (n - 1) * (1 / n) ^ ((1 : ℝ) / (n - 1))
+F2167 {n : ℕ} (hn : n > 1) : ∃ s : Finset ℕ, (∀ m ∈ s, ∀ p ∈ Nat.primeFactors m, p = 2 ∨ p = 3) ∧ (∀ m ∈ s, ∀ n ∈ s, m ≠ n → ¬(m ∣ n)) ∧ n = ∑ m ∈ s, m
+F2170 (S : Set ℕ) (hs : S = {n : ℕ | 0 < n ∧ (Nat.totient n) * (Nat.divisors n).card ≥ sqrt ((n ^ 3) / 3)}) : Finite S
+F2289 {x y : ℝ} (hx : -1 < x) (hy : x < y) (hxy : y < 1) (G G' : ℝ) (hG : G = ∑' n : ℕ, x * y ^ n) (hG' : G' = ∑' n : ℕ, y * x ^ n) (hGG' : G = G') : x + y = 1
+F2333 (m n : ℕ) (hm : m > 0) (hn : n > 0) (h : m^2 = ∑ i in Finset.Icc 1 n, factorial i) : (m = 1 ∧ n = 1) ∨ (m = 3 ∧ n = 3)
+F2376 (n : ℕ) (hn : 0 < n) (A : Finset ℝ) (hA : A.card = 2^n ∧ ∀ a ∈ A, 0 < a) : ∃ B ⊆ A, B.card = n + 1 ∧ ∀ x ∈ B, ∀ y ∈ B, x ≠ y → ¬(x + y ∈ A)
+F2381 (k : ℕ) (hk : 0 < k) : ∀ N, ∃ n : ℕ, n > N ∧ (Nat.primeFactors n).card = k ∧ ∀ a b : ℕ, 0 < a → 0 < b → a + b = n → ¬(divisors n).card ∣ (divisors (a ^ 2 + b ^ 2)).card
+F2385 (a b : ℤ) (ha : a > 0) (hb : b ≠ 0) (h : ∃ n, ∀ i ∈ Finset.range 3, (∃ k : ℤ, (n + i) ^ 5 + a = b * k)) : b ∣ 22
+F2397 (p : ℕ) (hp : p.Prime) : ((3^p + 4^p + 5^p + 9^p - 98).divisors.card ≤ 6) ↔ p = 2 ∨ p = 3 ∨ p = 5
+F2403 (n : ℕ) (hn : 0 < n) (x : ℝ) (hx : 1 ≤ x) (h : ∀ i ∈ Finset.Icc (n + 1) (4 * n), ∃ m : ℕ, 0 < m ∧ m^2 = ⌊x^i⌋) : ∃ m : ℕ, 0 < m ∧ m^2 = ⌊x⌋
+F2435 (n : ℕ) (hn : 0 < n) : (∃ f g : Finset.Icc 1 n → Finset.Icc 1 n, ∀ x, (f (g x) = x ∧ g (f x) ≠ x) ∨ (g (f x) = x ∧ f (g x) ≠ x)) ↔ Even n
+F2446 {n : ℕ} (hn : n > 1) : ¬∃ x : ℚ, ∑ i ∈ Finset.range (n + 1), x ^ i / (i ! : ℚ) = 0
+F2480 (blue green : Finset ℝ) (h₀ : blue.card = 400) (h₁ : green.card = 200) : ∃ x y, x < y ∧ (blue.filter (fun z => x < z ∧ z < y)).card = 200 ∧ (green.filter (fun z => x < z ∧ z < y)).card = 100
+F2500 (w1 w2 : Finset ℕ) (hw1 : w1 ⊆ Finset.Icc 1 200 ∧ w1.card = 100) (hw2 : w2 ⊆ Finset.Icc 1 200 ∧ w2.card = 100) : ∃ x y : Finset ℕ, x ⊆ w1 ∧ x.card = 50 ∧ y ⊆ w2 ∧ y.card = 50 ∧ ∑ i ∈ x, i = ∑ i ∈ y, i
+F2691 (x : ℝ) (hx : |x| < 1) : ∑' n : ℕ, (3 * n * x^(3 * n - 1)) = 3 * x^2 / (1 - x^3)^2
+F2696 {n : ℕ} (P : Polynomial ℝ) (hP : P.degree = n) (hP1 : ∀ k ∈ Finset.range (n + 1), P.eval (k : ℝ) = k / (k + 1)) : P.eval (n + 1 : ℝ) = ((-1) ^ (n + 1) + (n + 1)) / (n + 2)
+F2742 {S : Finset ℕ} (hS : ∀ m ∈ S, ∀ n ∈ S, ∃ k, m + n = 2 ^ k) : S.card ≤ 2
+F2816 (α : ℝ) (n : ℕ) : ∑ k in Finset.range (n + 1), (1 / 3)^k * sin (3^k * α)^3 = 3 / 4 * sin α - 1 / (4 * 3^n) * sin (3^(n + 1) * α)
+F2889 (n : ℕ) (hn : n > 0) (h : ∃ k, ∑ d in n.divisors, d = 2 ^ k) : ∃ m, n.divisors.card = 2 ^ m
+F2899 (s : Finset ℕ) (h₀ : s ⊆ Finset.Icc 1 100) (h₁ : s.card = 11) : ∃ a ∈ s, ∃ b ∈ s, a ≠ b ∧ (a / b : ℚ) ≤ 3 / 2
+F2900 (n : ℕ) (s : Finset ℕ) (h₀ : s ⊆ Finset.Icc 1 (2 * n)) (h₁ : s.card = n + 1) : ∃ a ∈ s, ∃ b ∈ s, a ≠ b ∧ Nat.Coprime a b
+F2936 (S : Finset ℕ) (hS : S.card = 9) (hS1 : ∀ n ∈ S, ∀ p ∈ Nat.primeFactors n, p ≤ 3) : ∃ x ∈ S, ∃ y ∈ S, ∃ z ∈ S, x ≠ y ∧ y ≠ z ∧ z ≠ x ∧ ∃ k, x * y * z = k ^ 3
+F3149 {S : Finset ℕ} (hS : S = Finset.Icc 1 (Nat.factorial 2023)) : (S.filter (fun n => Nat.gcd (n^n + 50) (n + 1) = 1)).card / S.card = 265 / 357
+F3156 (θ : ℝ) (n : ℕ) (hθ : 0 < θ ∧ θ < π) (hn : 0 < n) : ∑ k ∈ Finset.Icc 1 n, sin (k * θ) / k > 0
+F3212 (C1 C2 : Set (ℝ × ℝ)) (C1_def : C1 = {(x, y) | x ^ 2 + y ^ 2 = 36}) (C2_def : C2 = {(x, y) | y = x ^ 2 - 7}) (s : Finset (ℝ × ℝ)) (hs : s = C1 ∩ C2) : s.card = 4 ∧ ∑ i ∈ s, (i.1 ^ 2) = 26
+F3224 {a r : ℚ} (hr : r ≠ 0) (h1 : ∑ i in Finset.range 2011, a * r ^ i = 200) (h2 : ∑ i in Finset.range 4022, a * r ^ i = 380) : ∑ i in Finset.range 6033, a * r ^ i = 542
+F3260 (n : ℕ) (hn : n = 2^31 * 3^19) : ((n^2).divisors.filter (fun x => x < n ∧ ¬n ∣ x)).card = 589
+F3276 (n : ℕ) (hn : 0 < n) : ∑ k in Finset.Icc 1 (n ^ 2), (Real.sqrt k) % 1 ≤ (n ^ 2 - 1) / 2
+F3315 (n : ℕ) (hn : 0 < n) : ∏ i ∈ Finset.range n, (2 * i + 1) / (2 * (i + 1)) < 1 / sqrt (3 * n)
+F3325 (n : ℕ) (hn : 3 ≤ n) : ∃ m, ∃ s : Finset ℕ, s.card = n ∧ m^3 = ∑ i ∈ s, i^3
+F3362 (s : Finset ℝ) (hs : s = {x : ℝ | x ^ 2 + 18 * x + 30 = 2 * sqrt (x ^ 2 + 18 * x + 45)}) : ∏ᶠ x ∈ s, x = 20
+F3425 (α : ℝ) : (∀ n : ℕ, 0 < n → ∃ k : ℤ, ∑ i ∈ Finset.Icc 1 n, ⌊i * α⌋ = k * n) ↔ ∃ m : ℤ, α = 2 * m
+F3428 (n : ℕ) (hn : n ≠ 0) (h : ∃ m, ∑ d in n.divisors, d = 2 ^ m) : ∃ k, n.divisors.card = 2 ^ k
+F3494 (n : ℕ) (h₀ : 0 < n) (h₁ : ∀ k ∈ Finset.Icc 1 9, Nat.digits 10 (k * n) = List.reverse (Nat.digits 10 (k * n))) : ∀ d ∈ Nat.digits 10 n, d = 0 ∨ d = 1
+F3658 (n : ℕ) (hn : 2 ≤ n) : ∑ k in Finset.Icc 2 n, (1 / ((2 * k).factorial : ℝ) ^ (1 / (k : ℝ))) ≥ (n - 1) / (2 * n + 2)
+F3704 {n : ℕ} {P : Polynomial ℝ} (hP : P.degree = n) (hP' : ∀ k ∈ Finset.range (n + 1), P.eval (k : ℝ) = 1 / Nat.choose (n + 1) k) : if Even n then P.eval (n + 1 : ℝ) = 1 else P.eval (n + 1 : ℝ) = 0
+F3712 {p q : ℕ} (hpq : p.Coprime q) (h : ∑ i ∈ Finset.range 1319, (-1 : ℤ)^i / ((i + 1) : ℚ) = p / q) : 1979 ∣ p
+F3763 (P : Polynomial ℤ) (hP : ∀ n ∈ Finset.Icc 1 1998, ∃ k ∈ Finset.Icc 100 999, P.eval n = k) : ¬∃ x : ℤ, P.eval x = 0
+F3784 {a b z : ℝ} (n : ℕ) : (z + a) ^ n = z ^ n + a * ∑ k ∈ Finset.Icc 1 n, Nat.choose n k * (a - k * b) ^ (k - 1) * (z + k * b) ^ (n - k)
+F3800 {k : ℕ} (hk : 14 ≤ k) (pk : ℕ) (hpk : pk.Prime ∧ pk < k) (hpk1 : 3 * k / 4 ≤ pk) (n : ℕ) (hn : ¬n.Prime) : (n = 2 * pk → ¬(n ∣ (Nat.factorial (n - k)))) ∧ (n > 2 * pk → n ∣ (Nat.factorial (n - k)))
+F3830 {P : Polynomial ℝ} (hP : P.degree = 2008) (hP1 : P.coeff 2008 = 1) (hP2 : ∀ k ∈ Finset.range 2008, P.eval (k : ℝ) = 2007 - k) : P.eval 2008 = factorial 2008 - 1
+F3874 (n : ℕ) : ∑ i ∈ Finset.Icc 1 (n - 1), i * (i + 1) = (n - 1) * n * (n + 1) / 3
+F3905 {u v : ℝ} (hu : ∑ i ∈ Finset.range 8, u^(i+1) + 10 * u^9 = 8) (hv : ∑ i ∈ Finset.range 10, v^(i+1) + 10 * v^11 = 8) : v > u
+F3906 (k : ℤ) : (∀ N : ℕ, ∃ n : ℕ, n > N ∧ ¬(n + k) ∣ Nat.choose (2 * n) n) ↔ k ≠ 1
+F3962 (t : ℕ) (ht : t ∈ Finset.Icc 1 6) : t^2 - 14 * t + 200 = 160 ↔ t = 4
+F3967 (S : Set ℝ) (hs : S = {x | ∃ y z, x * y + 4 * z = 60 ∧ y * z + 4 * x = 60 ∧ z * x + 4 * y = 60}) : ∑ᶠ x ∈ S, x^2 = 273
+F3971 (a d : ℤ) (h₀ : a > 0) (h₁ : d > 0) (h₂ : ∑ i ∈ Finset.range 6, (a + d * i) = 990) (h₃ : (a + d * 5) = 2 * (a + d * 0)) : (a + d * 5) = 220
+F4127 {n : ℕ} (hn : n > 2) : ∑' p : ℕ × ℕ, (if (p.1 < p.2 ∧ p.2 ≤ n ∧ Nat.Coprime p.1 p.2 ∧ p.1 + p.2 > n) then (1 : ℚ)/(p.1*p.2) else 0) = 1/2
+F4147 (m n p : ℕ) (hm : Odd m) (hn : Odd n) (hp : Odd p) (hpos : m > 0 ∧ n > 0 ∧ p > 0) : n ∣ ∑ k in Finset.Icc 1 ((n - 1)^p), k^m
+F4247 (S : Finset ℕ) (hS : ∀ x ∈ S, x > 0) (hS' : {p : ℕ × ℕ | p.1 ∈ S ∧ p.2 ∈ S ∧ ∃ k, k^2 = p.1 * p.2}.encard = 2023) : ∃ T ⊆ S, T.card ≥ 4 ∧ ∀ x ∈ T, ∀ y ∈ T, x ≠ y → ¬∃ k, k^2 = x * y
+F4320 (p q n : ℕ) (hp : p.Prime) (hq : q.Prime) (hn : Even n ∧ n > 2) : ∑ i ∈ Finset.range (n + 1), p ^ i = q ^ 2 + q + 1 ↔ (p = 2 ∧ q = 5 ∧ n = 4)
+F4329 (s : Finset ℤ) : (s.card = 9 → ∃ a ∈ s, ∃ b ∈ s, ∃ c ∈ s, ∃ d ∈ s, 20 ∣ a + b - c - d) ∧ (s.card = 8 → ¬∃ a ∈ s, ∃ b ∈ s, ∃ c ∈ s, ∃ d ∈ s, 20 ∣ a + b - c - d)
+F4451 (p : ℕ) (hp : Odd p ∧ Nat.Prime p) : ∀ k ∈ Finset.Icc 1 p, p ∣ ((2^(p !) - 1) / (2 ^ k - 1))
+F4462 (x y : ℤ) (h : ∃ c, ∀ i ∈ Finset.Icc 1 3, (i = 1 → (2 + x = c)) ∧ (i = 2 → (x + y = c)) ∧ (i = 3 → (y + 5 = c))) : x - y = 3
+F4467 {N : ℕ} (A : Finset (ZMod (N^2))) : ∃ B : Finset (ZMod (N^2)), B.card = A.card ∧ {x : ZMod (N^2) | ∃ a ∈ A, ∃ b ∈ B, x = a + b}.ncard ≥ (N^2)/2
+F4481 {n : ℕ} (hn : n ≥ 3) : n ∣ Nat.factorial (n - 2) ↔ ¬Prime n ∧ n ≥ 6
+F4546 (n : ℕ) : n > 0 ∧ ¬∃ k, ∀ i ∈ Finset.range n, ¬Nat.Prime (k + i) ∧ k < n ! ↔ n = 1 ∨ n = 2 ∨ n = 3 ∨ n = 4
+F4572 (a b c : ℕ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (hord : a < b ∧ b < c) (n : ℕ) : ∃ x ∈ Finset.Icc n (n + 2 * c - 1), ∃ y ∈ Finset.Icc n (n + 2 * c - 1), ∃ z ∈ Finset.Icc n (n + 2 * c - 1), x ≠ y ∧ y ≠ z ∧ z ≠ x ∧ a * b * c ∣ x * y * z
+F4588 (x y : ℝ) (h : x + y = 1) (m n : ℕ) : x ^ (m + 1) * ∑ j in Finset.range (n + 1), Nat.choose (m + j) j * y ^ j + y ^ (n + 1) * ∑ i in Finset.range (m + 1), Nat.choose (n + i) i * x ^ i = 1
+F4672 (n : ℕ) : (2 ^ n * ∏ k ∈ Finset.Icc 1 n, sin (k * π / (2 * n + 1))) = sqrt (2 * n + 1)
+F4712 (n : ℕ) (hn : 0 < n) : |∑ k in Finset.Icc 1 n, (-1 : ℝ)^k * (n / k) % 1| ≤ 3 * sqrt n
+F4717 (n : ℕ) : (∑ i in Finset.Icc 1 n, ∑ j in Finset.Icc 1 n, Int.floor ((i * j : ℝ) / (n + 1)) = (n ^ 2 * (n - 1)) / 4) ↔ Nat.Prime (n + 1)
+F4722 (A B : Finset ℕ) (hA : A.card ≥ 2) (hB : B.card ≥ 2) (S : Finset ℕ) (hS : S.card = A.card + B.card - 1) (hS1 : ∀ s ∈ S, ∃ a ∈ A, ∃ b ∈ B, s = a * b) : ∃ x ∈ S, ∃ y ∈ S, ∃ z ∈ S, x ≠ y ∧ y ≠ z ∧ z ≠ x ∧ x ∣ y * z
+F4841 (S : Finset ℕ) (hS : ∀ n, n ∈ S ↔ n ∣ (n ^ 2 + n + 2)) : ∑ᶠ n ∈ S, n = 3
+F4870 (n : ℕ) (hn : 0 < n) : ∃ C : ℝ, ∀ A : Finset ℕ, A ⊆ Finset.Icc 1 n ∧ A.card ≥ C * sqrt n → ∃ a ∈ A, ∃ b ∈ A, a ≠ b ∧ ∃ i : ℤ, 0 < i ∧ a - b = ⌊i * sqrt 2⌋
+F4873 (s : Set ℝ) (hs : s = {x | ∃ y, x * y = 1 ∧ x + y = 3}) : ∑ᶠ x ∈ s, x = 3
+F4924 (x y : ℝ) (hx : -1 < x) (hy : x < y ∧ y < 1) (G G' : ℝ) (hG : G = ∑' n : ℕ, x * y ^ n) (hG' : G' = ∑' n : ℕ, y * x ^ n) (hG1 : G = G') : x + y = 1
+F4931 (n : ℕ) (x y : ℝ) (hxpos : 0 < x) (hypos : 0 < y) (hsum : x ^ n + y ^ n = 1) : (∑ k in Finset.Icc 1 n, (1 + x ^ (2 * k)) / (1 + x ^ (4 * k))) * (∑ k in Finset.Icc 1 n, (1 + y ^ (2 * k)) / (1 + y ^ (4 * k))) < 1 / ((1 - x) * (1 - y))
+F4935 {n : ℕ} (hn : 0 < n) (x y : ℝ) (hx : 0 < x) (hy : 0 < y) (hxy : x ^ n + y ^ n = 1) : ((∑ k in Finset.Icc 1 n, (1 + x ^ (2 * k)) / (1 + x ^ (4 * k))) * (∑ k in Finset.Icc 1 n, (1 + y ^ (2 * k)) / (1 + y ^ (4 * k)))) < 1 / ((1 - x) * (1 - y))
+F4953 {P : Polynomial ℤ} (hP : P.degree = 2008) (hP1 : P.coeff 2008 = 1) (hP2 : ∀ x ∈ Finset.range 2008, P.eval (x : ℤ) = 2007 - x) : P.eval 2008 = factorial 2008 - 1
+F4998 (n : ℕ) (A : Finset ℕ) (hA : A ⊆ Finset.Icc 0 (5^n)) (hA1 : A.card = 4 * n + 2) : ∃ a ∈ A, ∃ b ∈ A, ∃ c ∈ A, a < b ∧ b < c ∧ c + 2 * a > 3 * b
+F5018 {A : Finset ℤ} {m : ℕ} (hm : 2 ≤ m) (B : ℕ → Finset ℤ) (hB : ∀ i ∈ Finset.range m, B i ⊆ A ∧ ∑ x ∈ B i, x = m ^ (i + 1)) (hB' : ∀ i ∈ Finset.range m, B i ≠ ∅) : m / 2 ≤ A.card
+F5034 (a b p : ℕ) (hpos : 1 ≤ a ∧ 1 ≤ b ∧ 1 ≤ p) (hp : Nat.Prime p) : a^p = Nat.factorial b + p ↔ (a = 2 ∧ b = 1 ∧ p = 2) ∨ (a = 3 ∧ b = 2 ∧ p = 3)
+F5063 {n : ℕ} (hn : 1 < n) : (Finset.sum (Nat.divisors n) id) * (n.totient) ≤ n ^ 2 - 1 ∧ ((Finset.sum (Nat.divisors n) id) * (n.totient) = n ^ 2 - 1 ↔ n = 2 ∨ n = 3)
+F5071 (n : ℕ) (npos : 1 ≤ n) : ∑ d ∈ Nat.divisors n, Nat.totient d = n
+F5077 (E : Finset ℝ) (hE : ∀ x : ℝ, x > 0 → Set.ncard {y | y ∈ E ∧ y > x} = Set.ncard {y | y ∈ E ∧ y < 1 / x}) (hE1 : ∀ x ∈ E, x > 0) : ∏ x ∈ E, x = 1
+F5079 (n : ℕ) (hn : 0 < n) : ∑ d in (n.divisors : Set ℕ), ArithmeticFunction.moebius d / (d : ℚ) = (n.totient : ℚ) / n
+F5095 (n : ℕ) (hn : n > 0) : (∑ k in Finset.Icc 1 n, Nat.totient k) = (3 * n^2 + 5) / 8 ↔ n = 1 ∨ n = 3 ∨ n = 5
+F5136 {P : Polynomial ℤ} (hP : ∀ n ∈ Finset.range 7, P.coeff n = 1 ∨ P.coeff n = -1) (hP2 : P.eval 2 = 27) : P.eval 3 = 439
+F5179 {B C : Finset ℕ} (h₀ : B ∪ C = Finset.Icc 1 10) (h₁ : ∏ x ∈ C, x = ∑ x ∈ B, x) : (B = {1, 2, 3, 4, 5, 8, 9, 10} ∧ C = {6, 7}) ∨ (B = {2, 3, 5, 6, 7, 8, 9} ∧ C = {1, 4, 10}) ∨ (B = {4, 5, 6, 8, 9, 10} ∧ C = {1, 2, 3, 7})
+F5203 (n k : ℕ) (h₀ : 0 < n) (h₁ : 0 < k) : {x | x ∈ Finset.Icc 1 n ∧ k ∣ x}.ncard = ⌊(n / k : ℝ)⌋
+F5223 (n : ℕ) (hn : n ≥ 6) : Nat.choose n 6 * Nat.choose 6 2 * Nat.choose 4 2 * Nat.choose 2 2 / 6 = Nat.factorial n / (48 * Nat.factorial (n - 6))
+F5270 (n : ℕ) : {A : Finset ℕ | A ⊆ Finset.Icc 1 n ∧ A.Nonempty ∧ ∀ x ∈ A, ∀ y ∈ A, x ≠ y → ¬(x + 1 = y)}.ncard = (Nat.fib (n + 1) - 1)
+F5301 (x : ℝ) : ∑' n : ℕ, (-1 : ℝ) ^ ⌊2 ^ n * x⌋ / 2 ^ n = 1 + 2 * ⌊x⌋ - 2 * x
+F5309 (A B C : Finset ℕ) (h₀ : A.card = 100) (h₁ : B.card = 100) (h₂ : (2 ^ 100 + 2 ^ 100 + 2 ^ C.card) = 2 ^ (A ∪ B ∪ C).card) : (A ∩ B ∩ C).card ≥ 97
+F5333 (k : ℕ) : (∃ A B : Finset ℕ, A ∪ B = Finset.Icc 1990 (1990 + k) ∧ A ∩ B = ∅ ∧ ∑ x ∈ A, x = ∑ x ∈ B, x) ↔ (∃ m : ℕ, k = 4 * m + 3) ∨ (∃ m : ℕ, k = 4 * m ∧ m ≥ 23)

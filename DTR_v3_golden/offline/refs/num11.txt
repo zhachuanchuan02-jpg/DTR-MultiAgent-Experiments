@@ -1,0 +1,118 @@
+%% F5285 num
+refine ⟨⟨48,6,by decide,by decide,by decide,by decide⟩,?_⟩
+rintro z ⟨x,y,hz,h1,h2,h3⟩
+by_contra! hu
+have hl : 44 ≤ x := by omega
+have ht : x ≤ 52 := by omega
+interval_cases x <;> omega
+%% F4471 num
+refine ⟨⟨by decide,119,by decide,by decide⟩,?_⟩
+rintro n ⟨hn,k,rfl,hd⟩
+have h1 : 7 ∣ k := (show Nat.Prime 7 by decide).dvd_of_dvd_pow (dvd_trans (by decide : 7 ∣ 2023) hd)
+have h2 : 17 ∣ k := (show Nat.Prime 17 by decide).dvd_of_dvd_pow (dvd_trans (by decide : 17 ∣ 2023) hd)
+have hp : 0 < k := by by_contra! h;rw [show k=0 by omega] at hn;norm_num at hn
+have hl : 119 ≤ k := by omega
+nlinarith
+%% F1448 num
+have aux (n : ℕ) (hn : 10 ≤ n) : ∃ k : ℕ, 2*a n +90=n*(n+1)+99*k := by
+  induction n,hn using Nat.le_induction with
+  | base => exact ⟨0,by rw [ha0]⟩
+  | succ n hn ih =>
+    obtain ⟨k,hk⟩ := ih
+    refine ⟨k+2*a n,?_⟩
+    rw [han (n+1) (by omega),Nat.add_sub_cancel]
+    linarith
+refine ⟨⟨by decide,?_⟩,?_⟩
+· obtain ⟨k,hk⟩ := aux 45 (by decide)
+  norm_num at hk
+  omega
+· rintro n ⟨hn,hd⟩
+  by_contra! hu
+  obtain ⟨k,hk⟩ := aux n (by omega)
+  interval_cases n <;> norm_num at hk <;> omega
+%% F2094 num
+constructor
+· intro m hm
+  have ht : 5*m^3 ≤ m^5 := by
+    rw [show m^5=m^2*m^3 by ring]
+    exact Nat.mul_le_mul_right _ (by nlinarith)
+  have h : m^5 - 5*m^3 + 4*m = Nat.ascFactorial (m-2) 5 := by
+    norm_num [Nat.ascFactorial]
+    zify [ht,show 2 ≤ m by omega]
+    ring
+  rw [h]
+  exact Nat.factorial_dvd_ascFactorial (m-2) 5
+· intro k hk
+  have hd : k ∣ 120 := Nat.dvd_gcd (hk 5 (by decide)) (Nat.dvd_gcd (hk 6 (by decide)) (hk 10 (by decide)))
+  exact Nat.le_of_dvd (by decide) hd
+%% F1253 dis
+constructor
+· let f (m : ℕ) : Fin 11 := ⟨Nat.log 2 m % 11,by omega⟩
+  refine ⟨f,?_⟩
+  intro a ha b hb hne hd h
+  obtain ⟨ha',ha''⟩ := Finset.mem_Icc.mp ha
+  obtain ⟨hb',hb''⟩ := Finset.mem_Icc.mp hb
+  have ba : Nat.log 2 a < 11 := Nat.log_lt_of_lt_pow' (by decide) (by norm_num;omega)
+  have bb : Nat.log 2 b < 11 := Nat.log_lt_of_lt_pow' (by decide) (by norm_num;omega)
+  have hs := congrArg Fin.val h
+  change Nat.log 2 a % 11 = Nat.log 2 b % 11 at hs
+  rw [Nat.mod_eq_of_lt ba,Nat.mod_eq_of_lt bb] at hs
+  have ht := Nat.lt_pow_succ_log_self (show 1<2 by decide) b
+  rw [← hs,pow_succ] at ht
+  have hc := Nat.pow_log_le_self 2 (show a ≠ 0 by omega)
+  obtain ⟨q,hq⟩ := hd
+  have : 2 ≤ q := by by_contra! hu;interval_cases q <;> norm_num at hq <;> omega
+  nlinarith
+· rintro n ⟨f,hf⟩
+  have hm (i : Fin 11) : 2^i.val ∈ Finset.Icc 1 2023 := by
+    rw [Finset.mem_Icc]
+    exact ⟨Nat.one_le_pow _ _ (by decide),le_trans (Nat.pow_le_pow_right (by decide : 0<2) (show i.val≤10 by omega)) (by decide)⟩
+  have hi : Function.Injective (fun i : Fin 11 => f (2^i.val)) := by
+    intro i j h
+    rcases lt_trichotomy i.val j.val with he|he|he
+    · exact (hf _ (hm i) _ (hm j) (ne_of_lt (Nat.pow_lt_pow_right (by decide) he)) (pow_dvd_pow _ he.le) h).elim
+    · exact Fin.ext he
+    · exact (hf _ (hm j) _ (hm i) (ne_of_lt (Nat.pow_lt_pow_right (by decide) he)) (pow_dvd_pow _ he.le) h.symm).elim
+  simpa using Fintype.card_le_of_injective _ hi
+%% F3341 num
+refine ⟨⟨by decide,by decide,by decide +kernel⟩,?_⟩
+rintro n ⟨hn,⟨k,rfl⟩,hd⟩
+by_contra! hl
+have hh : ∀ i : Fin 592, 0 < i.val → ¬(∀ d ∈ Nat.digits 10 (15*i.val),d=8 ∨ d=0) := by decide +kernel
+exact hh ⟨k,by omega⟩ (by change 0 < k;omega) hd
+%% F0971 num
+ext d
+simp only [Set.mem_setOf_eq,Set.mem_singleton_iff]
+constructor
+· rintro ⟨hd,ht,k,hk⟩
+  let g := n.gcd k
+  let a := n/g
+  let b := k/g
+  have hg : 0 < g := Nat.gcd_pos_of_pos_left k hn
+  have ha : a*g=n := Nat.div_mul_cancel (Nat.gcd_dvd_left _ _)
+  have hb : b*g=k := Nat.div_mul_cancel (Nat.gcd_dvd_right _ _)
+  have hco : Nat.Coprime a b := Nat.coprime_div_gcd_div_gcd hg
+  have hl : a<b := by
+    by_contra! hn'
+    have hg := Nat.mul_le_mul_right g hn'
+    nlinarith
+  let e := b^2-a^2
+  have he : e*g^2 = d := by
+    unfold e
+    rw [Nat.sub_mul,← mul_pow,← mul_pow,ha,hb,hk];omega
+  have h1 : e ∣ 3*a^2 := by
+    apply (mul_dvd_mul_iff_right (show g^2≠0 by positivity)).mp
+    rw [he,mul_assoc,← mul_pow,ha];exact ht
+  have h2 : Nat.Coprime e (a^2) := by
+    have hh : Nat.Coprime (a^2) (b^2) := (hco.pow_left 2).pow_right 2
+    have : Nat.Coprime (a^2) (a^2+e) := by rw [show a^2+e=b^2 by unfold e;have := Nat.pow_le_pow_left hl.le 2;omega];exact hh
+    rw [add_comm,Nat.coprime_add_self_right] at this
+    exact this.symm
+  have h3 : e ∣ 3 := h2.dvd_of_dvd_mul_right h1
+  have h4 := Nat.le_of_dvd (by decide : 0<3) h3
+  have ha' : 0<a := Nat.pos_of_ne_zero (by intro hx;rw [hx,zero_mul] at ha;exact (Nat.ne_of_gt hn) ha.symm)
+  have hb' : b^2≤a^2+3 := by unfold e at h4;omega
+  have ht' : a=1 ∧ b=2 := by constructor <;> nlinarith
+  rw [← he,← ha,ht'.1,one_mul,show e=3 by unfold e;rw [ht'.1,ht'.2];rfl]
+· rintro rfl
+  exact ⟨Nat.succ_le_of_lt (by positivity),dvd_refl _,2*n,by ring⟩

@@ -1,0 +1,13 @@
+id,a,b,exact,grouped,a_class,b_class
+F0137,L13,L23,0,0,adj,index
+F0137,L13,L32,0,1,adj,adj
+F0137,L23,L32,0,0,index,adj
+F2634,L14,L21,0,0,ground,factor
+F2634,L14,L24,0,0,ground,factor
+F2634,L14,L34,0,0,ground,factor
+F2634,L21,L24,0,1,factor,factor
+F2634,L21,L34,0,1,factor,factor
+F2634,L24,L34,0,1,factor,factor
+M017,L23,L32,0,0,product,monotone
+M017,L23,L33,0,0,product,cast
+M017,L32,L33,0,0,monotone,cast

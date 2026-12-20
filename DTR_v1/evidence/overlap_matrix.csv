@@ -1,0 +1,28 @@
+key,class,source,unit,trigger,frozen_state,dose,fixed_N,model,private_history,shared_state,roles,cost_axis,endpoint,coverage_or_gap,reading,locator
+Gao1,A2,Gao v1,席位,跨局形成,同队同任务,单席,是,同底座,删除伙伴笔记/交换/空白,任务不变,角色匹配,形成及测试局数,任务分与协调成本,已有安慰剂与选择性遗忘,第3至4节,https://arxiv.org/abs/2609.05279v1
+Gao2,A2,Gao v2,席位,团队形成后,笔记冻结,单席,同一配置内,同与异模型,自有/外来/空白,同一评测表,分角色,每局步数与笔记上限,任务分和通信效率,形成成绩选择接收队且新人收到提示,第3至4节及附录,https://arxiv.org/abs/2609.05279v2
+Cah,A2,Cahyono,二人,形成第二次相互接受,每模型15条,0/1/2,是,同与异模型,保留/清空/分项删除,双方历史随处理变,固定名称,后续局数,相互接受率,高重合同源分叉及三档但非求解,表1至4和代码数据,https://arxiv.org/abs/2610.39660v1
+Raf,A2,Raffi,二人,利润达标,14/36,0/1/2,是,同模型及跨模型,按席位清笔记,市场记录另行控制,只换B或全体,相同轮数种子与输出上限,标准化利润和价格,A0 A1 A5与本设想处理同构,正文代码112分支,https://github.com/Caracal51/llm-collusion-replacement
+Relic,A2,Du et al.,八席,迁移新目标,同工作与种子,整队重建,是,GPT-5.6 Terra,重建个人包,文本规则或执行绑定,功能角色,调度步和token,行为正确率,附录B.4明确提出部分更替但表25是新整队,正文与四项附录及入口,https://arxiv.org/abs/2609.32965v2
+Atf,A2待核,Atf & Lewis,10至100,惯例收敛,182个群体是否逐臂同一随机流待核,受影响比例具体值待核,待核,GPT-4.1 mini,全删或部分,待核,待核,待核,惯例保留,不得主张首个扫比例,会议摘要,https://conf.researchr.org/details/cascon-2026/cascontechnical-papers2026/1/Evaluating-Convention-Resilience-in-LLM-Based-Agentic-Systems-under-Memory-Disruption
+RR,B待核,Replace or Repair?,执行者,停滞,摘要明示同快照,上下文乘建议,待核,同执行者,重建,交接包,待核,摘要称固定,多环境任务,重合失败分叉和交互识别,索引摘要,https://openreview.net/forum?id=rBf29ZC7f7
+AMSp,B,ASRI prover,多队,提出候选或被拒,档案回溯,每候选新四人,系统总数变化,GPT-6.1 Sol,新队,探索者接收结论,探索证明评审,不同美元上限,模型审查且答对,候选与证明必须分离,源码日志与复算,https://github.com/agent-sciences/agent-management-science-results/tree/01d0d184fbe47448c908afdca060dee4e1374b6a/prover
+AMSg,B,ASRI groupthink,八人,按步,配种子,读频0/25/100%,是,Qwen3.5-9B,Python工作文件,阅读同伴,同任务,额外轮次,同错同对,通信共同提高两种一致性,重计配对,https://github.com/agent-sciences/agent-management-science-results/tree/01d0d184fbe47448c908afdca060dee4e1374b6a/groupthink
+Lyu,B,Lyu et al.,单体与外派,长程进展慢,同代码,续跑/新会话链/多体,否,多代GPT,清对话,保留仓库,委派,钱和时间,测试分,清历史可解释提速,图5及相关附录,https://arxiv.org/abs/2611.33893v1
+GCJR,B,Li et al.,事件,受控失败,同图,单事件与组合,四人,Qwen2.5及仿真,消息替换,干净参照,固定,重放次数,极小修复集,同源枚举但有干净消息,表I至III,https://arxiv.org/abs/2608.29228v2
+MAS,B,MASFly,执行角色,Watcher诊断,工作流内,在线选择,可变,Qwen3,新代理,继承流程,可重配,监督成本分解,任务成功,替换与纠错捆绑,第5页表2至8,https://aclanthology.org/2026.emnlp-main.187/
+Mesh,B,MA-Mesh,角色,故障或退化,执行中,动态故障转移,按角色,GPT-4.1-mini等,新代理,流程保留,修订角色,API与时间,任务性能与检测,故障率不同于处理率,表1和6及附录,https://aclanthology.org/2026.emnlp-main.1443/
+Gong,B,Gong et al.,消息,证据条件,同题同证据,信息暴露,下游固定,五接收模型,非成员操作,无/原/反向消息,上下游,条件匹配,错答替换,适用错误传染测量,表1及附录A,https://arxiv.org/abs/2609.36855v1
+Chen,B,Chen et al.,工作流,请求拆分,同根任务,交接协议因子,多种架构,九模型,简报或原请求,合并重读,分工,成本对照,确定性合规,空摘要与截断混杂,正文及复现节,https://arxiv.org/abs/2612.04274v1
+EDGAR,B,Yang et al.,轨迹,失败诊断,图回退,局部修复到重启,非团队,Qwen3与Gemma,恢复范围,经验池,执行与诊断,工具与模型限额,任务成功,恢复策略替代解释,表1及4至8,https://arxiv.org/abs/2612.05065v1
+Kim,C,Kim et al.,模型配对,双错样本,同题,无,不适用,350余,非干预,无,评委等,观察比较,双错下同错,独立假设风险,会议论文及表,https://proceedings.mlr.press/v267/kim25e.html
+March,C,March,组织,逐期,非同次停滞,每人概率,50人示例,仿真,新向量,组织代码,社会化速率,固定期数,代码知识,非单调与共享调节的思想先例,图4,https://doi.org/10.1287/orsc.2.1.71
+Kush,C,Kush,四人,练习后,组间,0/1,是,人类,新人,网络条件,继承位置,同类任务过程,共同表现,中心性与网络,学位论文第3章,https://www.cmu.edu/sites/default/files/cmu-tepper-site-files/2025-06/2016-organizational-behavior-and-theory-kush-dissertation.pdf
+Yang,C,Yang,种群,代际,同组种子,移民率0.1,100,遗传算法,随机或记忆移民,档案最优,选择,代数,适应度,动态环境与一次性固定剂量不同,表1至2,https://gpbib.cs.ucl.ac.uk/gecco2005/docs/p1115.pdf
+Tyen,C,Tyen et al.,推理步骤,已知错误,同轨迹,回溯位置,非团队,多模型,回溯,定位提示,单体,轨迹及步骤,答题准确,定位有价,表2及6,https://arxiv.org/abs/2311.08516v3
+Compass,B,ProofCompass,证明目标,证明失败,目标相同,引理和策略,非同规模,多模型,失败尝试,引理,专用证明器,专用模型调用,Lean,未统一总开销,表1,https://arxiv.org/abs/2507.14335v1
+Route,B,Optimizing cost-quality,证明分解,失败步骤,共用预计算尝试,续证与重启,非团队,路由器,保留尝试,目标集,控制器,计算成本曲线,Lean,难度筛选,第6至9页,https://arxiv.org/abs/2606.04883v4
+Blueprint,B,BlueprintRepair,依赖图,受控失败,142配对状态,三接口,非团队,两模型,源码及诊断,固定,同角色,步数与输出,Lean,应分预算与终局,表4及第7页,https://arxiv.org/abs/2607.28110v1
+Hindsight,B,Li & Li,证明历史,前驱失败,固定前驱,多种处理,单体,两模型,错误文本及诊断,同目标,一致,次数与token,Lean,近似同源消融且含独立重试,第4至5页及附录,https://arxiv.org/abs/2610.22698v1
+Fix,B,Deng et al.,tactic,编译拒绝,同题,候选数和修复次数,非团队,生成与修复模型,错误上下文,Lean状态,不同模型,时间与次数,Lean,成本与覆盖不可混合,表1至3,https://arxiv.org/abs/2610.26942v1
+DTR,设计,本项目,四席,自然未解决,同题同快照,0/1/2/3/4,是,模型内固定,清空选定私有状态,冻结旧板并随机化后续通信,席位不变,同分配配额及成本前沿,形式验证,条件效应与无通信可组合反事实,尚未做模型实验,src/04_protocol.md

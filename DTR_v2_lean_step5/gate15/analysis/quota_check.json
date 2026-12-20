@@ -1,0 +1,76 @@
+{
+  "original": {
+    "alg": 13,
+    "number": 7,
+    "discrete": 3,
+    "analysis": 6
+  },
+  "original_by_source": {
+    "alg": {
+      "F": 10,
+      "M": 3
+    },
+    "number": {
+      "M": 4,
+      "F": 3
+    },
+    "discrete": {
+      "M": 3
+    },
+    "analysis": {
+      "F": 3,
+      "M": 3
+    }
+  },
+  "options": {
+    "B": {
+      "hypothesis": "balanced candidate origins conditional on clean supply",
+      "n": 35,
+      "m": 104,
+      "per_origin_target": 52,
+      "new_origin_range": {
+        "M": [
+          39,
+          39
+        ],
+        "F": [
+          36,
+          36
+        ]
+      },
+      "per_domain": 26,
+      "admission_stress": {
+        "0.25": 0.029902165588971637,
+        "0.3": 0.2378927856028583,
+        "0.35": 0.6486033155520451,
+        "0.4": 0.9235603149045903,
+        "0.5": 0.99973285790501
+      }
+    },
+    "C": {
+      "hypothesis": "balanced candidate origins conditional on clean supply",
+      "n": 40,
+      "m": 120,
+      "per_origin_target": 60,
+      "new_origin_range": {
+        "M": [
+          47,
+          47
+        ],
+        "F": [
+          44,
+          44
+        ]
+      },
+      "per_domain": 30,
+      "admission_stress": {
+        "0.25": 0.025099371837791352,
+        "0.3": 0.24075766775124022,
+        "0.35": 0.6810983337930554,
+        "0.4": 0.9446844431854494,
+        "0.5": 0.9999209829846986
+      }
+    }
+  },
+  "selected_main_items": 0
+}

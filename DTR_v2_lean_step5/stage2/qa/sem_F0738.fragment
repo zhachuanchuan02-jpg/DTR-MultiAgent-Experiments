@@ -1,0 +1,5 @@
+theorem rearrange (x y t : ℝ) : t - (x-1)*(y-1) = (1-x)*(y-1) + t := by ring
+theorem falseTip : ∃ u v s t : ℝ, u^2 + v^2 ≤ 1 ∧
+   (u*s+v*t-1)^2-(u^2+v^2-1)*(s^2+t^2-1) ≠ (u*t-v*s)^2 := by
+  refine ⟨0,0,1,0,?_⟩
+  norm_num

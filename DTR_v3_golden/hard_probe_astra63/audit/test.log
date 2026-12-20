@@ -1,0 +1,225 @@
+test_all_solved (__main__.Tests) ... ok
+test_blind (__main__.Tests) ... ok
+test_costs (__main__.Tests) ... ok
+test_flow (__main__.Tests) ... baseline weekly 6 %
+baseline weekly 6 %
+H01 prefix 1 OK seats 0
+H02 prefix 1 OK seats 0
+H02 prefix 2 OK seats 0
+H01 prefix 2 OK seats 0
+H03 prefix 1 OK seats 0
+H04 prefix 1 OK seats 0
+H03 prefix 2 OK seats 0
+H04 prefix 2 OK seats 0
+A-04 weekly 6 %
+A-04 weekly 6 %
+H05 prefix 1 OK seats 0
+H06 prefix 1 OK seats 0
+H05 prefix 2 OK seats 0
+H06 prefix 2 OK seats 0
+H07 prefix 1 OK seats 0
+H08 prefix 1 OK seats 0
+H07 prefix 2 OK seats 0
+H08 prefix 2 OK seats 0
+A-08 weekly 6 %
+H10 prefix 1 OK seats 0
+H09 prefix 1 OK seats 0
+H10 prefix 2 OK seats 0
+H09 prefix 2 OK seats 0
+H11 prefix 1 OK seats 0
+H12 prefix 1 OK seats 0
+H12 prefix 2 OK seats 0
+H11 prefix 2 OK seats 0
+A-12 weekly 6 %
+H14 prefix 1 OK seats 0
+H13 prefix 1 OK seats 0
+H14 prefix 2 OK seats 0
+H13 prefix 2 OK seats 0
+H16 prefix 1 OK seats 0
+H15 prefix 1 OK seats 0
+H16 prefix 2 OK seats 0
+H15 prefix 2 OK seats 0
+A-16 weekly 6 %
+H17 prefix 1 OK seats 0
+H18 prefix 1 OK seats 0
+H18 prefix 2 OK seats 0
+H17 prefix 2 OK seats 0
+H19 prefix 1 OK seats 0
+H20 prefix 1 OK seats 0
+H19 prefix 2 OK seats 0
+H20 prefix 2 OK seats 0
+A-20 weekly 6 %
+H21 prefix 1 OK seats 0
+H22 prefix 1 OK seats 0
+H21 prefix 2 OK seats 0
+H22 prefix 2 OK seats 0
+H23 prefix 1 OK seats 0
+H24 prefix 1 OK seats 0
+H23 prefix 2 OK seats 0
+H24 prefix 2 OK seats 0
+A-24 weekly 6 %
+A-04 weekly 6 %
+A-08 weekly 6 %
+A-12 weekly 6 %
+A-16 weekly 6 %
+A-20 weekly 6 %
+A-24 weekly 6 %
+H05 off2 3 OK seats 0
+H14 on0 3 OK seats 0
+H05 off2 4 OK seats 0
+H14 on0 4 OK seats 0
+H05 off2 5 OK seats 0
+H14 on0 5 OK seats 0
+H05 on0 3 OK seats 0
+H14 off4 3 OK seats 0
+H05 on0 4 OK seats 0
+H14 off4 4 OK seats 0
+H05 on0 5 OK seats 0
+H14 off4 5 OK seats 0
+H05 off4 3 OK seats 0
+H14 on2 3 OK seats 0
+H05 off4 4 OK seats 0
+H14 on2 4 OK seats 0
+H05 off4 5 OK seats 0
+H14 on2 5 OK seats 0
+H05 on2 3 OK seats 0
+H14 off0 3 OK seats 0
+H05 on2 4 OK seats 0
+H14 off0 4 OK seats 0
+H05 on2 5 OK seats 0
+H14 off0 5 OK seats 0
+H14 on4 3 OK seats 0
+H05 off0 3 OK seats 0
+H14 on4 4 OK seats 0
+H05 off0 4 OK seats 0
+H05 off0 5 OK seats 0
+H14 on4 5 OK seats 0
+H05 on4 3 OK seats 0
+H14 off2 3 OK seats 0
+H05 on4 4 OK seats 0
+H14 off2 4 OK seats 0
+H05 on4 5 OK seats 0
+H14 off2 5 OK seats 0
+H12 on2 3 OK seats 0
+H15 off4 3 OK seats 0
+H12 on2 4 OK seats 0
+H15 off4 4 OK seats 0
+H15 off4 5 OK seats 0
+H12 on2 5 OK seats 0
+H15 on2 3 OK seats 0
+H12 off0 3 OK seats 0
+H12 off0 4 OK seats 0
+H15 on2 4 OK seats 0
+H12 off0 5 OK seats 0
+H15 on2 5 OK seats 0
+H12 on4 3 OK seats 0
+H15 off0 3 OK seats 0
+H12 on4 4 OK seats 0
+H15 off0 4 OK seats 0
+H12 on4 5 OK seats 0
+H15 off0 5 OK seats 0
+H12 off2 3 OK seats 0
+H15 on4 3 OK seats 0
+H12 off2 4 OK seats 0
+H15 on4 4 OK seats 0
+H12 off2 5 OK seats 0
+H15 on4 5 OK seats 0
+H12 on0 3 OK seats 0
+H15 off2 3 OK seats 0
+H15 off2 4 OK seats 0
+H12 on0 4 OK seats 0
+H15 off2 5 OK seats 0
+H12 on0 5 OK seats 0
+H15 on0 3 OK seats 0
+H12 off4 3 OK seats 0
+H15 on0 4 OK seats 0
+H12 off4 4 OK seats 0
+H15 on0 5 OK seats 0
+H12 off4 5 OK seats 0
+B-04 weekly 6 %
+H09 off0 3 OK seats 0
+H10 on4 3 OK seats 0
+H09 off0 4 OK seats 0
+H10 on4 4 OK seats 0
+H09 off0 5 OK seats 0
+H10 on4 5 OK seats 0
+H09 on4 3 OK seats 0
+H10 off2 3 OK seats 0
+H09 on4 4 OK seats 0
+H10 off2 4 OK seats 0
+H09 on4 5 OK seats 0
+H10 off2 5 OK seats 0
+H09 off2 3 OK seats 0
+H10 on0 3 OK seats 0
+H09 off2 4 OK seats 0
+H10 on0 4 OK seats 0
+H09 off2 5 OK seats 0
+H10 on0 5 OK seats 0
+H10 off4 3 OK seats 0
+H09 on0 3 OK seats 0
+H10 off4 4 OK seats 0
+H09 on0 4 OK seats 0
+H10 off4 5 OK seats 0
+H09 on0 5 OK seats 0
+H10 on2 3 OK seats 0
+H09 off4 3 OK seats 0
+H10 on2 4 OK seats 0
+H09 off4 4 OK seats 0
+H09 off4 5 OK seats 0
+H10 on2 5 OK seats 0
+H09 on2 3 OK seats 0
+H10 off0 3 OK seats 0
+H10 off0 4 OK seats 0
+H09 on2 4 OK seats 0
+H10 off0 5 OK seats 0
+H09 on2 5 OK seats 0
+H03 off2 3 OK seats 0
+H16 on0 3 OK seats 0
+H03 off2 4 OK seats 0
+H16 on0 4 OK seats 0
+H03 off2 5 OK seats 0
+H16 on0 5 OK seats 0
+H16 off4 3 OK seats 0
+H03 on0 3 OK seats 0
+H16 off4 4 OK seats 0
+H03 on0 4 OK seats 0
+H16 off4 5 OK seats 0
+H03 on0 5 OK seats 0
+H16 on2 3 OK seats 0
+H03 off4 3 OK seats 0
+H16 on2 4 OK seats 0
+H03 off4 4 OK seats 0
+H16 on2 5 OK seats 0
+H03 off4 5 OK seats 0
+H16 off0 3 OK seats 0
+H03 on2 3 OK seats 0
+H16 off0 4 OK seats 0
+H03 on2 4 OK seats 0
+H16 off0 5 OK seats 0
+H03 on2 5 OK seats 0
+H16 on4 3 OK seats 0
+H03 off0 3 OK seats 0
+H16 on4 4 OK seats 0
+H03 off0 4 OK seats 0
+H16 on4 5 OK seats 0
+H03 off0 5 OK seats 0
+H16 off2 3 OK seats 0
+H03 on4 3 OK seats 0
+H16 off2 4 OK seats 0
+H03 on4 4 OK seats 0
+H16 off2 5 OK seats 0
+H03 on4 5 OK seats 0
+B-08 weekly 6 %
+ok
+test_jsonl (__main__.Tests) ... ok
+test_masks (__main__.Tests) ... ok
+test_parse (__main__.Tests) ... ok
+test_private (__main__.Tests) ... ok
+test_quota (__main__.Tests) ... ok
+test_retry (__main__.Tests) ... ok
+test_stop (__main__.Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 11.029s
+
+OK

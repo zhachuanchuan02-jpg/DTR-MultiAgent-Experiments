@@ -1,0 +1,360 @@
+F0000 {π : ℕ → ℕ} (hπ : ∀ n, π n = {p | p.Prime ∧ p ≤ n}.encard) : ∀ n > 0, ∀ k ≤ π n, ∃ m, {p | p.Prime ∧ p ∈ Finset.Icc m (m + n - 1)}.encard = k
+F0010 (f : ℕ → ℤ) (h₀ : ∀ n, f n = ⌊2 ^ n * sqrt 2008⌋ + ⌊2 ^ n * sqrt 2009⌋) : {i | Odd (f i)}.Infinite ∧ {i | Even (f i)}.Infinite
+F0023 (n : ℕ) (a : Fin (n ^ 2 + 1) → ℝ) : ∃ b : Finset (Fin (n ^ 2 + 1)), b.card = n + 1 ∧ (∀ i ∈ b, ∀ j ∈ b, i < j → a i < a j) ∨ (∀ i ∈ b, ∀ j ∈ b, i < j → a i > a j)
+F0024 (a : Fin 100 → ℝ) (ha : ∑ i, a i = 1) (ha' : ∀ i, 0 ≤ a i) : ∃ p : Equiv.Perm (Fin 100), ∑ i, a (p i) * a (p ((i + 1) % 100)) ≤ 0.01
+F0031 (a : ℕ → ℝ) (h₀ : ∀ n, a n = ∑ i in Finset.Icc 1 n, (1 : ℝ)/i) (h₁ : 2 ≤ n) : (a n)^2 > 2 * ∑ i in Finset.Icc 2 n, a i / i
+F0032 (a : ℝ) (ha : 0 < a ∧ a < 1) (x : ℕ → ℝ) (hx0 : x 0 = 1) (hxn : ∀ n, x (n + 1) = 1 / x n + a) : ∀ n, 0 < n → x n > 1
+F0033 {x : ℕ → ℝ} (h : ∀ n, ∑ i in Finset.range (n + 1), x i ^ 3 = (∑ i in Finset.range (n + 1), x i) ^ 2) : ∀ n, ∃ m, ∑ i in Finset.range (n + 1), x i = m * (m + 1) / 2
+F0034 {F : Finset ℤ} (hF : ∀ x ∈ F, ∃ y z, x = y + z) (hn : ∃ n : ℕ, 0 < n ∧ ∀ k ∈ Finset.Icc 1 n, ∀ x : Fin k → ℤ, (∀ i, x i ∈ F) → ∑ i, x i ≠ 0) : F.card ≥ 2 * n + 2
+F0036 (a : ℕ → ℝ) (ha : ∀ n, 0 < a n) : ∀ N, ∃ n, n > N ∧ 1 + a n > (2 ^ ((1 : ℝ) / n)) * a (n - 1)
+F0039 (a b : ℕ → ℝ) (ha1 : a 1 = 1) (hb1 : b 1 = 2) (han : ∀ n, a (n + 1) = (1 + a n + a n * b n) / b n) (hbn : ∀ n, b (n + 1) = (1 + b n + a n * b n) / a n) : a 2008 < 5
+F0048 {a : ℕ → ℕ} (ha : ∀ n, ∑ d in n.divisors, a d = 2 ^ n) : ∀ n, n ∣ a n
+F0054 {f : ℕ → ℕ} (hf : ∀ m, f m = (Nat.factorization (m !) 2)) : ∀ n, ∃ m > n, m - f m = 1000
+F0078 (a : ℕ → ℝ) (h₀ : a 0 = 1) (h₁ : ∀ n, a (n + 1) = (7 * a n + Real.sqrt (45 * (a n)^2 - 36)) / 2) : (∀ n, ∃ m : ℕ, a n = m ∧ m > 0) ∧ (∀ n, IsSquare ((a n) * (a (n + 1)) - 1))
+F0083 {n : ℕ} (hn : 0 < n) (M : Finset ℕ) (hM : M.card = n^2 + 1) (hM1 : ∀ x ∈ M, 0 < x) (hM2 : ∀ S ⊆ M, S.card = n + 1 → ∃ x ∈ S, ∃ y ∈ S, x ≠ y ∧ x ∣ y) : ∃ a : Fin (n + 1) → ℕ, (∀ i, a i ∈ M) ∧ (∀ i, a i ∣ a (i + 1))
+F0091 (a b : ℕ → ℤ) (h₀ : a 0 = 1) (h₁ : b 0 = 0) (h₂ : ∀ n, a (n + 1) = 7 * a n + 6 * b n - 3) (h₃ : ∀ n, b (n + 1) = 8 * a n + 7 * b n - 4) : ∀ n, IsSquare (a n)
+F0103 (m : ℕ) (hm : 2 ≤ m) (a : Fin m → ℕ) (ha : ∀ i, 0 < a i) : ∀ N, ∃ n : ℕ, n > N ∧ ¬Prime (∑ i : Fin m, (a i) * (i + 1)^n)
+F0128 {f : Polynomial ℤ} (a : ℕ → ℤ) (m : ℕ) (ha : ∀ i ∈ Finset.range m, a i ≠ 0) (h : ∀ n : ℤ, ∃ i ∈ Finset.range m, a i ∣ f.eval n) : ∃ i ∈ Finset.range m, ∀ n : ℤ, a i ∣ f.eval n
+F0150 (n : ℕ) (hn : n > 1) (a : Fin n → ℕ) (ha : ∑ i, a i = 2 * n) : ∃ t : Finset (Fin n), ∑ i ∈ t, a i = n ∧ ¬((∃ i, a i = n + 1 ∧ ∀ j ≠ i, a j = 1) ∨ (Odd n ∧ ∀ i, a i = 2))
+F0188 (C : ℝ) : (∀ a : Fin 2019 → ℝ, (∀ i j, i ≠ j → a i ≠ a j) ∧ (∀ i, 0 < a i) → ∑ i, a i / |a ((i + 1) % 2019) - a ((i + 2) % 2019)| > C) ↔ C ≤ 1010
+F0200 (a g : ℕ → ℝ) (ha : ∃ d, ∀ n, a n = a 1 + d * (n - 1)) (hg : ∃ r, ∀ n, g n = g 1 * r ^ (n - 1)) (h : a 1 + g 1 = 0) (h' : a 2 + g 2 = 0) (h'' : a 3 + g 3 = 1) (h''' : a 4 + g 4 = 0) : a 10 + g 10 = -54
+F0228 {P : Polynomial ℤ} (hP : ∀ a : ℕ → ℤ, (∀ n, ∃! i, a i = n) → ∃ i j k, i < j ∧ ∑ x in Finset.Icc i j, a x = P.eval k) : ∃ c d, P = c * X + d
+F0280 (a : ℕ → ℝ) (ha : ∀ k ∈ Finset.Icc 1 100, 0 < a k) (h : ∀ k ∈ Finset.Icc 2 100, a k = (k * a (k - 1)) / (a (k - 1) - (k - 1))) (h' : a 20 = a 23) : a 100 = 215
+F0303 (c : ℝ) : (∀ x : Fin 2017 → ℝ, ∑ i : Fin 2016, x i * (x i + x (i + 1)) ≥ c * x 2016 ^ 2) ↔ c ≤ -1008 / 2017
+F0311 (a : ℕ → ℝ) (ha : ∀ n, 0 < a n) (h0 : a 0 = 1) (h : ∀ n, a (n + 2) = 6 * a n - a (n + 1)) : a 2007 = 2 ^ 2007
+F0329 (a : ℕ → ℤ) (ha1 : a 1 = 1) (ha2 : a 2 = 1) (ha3 : a 3 = 1) (ha : ∀ n : ℕ, 0 < n → a (n + 3) = a (n + 2) + a (n + 1) + a n) : (∑ k in Finset.Icc 1 28, a k) % 1000 = 834
+F0359 (x : ℕ → ℝ) (hx1 : x 1 = 97) (hxn : ∀ n > 1, x n = n / x (n - 1)) : ∏ i ∈ Finset.Icc 1 8, x i = 384
+F0383 (a : ℕ → ℝ) (ha : a 1 ≠ 0) (ha' : a 2 ≠ 0) (ha'' : a 3 ≠ 0) (h : ∃ ε, ∀ x, a 1 * x ^ 17 + a 2 * x ^ 7 + a 3 = ε * x ^ 17 + x ^ 7 + 1) : ε = a 1 * (a 3 / a 2) ^ ((17 : ℝ) / 7) / a 3
+F0419 (f : ℕ → ℕ) (h : ∀ n, f (f n) < f (n + 1)) : ∀ n, f n = n
+F0424 {a : ℕ → ℤ} (ha1 : a 1 = 1) (ha2 : a 2 = 3) (han : ∀ n ≥ 2, a (n + 1) = 3 * a n - 2 * n - 1) : a 1 = 1 ∧ a 2 = 3 ∧ a 3 = 4 ∧ a 4 = 5 ∧ a 5 = 6 ∧ a 6 = 7 ∧ ∀ n ≥ 2, a n = n + 1
+F0440 (n : Fin 2022 → ℕ) (hpos : ∀ i, n i > 0) : ¬∃ k, ∏ i, (n i ^ 2020 + n ((i + 1) % 2022) ^ 2019) = 11 ^ k
+F0445 (a : ℕ → ℤ) (ha1 : a 1 = 11^11) (ha2 : a 2 = 12^12) (ha3 : a 3 = 13^13) (ha : ∀ n ≥ 4, a n = |a (n - 1) - a (n - 2)| + |a (n - 2) - a (n - 3)|) : a (14^14) = 1
+F0447 (n : ℕ) (hn : 1 < n) : (∃ a : ℕ → ℤ, ∀ k : ℕ, a k ≠ 0 ∧ ∑ i in Finset.Icc 1 n, i * a (i * k) = 0) ↔ n > 2
+F0463 (f : ℕ → ℕ) (h0 : (f 1)^2 + f 1 ∣ 4 ∧ (f 1)^2 + f 1 > 1) (h1 : ∀ p, Nat.Prime p → (1 + f (p - 1)) ∣ p^2 ∧ (1 + f (p - 1)) > 1) : ∀ n, f n = n
+F0493 (x : Fin 100 → ℝ) (h : ∑ i, (x i + 1)^2 = ∑ i, x i^2) : ∑ i, (x i + 2)^2 - ∑ i, (x i + 1)^2 = 200
+F0519 (a : ℕ → ℤ) (h1 : ∀ n, 2 ≤ n → a n = a (n - 1) - a (n - 2)) (h2 : ∑ i in Finset.range 1492, a i = 1985) (h3 : ∑ i in Finset.range 1985, a i = 1492) : ∑ i in Finset.range 2001, a i = 986
+F0568 (m : ℤ) (a : ℕ → ℝ) (ha0 : a 1 = m / 2) (ha : ∀ n ≥ 1, a (n + 1) = a n * ⌈a n⌉) : (a 2007 = ⌊a 2007⌋ ∧ ∀ i < 2007, a i ≠ ⌊a i⌋) ↔ (∃ s : ℤ, m = 2 ^ 2006 * (2 * s + 1) + 1)
+F0597 (f : ℕ → ℕ) (hf : Function.Surjective f) (h : ∀ m n p, Nat.Prime p → p ∣ f (m + n) ↔ p ∣ f m + f n) : ∀ n, f n = n
+F0628 (f : ℝ → ℝ) : (∀ x y, Multiset.ofList [f (x * f y + 1), f (y * f x - 1)] = Multiset.ofList [x * f (f y) + 1, y * f (f x) - 1]) ↔ ∀ x, f x = x ∨ f x = -x
+F0630 (f : ℕ → ℕ) (h₁ : f 1 = 1) (h₂ : ∀ n, 3 * f n * f (2 * n + 1) = f (2 * n) * (1 + 3 * f n)) (h₃ : ∀ n, f (2 * n) < 6 * f n) : {(k, l) : ℕ × ℕ | k < l ∧ f k + f l = 293} = {(5, 47), (7, 45), (13, 39), (15, 37)}
+F0649 (n : ℕ) (hn : 4 ≤ n) (W : Fin n → Fin n → ℝ) (hW : ∀ A B C : Finset (Fin n), A ∪ B ∪ C = Finset.univ ∧ A ∩ B = ∅ ∧ A ∩ C = ∅ ∧ B ∩ C = ∅ → ∑ a ∈ A, ∑ b ∈ B, ∑ c ∈ C, W a b * W b c = A.card * B.card * C.card) : (∀ a b : Fin n, a ≠ b → W a b = 1 ∨ W a b = -1)
+F0669 (a : ℕ → ℝ) (h₀ : ∀ n, 0 < a n) (h₁ : ∃ C, ∀ n, ∑ k in Finset.Icc 1 n, (1 / a k) ≤ C) : ∃ M, ∀ n, ∑ k in Finset.Icc 1 n, (k ^ 2 * a k / (∑ i in Finset.Icc 1 k, a i) ^ 2) ≤ M
+F0671 (a : ℕ → ℝ) (ha : ∀ n, 0 < a n) (h : ∀ i j, a (i + j) ≤ a i + a j) (n : ℕ) (hn : 0 < n) : ∑ i in Finset.Icc 1 n, (a i)/i ≥ a n
+F0674 {a : ℕ → ℝ} (ha : ∀ n, a n = ∑ i in Finset.Icc 1 n, (1 : ℝ)/i) : ∀ n ≥ 2, (a n)^2 > 2 * ∑ i in Finset.Icc 2 n, a i / i
+F0676 {p q r s : ℝ} (hpqr : p > s ∧ s ≥ r ∧ r > q) (hsum : p + q = r + s) (n : ℕ) (hn : 0 < n) (a : Fin n → ℝ) (ha : ∀ i, 0 < a i) : (∑ i, (a i)^p) * (∑ i, (a i)^q) ≥ (∑ i, (a i)^s) * (∑ i, (a i)^r)
+F0677 {n : ℕ} (hn : 0 < n) (a : Fin n → ℝ) (ha : ∀ i, 0 < a i) (α β : ℝ) (hα : α > β) (hβ : β > 0) : ((1 / n) * ∑ i, (a i) ^ β) ^ (1 / β) ≤ ((1 / n) * ∑ i, (a i) ^ α) ^ (1 / α)
+F0685 {n : ℕ} (hn : 0 < n) (a b x : Fin n → ℝ) (hnonprop : ¬ ∃ c, ∀ i, a i = c * b i) (hsum1 : ∑ i, a i * x i = 0) (hsum2 : ∑ i, b i * x i = 1) : ∑ i, (x i)^2 ≥ (∑ i, (a i)^2) / ((∑ i, (a i)^2) * (∑ i, (b i)^2) - (∑ i, a i * b i)^2)
+F0693 {n : ℕ} (hn : 0 < n) (a : Fin n → ℝ) (ha : ∀ i, 0 < a i) : ∑ i, (1 / a i ^ 2) + (1 / (∑ i, a i) ^ 2) ≥ ((n ^ 3 + 1) / (n ^ 2 + 2011) ^ 2) * ((∑ i, (1 / a i)) + (2011 / (∑ i, a i))) ^ 2
+F0697 (a : Fin 4 → ℝ) (ha : ∀ i, 0 < a i) (h : ∑ i, a i = 2 * s) : ∑ i, 1 / (a i + s) ≤ 2 / 9 * ∑ i, ∑ j, if i < j then 1 / sqrt ((s - a i) * (s - a j)) else 0
+F0698 {n : ℕ} (hn : 0 < n) (x : Fin n → ℝ) (h : ∑ i : Fin n, (x i)^2 = 1) (k : ℕ) (hk : 3 ≤ k) : ∃ a : Fin n → ℤ, (∀ i : Fin n, |a i| ≤ k - 1) ∧ (∃ i : Fin n, a i ≠ 0) ∧ |∑ i : Fin n, a i * x i| ≤ ((k - 1) * sqrt n) / (k^n - 1)
+F0702 {n : ℕ} (hn : 0 < n) (x : Fin (n + 1) → ℝ) (hx : ∀ i, 0 < x i) (hxn : x n = ∑ i, x i) : x n * ∑ i, (x n - x i) ≥ (∑ i, sqrt (x i * (x n - x i))) ^ 2
+F0706 (a : Fin 100 → ℝ) (ha : ∀ i, 0 ≤ a i) (h : ∑ i, a i ^ 2 = 1) : ∑ i, a i ^ 2 * a ((i + 1) % 100) < 12 / 25
+F0711 (n : ℕ) (hn : 0 < n) (a : Fin n → ℝ) : (∑ i : Fin n, (a i)^3)^((1 : ℝ)/3) ≤ (∑ i : Fin n, (a i)^2)^((1 : ℝ)/2)
+F0730 {n : ℕ} (hn : 0 < n) (a b : Fin n → ℝ) (ha : ∀ i, 0 < a i) (hb : ∀ i, 0 < b i) : (∏ i, (a i + b i)) ^ ((1 : ℝ) / n) ≥ (∏ i, a i) ^ ((1 : ℝ) / n) + (∏ i, b i) ^ ((1 : ℝ) / n)
+F0731 {n : ℕ} (hn : n ≥ 2) (a : Fin n → ℝ) (ha : ∀ i, 0 < a i) (hsum : ∑ i, a i < 1) : (∏ i, a i * (1 - ∑ j, a j)) / ((∑ j, a j) * ∏ i, (1 - a i)) ≤ 1 / (n ^ (n + 1))
+F0743 {n : ℕ} (hn : 0 < n) (x : Fin n → ℝ) (hx : ∀ i, 0 < x i) (hxp : ∏ i, x i = 1) : ∑ i, (1 / (x i * (1 + x i))) ≥ n / 2
+F0788 (f : ℕ → ℕ) (h₀ : f 1 = 1) (h₁ : ∀ n, f (2 * n) = 2 * f n) (h₂ : ∀ n, f (2 * n + 1) = 2 * f n - 1) : ∑ᶠ x ∈ {x | 0 < x ∧ x ≤ 2019 ∧ f x = 19}, x = 1889
+F0823 (f : ℕ → ℕ) (h₀ : StrictMono f) (h₁ : f 1 = 1) (h₂ : ∀ n, f (2 * n) * f (2 * n + 1) = 9 * (f n) ^ 2 + 3 * f n) : f 137 = 2215
+F0832 (a : ℕ → ℝ) (h : ∀ x, 1 / (1 - x - x ^ 2 - x ^ 3) = ∑' n, a n * x ^ n) : {n | 0 < n ∧ a (n - 1) = n ^ 2} = {1, 9}
+F0885 {n : ℕ} (hn : 3 ≤ n) (a : Fin (n + 1) → ℝ) (ha : StrictMono a) (hpos : ∀ i, 0 < a i) (han : a n = a 0) : ∑ k, a k / a (k + 1) > ∑ k, a (k + 1) / a k
+F0919 (f : ℕ → ℕ) (hfpos : ∀ n, 0 < n → 0 < f n) (hf : ∀ m n, m ^ 2 + f n ∣ m * f m + n) : ∀ n, 0 < n → f n = n
+F0935 (a b c : Fin 6 → ℤ) (ha : ∀ i, a i ≥ 0) (hb : ∀ i, b i ≥ 0) (hc : ∀ i, c i ≥ 0) (h1 : ∀ i, b i = ∑ j in Finset.univ \ {i}, c j) (h2 : ∀ i, c i = ∑ j in Finset.univ \ {i}, a j) : 31 ∣ ∑ i, (a i + b i + c i)
+F0939 (z : ℕ → ℤ) (hzpos : ∀ n, 0 < z n) (hzinc : ∀ n, z n < z (n + 1)) : (∃! n, 1 ≤ n ∧ z n < (∑ i in Finset.range (n + 1), z i) / (n : ℝ) ∧ (∑ i in Finset.range (n + 1), z i) / (n : ℝ) ≤ z (n + 1))
+F0942 (N : ℕ) (a : ℕ → ℝ) (h₀ : a 0 = 0) (h₁ : a N = 0) (h₂ : ∀ i ∈ Finset.Icc 1 (N - 1), a (i + 1) - 2 * a i + a (i - 1) = a i ^ 2) : ∀ i ∈ Finset.Icc 1 (N - 1), a i ≤ 0
+F1002 (x : Fin 2011 → ℝ) (y : Fin 2011 → ℝ) (h : ∀ i, x i + x ((i + 1) % 2011) = 2 * y i) (h' : ∃ p : Equiv.Perm (Fin 2011), ∀ i, y i = x (p i)) : ∀ i j, x i = x j
+F1013 {u : ℕ → ℝ} (hu : Function.Periodic u 2022) (hu' : Function.Periodic u 5) : ∃ c, ∀ n, u n = c
+F1029 (a : ℕ → ℝ) (hpos : ∀ n, 0 < a n) (ha : ∀ k, a (k + 1) ≥ k * a k / (a k ^ 2 + k - 1)) : ∀ n ≥ 2, ∑ i in Finset.Icc 1 n, a i ≥ n
+F1071 (M : ℕ) : (∃ k : ℕ, ∃ a : ℕ → ℝ, a 0 = (2 * M + 1) / 2 ∧ ∀ i, a (i + 1) = a i * ⌊a i⌋ ∧ a k = round (a k)) ↔ M ≥ 2
+F1089 (a b : ℕ → ℕ) (h₀ : ∀ n, 0 < a n ∧ 0 < b n) (h₁ : a 0 ≥ 2 ∧ b 0 ≥ 2) (h₂ : ∀ n, a (n + 1) = Nat.gcd (a n) (b n) + 1) (h₃ : ∀ n, b (n + 1) = Nat.lcm (a n) (b n) - 1) : ∃ N t, N ≥ 0 ∧ t > 0 ∧ ∀ n, N ≤ n → a (n + t) = a n
+F1094 (x : ℕ → ℝ) (hxpos : ∀ n, 0 < x n) (hxn : ∀ n, (x n)^n = ∑ j in Finset.range n, (x n)^j) : ∀ n, 2 - 1 / 2^(n - 1) ≤ x n ∧ x n < 2 - 1 / 2^n
+F1106 (x : Fin 4 → ℝ) (h : ∀ i, x i + ∏ j ∈ Finset.univ \ {i}, x j = 2) : (x = ![1, 1, 1, 1] ∨ x = ![-1, -1, -1, 3])
+F1122 {P : ℝ[X]} : ∃ m > 0, ∃ Q : Fin m → ℝ[X], P = ∑ i : Fin m, (Q i) ^ 3
+F1131 (a : ℕ → ℤ) (ha : ∀ i, 0 < a i ∧ a i ≤ 2015) (hij : ∀ i j, i ≠ j → i + a i ≠ j + a j) : ∃ b N, 0 < b ∧ 0 < N ∧ ∀ m n, n > m ∧ m ≥ N → |∑ i in Finset.Icc (m + 1) n, (a i - b)| ≤ 1007 ^ 2
+F1147 (m : ℕ) : (m > 0 ∧ m ≠ 1) ↔ ∃ a : ℕ → ℝ, (∀ k : ℕ, a (k + 1) = a k * ⌊a k⌋) ∧ a 0 = (2 * m + 1) / 2 ∧ ∃ n : ℕ, a n = round (a n)
+F1159 (d : ℕ) (a : ℕ → ℤ) (hpos : 0 < d) (ha : ∀ i, 0 < a i) (hunique : ∀ n, 0 < n → ∃! i, a i = n) (hdiff : ∀ i ≥ 10 ^ 100, |a (i + 1) - a i| ≤ 2 * d) : ∀ N, ∃ j, j > N ∧ |a j - j| < d
+F1166 (a b : ℕ) (c : ℤ) (hc : c^2 ≤ a * b) : ∃ n : ℕ, ∃ x y : Fin n → ℤ, (∑ i : Fin n, (x i)^2 = a) ∧ (∑ i : Fin n, (y i)^2 = b) ∧ (∑ i : Fin n, x i * y i = c)
+F1193 (x : ℕ → ℝ) (hx : ∀ n, 0 < x n) (h : ∀ n, x (n + 2) = (1 / x (n + 1) + x n) / 2) : ∃ a, 0 < a ∧ ∀ n, Odd n → x n = a ∧ Even n → x n = 1 / a
+F1209 (f : ℕ → ℕ) : (∀ m n, 0 < m → 0 < n → f m + f n - m * n ≠ 0 ∧ (f m + f n - m * n) ∣ m * f m + n * f n) ↔ ∀ n, 0 < n → f n = n ^ 2
+F1245 (n : ℕ) (hn : 0 < n) (a : Fin n → ℤ) (ha : ∀ i, 0 < a i) (k M : ℤ) (hk : 0 < k) (hM : 0 < M) (hsum : ∑ i, (1 : ℝ)/(a i) = k) (hprod : ∏ i, (a i) = M) : M > 1 → ¬∃ x : ℝ, 0 < x ∧ M * (x + 1)^k - ∏ i, (x + a i) = 0
+F1254 {a : ℕ → ℝ} (ha1 : a 1 = sqrt 2) (ha2 : a 2 = 2) (han : ∀ n ≥ 2, a (n + 1) = a n * (a (n - 1))^2) : ∀ n ≥ 1, ∏ i ∈ Finset.Icc 1 n, (1 + a i) < (2 + sqrt 2) * ∏ i ∈ Finset.Icc 1 n, a i
+F1257 (a : ℕ → ℤ) (b : ℕ → ℤ) (h₀ : a 0 = 0) (h₁ : a 1 = 1) (h₂ : ∀ n : ℕ, 0 < b n) (h₃ : ∀ n ≥ 1, a (n + 1) = if b (n - 1) = 1 then a n * b n + a (n - 1) else a n * b n - a (n - 1)) : 2017 ≤ a 2017 ∨ 2017 ≤ a 2018
+F1271 (a : Fin 51 → ℕ) (ha : ∀ i, a i > 0) (hsum : ∑ i, a i = 100) : ∀ k : ℕ, 1 ≤ k ∧ k < 100 → ∃ j, ∃ l, j ≤ l ∧ ∑ i in Finset.Icc j l, a i = k ∨ ∑ i in Finset.Icc j l, a i = 100 - k
+F1289 {P : ℚ[X]} (hP : P.natDegree ≥ 2) {q : ℕ → ℚ} (hq : ∀ n, q n = P.eval (q (n + 1))) : ∃ k, Function.Periodic q k
+F1299 (r : ℕ) (hr : 0 < r) (a : ℕ → ℝ) (h : ∀ m s : ℕ, ∃ n : ℕ, 0 < n ∧ m + 1 ≤ n ∧ n ≤ m + r ∧ (∑ i in Finset.range (s + 1), a (m + i)) = (∑ i in Finset.range (s + 1), a (n + i))) : ∃ p : ℕ, 1 ≤ p ∧ ∀ n : ℕ, a (n + p) = a n
+F1302 (n : ℕ) (x : Fin n → ℝ) (h₀ : ∑ i : Fin n, x i = 1) (h₁ : ∀ i : Fin n, 0 ≤ x i) : ∑ i : Fin n, x i * (1 - x i) ^ 2 ≤ (1 - 1 / (n : ℝ)) ^ 2
+F1310 (a : Fin 2023 → ℤ) (h₁ : ∀ i, a i > 0) (h₂ : ∃ p : Equiv.Perm (Fin 2023), ∀ i, a i = p i + 1) (h₃ : ∃ p : Equiv.Perm (Fin 2022), ∀ i, |a i - a (i + 1)| = p i + 1) : max (a 0) (a 2022) ≥ 507
+F1313 (n : ℕ) (hn : 0 < n) : ∃ r : Fin n → ℤ, (∀ i j, i ≠ j → r i ≠ r j) ∧ (∀ i, r i ∣ ∑ j : Fin n, r j)
+F1331 (n : ℕ) (hn : 2 ≤ n) (x : Fin n → ℝ) (hsum : ∑ i : Fin n, x i = 0) (hsumsq : ∑ i : Fin n, (x i)^2 = 1) : ∃ i : Fin n, x i ≥ 1 / sqrt (n * (n - 1))
+F1381 (n : ℕ) (hn : 2 ≤ n) (C : ℝ) (hC : C > 0) (x : Fin (n + 2) → ℝ) (hx : ∃ i, x i ≠ 0) (hsum : -x 0 + ∑ i ∈ Finset.range n, x (i + 1) = 0) (hinc : ∀ i, x i ≤ x (i + 1) ∨ x i ≤ x (i + 1) + C * x (i + 2)) : C ≥ 2 ∧ (C = 2 → Even n)
+F1391 (a : ℕ → ℕ) (apos : ∀ i, 0 < a i) (ha : StrictMono a) (hsum : ∀ k, a (k + 1) ∣ 2 * (∑ i in Finset.Icc 1 k, a i)) (hprime : ∀ n, ∃ p > n, p.Prime ∧ ∃ k, p ∣ a k) : ∀ n, 0 < n → ∃ k, n ∣ a k
+F1400 (n : ℕ) (a : Fin n → ℝ) (h₀ : ∀ i, 0 < a i) (h₁ : ∑ i, (a i)^3 = 3) (h₂ : ∑ i, (a i)^5 = 5) : ∑ i, a i > 3 / 2
+F1410 (c : ℤ) (hc : 0 ≤ c) (a : ℕ → ℤ) (ha : ∀ n, 0 < a n) (h : ∀ n, a n = {i | 0 < i ∧ a i ≤ a (n + 1) + c}.ncard) : ∀ n, a n = n + c + 1
+F1420 (c : ℕ) (hc : c > 0) (a : ℕ → ℕ) (ha1 : a 1 = c) (han : ∀ n > 0, a (n + 1) = a n ^ 2 + a n + c ^ 3) : (∃ k ≥ 1, ∃ m ≥ 2, ∃ d : ℕ, 0 < d ∧ d ^ m = a k ^ 2 + c ^ 3) ↔ ∃ s : ℕ, 2 ≤ s ∧ c = s ^ 2 - 1
+F1454 (a b : ℕ → ℝ) (h₀ : ∃ r : ℝ, ∀ n : ℕ, a n = a 0 * r ^ n ∧ b n = b 0 * r ^ n) (h₁ : a 0 = 27) (h₂ : b 0 = 99) (h₃ : a 15 = b 11) : a 9 = 363
+F1457 (a : ℕ → ℝ) (ha0 : a 0 = 0) (han : ∀ n : ℕ, a (n + 1) = (8 / 5) * a n + (6 / 5) * sqrt (4 ^ n - (a n) ^ 2)) : Int.floor (a 10) = 983
+F1492 (b : ℕ → ℕ) (hb : ∀ p > 0, ∃! k : ℕ, 0 < k ∧ |(k : ℝ) - sqrt p| < 1 / 2) : (∑ p in Finset.Icc 1 2007, b p) % 1000 = 955
+F1496 (a : ℕ → ℝ) (h₀ : a 0 = 3 ∧ a 1 = 3) (h₁ : ∀ n, a (n + 1) * a (n - 1) = (a n)^2 + 2007) : ⌊(a 2006^2 + a 2007^2) / (a 2006 * a 2007)⌋ = 224
+F1505 (m : ℕ) (a : ℕ → ℝ) (hm : 0 < m) (ha01m : a 0 = 37 ∧ a 1 = 72 ∧ a m = 0) (hak : ∀ k ∈ Finset.Icc 1 m, a (k + 1) = a (k - 1) - 3 / a k) : m = 889
+F1564 (x : ℕ → ℝ) (hx : ∀ k ∈ Finset.Icc 1 100, x k = (∑ i ∈ Finset.Icc 1 100, x i - x k) - k) (hxp : ∃ m n : ℕ, m > 0 ∧ n > 0 ∧ Nat.Coprime m n ∧ x 50 = (m / n : ℝ)) : m + n = 173
+F1609 {f : ℕ → ℕ} (h2 : f 2 = 5) (h3 : f 3 = 7) (hmul : ∀ m n, 0 < m → 0 < n → f m + f n = f (m * n)) : f 12 = 17
+F1703 {f : ℝ → ℝ} (hf : f = fun x => -x^2 + 10 * x - 20) : ∑ᶠ x ∈ {x | f^[2010] x = 2}, x = 5 * 2^2010
+F1739 {f : Finset ℕ → ℕ} (hf : ∀ S : Finset ℕ, S ⊆ Finset.Icc 1 20 ∧ S.card = 9 → f S ∈ Finset.Icc 1 20) : ∃ T : Finset ℕ, T ⊆ Finset.Icc 1 20 ∧ T.card = 10 ∧ ∀ k ∈ T, f (T \ {k}) ≠ k
+F1756 (a : ℕ → ℝ) (M : ℕ → ℝ) (h₀ : a 1 > 0) (h₁ : a 2 > 0) (h₂ : ∀ n, a (n + 2) = 2 / (a n + a (n + 1))) (h₃ : ∀ n, M n = max (max (max (a n) (1 / a n)) (1 / a (n + 1))) (a (n + 1))) : ∀ n, M (n + 3) ≤ (3 / 4) * M n + (1 / 4)
+F1771 {n : ℕ} (hn : 0 < n) (x : Fin n → ℝ) (hx : ∀ i, 0 < x i) (h : ∑ i, 1 / (1 + x i) = 1) : (∏ i, x i) ≥ (n - 1) ^ n
+F1776 (n : ℕ) (hn : 2 ≤ n) (x : Fin n → ℝ) (hx : ∀ i, 0 < x i) (a : ℝ) (ha : 0 < a) (hxs : ∑ i, x i = a) (m : ℕ) (hm : 0 < m) : ∑ i, (x i)^m / (a - x i) ≥ a^(m - 1) / ((n - 1) * n^(m - 2))
+F1789 {n : ℕ} (a : Fin n → ℕ) (ha : a.Injective) (ha' : ∀ i, a i ∈ Finset.Icc 1 n) (f g : Fin n → ℕ) (hf : ∀ k, f k = {i | a i < a k ∧ i > k}.ncard) (hg : ∀ k, g k = {i | a i > a k ∧ i < k}.ncard) : ∑ k, g k = ∑ k, f k
+F1806 {n : ℕ} (hn : 0 < n) (x : Fin n → ℝ) (hx : ∀ i, 0 < x i) (h : ∑ i, x i = ∑ i, 1 / x i) : ∑ i, 1 / (n - 1 + x i) ≤ 1
+F1812 (N : ℕ) : N > 0 ∧ ∃ s : ℕ → ℕ, StrictMono s ∧ (∃ c, Function.Periodic (fun i => (s (i + 1) - s i)) c) ∧ (∀ n, 0 < n → s (s n) - s (s (n - 1)) ≤ N ∧ N < s (1 + s n) - s (s (n - 1))) ↔ ∃ t, t^2 ≤ N ∧ N < t^2 + t
+F1822 (a : Fin 100 → ℝ) (h : ∀ i, 0 < a i ∧ a i ≤ 1) (h' : ∑ i, a i = 50) : ∀ x, 0 < x → (∃ s1 s2 : Finset (Fin 100), s1 ≠ s2 ∧ s1 ∪ s2 = Finset.univ ∧ s1.card = 50 ∧ s2.card = 50 ∧ |(∑ i ∈ s1, a i) - (∑ i ∈ s2, a i)| ≤ x) ↔ x ≥ 50 / 51
+F1829 (φ : ℕ → ℕ) (hφ : ∀ n, φ n = {x | x < n ∧ Nat.Coprime x n}.encard) : ∃ m, {n | φ n = m}.ncard ≥ 2015
+F1833 {n : ℕ} (a : ℕ → ℤ) (ha : ∀ i ∈ Finset.range (n + 1), 0 ≤ a i ∧ a i < 3) (h : ∑ i ∈ Finset.range (n + 1), a i * (Real.sqrt 3)^i = 20 + 17 * Real.sqrt 3) : ∑ i ∈ Finset.range (n + 1), a i * 2^i = 86
+F1836 {n : ℕ} (hn : 0 < n) (x : Fin n → ℝ) (hx : ∑ i, x i = 1) (hx' : ∀ i, 0 < x i) : ∑ i, x i / sqrt (1 - x i) ≥ 1 / sqrt (n - 1) * ∑ i, sqrt (x i)
+F1841 {n : ℕ} (hn : 0 < n) (a b : Fin n → ℝ) (ha : ∀ i, 0 < a i) (hb : ∀ i, 0 < b i) (h : ∑ i, a i = ∑ i, b i) : ∑ i, (a i)^2 / (a i + b i) ≥ (∑ i, a i) / 2
+F1846 {n : ℕ} (hn : n ≥ 2) (a : Fin n → ℝ) (ha : ∀ i, 0 < a i) (hsum : ∑ i, a i = 1) : ∑ i, a i / (2 - a i) ≥ n / (2 * n - 1)
+F1847 (x : ℚ) : ∃ (y : ℕ → ℚ), y 0 = x ∧ (∀ n ≥ 1, (y n = 2 * y (n - 1)) ∨ (y n = 2 * y (n - 1) + 1 / n)) ∧ ∃ m, y m = round (y m)
+F1849 (f : ℕ → ℕ) (h1 : ∀ m n, Nat.Coprime m n → Nat.Coprime (f m) (f n)) (h2 : ∀ n, n ≤ f n ∧ f n ≤ n + 2012) : ∀ n p, Nat.Prime p → p ∣ f n → p ∣ n
+F1856 {n : ℕ} (hn : 0 < n) (a : Fin n → ℝ) (ha : ∀ i, 0 < a i) (k : ℝ) (hk : k = ∑ i, a i) : ∑ i, ((a i) + (1 / a i))^2 ≥ n * ((n ^ 2 + k ^ 2) / (n * k)) ^ 2
+F1865 (b : ℕ → ℤ) (hb : ∀ n, 0 < b n) (h : 1 = b 1 / (1 ^ 2 : ℝ)) (h' : ∀ n, b n / (n ^ 2 : ℝ) > b (n + 1) / ((n + 1) ^ 2 : ℝ)) (r : ℝ) (hr : ∀ n, 0 < n → b n / (n ^ 2 : ℝ) ≥ r) : 0 ≤ r ∧ r ≤ 1 / 2
+F1877 {b : ℕ → ℕ} (hb : ∀ i, b i ∈ Finset.range 2) (h : √3 = ∑' i, b i / 2 ^ (i + 1)) (n : ℕ) (hn : 0 < n) : ∃ i ∈ Finset.Icc n (2 * n), b i = 1
+F1904 (n : ℕ) (a : Fin n → ℤ) (hsum : ∑ i : Fin n, a i ≥ n ^ 2) (hsumsq : ∑ i : Fin n, (a i) ^ 2 ≤ n ^ 3 + 1) : ∀ i : Fin n, a i = n
+F1906 (a : ℕ → ℝ) (h₀ : a 0 = 1 / 2) (h₁ : ∀ n, a (n + 1) = 1 + (a n - 1) ^ 2) : ∏' i, a i = 2 / 3
+F1918 {f : ℕ → ℕ} (hf : ∀ w x y z, f (f (f z)) * f (w * x * f (y * f z)) = z^2 * f (x * f y) * f w) : ∀ n, 0 < n → f (n !) ≥ n !
+F1919 (s t : ℕ → ℚ) (h₀ : ¬∃ c, ∀ n, s n = c) (h₁ : ¬∃ c, ∀ n, t n = c) (h₂ : ∀ i j, ∃ k : ℤ, (s i - s j) * (t i - t j) = k) : ∃ r : ℚ, ∀ i j, ∃ m n : ℤ, (s i - s j) * r = m ∧ (t i - t j) / r = n
+F1925 (n : ℕ) : (∃ k ≥ 2, ∃ a : Fin k → ℚ, (∀ i, 0 < a i) ∧ (∑ i, a i = n) ∧ (∏ i, a i = n)) ↔ n ≠ 1 ∧ n ≠ 2 ∧ n ≠ 3 ∧ n ≠ 5
+F1957 (n : ℕ) (f : ℕ → ℝ) (g : ℝ → ℝ) (h₀ : ∀ θ, g θ = ∑ i ∈ Finset.Icc 1 n, f i * Real.cos (i * θ)) (h₁ : ∀ θ, g θ ≥ -1) : ∑ i ∈ Finset.Icc 1 n, f i ≤ n
+F1971 (a : ℕ → ℕ) (ha : ∀ i, ∀ j, i ≤ 1997 → j ≤ 1997 → i + j ≤ 1997 → a i + a j ≤ a (i + j) ∧ a (i + j) ≤ a i + a j + 1) : ∃ x : ℝ, ∀ n, 1 ≤ n → n ≤ 1997 → a n = Int.floor (n * x)
+F1985 (a : ℕ → ℕ) (h₀ : a 1 = 2) (h₁ : ∀ n ≥ 1, a (n + 1) = (a n) ^ (n + 1) - 1) : ∀ p k, Odd p → Nat.Prime p → ∃ n, p ^ k ∣ a n
+F2003 (f : ℕ → ℕ) : (∀ a b, 0 < a → 0 < b → f (a^2 + b^2) = f a * f b ∧ f (a^2) = (f a)^2) ↔ ∀ n, f n = 1
+F2018 (n : ℕ) (hn : 0 < n) (x : Fin n → ℝ) (hx : ∀ i, 0 < x i) (hxp : ∏ i, x i = 1) : ∑ i, 1 / (n - 1 + x i) ≤ 1
+F2030 (a b c : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (hsum : a + b + c = 1) (x : Fin 5 → ℝ) (hx : ∀ i, 0 < x i) (hxprod : ∏ i, x i = 1) : ∏ i, (a * (x i)^2 + b * x i + c) ≥ 1
+F2044 (a : ℕ → ℝ) (h : ∀ n, a (n + 3) = a (n + 2) - 2 * a (n + 1) + a n) (ha1 : a 1 = 1) (ha3 : a 3 = 1) (ha98 : a 98 = a 99) : ∑ i in Finset.Icc 1 100, a i = 3
+F2048 {n : ℕ} (hn : 0 < n) (a : Fin n → ℝ) (ha : ∀ i, 0 < a i) (m : ℝ) (hm : 0 < m) (h : ∑ i, 1 / (1 + a i ^ m) = 1) : (∏ i, a i) ≥ (n - 1) ^ ((n : ℝ) / m)
+F2051 {f : ℕ → ℕ} (hf_1 : ∀ x, f x ≤ 3 * x) (hf_2 : ∀ x y, Nat.factorization (f x + f y) 2 = Nat.factorization (x + y) 2) : ∀ a, ∃! x, f x = 3 * a
+F2072 {n : ℕ} (hn : 0 < n) (a b : Fin n → ℝ) (ha : ∀ i, 0 < a i) (hb : ∀ i, 0 < b i) (hsum : ∑ i, a i ≤ 1) (hsum' : ∑ i, b i ≤ n) : ∏ i, (1 / a i + 1 / b i) ≥ (n + 1) ^ n
+F2084 {n : ℕ} (hn : 0 < n) (a : Fin n → ℝ) (ha : ∀ i, 0 < a i) (S : ℝ) (hS : S = ∑ i, a i) : ∏ i, (1 + a i) ≤ 1 + S + ∑ j ∈ Finset.range n, (S ^ (j + 1))/(Nat.factorial (j + 1))
+F2105 (n : ℕ) (a : ℕ → ℝ) (h : 2 ≤ n) (ha : ∀ i ∈ Finset.range n, 0 < a i) (ha' : ∀ k ∈ Finset.Icc 1 (n - 1), (a (k - 1) + a k) * (a k + a (k + 1)) = a (k - 1) - a (k + 1)) : a n < 1 / (n - 1)
+F2108 {n : ℕ} (hn : 0 < n) (a : Fin n → ℝ) (ha : ∀ i, 0 < a i) (h : ∏ i, a i = 1) : ∏ i, (2 + a i) ≥ 3 ^ n
+F2114 {a : ℝ} (ha : 0 < a ∧ a ≠ 1) (f : ℕ → ℝ) (hf : ∀ x, f x = a / (a ^ 2 - 1) * (a ^ x - a ^ (-x : ℤ))) : ∀ n ≥ 2, f n > n
+F2115 {a : ℕ → ℤ} (ha1 : a 1 = 3) (ha2 : a 2 = 11) (ha : ∀ n ≥ 3, a n = 4 * a (n - 1) - a (n - 2)) : ∀ n ≥ 1, ∃ a' b', a n = a' ^ 2 + 2 * b' ^ 2
+F2120 {n : ℕ} (hn : 0 < n) (m : Fin n → ℝ) (hm : ∀ i, 0 < m i) (p : ℕ) (hp : 2 ≤ p) (h : ∑ i, 1 / (1 + m i ^ p) = 1) : ∏ i, m i ≥ (n - 1) ^ ((n : ℝ) / p)
+F2159 (color : ℕ → Fin 2) (f : ℕ → ℕ) (h₀ : ∀ x y, x ≤ y → f x ≤ f y) (h₁ : ∀ x y z, color x = color y ∧ color y = color z ∧ x + y = z → f x + f y = f z) : ∃ a, ∀ x, 0 < x → f x ≤ a * x
+F2189 (a : ℕ → ℕ) (ha1 : a 1 = 1) (ha : ∀ n ≥ 1, a (n + 1) = ⌊a n + Real.sqrt (a n) + 1 / 2⌋₊) : ∀ n ≤ 2013, IsSquare (a n) ↔ n = 1
+F2191 {w : ℕ → ℕ} (hw : ∀ n, w n = (Nat.primeFactors n).card) : ∀ N, ∃ n, n > N ∧ w n < w (n + 1) ∧ w (n + 1) < w (n + 2)
+F2211 {a b : ℕ → ℝ} (ha0 : a 0 = -2) (hb0 : b 0 = 1) (han : ∀ n, a (n + 1) = a n + b n + sqrt (a n ^ 2 + b n ^ 2)) (hbn : ∀ n, b (n + 1) = a n + b n - sqrt (a n ^ 2 + b n ^ 2)) : a 2012 = 2 ^ 1006 * sqrt (2 ^ 2010 + 2) - 2 ^ 2011
+F2292 (a : Fin 6 → ℕ) (ha : StrictMono a) (hpos : ∀ i, 0 < a i) (hmul : ∀ i, i + 1 < 6 → a i ∣ a (i + 1)) (hs : ∑ i, a i = 79) : a 5 = 48
+F2307 (a : ℕ → ℝ) (h₀ : a 0 = 2) (h₁ : ∀ n, a (n + 1) = a n / (1 + a n)) : a 2012 = 2 / 4025
+F2342 {f : Polynomial ℤ} (hf : f = X ^ 8 + 4 * X ^ 6 + 2 * X ^ 4 + 28 * X ^ 2 + 1) (p z : ℤ) (hp : Prime p) (hzz : p ∣ f.eval z) (hzzp : p > 3) : ∃ z' : Fin 8 → ℤ, ∀ n, p ∣ (f - (∏ i : Fin 8, (X - C (z' i)))).coeff n
+F2352 (a : ℕ → ℕ) (apos : ∀ n, a n > 0) (ha : ∀ n, a n < a (n + 1)) : ∃! n, 1 ≤ n ∧ a n < (∑ i in Finset.Icc 0 n, a i) / (n : ℝ) ∧ (∑ i in Finset.Icc 0 n, a i) / (n : ℝ) ≤ a (n + 1)
+F2355 (C : ℝ) : (∀ c : ℕ → ℝ, (∀ i, 0 < c i ∧ c i < C) → ∃ x, ∀ i, x ≠ (c i + ∑ j in Finset.range i, c j) % 1) ↔ C ≤ 1 / 2
+F2356 (a b : ℕ → ℕ) (apos : ∀ n, 0 < a n) (bpos : ∀ n, 0 < b n) (han : ∀ n, a (n + 1) = a n + ⌊Real.sqrt (b n)⌋) (hbn : ∀ n, b (n + 1) = b n + ⌊Real.sqrt (a n)⌋) : ∃ n, a n = b n
+F2363 (f : ℕ → ℕ) : (∀ a b, 0 < a → 0 < b → f (a * b) = f a * f b ∧ (f a = f b ∨ f b = f (a + b) ∨ f a = f (a + b))) ↔ ∃ a p, 0 < a ∧ Nat.Prime p ∧ ∀ n, f n = a ^ (Nat.factorization n p)
+F2366 (a : ℝ) (ha : 1 < a) : ∃ (x : ℕ → ℝ), (∀ i j, i ≠ j → |x i - x j| * |(i : ℤ) - j| ^ a ≥ 1) ∧ (∃ B, ∀ n, |x n| ≤ B)
+F2370 {n : ℕ} (hn : 2 ≤ n) (p : ℝ) (hp : 1 / 2 ≤ p ∧ p ≤ 1) (a b : Fin n → ℝ) (ha : ∀ i, 0 ≤ a i ∧ a i ≤ p) (hb : ∀ i, 0 ≤ b i ∧ b i ≤ p) (hsum : ∑ i, a i = 1 ∧ ∑ i, b i = 1) : ∑ i, b i * (∏ j, if j ≠ i then a j else 1) ≤ p / (n - 1) ^ (n - 1)
+F2390 {n : ℕ} {x : Fin n → ℝ} (h : ∑ i : Fin n, x i ^ 2 = 1) {k : ℤ} (hk : 1 < k) : ∃ e : Fin n → ℤ, (∀ i : Fin n, |e i| < k) ∧ (∃ i : Fin n, e i ≠ 0) ∧ |∑ i : Fin n, e i * x i| ≤ ((k - 1) * sqrt n) / (k ^ n - 1)
+F2414 (f : ℕ → ℤ) (h₀ : f 0 = 0) (h₁ : f 1 = 0) (h₂ : ∀ n, f (n + 2) = 4^(n + 2) * f (n + 1) - 16^(n + 1) * f n + n * 2^(n^2)) : 13 ∣ f 1989 ∧ 13 ∣ f 1990 ∧ 13 ∣ f 1991
+F2420 (n : ℕ) (hn : 0 < n) (x : Fin n → ℝ) : ∑ i, ∑ j, |x i + x j| ≥ n * ∑ i, |x i|
+F2460 (a : ℕ → ℕ) (apos : ∀ n, a n > 0) (hinc : ∀ n, a n < a (n + 1)) (hconst : ∃ n, a n ≠ a 0) (hdiv : ∀ n, a n ∣ n ^ 2) : (∃ n1, ∀ n, n ≥ n1 → a n = n) ∨ (∃ n2, ∀ n, n ≥ n2 → a n = n ^ 2)
+F2462 {n : ℕ} {a : ℕ → ℝ} {c : ℝ} (h0 : a 0 = 0) (hn : a n = 0) (h : ∀ k ∈ Finset.Icc 1 (n - 1), a k = c + ∑ i in Finset.Icc k (n - 1), a (i - k) * (a i + a (i + 1))) : c ≤ 1 / (4 * n)
+F2463 (n : ℕ) (hn : n > 0) : ∃ a : Fin n → ℕ, (∀ i, a i > 0) ∧ (∑ i, (i+1) * a i = 6 * n) ∧ (∑ i, (i+1)/(a i : ℚ) = 2 + 1/n) ↔ n = 3
+F2474 (f : ℕ → ℕ) (hf : ∀ n, 0 < n → f n > 0) (hf1 : f 1 = 1) (hf2 : f 3 = 3) (hf3 : ∀ n, f (2 * n) = f n) (hf4 : ∀ n, f (4 * n + 1) = 2 * f (2 * n + 1) - f n) (hf5 : ∀ n, f (4 * n + 3) = 3 * f (2 * n + 1) - 2 * f n) : Set.ncard {n | n ≤ 1988 ∧ f n = n} = 92
+F2477 (f : ℕ → ℝ) (h : ∀ n > 1, ∃ p : ℕ, Nat.Prime p ∧ p ∣ n ∧ f n = f (n / p) - f p) (h' : f (2^2014) + f (3^2015) + f (5^2016) = 2013) : f (2014^2) + f (2015^3) + f (2016^5) = 49 / 3
+F2478 (a : ℕ → ℝ) (h₀ : ∀ k, 0 ≤ a k) (h₁ : ∀ k, a k - 2 * a (k + 1) + a (k + 2) ≥ 0) (h₂ : ∀ k, ∑ j in Finset.Icc 1 k, a j ≤ 1) : ∀ k, 0 ≤ a k - a (k + 1) ∧ a k - a (k + 1) < 2 / k ^ 2
+F2489 (a : ℕ → ℤ) (h : ∀ p k, Nat.Prime p → 0 < k → a (p * k + 1) = p * a k - 3 * a p + 13) : a 2013 = 2016
+F2490 (u : Fin 5 → ℝ) : ∃ v : Fin 5 → ℝ, (∀ i, ∃ m : ℕ, u i - v i = m) ∧ (∑ i, ∑ j, if i < j then (v i - v j)^2 else 0) < 4
+F2502 (p : ℕ) (f : ℕ → ℕ) (hf : ∀ x, f x = x ^ 2 + x + p) (h : ∀ i ∈ Finset.Icc 0 ⌊Real.sqrt (p / 3)⌋₊, Nat.Prime (f i)) : ∀ i ∈ Finset.Icc 0 (p - 2), Nat.Prime (f i)
+F2520 (f : ℕ → ℕ) (h₀ : f 2 = 0) (h₁ : f 3 > 0) (h₂ : f 9999 = 3333) (h₃ : ∀ m n, f (m + n) - f m - f n = 0 ∨ f (m + n) - f m - f n = 1) : f 1982 = 660
+F2613 (a : ℕ → ℝ) (h₀ : a 0 = 1) (h₁ : a 1 = 2015) (h₂ : ∀ n ≥ 1, a (n + 1) = ((n - 1)/(n + 1)) * (a n) - ((n - 2)/(n ^ 2 + n)) * (a (n - 1))) : ∑ n in Finset.Icc 1 2014, (-1) ^ (n - 1) * (a n)/(a (n + 1)) = 3021
+F2640 {n : ℕ} (hn0 : n ≠ 0) (hn1 : n.divisors.card ≥ 6) (h : ∃ d : ℕ → ℕ, (∀ i ∈ Finset.range 6, d i ∈ n.divisors) ∧ (∀ i ∈ Finset.range 5, d i < d (i + 1)) ∧ n = (d 4)^2 + (d 5)^2) : n = 500
+F2674 {n : ℕ} (hn : n > 0) : (∀ a : Fin n → ℝ, (∀ i, 0 < a i) → (∑ i, (a i)^2) * (∑ i, a i) - ∑ i, (a i)^3 ≥ 6 * ∏ i, a i) ↔ n = 3
+F2677 (f : ℕ → ℕ) (h : ∀ x y, f x + y * f (f x) ≤ x * (1 + f y)) : ∀ x, f x = x
+F2682 (f : ℕ → ℕ) : (∀ a b, f a + f b ∣ 2 * (a + b - 1)) ↔ ∀ x, f x = 1 ∨ f x = 2 * x - 1
+F2686 (a : ℕ → ℝ) (hpos : a 0 > 0 ∧ a 1 > 0) (hne : a 0 ≠ a 1) (han : ∀ n, a n = |(a (n + 1)) - (a (n + 2))|) : ¬ Bornology.IsBounded {x | ∃ n, x = a n}
+F2715 (f : ℕ → ℕ) : (∀ m n, (n + f m) ∣ (f n + n * f m)) ↔ ∀ n, f n = 1 ∨ f n = n ^ 2
+F2740 {n : ℕ} (hn : n > 0) : ∃ k ≥ 2, ∃ a : Fin k → ℚ, (∀ i, 0 < a i) ∧ (∑ i, a i = n) ∧ (∏ i, a i = n) ↔ n = 4 ∨ n ≥ 6
+F2741 (x : ℕ → ℝ) (hx0 : x 0 = 23900) (hxp : ∀ n, x (n + 1) = x n * 1.09) : round (x 8) = 47622
+F2843 (x y : Fin 3 → ℝ) (h₀ : ∀ i, x i ^ 2 + y i ^ 2 = 1) (h₁ : ∑ i, x i = 0) (h₂ : ∑ i, y i = 0) : ∑ i, x i ^ 2 = 3 / 2 ∧ ∑ i, y i ^ 2 = 3 / 2
+F2876 (n : ℕ) (hn : n ≥ 2) (x y : Fin n → ℝ) (h : ∑ i : Fin n, (x i)^2 ≤ 1) : (∑ i : Fin n, x i * y i - 1)^2 ≥ (∑ i : Fin n, (x i)^2 - 1) * (∑ i : Fin n, (y i)^2 - 1)
+F2877 {n : ℕ} (hn : 0 < n) (a b : Fin n → ℝ) : (∑ i, a i ^ 2) * (∑ i, b i ^ 2) ≥ (∑ i, a i * b i) ^ 2
+F2888 {n : ℕ} (hn : n > 0) (a : Fin (2 * n + 1) → ℕ) (ha : ∀ i, a i > 0) (h : ∀ s : Finset (Fin (2 * n + 1)), s.card = 2 * n → ∃ t : Finset (Fin (2 * n + 1)), t ⊆ s ∧ t.card = n ∧ ∑ i ∈ t, a i = ∑ i ∈ s \ t, a i) : ∃ x, ∀ i, a i = x
+F2890 (a : ℕ → ℤ) (h₀ : a 1 = 2) (h₁ : ∀ n, a (n + 1) = ⌊(3 * a n / 2 : ℝ)⌋) : {n | Odd (a n)}.Infinite ∧ {n | Even (a n)}.Infinite
+F2892 {n : ℕ} (hn : 0 < n) (a : Fin n → ℤ) (h₀ : ∏ i, a i = n) (h₁ : ∑ i, a i = 0) : 4 ∣ n
+F2896 (a : ℕ → ℕ) (ha : ∀ n, 0 < a n) (h : ∀ k, ∑ i ∈ Finset.Icc (10 * k - 9) (10 * k), a i ≤ 19) : {x | ∃ i j, i < j ∧ x = ∑ p ∈ Finset.Icc (i + 1) j, a p} = {n | 0 < n}
+F2902 (a : ℕ → ℕ) (ha : ∀ n, 0 < a n) (hinc : ∀ m n, m < n → a m < a n) (h2 : a 2 = 2) (hmul : ∀ m n, a (m * n) = a m * a n) : ∀ n, a n = n
+F2903 {s : ℕ} (hs : 0 < s) (n : Fin s → ℕ) (hn : ∀ i j, n i = n j → i = j) (hn1 : ∀ i, 0 < n i) : ∑ i, (2 : ℝ) ^ ((n i) / 2) < (1 + sqrt 2) * sqrt (∑ i, 2 ^ (n i))
+F2905 (a : ℕ → ℝ) (ha : ∀ n, 0 < a n) (h : ∀ n, ∑ i in Finset.Icc 1 n, (a i)^3 = (∑ i in Finset.Icc 1 n, a i)^2) : ∀ n, a n = n
+F2943 (b g : ℕ → ℕ) (hb0 : b 0 = 1) (hg0 : g 0 = 1) (hbn : ∀ n ≥ 1, b n = b (n - 1) + 2 * g (n - 1)) (hgn : ∀ n ≥ 1, g n = g (n - 1) + g (n - 1)) : (b 7 + g 7 = 383)
+F2954 {x : ℕ → ℤ} (h₀ : x 1 = 1) (h₁ : x 2 = 2) (h₂ : ∀ n, x (n + 1) = 2 * x n - x (n - 1) + 2 ^ n) : x 2012 = 2 ^ 2013 - 6036
+F2960 (x : ℕ → ℝ) (hx : ∀ i ∈ Finset.range 102, x i = i / 101) : ∑ i ∈ Finset.range 102, x i ^ 3 / (1 - 3 * x i + 3 * x i ^ 2) = 51
+F2980 (f : ℕ → ℕ) : (∀ m n, n + f m ∣ f n + n * f m) ↔ ∀ n, f n = n ^ 2 ∨ f n = 1
+F3047 (a : ℕ → ℝ) (ha : a 1 ≠ 0) (ha' : a 2 ≠ 0) (ha'' : a 3 ≠ 0) (h : ∃ ε, ∀ x, a 1 * x ^ 22 + a 2 * x ^ 8 + a 3 = ε * (x / (a 3 / a 2) ^ ((11 : ℝ) / 4)) ^ 22 + (x / (a 3 / a 2) ^ ((11 : ℝ) / 4)) ^ 8 + 1) : ε = a 1 * (a 3 / a 2) ^ ((11 : ℝ) / 4) / a 3
+F3050 (f : ℕ → ℕ) : (∀ m n : ℕ, n ! + f m ! ∣ f n ! + f m !) ↔ ∀ n, f n = n
+F3056 (a : ℕ → ℝ) (ha : a 1 ≠ 0) (ha' : a 2 ≠ 0) (ha'' : a 3 ≠ 0) (h : ∀ x, a 1 * x ^ 24 + a 2 * x ^ 23 + a 3 = ε * (x / (a 3 / a 2) ^ (24 / 23)) ^ 24 + (x / (a 3 / a 2) ^ (24 / 23)) ^ 23 + 1) : ε = a 1 * (a 3 / a 2) ^ (24 / 23) / a 3
+F3080 (a : ℕ → ℝ) (ha : a 1 ≠ 0) (h : ∃ ε, ∀ x, a 1 * x ^ 25 + a 2 * x ^ 24 + a 3 = ε * (x / (a 3 / a 2) ^ ((1 : ℝ) / 24)) ^ 25 + (x / (a 3 / a 2) ^ ((1 : ℝ) / 24)) ^ 24 + 1) : ε = a 1 * (a 3 / a 2) ^ ((25 : ℝ) / 24) / a 3
+F3138 {f : ℝ → ℝ} (hf : ∀ x, f x = ∑' n : ℕ, (Real.exp (-n) * (Real.cos (n ^ 2 * x)))) : ContDiff ℝ ⊤ f ∧ ∀ x, x ≠ 0 → ¬ Summable (fun n => (deriv^[n] f 0) / (Nat.factorial n) * x ^ n)
+F3140 (a : ℕ+ → ℝ) (ha : ∀ n, 0 < a n) : (∑' n, (∏ i in Finset.Icc 1 n, a i) ^ ((1 : ℝ) / n)) < exp 1 * ∑' n, a n ∧ (∀ e', e' < exp 1 → (∑' n, (∏ i in Finset.Icc 1 n, a i) ^ ((1 : ℝ) / n)) ≥ e' * ∑' n, a n)
+F3146 {a : ℕ → ℝ} (ha : ∀ x, ∑' n, a n * x ^ n = (1 - sqrt (1 - 4 * x)) / 2) : (∀ n, ∃ m : ℕ, a n = m ∧ m > 0) ∧ (∀ n, Odd (a n) ↔ ∃ k, n = 2 ^ k)
+F3160 (a : ℕ → ℝ) (ha : ∀ n, 0 < a n) : (∀ N, ∃ n, n > N ∧ ((a 1 + a (n + 1)) / a n) ^ n > E) ∧ ¬∃ r > E, (∀ N, ∃ n, n > N ∧ ((a 1 + a (n + 1)) / a n) ^ n > r)
+F3181 {f : ℝ → ℝ} (hf : ConvexOn ℝ I f) (n : ℕ) (hn : 0 < n) (x : Fin n → ℝ) (hx : ∀ i, x i ∈ I) : f (∑ i, x i / n) ≤ ∑ i, f (x i) / n
+F3192 (m : ℕ) (a : ℕ → ℝ) (h1 : m = 2) (ha1 : ∃ n : ℕ, a 1 = n ∧ n > 0) (han : ∀ n ≥ 1, a (n + 1) = if a n < 2 ^ m then (a n) ^ 2 + 2 ^ m else a n / 2) : (∀ n ≥ 1, ∃ m : ℤ, a n = m) ↔ ∃ l : ℕ, a 1 = 2 ^ l ∧ l ≥ 1
+F3222 {F : ℕ → ℝ} (hF : ∀ n, F (n + 2) = F (n + 1) + F n) (hF1 : F 1 = 1) (hF2 : F 2 = 1) : ∑ i ∈ Finset.Icc 1 n, F i / 2 ^ i < 2
+F3225 {n : ℕ} (hn : 2 ≤ n) (x : Fin n → ℝ) (hx : ∑ i, x i = 1) (hx' : ∀ i, 0 < x i) : ∏ k, (1 + 1 / x k) ≥ ∏ k, ((n - x k) / (1 - x k))
+F3240 {y : ℕ → ℝ} (hy2 : y 2 = 1) (hy3 : y 3 = 1) (hyn : ∀ n ≥ 3, (n + 1) * (n - 2) * y (n + 1) = n * (n ^ 2 - n - 1) * y n - (n - 1) ^ 3 * y (n - 1)) : ∀ n, ∃ m : ℤ, y n = m ↔ Prime n
+F3249 (x : ℕ → ℤ) (hx1 : x 1 = 1) (hxn : ∀ n, x (n + 1) = if x n - 2 > 0 ∧ ¬∃ i ≤ n, x i = x n - 2 then x n - 2 else x n + 3) (k : ℕ) (hk : 1 < k) : ∃ n, x (n + 1) = x n + 3 ∧ x n + 3 = k ^ 2
+F3252 {F : ℕ → ℕ} (h1 : ∀ n, F (4 * n) = F (2 * n) + F n) (h2 : ∀ n, F (4 * n + 2) = F (4 * n) + 1) (h3 : ∀ n, F (2 * n + 1) = F (2 * n) + 1) : ∀ m > 0, {n | 0 ≤ n ∧ n ≤ 2 ^ m ∧ F (4 * n) = F (3 * n)}.encard = F (2 ^ (m + 1))
+F3261 {a : ℕ → ℝ} (ha1 : a 1 = 1) (han : ∀ n ≥ 1, a (n + 1) = a n / n + n / a n) : ∀ n ≥ 4, ⌊(a n)^2⌋ = n
+F3267 {x y : ℕ → ℝ} (hx1 : x 1 = sqrt 3) (hy1 : y 1 = sqrt 3) (hxn : ∀ n ≥ 1, x (n + 1) = x n + sqrt (1 + (x n)^2)) (hy : ∀ n ≥ 1, y (n + 1) = y n / (1 + sqrt (1 + (y n)^2))) : ∀ n > 1, 2 < x n * y n ∧ x n * y n < 3
+F3273 (x : ℕ → ℝ) (hx1 : x 1 = 1 / 2) (hxn : ∀ n ≥ 2, x n = (2 * n - 3) / (2 * n) * x (n - 1)) (n : ℕ) (hn : 0 < n) : ∑ i in Finset.Icc 1 n, x i < 1
+F3278 (f : ℕ → ℤ) (hf : ∀ n, f n = round ((n : ℝ) ^ (1 / 4 : ℝ))) : (∑ k ∈ Finset.Icc 1 1995, (1 : ℝ) / f k = 400)
+F3279 (a : ℕ → ℕ) (h₀ : a 0 = 1) (h₁ : ∀ n, a n = a (n + 1) + a ⌊(n / 3 : ℝ)⌋₊) : ∀ p, (Nat.Prime p ∧ p ≤ 13) → {n | p ∣ a n}.Infinite
+F3282 (k : ℕ) (hk : k > 0) (a : ℕ → ℤ) (ha1 : a 1 = k + 1) (han : ∀ n ≥ 1, a (n + 1) = a n ^ 2 - k * a n + k) : ∀ m n : ℕ, m > 0 → n > 0 → m ≠ n → IsCoprime (a m) (a n)
+F3285 {a : ℕ → ℝ} (ha1 : a 1 = 2) (ha2 : a 2 = 500) (ha3 : a 3 = 2000) (han : ∀ n ≥ 2, (a (n + 2) + a (n + 1)) / (a (n + 1) + a (n - 1)) = a (n + 1) / a (n - 1)) : ∀ n, ∃ m : ℤ, a n = m ∧ 2 ^ n ∣ a n
+F3288 (a : ℕ → ℝ) (ha : ∀ n, 0 < a n) (h : ∀ n, ∑ j in Finset.Icc 1 n, (a j)^3 = (∑ j in Finset.Icc 1 n, a j)^2) : ∀ n, 0 < n → a n = n
+F3291 (a : ℕ → ℝ) (h₀ : a 1 = 1) (h₁ : a 2 = 2) (h₂ : ∀ n ≥ 2, a (n + 1) = (a n * a (n - 1) + 1) / a (n - 1)) : ∀ n ≥ 3, a n > sqrt (2 * n)
+F3294 {a : ℕ → ℤ} (ha0 : a 0 = 0) (han : ∀ n ≥ 2, a n + a (n - 2) ≥ 2 * a (n - 1)) : ∀ n > 0, ∀ k ∈ Finset.Icc 0 n, n * a k ≤ k * a n
+F3301 {q : ℝ} (hq : (1 + sqrt 5) / 2 < q ∧ q < 2) (p : ℕ → ℝ) (hp : ∀ n, p n = ∑ i ∈ Finset.range (Nat.digits 2 n).length, (Nat.digits 2 n)[i]! * q ^ i) : ∀ N, ∃ k > N, ¬∃ l, 0 < l ∧ p (2 * k) < p l ∧ p l < p (2 * k + 1)
+F3304 (a b : ℕ) (ha : a > 2) (hb : b > 2) : ∃ k > 0, ∃ n : ℕ → ℕ, (∀ i ∈ Finset.Icc 1 (k - 1), n i > 0) ∧ n 1 = a ∧ n k = b ∧ ∀ i ∈ Finset.Icc 1 (k - 1), (n i + n (i + 1)) ∣ n i * n (i + 1)
+F3316 {f : ℕ → ℕ → ℕ} (hf1 : ∀ x, f x x = x) (hf2 : ∀ x y, f x y = f y x) (hf3 : ∀ x y, (x + y) * f x y = y * f x (x + y)) : f 14 52 = 364
+F3319 (t : ℕ) (a : ℕ → ℕ) (h₀ : ∀ i j, i ≤ t → j ≤ t → i + j ≤ t → a i + a j ≤ a (i + j) ∧ a (i + j) ≤ a i + a j + 1) : ∃ x : ℝ, ∀ n, 1 ≤ n → n ≤ t → a n = ⌊n * x⌋
+F3322 {m n : ℕ} (hm : 0 < m) (hn : 0 < n) (x y : Fin n → ℝ) (hx : ∀ i, 0 < x i) (hy : ∀ i, 0 < y i) (hxy : ∀ i, x i + y i = 1) : (1 - ∏ i, x i) ^ m + ∏ i, (1 - (y i) ^ m) ≥ 1
+F3352 (a : ℕ → ℝ) (ha : ∀ n, 0 < n → a n = n / ((n - 1) ^ ((4 : ℝ) / 3) + n ^ ((4 : ℝ) / 3) + (n + 1) ^ ((4 : ℝ) / 3))) : ∑ i in Finset.Icc 1 999, a i < 50
+F3355 (n : ℕ) (hn : 0 < n) (a : ℕ → ℝ) (ha0 : a 0 = 1 / 2) (hak : ∀ k ≥ 1, a k = a (k - 1) + (a (k - 1))^2 / n) : 1 - 1 / n < a n ∧ a n < 1
+F3367 (a : ℕ+ → ℝ) (h : ∀ i j, a (i + j) ≤ a i + a j) : ∀ n, ∑ i in Finset.Icc 1 n, (a i)/i ≥ a n
+F3374 (x : ℕ → ℝ) (hx : ∀ i, x (i + 1) = x i + (1 / 30000) * sqrt (1 - (x i)^2)) (hx1 : x 1 = 0) (hn : ℕ) (hxn : x n < 1) : n ≠ 50000
+F3386 (a : ℝ) (ha : 1 < a) : ∃ x : ℕ → ℝ, (∃ C : ℝ, ∀ i : ℕ, |x i| ≤ C) ∧ (∀ i j : ℕ, i ≠ j → |x i - x j| * |(i : ℤ) - j| ^ a ≥ 1)
+F3403 {n : ℕ} (hn : 0 < n) (r : Fin n → ℝ) (hr : ∀ i, 1 ≤ r i) : ∑ i, (1 / (r i + 1)) ≥ (n / ((∏ i, r i) ^ (1 / n) + 1))
+F3406 {n : ℕ} (hn : 0 < n) (a : Fin n → ℝ) (ha : ∀ i, 0 < a i) (h : ∏ i, a i = 1) : ∑ i, a i ≥ n
+F3409 (x : ℕ → ℝ) (hx1 : 1 < x 1 ∧ x 1 < 2) (hxn : ∀ n, x (n + 1) = 1 + x n - (1 / 2) * (x n)^2) : ∀ n ≥ 3, |x n - sqrt 2| < (1 / 2)^n
+F3412 (a : ℕ → ℕ) (h₀ : ∀ i j, i ≤ 2004 → j ≤ 2004 → i + j ≤ 2004 → a i + a j ≤ a (i + j) ∧ a (i + j) ≤ a i + a j + 1) : ∃ x : ℝ, ∀ n, 1 ≤ n → n ≤ 2004 → a n = ⌊n * x⌋
+F3415 (a : ℕ → ℝ) (h : ∀ i j, a (i + j) ≤ a i + a j) (n : ℕ) (hn : 0 < n) : ∑ i in Finset.Icc 1 n, (a i)/i ≥ a n
+F3416 (a : ℕ → ℝ) (c : ℝ) (h₀ : 0 < a 0) (h₁ : 0 < c) (h₂ : ∀ n, a (n + 1) = (a n + c) / (1 - c * a n)) (h₃ : ∀ i ∈ Finset.range 1990, 0 < a i) (h₄ : ¬0 < a 1990) : True
+F3418 (a : ℕ → ℝ) (ha : ∀ n, 0 < a n) (h : ∀ n, a (n + 1) ≤ a n - (a n)^2) : ∀ n ≥ 2, a n ≤ 1 / (n + 2)
+F3421 (n : ℕ) (a : ℕ → ℝ) (h : ∀ i ∈ Finset.Icc 1 (2 * n - 1), a i - 2 * a (i + 1) + a (i + 2) ≥ 0) : (∑ i ∈ Finset.range (n + 1), a (2 * i + 1)) / (n + 1) ≥ (∑ i ∈ Finset.range n, a (2 * i + 2)) / n
+F3424 (n : ℕ) (hn : 0 < n) (x : Fin n → ℝ) (hx : ∑ i, x i = 1) : ∑ i, sqrt ((1 / x i) - 1) ≥ (n - 1) * ∑ i, 1 / sqrt ((1 / x i) - 1)
+F3442 {n : ℕ} (hn : n ≥ 2) (a : Fin n → ℝ) (ha : ∀ i, -1 < a i) (h : ∃ x, ∀ i, a i = x * abs (a i)) : ∏ i, (1 + a i) > 1 + ∑ i, a i
+F3445 (x : Fin 100 → ℝ) (h₀ : ∀ i, 0 < x i) (h₁ : ∑ i, x i ^ 2 > 10000) (h₂ : ∑ i, x i ≤ 300) : ∃ i j k, i ≠ j ∧ i ≠ k ∧ j ≠ k ∧ x i + x j + x k > 100
+F3462 (s : ℕ → ℚ) (hs01 : s 0 = 1 ∧ s 1 = 1) (h2n : ∀ n : ℕ, n > 0 → s (2 * n) = s n) (h4n1 : ∀ n : ℕ, n > 0 → s (4 * n + 1) = s (2 * n + 1)) (h4n2 : ∀ n : ℕ, n > 0 → s (4 * n - 1) = s (2 * n - 1) + (s (2 * n - 1))^2 / s (n - 1)) : s 1000 = 720
+F3497 {n : ℕ} {a : ℕ → ℤ} {Q : ℤ → ℤ} (hQ : ∀ x : ℤ, Q x = ∑ i in Finset.range (n + 1), a i * x ^ i) (ha : ∀ i ∈ Finset.range (n + 1), a i ≥ 0) (hQ1 : Q 1 = 4) (hQ2 : Q 5 = 152) : Q 6 = 254
+F3512 (n : ℕ) (hn : n > 0) (a : Fin n → ℝ) (hsum : ∑ i : Fin n, a i = 40) (hsum' : ∑ i : Fin n, (1 - a i) = 20) : ∑ i : Fin n, (1 + a i) = 100
+F3576 (a : ℕ → ℝ) (h₁ : a 1 = 1) (h₂ : a 2 = 0) (h₃ : ∀ n ≥ 1, a (n + 1) = a n + a (n + 2) / 2) : a 2004 = -2 ^ 1002
+F3614 (x y : Fin 3 → ℝ) (h₀ : ∀ i, (x i) ^ 3 - 3 * (x i) * (y i) ^ 2 = 2005) (h₁ : ∀ i, (y i) ^ 3 - 3 * (x i) ^ 2 * (y i) = 2004) : ∏ i, (1 - (x i) / (y i)) = 1 / 1002
+F3626 (f : ℂ → ℂ) (hf : ∀ x, f x = x ^ 4 - 6 * x ^ 3 + 26 * x ^ 2 - 46 * x + 65) (a b : Fin 4 → ℤ) (hroots : ∀ k, f (a k + I * b k) = 0) : ∑ i, |b i| = 10
+F3632 {n : ℕ} (hn : 0 < n) (x : Fin (n + 2) → ℝ) (hx : StrictMono x) (hxp : x 0 = 0 ∧ x (n + 1) = 1) (h : ∀ i, ∑ j in Finset.univ \ {i}, 1 / (x i - x j) = 0) : ∀ i, x (n + 1 - i) = 1 - x i
+F3634 (n : ℕ) (hn : 0 < n) (x : Fin n → ℝ) (hx : ∀ i, 0 < x i) : ∃ a : Fin n → ℤ, (∀ i, a i = -1 ∨ a i = 1) ∧ (∑ i, a i * (x i) ^ 2) ≥ (∑ i, a i * x i) ^ 2
+F3640 (f : ℕ → ℝ → ℝ) (h₀ : ∀ x, f 1 x = x) (h₁ : ∀ n > 0, ∀ x, f (n + 1) x = f n x * (f n x + 1 / n)) : ∃! a, 0 < a ∧ (∀ n ≥ 1, 0 < f n a ∧ f n a < f (n + 1) a ∧ f (n + 1) a < 1)
+F3657 (a : Fin 2007 → ℕ) (ha : ∀ i, a i < 2008) (h : ∀ s : Finset (Fin 2007), s.card ≥ 1 → ¬(2008 ∣ ∑ i ∈ s, a i)) : ∃ x, ∀ i, a i = x
+F3660 (a : ℕ) (ha : 0 < a) (a_seq : ℕ → ℝ) (h_a0 : a_seq 0 = 0) (h_an : ∀ n ≥ 1, a_seq (n + 1) = (a_seq n + 1) * a + (a + 1) * a_seq n + 2 * sqrt (a * (a + 1) * a_seq n * (a_seq n + 1))) : ∀ n > 0, ∃ m : ℕ, 0 < m ∧ a_seq n = m
+F3661 (n : ℕ) (a : ℕ → ℝ) (k : ℝ) (n_ge_1 : n > 1) (a_1_eq_0 : a 1 = 0) (a_n_m_one : a (n - 1) = 0) : |a 0| - |a n| ≤ ∑ i in Finset.Icc 0 (n - 2), |a i - k * a (i + 1) - a (i + 2)|
+F3667 (n : ℕ) (a : Fin n → ℝ) (apos : ∀ i, 0 < a i) (aprod : ∏ i, a i = 1) : ∑ i, a i / (∏ j in Finset.univ.filter (· ≤ i), (1 + a j)) ≥ (2 ^ n - 1) / (2 ^ n)
+F3683 {P Q : Polynomial ℤ} (a : ℕ → ℤ) (ha : ∀ n, a n = n ! + n) (h : ∀ n, ∃ k : ℤ, P.eval (a n) / Q.eval (a n) = k) : ∀ n, Q.eval n ≠ 0 → ∃ k : ℤ, P.eval n / Q.eval n = k
+F3691 (a : Fin m → Fin n → ℝ) (ha : ∀ i j, a i j ≥ 0) (hpos : ∀ i, ∃ j, a i j > 0) (hpos' : ∀ j, ∃ i, a i j > 0) (hsum : ∀ i j, a i j > 0 → ∑ k : Fin m, a k j = ∑ l : Fin n, a i l) : m = n
+F3692 (f : ℕ → ℕ) (hfadd : ∀ m n, f (m + n) = f m + f n ∨ f (m + n) = f m + f n + 1) (hf2 : f 2 = 0) (hf3 : 0 < f 3) (hf9999 : f 9999 = 3333) : f 1982 = 660
+F3696 (f : ℕ → ℕ → ℕ) (h₀ : ∀ y, f 0 y = y + 1) (h₁ : ∀ x, f (x + 1) 0 = f x 1) (h₂ : ∀ x y, f (x + 1) (y + 1) = f x (f (x + 1) y)) : f 2 2 = 7 ∧ f 3 3 = 61 ∧ ∀ y, f 4 y = 2 ^ (2 ^ (y + 3)) - 3
+F3701 (f : ℕ → ℕ) : (∀ x y, x * f y + y * f x = (x + y) * f (x ^ 2 + y ^ 2)) ↔ ∃ c, ∀ x, f x = c
+F3736 (x : Fin 5 → ℝ) (a : ℝ) (h₀ : ∀ i, 0 ≤ x i) (h₁ : ∑ i, (i + 1) * x i = a) (h₂ : ∑ i, (i + 1)^3 * x i = a^2) (h₃ : ∑ i, (i + 1)^5 * x i = a^3) : a = 0 ∨ a = 1 ∨ a = 4 ∨ a = 9 ∨ a = 16 ∨ a = 25
+F3748 {n : ℕ} (hn : n ≥ 2) (c : Fin n → ℝ) (h : (n - 1) * ∑ i, (c i) ^ 2 = (∑ i, c i) ^ 2) : (∀ i, c i ≥ 0) ∨ (∀ i, c i ≤ 0)
+F3750 (f : ℕ → ℕ) : (∀ x y, x * f y + y * f x = (x + y) * f (x ^ 2 + y ^ 2)) ↔ ∀ x, f x = f 0
+F3775 (n : ℕ) (x : Fin n → ℝ) (a : ℝ) (h : a = ∑ i : Fin n, x i / n) : ∑ i : Fin n, (x i - a) ^ 2 ≤ (1 / 2) * (∑ i : Fin n, |x i - a|) ^ 2
+F3781 (a : ℕ → ℕ) (apos : ∀ n, 0 < a n) (hinc : ∀ m n, a m = a n → m = n) (hprop : ∀ k, ∃! m, a m = k) : ∃ ℓ m, 1 < ℓ ∧ ℓ < m ∧ a 1 + a m = 2 * a ℓ
+F3883 (a : ℕ → ℤ) (ha : ∀ i ∈ Finset.Icc 1 2017, 0 < a i) (h : ∀ m ∈ Finset.Icc 1 2017, 3 * (∑ i in Finset.Icc 1 m, a i)^2 = ∑ i in Finset.Icc 1 m, (a i)^3) : a 1337 = 4011
+F3911 (n : ℕ) (hn : 1 < n) : (∃ a : ℕ → ℤ, (∀ i, a i ≠ 0) ∧ (∀ k, ∑ i in Finset.Icc 1 n, i*(a (i*k)) = 0)) ↔ 3 ≤ n
+F3991 {f : ℝ → ℝ} (hf : f = λ x => x / (x ^ 2 - 1)) : ∀ n, iteratedDeriv n f = λ x => ((1 : ℝ) / 2) * (-1) ^ n * (Nat.factorial n) * ((x + 1) ^ (-(n + 1 : ℤ)) + (x - 1) ^ (-(n + 1 : ℤ)))
+F4072 (f : ℝ → ℝ) (hf : ∀ x, f x = (x ^ 2 + 3 * x + 2) ^ (cos (π * x))) : ∑ᶠ n ∈ {n : ℕ | 0 < n ∧ |∑ k in Finset.Icc 1 n, logb 10 (f k)| = 1}, n = 21
+F4097 (a b : ℕ → ℕ) (h₀ : a 0 = 1) (h₁ : b 0 = 4) (h₂ : ∀ n, a (n + 1) = (a n)^2001 + b n) (h₃ : ∀ n, b (n + 1) = (b n)^2001 + a n) : ¬∃ n, 2003 ∣ a n ∨ 2003 ∣ b n
+F4100 (a : ℕ → ℝ) (ha1 : a 1 = 56) (ha : ∀ n, a (n + 1) = a n - 1 / a n) : ∃ n, 0 < n ∧ n < 2002 ∧ a n < 0
+F4112 (k : ℝ) (hk : k^2 - 1998 * k - 1 = 0) (hk_pos : 0 < k) (x : ℕ → ℤ) (hx0 : x 0 = 1) (hxn : ∀ n, x (n + 1) = ⌊k * x n⌋) : x 1998 % 1998 = 1000
+F4120 (f : ℕ → ℕ) (h₀ : ∀ n, n ≤ 1999 → f n = f (f (n + 11))) (h₁ : ∀ n, n > 1999 → f n = n - 5) : ∀ n, f n = 1999 ↔ ∃ m, n = 6 * m ∧ 1 ≤ m ∧ m ≤ 334
+F4123 (f : ℕ → ℤ) (h₁ : ∀ x, f (2 * x) = 2 * f x) (h₂ : ∀ x, f (4 * x + 1) = 4 * f x + 3) (h₃ : ∀ x, f (4 * x - 1) = 2 * f (2 * x - 1) - 1) : Function.Injective f
+F4165 (f : ℕ → ℕ) (hmul : ∀ m n, f (m * n) = f m + f n) (hf : ∀ n, (n % 10 = 3) → f n = 0) (hf' : f 10 = 0) : f 1985 = 0
+F4184 (R : ℝ) (hR : R > 0) (r : Fin 6 → ℝ) (hr : ∀ i, r i > 0) (h : ∑ i, r i ≤ R * sqrt 3) : ∑ i, r i ≤ sqrt 3 * R
+F4244 (c : ℝ) : ∃ f : ℕ → ℕ, (∀ x a, 0 < x → 0 < a → (∃ k : ℤ, (f (x + a) - f x) / a = k) ↔ a = 1) ∧ (∀ x, 0 < x → |(f x : ℝ) - c * x| < 2023) ↔ ∃ k, c = k + 1 / 2
+F4252 (a : ℕ → ℚ) (h₀ : a 1 = 9) (h₁ : ∀ n ≥ 1, a (n + 1) = ((n + 5) * a n + 22) / (n + 3)) : {n | 1 ≤ n ∧ ∃ k : ℕ, (a n).num = k ^ 2} = {1, 8}
+F4287 (a : ℕ → ℝ) (h₀ : a 0 = 5 / 2) (h₁ : ∀ k, a (k + 1) = (a k)^2 - 2) : ∏' k, (1 - 1 / a k) = 3 / 7
+F4300 (x : ℕ → ℕ) (hx1 : x 1 > 0) (hxn : ∀ n ≥ 2, ∃ d ∈ Nat.digits 10 (x (n - 1)), d ≠ 0 ∧ x n = x (n - 1) + d) : (∃ n, Even (x n)) ∧ {n | Even (x n)}.Infinite
+F4350 (k m : ℤ) (hm : m = 4 * k^2 - 5) (hk : 1 < k) : ∃ a b : ℕ, 0 < a ∧ 0 < b ∧ ∀ x : ℕ → ℤ, (x 0 = a ∧ x 1 = b ∧ ∀ n, x (n + 2) = x (n + 1) + x n) → (∀ n, IsCoprime (x n) m)
+F4353 {f : ℕ → ℕ} (hf : ∀ m n, 0 < m → 0 < n → (m ^ 2 + n) ^ 2 % (f m ^ 2 + f n) = 0) : ∀ n, 0 < n → f n = n
+F4377 {f : ℕ → ℕ} (hf : ∀ k, f k = {n | 0 ≤ n ∧ n < 10 ^ k ∧ ∃ p, Nat.digits 10 n = p ∧ 11 ∣ Nat.ofDigits 10 p}.ncard) : ∀ m > 0, f (2 * m) = 10 * f (2 * m - 1)
+F4385 (f : ℕ → ℝ) (h : ∀ n, 1 < n → ∃ p, Nat.Prime p ∧ p ∣ n ∧ f n = f (n / p) - f p) (h' : f (2^2007) + f (3^2008) + f (5^2009) = 2006) : f (2007^2) + f (2008^3) + f (2009^5) = 9
+F4392 {n : ℕ} (hn : 0 < n) (p : Fin n → ℕ) (hp : ∀ i j, p i = p j → i = j) (hp1 : ∀ i, Nat.Prime (p i)) (hp2 : ∀ i, p i > 3) : (2 ^ (∏ i, p i) + 1).divisors.card ≥ 4 ^ n
+F4407 (a : ℕ → ℝ) (c : ℝ) (h_cub : ∀ i, 0 ≤ a i ∧ a i ≤ c) (h_dif : ∀ i j, i ≠ j → |a i - a j| ≥ 1 / (i + j)) : 1 ≤ c
+F4413 (n : ℕ) (hn : Odd n ∧ n > 1) (c : Fin n → ℤ) : ∃ a b : Equiv.Perm (Fin n), a ≠ b ∧ n! ∣ (∑ i : Fin n, c i * a i) - (∑ i : Fin n, c i * b i)
+F4435 (c : ℕ → ℤ) (hc1 : c 1 = 1) (hceven : ∀ n > 0, c (2 * n) = c n) (hcodd : ∀ n > 0, c (2 * n + 1) = (-1) ^ n * c n) : ∑ n in Finset.Icc 1 2013, c n * c (n + 2) = -1
+F4446 (F : ℕ → ℕ) (hF : ∀ n, F (4 * n) = F (2 * n) + F n) (hF' : ∀ n, F (4 * n + 2) = F (4 * n) + 1) (hF'' : ∀ n, F (2 * n + 1) = F (2 * n) + 1) (m : ℕ) (hm : 0 < m) : {n | 0 ≤ n ∧ n < 2 ^ m ∧ F (4 * n) = F (3 * n)}.ncard = F (2 ^ (m + 1))
+F4482 {n : ℕ} (hn : 0 < n) (a : Fin n → ℝ) (apos : ∀ i, 0 < a i) (sum : ∑ i, a i < 1) : (∏ i, a i * (1 - ∑ j, a j)) / ((∑ j, a j) * ∏ i, (1 - a i)) ≤ 1 / (n ^ (n + 1))
+F4483 (t : ℕ → ℤ) (ht : ∀ n, t n = round (sqrt n)) : ∑ i ∈ Finset.Icc 1 2010, (1 / t i : ℝ) = 88 + 2 / 3
+F4520 (n : ℕ) (f : ℕ → ℝ) (h₀ : 0 < n) (h₁ : ∑ k ∈ Finset.Icc 1 (n - 1), min (f k) (f (k + 1)) = min (f 1) (f n)) : ∑ k ∈ Finset.Icc 2 (n - 1), f k ≥ 0
+F4567 (n : ℕ) (hn : 0 < n) (r : Fin n → ℝ) (hr : ∀ i, 1 ≤ r i) : ∑ i, (1 / (r i + 1)) ≥ n / ((∏ i, r i) ^ (1 / n : ℝ) + 1)
+F4570 (p : ℕ) (q : ℕ) (A : Matrix (Fin p) (Fin q) ℤ) (hp : ∀ i, ∀ j, A i j = -1 ∨ A i j = 0 ∨ A i j = 1) (hq : q = 2 * p) : ∃ x : Fin q → ℤ, (∀ i, ∑ j : Fin q, A i j * x j = 0) ∧ (∀ j, |x j| ≤ q) ∧ (∃ j, x j ≠ 0)
+F4576 (n : ℕ) (a : ℕ → ℝ) (h₀ : a 0 = 0) (h₁ : a (n + 1) = 0) (h₂ : ∀ k ∈ Finset.Icc 1 n, |a (k - 1) - 2 * a k + a (k + 1)| ≤ 1) : ∀ k ∈ Finset.Icc 0 (n + 1), |a k| ≤ (k * (n + 1 - k)) / 2
+F4583 (a : ℕ → ℝ) (h₀ : ∀ k, 0 ≤ a k) (h₁ : ∀ k, a k - 2 * a (k + 1) + a (k + 2) ≥ 0) (h₂ : ∀ k, ∑ j in Finset.Icc 1 k, a j ≤ 1) : ∀ k, 0 ≤ a k - a (k + 1) ∧ a k - a (k + 1) ≤ 2 / (k ^ 2)
+F4585 (a : ℕ → ℤ) (ha1 : a 1 = 1) (han : ∀ n ≥ 1, a (n + 1) = a n ^ 2 + a n + 1) : ∀ n ≥ 1, a n ^ 2 + 1 ∣ a (n + 1) ^ 2 + 1
+F4586 {n : ℕ} (hn : n ≥ 2) (a : Fin n → ℝ) (A : ℝ) (h : A + ∑ i : Fin n, (a i)^2 < 1 / (n - 1) * (∑ i : Fin n, a i)^2) : ∀ i j : Fin n, i < j → A < 2 * a i * a j
+F4620 (n : ℕ) (hn : 0 < n) (x y : Fin n → ℝ) (hx : ∀ i, 0 < x i) (hy : ∀ i, 0 < y i) : ∑ i, 1/(x i * y i) ≥ 4 * n^2 / ∑ i, (x i + y i)^2
+F4624 (x : ℕ → ℝ) (hx0 : x 0 = 5) (hxn : ∀ n, x (n + 1) = x n + 1 / x n) : 45 < x 1000 ∧ x 1000 < 45.1
+F4635 (d : ℕ → ℕ) (hd : ∀ n, d n = (Nat.divisors n).card) : {n : ℕ | ∃ k, n / d n = k}.Infinite
+F4637 {n : ℕ} (hn : 0 < n) (a A : ℕ → ℝ) (ha : ∀ k ∈ Finset.Icc 1 n, 0 ≤ a k) (hA : ∀ k ∈ Finset.Icc 1 n, A k = (∑ i in Finset.Icc 1 k, a i) / k) : ∑ k in Finset.Icc 1 n, (A k)^2 ≤ 4 * ∑ k in Finset.Icc 1 n, (a k)^2
+F4643 (a : ℕ → ℝ) (ha : ∀ n, 0 < a n) (h : ∀ n, ∑ j in Finset.Icc 1 n, a j ≥ sqrt n) : ∀ n, 1 ≤ n → ∑ j in Finset.Icc 1 n, (a j)^2 ≥ (1 / 4) * ∑ j in Finset.Icc 1 n, (1 / j)
+F4649 {n : ℕ} (hn : 0 < n) (a : ℕ → ℝ) (ha : ∀ i ∈ Finset.Icc 1 n, a i ≥ a (i + 1)) (ha0 : a (n + 1) = 0) : sqrt (∑ k ∈ Finset.Icc 1 n, a k) ≤ ∑ k ∈ Finset.Icc 1 n, sqrt k * (sqrt (a k) - sqrt (a (k + 1)))
+F4666 {a : ℝ} {θ : ℝ} {m : ℕ} (hm : 0 < m) (P : ℝ → ℝ) (hP : P = fun x => x^(2*m) - 2*abs a^m * x^m * cos θ + a^(2*m)) : P = fun x => ∏ k ∈ Finset.Icc 1 m, (x^2 - 2*abs a * x * cos ((θ + 2*(k-1)*π)/m) + a^2)
+F4673 {n : ℕ} (hn : 0 < n) (x : Fin n → ℝ) (a : ℝ) (ha : a = ∑ i : Fin n, x i / n) : ∑ k : Fin n, (x k - a) ^ 2 ≤ (1 / 2) * (∑ k : Fin n, |x k - a|) ^ 2
+F4679 (n : ℕ) (hn : 0 < n) (x : Fin n → ℝ) (hx : ∀ i, |x i| ≤ 2) (h : ∑ i, (x i)^3 = 0) : ∑ i, x i ≤ (2 / 3) * n
+F4680 (a : ℕ → ℕ) (ha : ∀ n, 2 ≤ a n) (h : ∀ n, a (n + 2) ∣ a (n + 1) + a n) : ∃ p, Nat.Prime p ∧ {n | p ∣ a n}.Infinite
+F4685 (k n : ℕ) (hk : 0 < k) (hn : 0 < n) (hkn : 1 ≤ k ∧ k < n) (x : Fin k → ℝ) (hx : ∀ i, 0 < x i) (hxs : ∑ i, x i = ∏ i, x i) : ∑ i, (x i) ^ (n - 1) ≥ k * n
+F4696 (n : ℕ) (hn : 0 < n) (x : Fin n → ℝ) (hsum : ∑ i : Fin n, x i = 0) (m M : ℝ) (hm : ∃ i : Fin n, x i = m) (hM : ∃ i : Fin n, x i = M) (hle : ∀ i : Fin n, x i ≤ M) (hge : ∀ i : Fin n, x i ≥ m) : ∑ i : Fin n, (x i)^2 ≤ -n * m * M
+F4700 (a : ℕ → ℝ) (c : ℝ) (h₀ : ∀ i, 0 ≤ a i ∧ a i ≤ c) (h₁ : ∀ i j, i ≠ j → |a i - a j| ≥ 1 / (i + j)) : c ≥ 1
+F4709 (n : ℕ) (hn : 0 < n) (a : Fin n → ℝ) (ha : ∀ i, 0 < a i) (hsum : ∑ i, a i = 1) (k : ℕ → ℕ) (hk : ∀ i, k i = {j | 1 / 2 ^ i ≤ a j ∧ a j < 1 / 2 ^ (i - 1)}.ncard) : ∑' i, sqrt (k i / 2 ^ i) ≤ sqrt 2 + sqrt (logb 2 n)
+F4725 {d : ℕ → ℕ} (hd : ∀ n, d n = (Nat.divisors n).card) : ∀ N, ∃ n, n > N ∧ |sqrt 3 * d n| ∣ n
+F4729 {n : ℕ} (hn : 2 ≤ n) (a : Fin n → ℝ) (ha : ∀ i, 0 < a i) (hsum : ∑ i, a i = 1) : ∑ k, a k / (1 - a k) * (∑ i, if i < k then a i else 0) ^ 2 < 1 / 3
+F4733 (n : ℕ) (hn : 0 < n) (x y : Fin n → ℝ) (hx : ∀ i j, i < j → x i ≤ x j) (hy : ∀ i j, i < j → y i ≥ y j) (h : ∑ i, (i + 1) * x i = ∑ i, (i + 1) * y i) : ∀ α : ℝ, ∑ i, x i * ⌊(i + 1) * α⌋ ≥ ∑ i, y i * ⌊(i + 1) * α⌋
+F4736 (a : ℕ → ℝ) (ha : ∀ k, 0 < a k) (h : ∃ k, ∀ n, ∑ i in Finset.Icc 1 n, (a i)^2 < k * (a (n + 1))^2) : ∃ c, ∀ n, ∑ i in Finset.Icc 1 n, a i < c * a (n + 1)
+F4739 (a : ℕ → ℝ) (ha : ∀ n, 0 < a n) (h : ∀ n, (a n)^2 ≤ a n - a (n + 1)) : ∀ n, a n < 1 / n
+F4742 (a : ℕ → ℝ) (ha1 : a 1 = 2) (han : ∀ n ≥ 1, a (n + 1) = a n / 2 + 1 / a n) : sqrt 2 < a 2005 ∧ a 2005 < sqrt 2 + 1 / 2005
+F4759 (n : ℕ) (hn : 2 ≤ n) : ∃ r > 0, ∃ a : Fin n → ℝ, (∀ i j, i < j → a i < a j) ∧ {x | ∃ i j, i < j ∧ x = a j - a i} = {r ^ k | k ∈ Finset.Icc 1 (n * (n - 1) / 2)} ↔ n = 2 ∨ n = 3 ∨ n = 4
+F4774 {h : ℕ → ℝ} (r : ℝ) (hr : r > 0) (h_def : ∀ n ≥ 3, h n = r * cos (π / n)) : (∀ n ≥ 3, (n + 1) * h (n + 1) - n * h n > r) ∧ (∃ r' : ℝ, r' > r ∧ ¬(∀ n ≥ 3, (n + 1) * h (n + 1) - n * h n > r'))
+F4779 (a : ℕ → ℝ) (h : ∀ n, (a (n - 1) + a (n + 1)) / 2 ≥ a n) (n : ℕ) : (a 0 + a (n + 1)) / 2 ≥ (∑ i in Finset.Icc 1 n, a i) / n
+F4793 {n : ℕ} (hn : 0 < n) (a : Fin n → ℝ) (ha : ∀ i, 0 < a i) (h : ∑ i, a i = ∑ i, 1 / a i) : 1 ≤ ∑ i, 1 / (n - 1 + a i)
+F4796 {p : ℕ} (hp : ∃ n, p = n * (n + 1)) (hn : 2 < n) : ¬∃ x : Fin p → ℤ, (∑ i : Fin p, (x i)^2) - (4 / (4 * p + 1)) * (∑ i : Fin p, x i)^2 = 1
+F4818 (a : ℕ → ℕ) (ha : ∀ n, 0 < a n) (h : ∀ k ≥ 2, a (k + 1) = (a k + a (k - 1)) / 2015 ^ (Nat.factorization (a k + a (k - 1)) 2015)) : ∃ c, Function.Periodic a c → 3 ∣ c
+F4834 (n : ℕ) (f : Fin n → ℝ) (h₀ : ∀ i, 1 ≤ f i) (h₁ : ∑ i, f i = 2 * n) : ∀ r, 0 ≤ r ∧ r ≤ 2 * n - 2 → ∃ t : Finset (Fin n), r ≤ ∑ i ∈ t, f i ∧ ∑ i ∈ t, f i ≤ r + 2
+F4850 (C : ℕ) (hC : C > 0) (f : ℕ → ℕ) : (∀ a b : ℕ, 0 < a → 0 < b → a + b > C → a + f b ∣ a ^ 2 + b * f a) ↔ ∃ k : ℕ, ∀ a : ℕ, 0 < a → f a = k * a
+F4858 {C : ℕ} (hC : C > 0) : {f : ℕ → ℕ | (∀ a b : ℕ, 0 < a → 0 < b → a + b > C → a + f b ∣ a ^ 2 + b * f a)} = {f | ∃ k, ∀ a, 0 < a → f a = k * a}
+F4882 (u : Fin 2019 → ℝ) (h₀ : ∑ i : Fin 2019, u i = 0) (h₁ : ∑ i : Fin 2019, (u i)^2 = 1) (a b : ℝ) (ha : ∃ i : Fin 2019, u i = a ∧ (∀ i : Fin 2019, u i ≥ a)) (hb : ∃ i : Fin 2019, u i = b ∧ (∀ i : Fin 2019, u i ≤ b)) : a * b ≤ -1 / 2019
+F4898 (a : ℕ → ℕ) (ha₁ : ∀ i, 0 ≤ a i ∧ a i ≤ i) (ha₂ : ∀ k, ∑ i ∈ Finset.range (k + 1), Nat.choose k (a i) = 2 ^ k) : ∀ N, ∃ i, a i = N
+F4899 (a : ℕ → ℝ) (ha : ∀ i, a (i + 1) = ⌊a i⌋ * (a i - ⌊a i⌋)) : ∃ N, ∀ i, N ≤ i → a i = a (i + 2)
+F4914 (C : ℕ) (f : ℕ → ℕ) (h₀ : ∀ a b, C < a + b → a + f b ∣ a ^ 2 + b * f a) : ∃ k, ∀ a, f a = k * a
+F4974 {f : ℕ → ℕ} (h1 : ∃ n, f n ≠ 0) (h2 : ∀ x y, f (x * y) = f x + f y) (h3 : ∀ N, ∃ n, n > N ∧ ∀ k, f k = f (n - k)) : ∃ c p, Nat.Prime p ∧ ∀ n, f n = c * Nat.factorization n p
+F4987 (s : ℕ → ℕ) (hspos : ∀ n, 0 < s n) (hinc : ∀ n, s n < s (n + 1)) (hsub1 : ∃ d, ∀ n, s (s n) = s n + d) (hsub2 : ∃ d, ∀ n, s (s n + 1) = s (s n) + d) : ∃ d, ∀ n, s (n + 1) = s n + d
+F4995 {n : ℕ} (hn : 0 < n) (x : Fin n → ℝ) (hx : ∀ i j, x i = x j → i = j) : (∑ i : Fin n, (∏ j : Fin n, if j ≠ i then (1 - x i * x j) / (x i - x j) else 1)) = ite (Even n) 0 1
+F4999 (k : ℕ) (hk : 0 < k) (a : ℕ → ℤ) (h : ∀ n ≥ 1, a n = (a (n - 1) + n ^ k) / n) : 3 ∣ k - 2
+F5005 {f : ℝ → ℝ} (hf : f = λ x => ∑ i in Finset.range 101, x^i) : deriv f 1 = 5050
+F5006 (n : ℕ) (x : Fin n → ℝ) : ∑ i, ∑ j, sqrt (abs (x i - x j)) ≤ ∑ i, ∑ j, sqrt (abs (x i + x j))
+F5016 (n : ℕ) (a : ℕ → ℕ) (h₀ : 0 < n) (h₁ : ∀ i ∈ Finset.Icc 1 n, 0 < a i) (h₂ : a 1 = 2) (h₃ : ∀ m ∈ Finset.Icc 1 (n - 1), a m = Nat.totient (a (m + 1))) : 2 ^ (n - 1) ≤ a n
+F5022 (n : ℕ) (x : ℕ → ℝ) (h : n ≥ 1) (hx : ∀ i ∈ Finset.range (n + 2), x i ≥ 0) (hxi : ∀ i ∈ Finset.Icc 1 n, x i * x (i + 1) - x (i - 1)^2 ≥ 1) : ∑ i ∈ Finset.range (n + 2), x i > ((2 * n / 3)^(3 / 2))
+F5027 {x : ℕ → ℝ} (hx1 : x 1 = 1) (hxn : ∀ k ≥ 1, x (2 * k) = -x k ∧ x (2 * k - 1) = (-1) ^ (k + 1) * x k) : ∀ n ≥ 1, ∑ i in Finset.Icc 1 n, x i ≥ 0
+F5054 (f : ℕ → ℕ) : (∀ m n, ∃ k, (f m + n) * (m + f n) = k ^ 2) ↔ ∃ c, ∀ n, f n = n + c
+F5075 (d : Fin 9 → ℤ) (h_d_inj : ∀ i j, i ≠ j → d i ≠ d j) (P : ℤ → ℤ) (hP : P = fun x ↦ ∏ i, (x + d i)) : ∃ N, ∀ x ≥ N, ∃ p, Prime p ∧ p > 20 ∧ p ∣ P x
+F5094 (n : ℕ) (a : ℕ → ℝ) (n_ge_3 : n ≥ 3) (apos : ∀ i ∈ Finset.Icc 2 n, 0 < a i) (aprod : ∏ i ∈ Finset.Icc 2 n, a i = 1) : ∏ i ∈ Finset.Icc 2 n, (1 + a i) ^ i > n ^ n
+F5098 (a : ℕ → ℝ) (h₀ : ∀ n, 0 < a n) (h₁ : ∀ n, (a (n + 1)) ^ 2 + a n * a (n + 2) ≤ a n + a (n + 2)) : a 2022 ≤ 1
+F5122 (r : ℕ) (hr : 0 < r) (a : ℕ → ℝ) (h : ∀ m s, ∃ n : ℕ, 0 < n ∧ n ∈ Finset.Icc (m + 1) (m + r) ∧ (∑ i in Finset.range (s + 1), a (m + i)) = (∑ i in Finset.range (s + 1), a (n + i))) : ∃ p : ℕ, 1 ≤ p ∧ ∀ n, a (n + p) = a n
+F5138 (a : ℕ → ℕ) (ha : ∀ n, 0 < a n) (h : ∀ n m, a (n + 2 * m) ∣ a n + a (n + m)) : ∃ N d, 0 < N ∧ 0 < d ∧ ∀ n, N < n → a n = a (n + d)
+F5161 (a : Fin 11 → ℕ) : ∃ b : Fin 11 → ℤ, (∀ i, b i = a i ∨ b i = - a i) ∧ 2021 ∣ ∑ i, b i
+F5232 {a : ℕ → ℝ} (ha1 : a 1 = 1) (han : ∀ n ≥ 1, a (n + 1) = (1 + 4 * a n + sqrt (1 + 24 * a n)) / 16) : ∀ n ≥ 1, a n = (2 ^ (1 - 2 * n) + 3 * 2 ^ (-n : ℤ) + 1) / 3
+F5233 {a : ℕ → ℝ} (ha0 : a 0 = 1) (ha1 : a 1 = 3) (han : ∀ n, a (n + 2) = 2 * a (n + 1) + 2 * a n) : ∀ n, a n = (1 / (4 * sqrt 3)) * ((1 + sqrt 3) ^ (n + 2) - (1 - sqrt 3) ^ (n + 2))
+F5238 (a : ℕ → ℤ) (ha0 : a 0 = -1) (ha1 : a 1 = 1) (han : ∀ n ≥ 2, a n = 2 * a (n - 1) + 3 * a (n - 2) + 3 ^ n) : ∀ n, a n = ((4 * n - 3) * 3 ^ (n + 1) - 7 * (-1) ^ n) / 16
+F5242 (a : ℕ → ℝ) (h₀ : a 1 = 1) (h₁ : ∀ n, a (n + 1) * a n = 4 * (a (n + 1) - 1)) : ∀ n, ∏ i ∈ Finset.Icc 1 n, a i = 2 ^ n / (n + 1)
+F5245 (a : ℕ → ℝ) (h₀ : a 1 = 1) (h₁ : ∀ n ≥ 2, a n = (2 / 3) * a (n - 1) + n ^ 2 - 15) : ∀ n, a n = 25 * ((2 / 3) : ℝ) ^ (n - 1) + 3 * n ^ 2 - 12 * n - 15
+F5252 {a : ℕ → ℕ} (ha1 : a 1 = 2) (han : ∀ n > 0, a (n + 1) = a n + 2 * n) : ∀ n > 0, a n = n ^ 2 - n + 2
+F5253 {a : ℕ → ℝ} (ha : ∀ n, a (n + 1) = -3 * a n + 2 ^ n) : StrictMonoOn a {n | 0 ≤ n} ↔ a 0 = 1 / 5
+F5275 (n : ℕ) (a : ℕ → ℕ) (ha : StrictMono a) (ha1 : a n = 100) (h : ∀ i ≥ 2, ∃ p q r, p ≤ q ∧ q ≤ r ∧ r ≤ i - 1 ∧ a i = a p + a q + a r) : n ≥ 3 ∧ n ≤ 13
+F5278 {a : ℕ → ℝ} (ha1 : a 1 = 1 / 3) (han : ∀ n, a (n + 1) = sqrt ((1 + a n) / 2)) : ∀ n, a n = cos ((arccos (1 / 3)) / 2 ^ (n - 1))
+F5283 (n : ℕ) (hn : 0 < n) (x : Fin n → ℤ) (hx : ∀ i, -1 ≤ x i ∧ x i ≤ 2) (hxs : ∑ i, x i = 19) (hxsq : ∑ i, (x i)^2 = 99) : 19 ≤ ∑ i, (x i)^3 ∧ ∑ i, (x i)^3 ≤ 133
+F5287 {a b c : ℝ} (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (hsum : a + b + c = 1) (n : ℕ) (hn : 0 < n) (x : Fin n → ℝ) (hx : ∀ i, 0 < x i) (hxp : ∏ i, x i = 1) : ∏ i, (a * (x i)^2 + b * x i + c) ≥ 1
+F5303 (n : ℕ) : n > 0 ∧ ¬(n = 1 ∨ n = 3) ↔ ∃ x : Fin n → ℤ, ∃ y : ℤ, (∀ i, x i ≠ 0) ∧ (∑ i, x i = 0) ∧ (∑ i, (x i)^2) = n * y^2
+F5313 {A : ℕ → ℝ} (hA : ∀ n, A (n + 1) = (1 / 6) * A n + (5 / 6) * (1 - A n)) (hA1 : A 1 = 1) : ∀ n, A n = (1 / 2) * (1 + (-2 / 3) ^ (n - 1))
+F5367 (x y : ℕ) (hx : 0 < x) (hy : 0 < y) (f : ℕ → ℕ → ℝ) (hf : ∀ x y : ℕ, 0 < x → 0 < y → f x y = x ^ 4 / y ^ 4 + y ^ 4 / x ^ 4 - x ^ 2 / y ^ 2 - y ^ 2 / x ^ 2 + x / y + y / x) : f x y ≥ 2 ∧ (f x y = 2 ↔ x = y)
+F5369 {f : ℕ → ℝ} (hf : ∀ n, f (n + 2) = f (n + 1) + f n) (hf1 : f 1 = 1) (hf2 : f 2 = 1) : ∀ n, f n = (1 / sqrt 5) * ((1 + sqrt 5) / 2)^n - ((1 - sqrt 5) / 2)^n
+F5388 {f : ℕ → ℤ} (hf1 : f 1 = 1) (hfn : ∀ n > 0, f (n + 1) = 2 * f n + 1) : ∀ n > 0, f n = 2 ^ n - 1
+F5413 (m n : ℕ) (hm : 0 < m) (hn : 0 < n) (hmn : m ≤ n) : {(x : Fin m → ℕ) | ∑ i : Fin m, x i = n ∧ ∀ i : Fin m, x i > 0}.ncard = Nat.choose (n - 1) (m - 1)
+F5511 {n : ℕ} (hn : 0 < n) (a b c : Fin n → ℝ) (ha : ∀ i, 0 < a i) (hb : ∀ i, 0 < b i) (hc : ∀ i, 0 < a i * b i - c i ^ 2) : (n ^ 3 / ((∑ i, a i) * (∑ i, b i) - (∑ i, c i) ^ 2)) ≤ ∑ i, 1 / (a i * b i - c i ^ 2)
+F5516 {n : ℕ} (hn : 0 < n) (a : Fin n → ℝ) (ha : ∀ i, 0 < a i) (p q : ℝ) (hp : 0 < p) (hq : 0 < q) (S : ℝ) (hS : S = (∑ i, (a i)^p) ^ ((1 : ℝ) / p)) : ∀ i : Equiv.Perm (Fin n), ∑ k, (a k^q - a (i k)^q) / (S^p - a k^p) ≥ 0
+F5527 {a : ℕ → ℝ} (ha1 : a 1 = 2) (han : ∀ n ≥ 1, a (n + 1) = a n / 2 + 1 / a n) : ∀ n ≥ 1, a n = (√2 * (1 + (√2 - 1) ^ (2 ^ n))) / (1 - (√2 - 1) ^ (2 ^ n))
+F5543 {a : ℕ → ℝ} (ha : ∀ m n, m ≥ n → a (m + n) + a (m - n) = (1 / 2) * (a (2 * m) + a (2 * n))) (ha1 : a 1 = 1) : ∀ n, a n = n ^ 2

@@ -1,0 +1,9 @@
+theorem reciprocal (x : ℝ) : Real.cot x = 1 / Real.tan x := by
+  rw [Real.cot_eq_cos_div_sin, Real.tan_eq_sin_div_cos, one_div, inv_div]
+theorem localGap : ∃ s t c d : ℝ,
+    s ≠ 0 ∧ t ≠ 0 ∧ 1/t = c/s - d/t ∧ c = 0 := by
+  refine ⟨1,1,0,-1,?_⟩
+  norm_num
+theorem endpointIndex (n : ℕ) (hn : 0 < n) (x : ℝ) :
+    2 * (2 ^ (n-1) * x) = 2^n * x := by
+  rw [← mul_assoc, ← pow_succ', show n - 1 + 1 = n by omega]

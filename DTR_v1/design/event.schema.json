@@ -1,0 +1,331 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DTR 1.0 observed seat call",
+  "type": "object",
+  "required": [
+    "run_id",
+    "cell",
+    "family_id",
+    "snapshot_id",
+    "stage",
+    "deal_id",
+    "attempt_no",
+    "job_id",
+    "mode",
+    "block",
+    "g",
+    "mask",
+    "round",
+    "seat",
+    "seed",
+    "configuration_sha256",
+    "at_utc",
+    "private_before_sha256",
+    "private_after_sha256",
+    "board_sha256",
+    "peers_sha256",
+    "input_sha256",
+    "output_sha256",
+    "content_uri",
+    "visible_lemma_ids",
+    "model_fingerprint",
+    "tokenizer_sha256",
+    "input_tokens",
+    "completion_tokens",
+    "reasoning_tokens",
+    "cached_input_tokens",
+    "received_board_tokens",
+    "received_peer_tokens",
+    "finish_reason",
+    "action",
+    "accepted_full",
+    "accepted_lemma_id",
+    "proof_or_program_sha256",
+    "environment_sha256",
+    "goal_sha256",
+    "verification_sha256",
+    "verdict",
+    "actual_dependencies",
+    "first_error_signature",
+    "tool_count",
+    "cpu_s",
+    "wall_s",
+    "board_update_s",
+    "accelerator_busy_s",
+    "fees_usd",
+    "technical_error",
+    "visibility_violation",
+    "truncations",
+    "early_success_observed"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cell": {
+      "type": "string",
+      "minLength": 1
+    },
+    "family_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "snapshot_id": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "stage": {
+      "enum": [
+        "pre",
+        "post"
+      ]
+    },
+    "deal_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "attempt_no": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "job_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mode": {
+      "type": "string",
+      "minLength": 1
+    },
+    "block": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "g": {
+      "enum": [
+        0,
+        1
+      ]
+    },
+    "mask": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 15
+    },
+    "round": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 3
+    },
+    "seat": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2147483647
+    },
+    "configuration_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "at_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "private_before_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "private_after_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "board_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "peers_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "input_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "output_sha256": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "content_uri": {
+      "type": "string",
+      "minLength": 1
+    },
+    "visible_lemma_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^L[1-6]_[0-3]$"
+      }
+    },
+    "model_fingerprint": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tokenizer_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "input_tokens": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4096
+    },
+    "completion_tokens": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1024
+    },
+    "reasoning_tokens": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "cached_input_tokens": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "received_board_tokens": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "received_peer_tokens": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "finish_reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "action": {
+      "anyOf": [
+        {
+          "$ref": "response.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "accepted_full": {
+      "type": "boolean"
+    },
+    "accepted_lemma_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "proof_or_program_sha256": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "environment_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "goal_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "verification_sha256": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "verdict": {
+      "type": "string",
+      "minLength": 1
+    },
+    "actual_dependencies": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^L[1-6]_[0-3]$"
+      }
+    },
+    "first_error_signature": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "tool_count": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "cpu_s": {
+      "type": "number",
+      "minimum": 0
+    },
+    "wall_s": {
+      "type": "number",
+      "minimum": 0
+    },
+    "board_update_s": {
+      "type": "number",
+      "minimum": 0
+    },
+    "accelerator_busy_s": {
+      "type": "number",
+      "minimum": 0
+    },
+    "fees_usd": {
+      "type": "number",
+      "minimum": 0
+    },
+    "technical_error": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "visibility_violation": {
+      "type": "boolean"
+    },
+    "truncations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "early_success_observed": {
+      "type": "boolean"
+    }
+  }
+}

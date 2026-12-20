@@ -1,0 +1,3 @@
+theorem positive (a : ℕ → NNReal) (n : ℕ) :
+    (∀ i ∈ Finset.range n, 0 < a i) ↔ (∀ i ∈ Finset.range n, a i ≠ 0) := by
+  simp only [pos_iff_ne_zero]

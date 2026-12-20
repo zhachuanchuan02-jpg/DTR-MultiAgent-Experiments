@@ -1,0 +1,130 @@
+%% F2904 dis
+have gap (n : ℕ) (h : 1 ≤ n) : 2 * b n + 1 ≤ a (n+1) := by
+  induction n,h using Nat.le_induction with
+  | base => rw [han 1 (by decide),ha1,hb1]; decide
+  | succ n hn ih =>
+    rw [hbn n hn,han (n+1) (by omega)]
+    have hb : 8^b n ≤ 9^b n := Nat.pow_le_pow_left (by decide) _
+    have hg := Nat.pow_le_pow_right (show 0 < 3 by decide) ih
+    rw [pow_succ,pow_mul] at hg
+    norm_num at hg
+    have := Nat.pow_pos (show 0 < 9 by decide) (n := b n)
+    omega
+intro n hn
+have := gap n hn
+omega
+%% F0217 dis
+have odd (n : ℕ) : a (2*n+1) = ((2*n+1:ℕ):ℤ) := by
+  induction n with
+  | zero => simpa using h₀
+  | succ n ih =>
+    by_cases h : n=0
+    · subst n
+      norm_num [h₁ 3 (by decide),h₁ 2 (by decide),h₀]
+    let t := 2*n+2
+    have ht : (4:ℝ) ≤ t := by exact_mod_cast (show 4 ≤ t by unfold t; omega)
+    have hv : a t = (t:ℤ)^2+t+1 := by
+      rw [h₁ t (by unfold t; omega),show t-1=2*n+1 by unfold t;omega,ih,Int.floor_eq_iff]
+      rw [show 2*n+1=t-1 by unfold t;omega,Nat.cast_sub (by unfold t;omega)]
+      push_cast
+      rw [le_div_iff₀ (by linarith),div_lt_iff₀ (by linarith)]
+      constructor <;> linarith
+    rw [show 2*(n+1)+1=t+1 by unfold t;ring,h₁ (t+1) (by unfold t;omega),Nat.add_sub_cancel,hv,Int.floor_eq_iff]
+    push_cast
+    rw [le_div_iff₀ (by positivity),div_lt_iff₀ (by positivity)]
+    constructor <;> nlinarith
+exact odd 499
+%% F4807 dis
+have edge (x : ℕ) : f x 0 = 0 := by rw [h₀];simp
+have first (x : ℕ) : f 0 x = 0 := by rw [h₀];simp
+have line (n p q : ℕ) (hs : p+q=n+1) :
+    f p q = p*q + p*(f 1 n - n) := by
+  induction p using Nat.twoStepInduction generalizing q with
+  | zero => simp [first]
+  | one => rw [show q=n by omega]; push_cast; ring
+  | more p ih jh =>
+    have H := h₀ (p+1) (q+1)
+    rw [if_neg (by positivity),Nat.add_sub_cancel,Nat.add_sub_cancel,ih (q+1+1) (by omega),jh (q+1) (by omega)] at H
+    push_cast at *
+    linarith
+intro p q
+rcases p with _|p
+· simp [first]
+have h := line (p+q) (p+q+1) 0 (by omega)
+rw [edge] at h
+have hz : f 1 (p+q) - ↑(p+q) = 0 := by
+  apply (mul_eq_zero.mp (show ((p+q+1:ℕ):ℝ) * (f 1 (p+q) - ↑(p+q)) = 0 by simpa using h.symm)).resolve_left
+  positivity
+rw [line (p+q) _ _ (by omega),hz,mul_zero,add_zero]
+%% F0099 dis
+by_contra! H
+have step (i : Fin 100) : f (i+3) - f (i+1) ≤ f (i+2)-f i := by
+  have t := H i
+  have e : (100 : Fin 100) = 0 := by decide
+  rw [e] at t
+  have e0 (x : Fin 100) : x % 0 = x := by apply Fin.ext; simp [Fin.mod_def]
+  simp only [e0] at t
+  linarith
+let g (k : ℕ) : Fin 100 := ⟨k%100,by omega⟩
+have gs (k : ℕ) : g (k+1) = g k+1 := by apply Fin.ext; simp [g,Fin.add_def]
+let d (k : ℕ) := f (g k+2)-f (g k)
+have hd : Antitone d := by
+  apply antitone_nat_of_succ_le
+  intro n
+  simpa [d,gs,add_assoc,show (1 : Fin 100)+2=3 by decide] using step (g n)
+have hi (n : ℕ) (hn : n ≤ 50) : f (g (2*n)) = f 0 + n * d 0 := by
+  induction n with
+  | zero => simp [g,show (⟨0,by decide⟩:Fin 100)=0 by rfl]
+  | succ n ih =>
+    have he : d (2*n) = d 0 := le_antisymm (hd (Nat.zero_le _)) (by
+      have : d 100 = d 0 := by rfl
+      rw [← this]
+      exact hd (by omega))
+    unfold d at he
+    specialize ih (by omega)
+    rw [Nat.mul_succ,gs,gs,add_assoc,show (1:Fin 100)+1=2 by decide,Nat.cast_succ]
+    linarith
+have he := hi 50 le_rfl
+have he' := hi 1 (by decide)
+change f 0 = f 0 + ((50:ℕ):ℝ)*d 0 at he
+change f 2 = f 0 + ((1:ℕ):ℝ)*d 0 at he'
+norm_num at he he'
+have hc : f 2 = f 0 := by linarith
+exact (by decide : (2 : Fin 100) ≠ 0) (h 2 0 hc)
+%% F1505 dis
+obtain ⟨h0,h1,hz⟩ := ha01m
+have H (k : ℕ) (hk : k < m) :
+    (k ≤ 888 ∧ a k ≠ 0 ∧ a k * a (k+1) = 2664-3*(k:ℝ)) ∨
+    (k = 889 ∧ a k = 0 ∧ a (k+1) ≠ 0) ∨ (889 < k ∧ a k * a (k+1) < 0) := by
+  induction k with
+  | zero => left; norm_num [h0,h1]
+  | succ k ih =>
+    have hr := hak (k+1) (by rw [Finset.mem_Icc];omega)
+    rw [Nat.add_sub_cancel] at hr
+    have step (hn : a (k+1) ≠ 0) : a (k+1)*a (k+1+1) = a k*a (k+1)-3 := by
+      rw [hr]; field_simp
+    rcases ih (by omega) with ⟨hu,hk0,he⟩|⟨he,hk',ha⟩|⟨he,ha⟩
+    · by_cases h : k=888
+      · subst k
+        norm_num at he
+        have hc := he.resolve_left hk0
+        right;left
+        refine ⟨rfl,hc,?_⟩
+        rw [hr,hc,div_zero,sub_zero]
+        exact hk0
+      have ht : a (k+1) ≠ 0 := by
+        intro hf
+        rw [hf,mul_zero] at he
+        have : (k:ℝ) < 888 := by exact_mod_cast (show k<888 by omega)
+        linarith
+      left; refine ⟨by omega,ht,?_⟩; push_cast; linarith [step ht]
+    · right;right; refine ⟨by omega,?_⟩; rw [step ha,hk',zero_mul]; norm_num
+    · right;right; refine ⟨by omega,?_⟩; rw [step (right_ne_zero_of_mul ha.ne)];linarith
+have he := H (m-1) (by omega)
+rw [Nat.sub_add_cancel hm,hz,mul_zero] at he
+rcases he with ⟨_,_,ha⟩|⟨_,_,ha⟩|⟨_,ha⟩
+· have : ((m-1:ℕ):ℝ) = 888 := by linarith
+  have : m-1 = 888 := by exact_mod_cast this
+  omega
+· exact (ha rfl).elim
+· linarith

@@ -1,0 +1,140 @@
+%% F5121 dis
+apply Set.Infinite.of_image (f := Prod.fst)
+apply Set.infinite_of_forall_exists_gt
+intro n
+let l := (n+1)^2-1
+have he : l+1=(n+1)^2 := by unfold l;exact Nat.sub_add_cancel (by nlinarith [Nat.zero_le n])
+refine ⟨l+1,⟨(l+1,l),?_,rfl⟩,by rw [he]; nlinarith⟩
+refine ⟨by simp, (n+1)*l.factorial,?_⟩
+rw [Nat.factorial_succ,he]
+ring
+%% F5243 num
+refine ⟨⟨3,by decide,by decide⟩,?_⟩
+rintro n ⟨k,hk,he⟩
+omega
+%% F4370 alg
+rw [show c = 15-a-b by omega] at h₁ ⊢
+linarith
+%% F0021 num
+rintro ⟨x,y,z,hx,hy,hz,he⟩
+have step {a : ℤ} (h : 2 ∣ a^3) : 2 ∣ a := Int.prime_two.dvd_of_dvd_pow h
+have aux (n : ℕ) : ∀ a b c : ℤ, a=n → a>0 → a^3+2*b^3=4*c^3 → False := by
+  induction n using Nat.strong_induction_on with
+  | h n ih =>
+    intro a b c hn ha h
+    have ad := step (a:=a) ⟨2*c^3-b^3,by linarith⟩
+    obtain ⟨u,rfl⟩ := ad
+    have bd := step (a:=b) ⟨c^3-2*u^3,by linarith⟩
+    obtain ⟨v,rfl⟩ := bd
+    have cd := step (a:=c) ⟨u^3+2*v^3,by linarith⟩
+    obtain ⟨w,rfl⟩ := cd
+    exact ih u.toNat (by omega) u v w (by omega) (by omega) (by linarith)
+exact aux x.toNat x y z (by omega) hx he
+%% F2983 num
+ext ⟨x,y,z⟩
+simp only [Set.mem_setOf_eq,Set.mem_singleton_iff,Prod.mk.injEq]
+constructor
+· rintro ⟨hx,hy,hz,h1,h2⟩
+  have hf : (y-x)*(x+y-1)=24 := by linarith
+  have hg : x < y := by nlinarith
+  have hl : x+y-1 ≤ 24 := by nlinarith
+  have hh : 9 ≤ x := by nlinarith
+  have hd : y-x=1 := by nlinarith
+  rw [hd,one_mul] at hf
+  have ht : x=12 := by omega
+  subst x
+  norm_num at *
+  omega
+· rintro ⟨rfl,rfl,rfl⟩;decide
+%% F0910 dis
+have ha2 : a 2 = 2 := by rw [han 2 (by decide),show 2-1=1 by decide,ha1];decide
+have ha3 : a 3 = 3 := by rw [han 3 (by decide),show 3-1=2 by decide,ha2];decide
+have ha4 : a 4 = 7 := by rw [han 4 (by decide),show 4-1=3 by decide,ha3];decide
+have ha5 : a 5 = 5041 := by rw [han 5 (by decide),show 5-1=4 by decide,ha4];decide
+refine ⟨⟨by decide,?_⟩,?_⟩
+· have gen (n : ℕ) (hh : 14 ≤ n) : 10^10 < Nat.factorial n + 1 := by
+    have ht : 10^10 < Nat.factorial 14 := by decide
+    exact Nat.lt_succ_of_lt (ht.trans_le (Nat.factorial_le hh))
+  rw [han 6 (by decide),show 6-1=5 by decide]
+  exact gen (a 5) (by omega)
+· rintro n ⟨hn,hx⟩
+  by_contra! hl
+  interval_cases n <;> norm_num [ha1,ha2,ha3,ha4,ha5] at hx
+%% F4133 dis
+have hf : StrictMono f := fun x y => hf1 x y
+have hm (x y : ℕ+) : f (x*y) = f x * f y := by
+  apply hf.injective
+  rw [← one_mul (f (x*y)),hf2, mul_one,hf2,hf2,mul_pow]
+  ring
+intro x
+have hh := hf2 x 1
+rw [one_mul,mul_one] at hh
+rcases lt_trichotomy (f x) (x^2) with h|h|h
+· have hlt := hf h
+  rw [hh, sq x, hm, ← sq (f x)] at hlt
+  rw [sq] at hlt
+  have ht := (mul_lt_mul_iff_right (f x)).mp hlt
+  exact (not_lt_of_ge (show f x ≤ x*x by simpa [sq] using h.le) ht).elim
+· exact h
+· have hlt := hf h
+  rw [hh,sq x,hm] at hlt
+  have ht := (mul_lt_mul_iff_right (f x)).mp hlt
+  exact (not_lt_of_ge (show x*x ≤ f x by simpa [sq] using h.le) ht).elim
+%% F4081 num
+have hu : f (-1) = 1 := by
+  have ht := h₁ 0 (-1) ⟨0,-1,by norm_num⟩
+  rw [zero_mul] at ht
+  exact mul_left_cancel (show f 0 * f (-1)=f 0 * 1 by rw [← ht,mul_one])
+have he : f 10 = 1 := by
+  have ht := h₁ (-1) 10 ⟨-1,0,by norm_num⟩
+  rw [hu,one_mul] at ht
+  apply le_antisymm
+  · rw [← ht,← hu]
+    exact h₀ _ _ (by decide)
+  · exact PNat.one_le _
+rw [he,one_pow]
+exact PNat.one_le _
+%% F1395 dis
+have hd (a b : ℤ) : f (a+b) = f a + f b - f 0 := by
+  have h0 := h 0 (a+b)
+  have h1 := h a 0
+  have h2 := h 0 a
+  simp only [zero_add, add_zero,mul_zero] at h0 h1 h2
+  linarith [h a b]
+let t := f 1-f 0
+have he (n : ℤ) : f n = t*n+f 0 := by
+  unfold t
+  induction n using Int.induction_on with
+  | zero => ring
+  | succ n ih => linarith [hd n 1]
+  | pred n ih =>
+    have ht := hd (-↑n-1) 1
+    rw [sub_add_cancel] at ht
+    linarith
+have hz := h 0 0
+have hs := h 1 0
+norm_num at hz hs
+rw [he (f 0)] at hz
+rw [he (f 1),he 2,he 1] at hs
+have hq : t*(t-2) = 0 := by linarith
+rcases mul_eq_zero.mp hq with hh|hh
+· left;intro n;rw [he];rw [hh] at hz ⊢;linarith
+· right;refine ⟨f 0,fun n => ?_⟩;rw [he,sub_eq_zero.mp hh]
+%% F3756 num
+constructor
+· intro h
+  have ht : 75*a^2+(5*a+10*b-14)^2=196 := by linarith
+  have ha : -1 ≤ a ∧ a ≤ 1 := by constructor <;> nlinarith [sq_nonneg (5*a+10*b-14)]
+  have hb : 0 ≤ b ∧ b ≤ 3 := by constructor <;> nlinarith [sq_nonneg a]
+  obtain ⟨_,_⟩ := ha
+  obtain ⟨_,_⟩ := hb
+  interval_cases a <;> interval_cases b <;> norm_num at *
+· rintro (⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩) <;> decide
+%% F2207 dis
+refine ⟨⟨0,7,8,by decide,by decide,by decide,by decide,by decide⟩,?_⟩
+rintro s ⟨r,b,y,he,hs,hr,hb,hy⟩
+by_cases h : b = 0
+· subst b;norm_num at *;omega
+have hv : (b-7)*(b-8) ≥ 0 := by
+  rcases (show b ≤ 7 ∨ 8 ≤ b by omega) with ht|ht <;> nlinarith
+nlinarith [show 0 ≤ (b-1)*r by exact mul_nonneg (by omega) hr,congrArg (fun t : ℤ => b*t) hs]

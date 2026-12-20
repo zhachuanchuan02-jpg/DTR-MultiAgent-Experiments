@@ -1,0 +1,19 @@
+%% F3241 num
+refine ⟨⟨by decide,5,6,by decide,by decide,by decide,by decide +kernel⟩,?_⟩
+rintro p ⟨hp,a,d,ha,hd,he,hq⟩
+by_contra! hu
+have ht : ∀ x y : Fin 29, 0 < x.val → 0 < y.val →
+    (∀ i ∈ Finset.range 5, (x.val+i*y.val).Prime) → 29 ≤ x.val+4*y.val := by
+  decide +kernel
+have hz := ht ⟨a,by omega⟩ ⟨d,by omega⟩ ha hd hq
+dsimp at hz
+omega
+%% F4001 num
+let s := Finset.Icc 1 30
+let t := (s ×ˢ s).filter (fun p => ¬Nat.gcd (2^p.1+1) (2^p.2-1) = 1)
+have he : {p : ℕ × ℕ | p.1 > 0 ∧ p.2 > 0 ∧ p.1 ≤ 30 ∧ p.2 ≤ 30 ∧ ¬Nat.gcd (2^p.1+1) (2^p.2-1) = 1} = ↑t := by
+  ext ⟨a,b⟩
+  simp only [Set.mem_setOf_eq,t,s,Finset.mem_coe,Finset.mem_filter,Finset.mem_product,Finset.mem_Icc]
+  omega
+rw [he,Set.ncard_coe_finset]
+decide +kernel

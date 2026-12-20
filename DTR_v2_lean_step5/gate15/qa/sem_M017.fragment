@@ -1,0 +1,2 @@
+theorem simple_order : ∀ n : ℕ, 1 ≤ 1 + n := by intro n; omega
+theorem simple_cast : (501 : ℝ) + 1 = 502 := by norm_num

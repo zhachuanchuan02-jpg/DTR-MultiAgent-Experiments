@@ -1,0 +1,12 @@
+  intro x
+  let k : ℤ := -(a / 2)
+  have hk : -1 ≤ 2*k + a ∧ 2*k + a ≤ 1 := by dsimp [k]; omega
+  have hy := h k
+  rw [hf] at hy
+  have hp : (0:ℤ) < k^2 + a*k + b := by exact_mod_cast hy
+  have hp' : (1:ℤ) ≤ k^2 + a*k + b := by omega
+  have hdisc : 3 ≤ 4*b - a^2 := by
+    nlinarith [mul_nonneg (sub_nonneg.mpr hk.2) (sub_nonneg.mpr hk.1)]
+  have hr : (3:ℝ) ≤ 4*(b:ℝ) - (a:ℝ)^2 := by exact_mod_cast hdisc
+  rw [hf]
+  nlinarith [sq_nonneg (2*x+(a:ℝ))]

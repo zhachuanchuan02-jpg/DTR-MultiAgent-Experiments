@@ -1,0 +1,41 @@
+theorem factor24_34 (a b : ℕ) :
+    (a ^ 2 + 2 * b ^ 2 - 2 * a * b = 1) ↔
+      ((a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ)) := by
+  have e : 2*a*b ≤ a^2 + 2*b^2 := by
+    zify
+    nlinarith [sq_nonneg ((a:ℤ) - (b:ℤ))]
+  rw [Nat.sub_eq_iff_eq_add e]
+  norm_cast
+
+theorem consequence24_34 (a b : ℕ) (B : Prop) :
+    (a ^ 2 + 2 * b ^ 2 - 2 * a * b = 1 → B) ↔
+    ((a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ) → B) := by
+  rw [factor24_34]
+
+theorem L34_L24 (a b : ℕ) :
+    (a ^ 2 + 2 * b ^ 2 - 2 * a * b = 1 → a = 1 ∧ b = 1) ↔
+    ((a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ) → a = 1 ∧ b = 1) :=
+  consequence24_34 a b _
+
+theorem factor21_24 (a b : ℕ) (h : 0 < a ∧ 0 < b) :
+    ((a - b) ^ 2 + b ^ 2 = 1) ↔
+    ((a : ℤ) ^ 2 + 2 * (b : ℤ) ^ 2 = 1 + 2 * (a : ℤ) * (b : ℤ)) := by
+  by_cases hb : b ≤ a
+  · rw [← Int.ofNat_inj, Nat.cast_add, Nat.cast_pow, Nat.cast_sub hb, Nat.cast_pow, Nat.cast_one]
+    constructor <;> intro hh <;> nlinarith
+  · have h2 : 2 ≤ b := by omega
+    have h2' : (2:ℤ) ≤ b := by exact_mod_cast h2
+    constructor
+    · intro hy
+      rw [Nat.sub_eq_zero_of_le (by omega : a ≤ b)] at hy
+      norm_num at hy
+      nlinarith
+    · intro hz
+      exfalso
+      nlinarith [sq_nonneg ((a:ℤ) - (b:ℤ))]
+
+theorem bad_extension :
+    ( ((0:ℕ) - 1)^2 + 1^2 = 1) ∧ ¬ ((0:ℤ)^2 + 2*(1:ℤ)^2 = 1 + 2*0*1) := by
+  norm_num
+
+theorem L14_ground : Nat.Prime (1 ^ 4 + 4 * 1 ^ 4) := by norm_num
