@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="920" viewBox="0 0 1400 920">
+<g font-family="PingFang SC,STHeiti,Helvetica,sans-serif">
+<rect x="0" y="0" width="1400" height="920" fill="#F5F7F9"/>
+<rect x="0" y="0" width="1400" height="8" fill="#007F83"/>
+<text x="46" y="46" font-size="17" fill="#007F83" text-anchor="start" font-weight="600">DTR  /  V4  /  B      02</text>
+<text x="46" y="92" font-size="34" fill="#193047" text-anchor="start" font-weight="600">固定机会下的整题解出率</text>
+<text x="46" y="124" font-size="17" fill="#526C81" text-anchor="start" font-weight="400">每臂 72 道独立题，每题 12 席。误差棒为按实际领域整题重抽 20,000 次的 95% 百分位区间。</text>
+<text x="1352" y="47" font-size="18" fill="#007F83" text-anchor="end" font-weight="600">阶段 2  ·  已认证</text>
+<line x1="1050" y1="88" x2="1085" y2="88" stroke="#007F83" stroke-width="3"/>
+<text x="1094" y="94" font-size="15" fill="#193047" text-anchor="start" font-weight="400">on 开通信</text>
+<line x1="1196" y1="88" x2="1231" y2="88" stroke="#CC5B30" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="1241" y="94" font-size="15" fill="#193047" text-anchor="start" font-weight="400">off 关通信</text>
+<line x1="46" y1="856" x2="1354" y2="856" stroke="#DCE5EB" stroke-width="1"/>
+<text x="46" y="891" font-size="16" fill="#526C81" text-anchor="start" font-weight="400">横轴 k 为清除的私有席数。下方两图分别以题、席为单位，点径随 k 增大。缺失 0。</text>
+<rect x="46" y="150" width="1308" height="322" fill="#FFFFFF"/>
+<text x="68" y="184" font-size="19" fill="#193047" text-anchor="start" font-weight="600">主结果  ·  每题等权，首胜后仍跑满</text>
+<line x1="112" y1="425.0" x2="1322" y2="425.0" stroke="#DCE5EB" stroke-width="1"/>
+<text x="102" y="430.0" font-size="13" fill="#526C81" text-anchor="end" font-weight="400">0%</text>
+<line x1="112" y1="371.75" x2="1322" y2="371.75" stroke="#DCE5EB" stroke-width="1"/>
+<text x="102" y="376.75" font-size="13" fill="#526C81" text-anchor="end" font-weight="400">25%</text>
+<line x1="112" y1="318.5" x2="1322" y2="318.5" stroke="#DCE5EB" stroke-width="1"/>
+<text x="102" y="323.5" font-size="13" fill="#526C81" text-anchor="end" font-weight="400">50%</text>
+<line x1="112" y1="265.25" x2="1322" y2="265.25" stroke="#DCE5EB" stroke-width="1"/>
+<text x="102" y="270.25" font-size="13" fill="#526C81" text-anchor="end" font-weight="400">75%</text>
+<line x1="112" y1="212.0" x2="1322" y2="212.0" stroke="#DCE5EB" stroke-width="1"/>
+<text x="102" y="217.0" font-size="13" fill="#526C81" text-anchor="end" font-weight="400">100%</text>
+<text x="112.0" y="451" font-size="14" fill="#193047" text-anchor="middle" font-weight="400">0</text>
+<text x="414.5" y="451" font-size="14" fill="#193047" text-anchor="middle" font-weight="400">1</text>
+<text x="717.0" y="451" font-size="14" fill="#193047" text-anchor="middle" font-weight="400">2</text>
+<text x="1019.5" y="451" font-size="14" fill="#193047" text-anchor="middle" font-weight="400">3</text>
+<text x="1322.0" y="451" font-size="14" fill="#193047" text-anchor="middle" font-weight="400">4</text>
+<line x1="112.0" y1="359.91666666657204" x2="112.0" y2="312.583333333286" stroke="#007F83" stroke-width="1.4"/>
+<line x1="107.0" y1="359.91666666657204" x2="117.0" y2="359.91666666657204" stroke="#007F83" stroke-width="1.4"/>
+<line x1="107.0" y1="312.583333333286" x2="117.0" y2="312.583333333286" stroke="#007F83" stroke-width="1.4"/>
+<circle cx="112.0" cy="336.249999999929" r="4" fill="#007F83"/>
+<line x1="112.0" y1="336.249999999929" x2="414.5" y2="336.249999999929" stroke="#007F83" stroke-width="2.3"/>
+<line x1="414.5" y1="359.91666666657204" x2="414.5" y2="312.583333333286" stroke="#007F83" stroke-width="1.4"/>
+<line x1="409.5" y1="359.91666666657204" x2="419.5" y2="359.91666666657204" stroke="#007F83" stroke-width="1.4"/>
+<line x1="409.5" y1="312.583333333286" x2="419.5" y2="312.583333333286" stroke="#007F83" stroke-width="1.4"/>
+<circle cx="414.5" cy="336.249999999929" r="4" fill="#007F83"/>
+<line x1="414.5" y1="336.249999999929" x2="717.0" y2="339.208333333286" stroke="#007F83" stroke-width="2.3"/>
+<line x1="717.0" y1="359.91666666657204" x2="717.0" y2="318.5" stroke="#007F83" stroke-width="1.4"/>
+<line x1="712.0" y1="359.91666666657204" x2="722.0" y2="359.91666666657204" stroke="#007F83" stroke-width="1.4"/>
+<line x1="712.0" y1="318.5" x2="722.0" y2="318.5" stroke="#007F83" stroke-width="1.4"/>
+<circle cx="717.0" cy="339.208333333286" r="4" fill="#007F83"/>
+<line x1="717.0" y1="339.208333333286" x2="1019.5" y2="333.291666666572" stroke="#007F83" stroke-width="2.3"/>
+<line x1="1019.5" y1="356.95833333342796" x2="1019.5" y2="309.624999999929" stroke="#007F83" stroke-width="1.4"/>
+<line x1="1014.5" y1="356.95833333342796" x2="1024.5" y2="356.95833333342796" stroke="#007F83" stroke-width="1.4"/>
+<line x1="1014.5" y1="309.624999999929" x2="1024.5" y2="309.624999999929" stroke="#007F83" stroke-width="1.4"/>
+<circle cx="1019.5" cy="333.291666666572" r="4" fill="#007F83"/>
+<line x1="1019.5" y1="333.291666666572" x2="1322.0" y2="342.166666666643" stroke="#007F83" stroke-width="2.3"/>
+<line x1="1322.0" y1="362.874999999929" x2="1322.0" y2="318.5" stroke="#007F83" stroke-width="1.4"/>
+<line x1="1317.0" y1="362.874999999929" x2="1327.0" y2="362.874999999929" stroke="#007F83" stroke-width="1.4"/>
+<line x1="1317.0" y1="318.5" x2="1327.0" y2="318.5" stroke="#007F83" stroke-width="1.4"/>
+<circle cx="1322.0" cy="342.166666666643" r="4" fill="#007F83"/>
+<line x1="112.0" y1="365.833333333286" x2="112.0" y2="318.5" stroke="#CC5B30" stroke-width="1.4"/>
+<line x1="107.0" y1="365.833333333286" x2="117.0" y2="365.833333333286" stroke="#CC5B30" stroke-width="1.4"/>
+<line x1="107.0" y1="318.5" x2="117.0" y2="318.5" stroke="#CC5B30" stroke-width="1.4"/>
+<circle cx="112.0" cy="342.166666666643" r="4" fill="#CC5B30"/>
+<line x1="112.0" y1="342.166666666643" x2="414.5" y2="348.083333333357" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<line x1="414.5" y1="368.791666666643" x2="414.5" y2="327.375000000071" stroke="#CC5B30" stroke-width="1.4"/>
+<line x1="409.5" y1="368.791666666643" x2="419.5" y2="368.791666666643" stroke="#CC5B30" stroke-width="1.4"/>
+<line x1="409.5" y1="327.375000000071" x2="419.5" y2="327.375000000071" stroke="#CC5B30" stroke-width="1.4"/>
+<circle cx="414.5" cy="348.083333333357" r="4" fill="#CC5B30"/>
+<line x1="414.5" y1="348.083333333357" x2="717.0" y2="351.041666666714" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<line x1="717.0" y1="374.708333333357" x2="717.0" y2="327.375000000071" stroke="#CC5B30" stroke-width="1.4"/>
+<line x1="712.0" y1="374.708333333357" x2="722.0" y2="374.708333333357" stroke="#CC5B30" stroke-width="1.4"/>
+<line x1="712.0" y1="327.375000000071" x2="722.0" y2="327.375000000071" stroke="#CC5B30" stroke-width="1.4"/>
+<circle cx="717.0" cy="351.041666666714" r="4" fill="#CC5B30"/>
+<line x1="717.0" y1="351.041666666714" x2="1019.5" y2="351.041666666714" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<line x1="1019.5" y1="371.75" x2="1019.5" y2="327.375000000071" stroke="#CC5B30" stroke-width="1.4"/>
+<line x1="1014.5" y1="371.75" x2="1024.5" y2="371.75" stroke="#CC5B30" stroke-width="1.4"/>
+<line x1="1014.5" y1="327.375000000071" x2="1024.5" y2="327.375000000071" stroke="#CC5B30" stroke-width="1.4"/>
+<circle cx="1019.5" cy="351.041666666714" r="4" fill="#CC5B30"/>
+<line x1="1019.5" y1="351.041666666714" x2="1322.0" y2="339.208333333286" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<line x1="1322.0" y1="362.874999999929" x2="1322.0" y2="315.541666666643" stroke="#CC5B30" stroke-width="1.4"/>
+<line x1="1317.0" y1="362.874999999929" x2="1327.0" y2="362.874999999929" stroke="#CC5B30" stroke-width="1.4"/>
+<line x1="1317.0" y1="315.541666666643" x2="1327.0" y2="315.541666666643" stroke="#CC5B30" stroke-width="1.4"/>
+<circle cx="1322.0" cy="339.208333333286" r="4" fill="#CC5B30"/>
+<rect x="46" y="492" width="642" height="346" fill="#FFFFFF"/>
+<text x="68" y="526" font-size="19" fill="#193047" text-anchor="start" font-weight="600">轮末累计解题率  ·  N = 72</text>
+<line x1="112" y1="791.0" x2="656" y2="791.0" stroke="#DCE5EB" stroke-width="1"/>
+<text x="102" y="796.0" font-size="13" fill="#526C81" text-anchor="end" font-weight="400">0%</text>
+<line x1="112" y1="731.75" x2="656" y2="731.75" stroke="#DCE5EB" stroke-width="1"/>
+<text x="102" y="736.75" font-size="13" fill="#526C81" text-anchor="end" font-weight="400">11%</text>
+<line x1="112" y1="672.5" x2="656" y2="672.5" stroke="#DCE5EB" stroke-width="1"/>
+<text x="102" y="677.5" font-size="13" fill="#526C81" text-anchor="end" font-weight="400">22%</text>
+<line x1="112" y1="613.25" x2="656" y2="613.25" stroke="#DCE5EB" stroke-width="1"/>
+<text x="102" y="618.25" font-size="13" fill="#526C81" text-anchor="end" font-weight="400">34%</text>
+<line x1="112" y1="554.0" x2="656" y2="554.0" stroke="#DCE5EB" stroke-width="1"/>
+<text x="102" y="559.0" font-size="13" fill="#526C81" text-anchor="end" font-weight="400">45%</text>
+<text x="112.0" y="817" font-size="14" fill="#193047" text-anchor="middle" font-weight="400">轮 3</text>
+<text x="384.0" y="817" font-size="14" fill="#193047" text-anchor="middle" font-weight="400">轮 4</text>
+<text x="656.0" y="817" font-size="14" fill="#193047" text-anchor="middle" font-weight="400">轮 5</text>
+<circle cx="112.0" cy="717.8518518518518" r="2" fill="#007F83"/>
+<line x1="112.0" y1="717.8518518518518" x2="384.0" y2="615.4444444444445" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="384.0" cy="615.4444444444445" r="2" fill="#007F83"/>
+<line x1="384.0" y1="615.4444444444445" x2="656.0" y2="571.5555555555555" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="656.0" cy="571.5555555555555" r="2" fill="#007F83"/>
+<circle cx="112.0" cy="739.7962962962963" r="3" fill="#007F83"/>
+<line x1="112.0" y1="739.7962962962963" x2="384.0" y2="622.7592592592592" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="384.0" cy="622.7592592592592" r="3" fill="#007F83"/>
+<line x1="384.0" y1="622.7592592592592" x2="656.0" y2="571.5555555555555" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="656.0" cy="571.5555555555555" r="3" fill="#007F83"/>
+<circle cx="112.0" cy="710.5370370370371" r="4" fill="#007F83"/>
+<line x1="112.0" y1="710.5370370370371" x2="384.0" y2="644.7037037037037" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="384.0" cy="644.7037037037037" r="4" fill="#007F83"/>
+<line x1="384.0" y1="644.7037037037037" x2="656.0" y2="578.8703703703703" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="656.0" cy="578.8703703703703" r="4" fill="#007F83"/>
+<circle cx="112.0" cy="703.2222222222222" r="5" fill="#007F83"/>
+<line x1="112.0" y1="703.2222222222222" x2="384.0" y2="630.074074074074" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="384.0" cy="630.074074074074" r="5" fill="#007F83"/>
+<line x1="384.0" y1="630.074074074074" x2="656.0" y2="564.2407407407408" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="656.0" cy="564.2407407407408" r="5" fill="#007F83"/>
+<circle cx="112.0" cy="732.4814814814815" r="6" fill="#007F83"/>
+<line x1="112.0" y1="732.4814814814815" x2="384.0" y2="630.074074074074" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="384.0" cy="630.074074074074" r="6" fill="#007F83"/>
+<line x1="384.0" y1="630.074074074074" x2="656.0" y2="586.1851851851852" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="656.0" cy="586.1851851851852" r="6" fill="#007F83"/>
+<circle cx="112.0" cy="703.2222222222222" r="2" fill="#CC5B30"/>
+<line x1="112.0" y1="703.2222222222222" x2="384.0" y2="637.3888888888889" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="384.0" cy="637.3888888888889" r="2" fill="#CC5B30"/>
+<line x1="384.0" y1="637.3888888888889" x2="656.0" y2="586.1851851851852" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="656.0" cy="586.1851851851852" r="2" fill="#CC5B30"/>
+<circle cx="112.0" cy="725.1666666666667" r="3" fill="#CC5B30"/>
+<line x1="112.0" y1="725.1666666666667" x2="384.0" y2="659.3333333333334" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="384.0" cy="659.3333333333334" r="3" fill="#CC5B30"/>
+<line x1="384.0" y1="659.3333333333334" x2="656.0" y2="600.8148148148148" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="656.0" cy="600.8148148148148" r="3" fill="#CC5B30"/>
+<circle cx="112.0" cy="725.1666666666667" r="4" fill="#CC5B30"/>
+<line x1="112.0" y1="725.1666666666667" x2="384.0" y2="673.9629629629629" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="384.0" cy="673.9629629629629" r="4" fill="#CC5B30"/>
+<line x1="384.0" y1="673.9629629629629" x2="656.0" y2="608.1296296296297" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="656.0" cy="608.1296296296297" r="4" fill="#CC5B30"/>
+<circle cx="112.0" cy="732.4814814814815" r="5" fill="#CC5B30"/>
+<line x1="112.0" y1="732.4814814814815" x2="384.0" y2="644.7037037037037" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="384.0" cy="644.7037037037037" r="5" fill="#CC5B30"/>
+<line x1="384.0" y1="644.7037037037037" x2="656.0" y2="608.1296296296297" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="656.0" cy="608.1296296296297" r="5" fill="#CC5B30"/>
+<circle cx="112.0" cy="732.4814814814815" r="6" fill="#CC5B30"/>
+<line x1="112.0" y1="732.4814814814815" x2="384.0" y2="644.7037037037037" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="384.0" cy="644.7037037037037" r="6" fill="#CC5B30"/>
+<line x1="384.0" y1="644.7037037037037" x2="656.0" y2="578.8703703703703" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="656.0" cy="578.8703703703703" r="6" fill="#CC5B30"/>
+<rect x="712" y="492" width="642" height="346" fill="#FFFFFF"/>
+<text x="734" y="526" font-size="19" fill="#193047" text-anchor="start" font-weight="600">当轮成功席率  ·  N = 288</text>
+<line x1="778" y1="791.0" x2="1322" y2="791.0" stroke="#DCE5EB" stroke-width="1"/>
+<text x="768" y="796.0" font-size="13" fill="#526C81" text-anchor="end" font-weight="400">0%</text>
+<line x1="778" y1="731.75" x2="1322" y2="731.75" stroke="#DCE5EB" stroke-width="1"/>
+<text x="768" y="736.75" font-size="13" fill="#526C81" text-anchor="end" font-weight="400">6%</text>
+<line x1="778" y1="672.5" x2="1322" y2="672.5" stroke="#DCE5EB" stroke-width="1"/>
+<text x="768" y="677.5" font-size="13" fill="#526C81" text-anchor="end" font-weight="400">12%</text>
+<line x1="778" y1="613.25" x2="1322" y2="613.25" stroke="#DCE5EB" stroke-width="1"/>
+<text x="768" y="618.25" font-size="13" fill="#526C81" text-anchor="end" font-weight="400">19%</text>
+<line x1="778" y1="554.0" x2="1322" y2="554.0" stroke="#DCE5EB" stroke-width="1"/>
+<text x="768" y="559.0" font-size="13" fill="#526C81" text-anchor="end" font-weight="400">25%</text>
+<text x="778.0" y="817" font-size="14" fill="#193047" text-anchor="middle" font-weight="400">轮 3</text>
+<text x="1050.0" y="817" font-size="14" fill="#193047" text-anchor="middle" font-weight="400">轮 4</text>
+<text x="1322.0" y="817" font-size="14" fill="#193047" text-anchor="middle" font-weight="400">轮 5</text>
+<circle cx="778.0" cy="728.4583333333334" r="2" fill="#007F83"/>
+<line x1="778.0" y1="728.4583333333334" x2="1050.0" y2="616.5416666666666" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="1050.0" cy="616.5416666666666" r="2" fill="#007F83"/>
+<line x1="1050.0" y1="616.5416666666666" x2="1322.0" y2="603.375" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="1322.0" cy="603.375" r="2" fill="#007F83"/>
+<circle cx="778.0" cy="741.625" r="3" fill="#007F83"/>
+<line x1="778.0" y1="741.625" x2="1050.0" y2="652.75" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="1050.0" cy="652.75" r="3" fill="#007F83"/>
+<line x1="1050.0" y1="652.75" x2="1322.0" y2="623.125" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="1322.0" cy="623.125" r="3" fill="#007F83"/>
+<circle cx="778.0" cy="731.75" r="4" fill="#007F83"/>
+<line x1="778.0" y1="731.75" x2="1050.0" y2="659.3333333333334" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="1050.0" cy="659.3333333333334" r="4" fill="#007F83"/>
+<line x1="1050.0" y1="659.3333333333334" x2="1322.0" y2="586.9166666666666" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="1322.0" cy="586.9166666666666" r="4" fill="#007F83"/>
+<circle cx="778.0" cy="735.0416666666666" r="5" fill="#007F83"/>
+<line x1="778.0" y1="735.0416666666666" x2="1050.0" y2="675.7916666666666" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="1050.0" cy="675.7916666666666" r="5" fill="#007F83"/>
+<line x1="1050.0" y1="675.7916666666666" x2="1322.0" y2="619.8333333333334" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="1322.0" cy="619.8333333333334" r="5" fill="#007F83"/>
+<circle cx="778.0" cy="754.7916666666666" r="6" fill="#007F83"/>
+<line x1="778.0" y1="754.7916666666666" x2="1050.0" y2="682.375" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="1050.0" cy="682.375" r="6" fill="#007F83"/>
+<line x1="1050.0" y1="682.375" x2="1322.0" y2="616.5416666666666" stroke="#007F83" stroke-width="2.3"/>
+<circle cx="1322.0" cy="616.5416666666666" r="6" fill="#007F83"/>
+<circle cx="778.0" cy="725.1666666666666" r="2" fill="#CC5B30"/>
+<line x1="778.0" y1="725.1666666666666" x2="1050.0" y2="685.6666666666667" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="1050.0" cy="685.6666666666667" r="2" fill="#CC5B30"/>
+<line x1="1050.0" y1="685.6666666666667" x2="1322.0" y2="619.8333333333334" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="1322.0" cy="619.8333333333334" r="2" fill="#CC5B30"/>
+<circle cx="778.0" cy="735.0416666666666" r="3" fill="#CC5B30"/>
+<line x1="778.0" y1="735.0416666666666" x2="1050.0" y2="669.2083333333334" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="1050.0" cy="669.2083333333334" r="3" fill="#CC5B30"/>
+<line x1="1050.0" y1="669.2083333333334" x2="1322.0" y2="636.2916666666666" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="1322.0" cy="636.2916666666666" r="3" fill="#CC5B30"/>
+<circle cx="778.0" cy="735.0416666666666" r="4" fill="#CC5B30"/>
+<line x1="778.0" y1="735.0416666666666" x2="1050.0" y2="688.9583333333333" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="1050.0" cy="688.9583333333333" r="4" fill="#CC5B30"/>
+<line x1="1050.0" y1="688.9583333333333" x2="1322.0" y2="662.625" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="1322.0" cy="662.625" r="4" fill="#CC5B30"/>
+<circle cx="778.0" cy="735.0416666666666" r="5" fill="#CC5B30"/>
+<line x1="778.0" y1="735.0416666666666" x2="1050.0" y2="662.625" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="1050.0" cy="662.625" r="5" fill="#CC5B30"/>
+<line x1="1050.0" y1="662.625" x2="1322.0" y2="656.0416666666666" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="1322.0" cy="656.0416666666666" r="5" fill="#CC5B30"/>
+<circle cx="778.0" cy="758.0833333333334" r="6" fill="#CC5B30"/>
+<line x1="778.0" y1="758.0833333333334" x2="1050.0" y2="682.375" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="1050.0" cy="682.375" r="6" fill="#CC5B30"/>
+<line x1="1050.0" y1="682.375" x2="1322.0" y2="623.125" stroke="#CC5B30" stroke-width="2.3" stroke-dasharray="6 4"/>
+<circle cx="1322.0" cy="623.125" r="6" fill="#CC5B30"/>
+</g></svg>

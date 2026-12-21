@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="920" viewBox="0 0 1400 920">
+<g font-family="PingFang SC,STHeiti,Helvetica,sans-serif">
+<rect x="0" y="0" width="1400" height="920" fill="#F5F7F9"/>
+<rect x="0" y="0" width="1400" height="8" fill="#007F83"/>
+<text x="46" y="46" font-size="17" fill="#007F83" text-anchor="start" font-weight="600">DTR  /  V4  /  B      04</text>
+<text x="46" y="92" font-size="34" fill="#193047" text-anchor="start" font-weight="600">半清对两端的整题配对比较</text>
+<text x="46" y="124" font-size="17" fill="#526C81" text-anchor="start" font-weight="400">预注册主检验只比较 on2 对 on0、on4。行表示 on2，列表示相应端点。N = 72，缺失 0。</text>
+<text x="1352" y="47" font-size="18" fill="#007F83" text-anchor="end" font-weight="600">阶段 2  ·  已认证</text>
+<line x1="46" y1="856" x2="1354" y2="856" stroke="#DCE5EB" stroke-width="1"/>
+<text x="46" y="891" font-size="16" fill="#526C81" text-anchor="start" font-weight="400">单侧精确 McNemar，交并检验取两个 p 的较大者。底部为描述性流向，位序依次是 on0、on2、on4。</text>
+<rect x="46" y="150" width="642" height="397" fill="#FFFFFF"/>
+<text x="68" y="184" font-size="19" fill="#193047" text-anchor="start" font-weight="600">on2  ×  on0</text>
+<text x="361" y="235" font-size="16" fill="#526C81" text-anchor="middle" font-weight="400">on0 败</text>
+<text x="536" y="235" font-size="16" fill="#526C81" text-anchor="middle" font-weight="400">on0 胜</text>
+<text x="110" y="300" font-size="18" fill="#193047" text-anchor="start" font-weight="400">on2 败</text>
+<rect x="276" y="249" width="166" height="84" fill="#E9EFF3"/>
+<text x="359" y="302" font-size="30" fill="#193047" text-anchor="middle" font-weight="600">39</text>
+<rect x="451" y="249" width="166" height="84" fill="#CC5B30"/>
+<text x="534" y="302" font-size="30" fill="#FFFFFF" text-anchor="middle" font-weight="600">4</text>
+<text x="110" y="393" font-size="18" fill="#193047" text-anchor="start" font-weight="400">on2 胜</text>
+<rect x="276" y="342" width="166" height="84" fill="#007F83"/>
+<text x="359" y="395" font-size="30" fill="#FFFFFF" text-anchor="middle" font-weight="600">3</text>
+<rect x="451" y="342" width="166" height="84" fill="#E9EFF3"/>
+<text x="534" y="395" font-size="30" fill="#193047" text-anchor="middle" font-weight="600">26</text>
+<text x="78" y="469" font-size="17" fill="#193047" text-anchor="start" font-weight="400">救回 3    丢失 4    不一致对 7    单侧 p = 0.77344</text>
+<text x="78" y="508" font-size="16" fill="#526C81" text-anchor="start" font-weight="400">差值 -1.4%     95% CI   -8.3% 至 5.6%</text>
+<rect x="712" y="150" width="642" height="397" fill="#FFFFFF"/>
+<text x="734" y="184" font-size="19" fill="#193047" text-anchor="start" font-weight="600">on2  ×  on4</text>
+<text x="1027" y="235" font-size="16" fill="#526C81" text-anchor="middle" font-weight="400">on4 败</text>
+<text x="1202" y="235" font-size="16" fill="#526C81" text-anchor="middle" font-weight="400">on4 胜</text>
+<text x="776" y="300" font-size="18" fill="#193047" text-anchor="start" font-weight="400">on2 败</text>
+<rect x="942" y="249" width="166" height="84" fill="#E9EFF3"/>
+<text x="1025" y="302" font-size="30" fill="#193047" text-anchor="middle" font-weight="600">40</text>
+<rect x="1117" y="249" width="166" height="84" fill="#CC5B30"/>
+<text x="1200" y="302" font-size="30" fill="#FFFFFF" text-anchor="middle" font-weight="600">3</text>
+<text x="776" y="393" font-size="18" fill="#193047" text-anchor="start" font-weight="400">on2 胜</text>
+<rect x="942" y="342" width="166" height="84" fill="#007F83"/>
+<text x="1025" y="395" font-size="30" fill="#FFFFFF" text-anchor="middle" font-weight="600">4</text>
+<rect x="1117" y="342" width="166" height="84" fill="#E9EFF3"/>
+<text x="1200" y="395" font-size="30" fill="#193047" text-anchor="middle" font-weight="600">25</text>
+<text x="744" y="469" font-size="17" fill="#193047" text-anchor="start" font-weight="400">救回 4    丢失 3    不一致对 7    单侧 p = 0.5</text>
+<text x="744" y="508" font-size="16" fill="#526C81" text-anchor="start" font-weight="400">差值 1.4%     95% CI   -5.6% 至 8.3%</text>
+<rect x="46" y="568" width="1308" height="265" fill="#FFFFFF"/>
+<text x="68" y="602" font-size="19" fill="#193047" text-anchor="start" font-weight="600">主检验 p = 0.773438    ·    未通过</text>
+<text x="135" y="658" font-size="17" fill="#526C81" text-anchor="middle" font-weight="600">000</text>
+<rect x="85" y="681" width="100" height="74" fill="#E9EFF3"/>
+<text x="135" y="729" font-size="28" fill="#526C81" text-anchor="middle" font-weight="600">38</text>
+<text x="294" y="658" font-size="17" fill="#CC5B30" text-anchor="middle" font-weight="600">001</text>
+<rect x="244" y="681" width="100" height="74" fill="#E9EFF3"/>
+<text x="294" y="729" font-size="28" fill="#CC5B30" text-anchor="middle" font-weight="600">1</text>
+<text x="453" y="658" font-size="17" fill="#007F83" text-anchor="middle" font-weight="600">010</text>
+<rect x="403" y="681" width="100" height="74" fill="#E9EFF3"/>
+<text x="453" y="729" font-size="28" fill="#007F83" text-anchor="middle" font-weight="600">1</text>
+<text x="612" y="658" font-size="17" fill="#007F83" text-anchor="middle" font-weight="600">011</text>
+<rect x="562" y="681" width="100" height="74" fill="#E9EFF3"/>
+<text x="612" y="729" font-size="28" fill="#007F83" text-anchor="middle" font-weight="600">2</text>
+<text x="771" y="658" font-size="17" fill="#CC5B30" text-anchor="middle" font-weight="600">100</text>
+<rect x="721" y="681" width="100" height="74" fill="#E9EFF3"/>
+<text x="771" y="729" font-size="28" fill="#CC5B30" text-anchor="middle" font-weight="600">2</text>
+<text x="930" y="658" font-size="17" fill="#CC5B30" text-anchor="middle" font-weight="600">101</text>
+<rect x="880" y="681" width="100" height="74" fill="#E9EFF3"/>
+<text x="930" y="729" font-size="28" fill="#CC5B30" text-anchor="middle" font-weight="600">2</text>
+<text x="1089" y="658" font-size="17" fill="#007F83" text-anchor="middle" font-weight="600">110</text>
+<rect x="1039" y="681" width="100" height="74" fill="#E9EFF3"/>
+<text x="1089" y="729" font-size="28" fill="#007F83" text-anchor="middle" font-weight="600">3</text>
+<text x="1248" y="658" font-size="17" fill="#526C81" text-anchor="middle" font-weight="600">111</text>
+<rect x="1198" y="681" width="100" height="74" fill="#E9EFF3"/>
+<text x="1248" y="729" font-size="28" fill="#526C81" text-anchor="middle" font-weight="600">23</text>
+<text x="76" y="799" font-size="16" fill="#526C81" text-anchor="start" font-weight="400">010 同时救回两端    ·    101 同时丢失两端    ·    0 为败，1 为胜</text>
+</g></svg>

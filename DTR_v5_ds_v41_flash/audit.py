@@ -18,7 +18,7 @@ def audit():
         parent=None if not snapshot else snapshot['sha']
         for path in sorted((root/'rounds'/p.stem).glob('*.json')):
             x=check_sha(read(path),'round')
-            assert x['parent']==parent and x['question']==qid
+            assert x['parent']==parent and x['question']==q
             parent=sha(x)
             assert [e['seat'] for e in x['events']]==list(SEATS)
             for e in x['events']:

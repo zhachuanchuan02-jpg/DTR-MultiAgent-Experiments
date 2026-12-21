@@ -1,0 +1,87 @@
+panel,series,x,value,ci_low,ci_high,denominator,unit,synthetic
+流程,题数,冻结候选,200,,,,题,False
+流程,题数,完成前缀,158,,,,题,False
+流程,题数,合格未解,72,,,,题,False
+流程,题数,独立主块,72,,,,题,False
+流程,题数,配对重测,12,,,,题,False
+candidate,PutnamBench,alg,33,,,,题,False
+screened,PutnamBench,alg,25,,,,题,False
+unsolved,PutnamBench,alg,12,,,,题,False
+enrolled,PutnamBench,alg,12,,,,题,False
+candidate,miniF2F Test,alg,8,,,,题,False
+screened,miniF2F Test,alg,8,,,,题,False
+unsolved,miniF2F Test,alg,1,,,,题,False
+enrolled,miniF2F Test,alg,1,,,,题,False
+candidate,FormalMATH,alg,21,,,,题,False
+screened,FormalMATH,alg,18,,,,题,False
+unsolved,FormalMATH,alg,5,,,,题,False
+enrolled,FormalMATH,alg,5,,,,题,False
+candidate,sum,alg,62,,,,题,False
+screened,sum,alg,51,,,,题,False
+unsolved,sum,alg,18,,,,题,False
+enrolled,sum,alg,18,,,,题,False
+candidate,PutnamBench,num,21,,,,题,False
+screened,PutnamBench,num,16,,,,题,False
+unsolved,PutnamBench,num,7,,,,题,False
+enrolled,PutnamBench,num,7,,,,题,False
+candidate,miniF2F Test,num,7,,,,题,False
+screened,miniF2F Test,num,7,,,,题,False
+unsolved,miniF2F Test,num,0,,,,题,False
+enrolled,miniF2F Test,num,0,,,,题,False
+candidate,FormalMATH,num,22,,,,题,False
+screened,FormalMATH,num,16,,,,题,False
+unsolved,FormalMATH,num,11,,,,题,False
+enrolled,FormalMATH,num,11,,,,题,False
+candidate,sum,num,50,,,,题,False
+screened,sum,num,39,,,,题,False
+unsolved,sum,num,18,,,,题,False
+enrolled,sum,num,18,,,,题,False
+candidate,PutnamBench,dis,24,,,,题,False
+screened,PutnamBench,dis,19,,,,题,False
+unsolved,PutnamBench,dis,11,,,,题,False
+enrolled,PutnamBench,dis,11,,,,题,False
+candidate,miniF2F Test,dis,6,,,,题,False
+screened,miniF2F Test,dis,6,,,,题,False
+unsolved,miniF2F Test,dis,1,,,,题,False
+enrolled,miniF2F Test,dis,1,,,,题,False
+candidate,FormalMATH,dis,12,,,,题,False
+screened,FormalMATH,dis,7,,,,题,False
+unsolved,FormalMATH,dis,6,,,,题,False
+enrolled,FormalMATH,dis,6,,,,题,False
+candidate,sum,dis,42,,,,题,False
+screened,sum,dis,32,,,,题,False
+unsolved,sum,dis,18,,,,题,False
+enrolled,sum,dis,18,,,,题,False
+candidate,PutnamBench,fun,21,,,,题,False
+screened,PutnamBench,fun,16,,,,题,False
+unsolved,PutnamBench,fun,10,,,,题,False
+enrolled,PutnamBench,fun,10,,,,题,False
+candidate,miniF2F Test,fun,7,,,,题,False
+screened,miniF2F Test,fun,7,,,,题,False
+unsolved,miniF2F Test,fun,0,,,,题,False
+enrolled,miniF2F Test,fun,0,,,,题,False
+candidate,FormalMATH,fun,18,,,,题,False
+screened,FormalMATH,fun,13,,,,题,False
+unsolved,FormalMATH,fun,8,,,,题,False
+enrolled,FormalMATH,fun,8,,,,题,False
+candidate,sum,fun,46,,,,题,False
+screened,sum,fun,36,,,,题,False
+unsolved,sum,fun,18,,,,题,False
+enrolled,sum,fun,18,,,,题,False
+candidate,PutnamBench,sum,99,,,,题,False
+screened,PutnamBench,sum,76,,,,题,False
+unsolved,PutnamBench,sum,40,,,,题,False
+enrolled,PutnamBench,sum,40,,,,题,False
+candidate,miniF2F Test,sum,28,,,,题,False
+screened,miniF2F Test,sum,28,,,,题,False
+unsolved,miniF2F Test,sum,2,,,,题,False
+enrolled,miniF2F Test,sum,2,,,,题,False
+candidate,FormalMATH,sum,73,,,,题,False
+screened,FormalMATH,sum,54,,,,题,False
+unsolved,FormalMATH,sum,30,,,,题,False
+enrolled,FormalMATH,sum,30,,,,题,False
+candidate,sum,sum,200,,,,题,False
+screened,sum,sum,158,,,,题,False
+unsolved,sum,sum,72,,,,题,False
+enrolled,sum,sum,72,,,,题,False
+配额,跨域替补,72,0,,,,题,False

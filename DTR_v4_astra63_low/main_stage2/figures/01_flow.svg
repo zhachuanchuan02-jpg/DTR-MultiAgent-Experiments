@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="920" viewBox="0 0 1400 920">
+<g font-family="PingFang SC,STHeiti,Helvetica,sans-serif">
+<rect x="0" y="0" width="1400" height="920" fill="#F5F7F9"/>
+<rect x="0" y="0" width="1400" height="8" fill="#007F83"/>
+<text x="46" y="46" font-size="17" fill="#007F83" text-anchor="start" font-weight="600">DTR  /  V4  /  B      01</text>
+<text x="46" y="92" font-size="34" fill="#193047" text-anchor="start" font-weight="600">筛选与配额</text>
+<text x="46" y="124" font-size="17" fill="#526C81" text-anchor="start" font-weight="400">四域按预锁顺序筛题。主样本只纳入原前缀八席均未通过的题。</text>
+<text x="1352" y="47" font-size="18" fill="#007F83" text-anchor="end" font-weight="600">阶段 2  ·  已认证</text>
+<line x1="46" y1="856" x2="1354" y2="856" stroke="#DCE5EB" stroke-width="1"/>
+<text x="46" y="891" font-size="16" fill="#526C81" text-anchor="start" font-weight="400">每格按候选 / 已筛 / 未解 / 入组列数。替补保留真实领域，重测复用原始前缀。</text>
+<rect x="46" y="160" width="240" height="142" fill="#FFFFFF"/>
+<text x="66" y="200" font-size="19" fill="#526C81" text-anchor="start" font-weight="400">冻结候选</text>
+<text x="66" y="270" font-size="48" fill="#007F83" text-anchor="start" font-weight="600">200</text>
+<text x="298" y="240" font-size="24" fill="#526C81" text-anchor="middle" font-weight="400">›</text>
+<rect x="312" y="160" width="240" height="142" fill="#FFFFFF"/>
+<text x="332" y="200" font-size="19" fill="#526C81" text-anchor="start" font-weight="400">完成前缀</text>
+<text x="332" y="270" font-size="48" fill="#007F83" text-anchor="start" font-weight="600">158</text>
+<text x="564" y="240" font-size="24" fill="#526C81" text-anchor="middle" font-weight="400">›</text>
+<rect x="578" y="160" width="240" height="142" fill="#FFFFFF"/>
+<text x="598" y="200" font-size="19" fill="#526C81" text-anchor="start" font-weight="400">合格未解</text>
+<text x="598" y="270" font-size="48" fill="#007F83" text-anchor="start" font-weight="600">72</text>
+<text x="830" y="240" font-size="24" fill="#526C81" text-anchor="middle" font-weight="400">›</text>
+<rect x="844" y="160" width="240" height="142" fill="#193047"/>
+<text x="864" y="200" font-size="19" fill="#D4EBEC" text-anchor="start" font-weight="400">独立主块</text>
+<text x="864" y="270" font-size="48" fill="#FFFFFF" text-anchor="start" font-weight="600">72</text>
+<text x="1096" y="240" font-size="24" fill="#526C81" text-anchor="middle" font-weight="400">›</text>
+<rect x="1110" y="160" width="240" height="142" fill="#FFFFFF"/>
+<text x="1130" y="200" font-size="19" fill="#526C81" text-anchor="start" font-weight="400">配对重测</text>
+<text x="1130" y="270" font-size="48" fill="#007F83" text-anchor="start" font-weight="600">12</text>
+<rect x="46" y="326" width="1308" height="504" fill="#FFFFFF"/>
+<text x="68" y="360" font-size="19" fill="#193047" text-anchor="start" font-weight="600">来源 × 实际领域</text>
+<text x="180" y="421" font-size="17" fill="#526C81" text-anchor="middle" font-weight="600">领域</text>
+<text x="440" y="421" font-size="17" fill="#526C81" text-anchor="middle" font-weight="600">PutnamBench</text>
+<text x="700" y="421" font-size="17" fill="#526C81" text-anchor="middle" font-weight="600">miniF2F Test</text>
+<text x="960" y="421" font-size="17" fill="#526C81" text-anchor="middle" font-weight="600">FormalMATH</text>
+<text x="1220" y="421" font-size="17" fill="#526C81" text-anchor="middle" font-weight="600">合计</text>
+<rect x="62" y="436" width="1274" height="48" fill="#E9EFF3"/>
+<text x="180" y="467" font-size="18" fill="#193047" text-anchor="middle" font-weight="600">代数</text>
+<text x="440" y="467" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">33 / 25 / 12 / 12</text>
+<text x="700" y="467" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">8 / 8 / 1 / 1</text>
+<text x="960" y="467" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">21 / 18 / 5 / 5</text>
+<text x="1220" y="467" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">62 / 51 / 18 / 18</text>
+<text x="180" y="529" font-size="18" fill="#193047" text-anchor="middle" font-weight="600">数论</text>
+<text x="440" y="529" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">21 / 16 / 7 / 7</text>
+<text x="700" y="529" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">7 / 7 / 0 / 0</text>
+<text x="960" y="529" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">22 / 16 / 11 / 11</text>
+<text x="1220" y="529" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">50 / 39 / 18 / 18</text>
+<rect x="62" y="560" width="1274" height="48" fill="#E9EFF3"/>
+<text x="180" y="591" font-size="18" fill="#193047" text-anchor="middle" font-weight="600">组合</text>
+<text x="440" y="591" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">24 / 19 / 11 / 11</text>
+<text x="700" y="591" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">6 / 6 / 1 / 1</text>
+<text x="960" y="591" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">12 / 7 / 6 / 6</text>
+<text x="1220" y="591" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">42 / 32 / 18 / 18</text>
+<text x="180" y="653" font-size="18" fill="#193047" text-anchor="middle" font-weight="600">分析</text>
+<text x="440" y="653" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">21 / 16 / 10 / 10</text>
+<text x="700" y="653" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">7 / 7 / 0 / 0</text>
+<text x="960" y="653" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">18 / 13 / 8 / 8</text>
+<text x="1220" y="653" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">46 / 36 / 18 / 18</text>
+<rect x="62" y="684" width="1274" height="48" fill="#E9EFF3"/>
+<text x="180" y="715" font-size="18" fill="#193047" text-anchor="middle" font-weight="600">合计</text>
+<text x="440" y="715" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">99 / 76 / 40 / 40</text>
+<text x="700" y="715" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">28 / 28 / 2 / 2</text>
+<text x="960" y="715" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">73 / 54 / 30 / 30</text>
+<text x="1220" y="715" font-size="17" fill="#193047" text-anchor="middle" font-weight="400">200 / 158 / 72 / 72</text>
+<text x="72" y="795" font-size="17" fill="#007F83" text-anchor="start" font-weight="400">实际配额偏离 0 题    ·    前缀已解 86 题    ·    额外购买前缀 0</text>
+</g></svg>
