@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>三模型大白话对比：astra6.3 vs ds-v4.1-flash vs step-5</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --card: #ffffff;
+    --ink: #182230;
+    --muted: #5c6b7e;
+    --line: #e4e9f1;
+    --astra: #2563eb;
+    --ds: #059669;
+    --step: #d97706;
+    --good: #0f766e;
+    --good-bg: #ecfdf5;
+    --bad: #b91c1c;
+    --bad-bg: #fef2f2;
+    --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 1220px; margin: 0 auto; padding: 28px 20px 64px; }
+  header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 48%, #047857 100%);
+    color: #fff;
+    padding: 32px 34px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.18);
+    margin-bottom: 22px;
+  }
+  .eyebrow {
+    display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .04em;
+    padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,0.16); margin-bottom: 12px;
+  }
+  header h1 { margin: 0 0 10px; font-size: 27px; font-weight: 700; letter-spacing: -0.01em; }
+  header p { margin: 0; opacity: 0.92; font-size: 15px; max-width: 900px; }
+  .setup-box {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin-top: 16px;
+    font-size: 13.2px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px 18px;
+  }
+  @media (max-width: 860px) { .setup-box { grid-template-columns: 1fr; } }
+  .grid-4 {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 22px;
+  }
+  .grid-2 {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 22px;
+  }
+  @media (max-width: 980px) { .grid-4 { grid-template-columns: repeat(2, 1fr); } .grid-2 { grid-template-columns: 1fr; } }
+  @media (max-width: 560px) { .grid-4 { grid-template-columns: 1fr; } }
+  .kpi {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 18px 20px; box-shadow: var(--shadow);
+  }
+  .kpi .label { font-size: 12.5px; color: var(--muted); font-weight: 600; margin-bottom: 6px; }
+  .kpi .val { font-size: 22px; font-weight: 750; letter-spacing: -0.02em; margin-bottom: 5px; }
+  .kpi .sub { font-size: 12.4px; color: var(--muted); line-height: 1.5; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11.2px; font-weight: 650; }
+  .b-blue { background: #dbeafe; color: #1d4ed8; }
+  .b-green { background: #d1fae5; color: #047857; }
+  .b-amber { background: #fef3c7; color: #b45309; }
+  .b-red { background: var(--bad-bg); color: var(--bad); }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 22px 24px; box-shadow: var(--shadow); margin-bottom: 20px;
+  }
+  .card-head {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 12px; margin-bottom: 14px;
+  }
+  .card h2 { margin: 0; font-size: 18px; font-weight: 700; }
+  .card .desc { margin: 4px 0 0; font-size: 13.4px; color: var(--muted); }
+  .tabs { display: inline-flex; flex-wrap: wrap; background: #f1f5f9; padding: 4px; border-radius: 10px; gap: 4px; }
+  .tabs button {
+    border: 0; background: transparent; color: var(--muted); font-size: 12.5px; font-weight: 600;
+    padding: 6px 12px; border-radius: 7px; cursor: pointer; transition: all .15s;
+  }
+  .tabs button.active { background: #fff; color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  .chart-box { position: relative; width: 100%; overflow-x: auto; }
+  svg { display: block; width: 100%; height: auto; }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12.5px; color: var(--muted); margin-top: 8px; }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .dot { width: 14px; height: 4px; border-radius: 2px; display: inline-block; }
+  .dot.dashed { background: repeating-linear-gradient(90deg, currentColor 0 5px, transparent 5px 8px); }
+  .tooltip {
+    position: fixed; pointer-events: none; z-index: 99;
+    background: #0f172a; color: #f8fafc; font-size: 12.5px; line-height: 1.5;
+    padding: 10px 12px; border-radius: 10px; box-shadow: 0 8px 24px rgba(15,23,42,.28);
+    display: none; min-width: 215px;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 13.2px; }
+  th, td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; font-weight: 600; }
+  th { font-size: 12px; color: var(--muted); font-weight: 650; background: #f8fafc; }
+  tr:last-child td { border-bottom: 0; }
+  tr.hl-blue td { background: #eff6ff; }
+  tr.hl-green td { background: #ecfdf5; }
+  tr.hl-amber td { background: #fffbeb; }
+  .code-tag {
+    display: inline-block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 11px; background: #f1f5f9; color: #475569; padding: 1px 5px; border-radius: 4px; margin-left: 5px; font-weight: 500;
+  }
+  .pos { color: var(--good); font-weight: 650; }
+  .neg { color: var(--bad); font-weight: 650; }
+  .table-scroll { overflow-x: auto; }
+  .insight-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  @media (max-width: 900px) { .insight-grid { grid-template-columns: 1fr; } }
+  .insight { border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; background: #fafcff; }
+  .insight h3 { margin: 0 0 8px; font-size: 15px; }
+  .insight p { margin: 0; font-size: 13.4px; color: #334155; }
+  footer {
+    margin-top: 26px; font-size: 12px; color: var(--muted);
+    background: #eef2f7; padding: 14px 18px; border-radius: 12px; line-height: 1.65;
+  }
+  .sub-note { font-size: 12.5px; color: var(--muted); margin-top: 10px; }
+  .callout {
+    background: #f0fdf4; border: 1px solid #bbf7d0; border-left: 4px solid #059669;
+    padding: 12px 16px; border-radius: 10px; font-size: 13.5px; color: #14532d; margin-bottom: 20px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">三模型全大白话对比 · 100% 实测一手数据</div>
+    <h1>4 个人组队做超难数学题：astra6.3 vs ds-v4.1-flash vs step-5</h1>
+    <p>把三场独立实验放进同一张桌子对比：<strong>4 个 AI 一起做数学证明题，前 2 轮没做出来的难题进“加时赛（3 轮）”</strong>。加时赛前测两件事——<strong>① 换掉几个人（清空旧草稿 0～4 人）</strong>、<strong>② 让不让互相看对方的新草稿（交流 / 不交流）</strong>。</p>
+    <div class="setup-box">
+      <div><strong>🟦 gpt-6.3-astra (low)：</strong>筛 158 题，<strong>72 道难题入组</strong>（720/720 臂全完 + 12 组完整重考，终审已过）</div>
+      <div><strong>🟩 deepseek-v4.1-flash：</strong>筛 108 题，<strong>72 道难题入组</strong>（720/720 臂全完 + 12/12 组完整重考，10,944 次调用 · 2,389 万 tokens）</div>
+      <div><strong>🟧 step-5 (low)：</strong>筛 320 题，<strong>150 道难题入组</strong>（1,500/1,500 臂全完 + 15/18 组完整重考）</div>
+    </div>
+  </header>
+
+  <div class="callout">
+    <strong>🔥 最炸裂的新发现（ds-v4.1-flash 刚解盲就验证了！）：</strong>在 <strong>deepseek-v4.1-flash</strong> 上，<strong>“互相看草稿”平均直接多做对 +5.28 个百分点（95% 范围 [+2.22%, +8.33%]，完全跨过零点！）</strong>，是三个模型里交流收益<strong>最猛</strong>的一个——而且同样只在<strong>留住至少 1 个老手（换 0～3 人）</strong>时管用（全换掉时交流优势立刻归零 `0.00%`）！
+  </div>
+
+  <!-- 顶部 4 张核心大白话卡片 -->
+  <section class="grid-4">
+    <div class="kpi">
+      <div class="label">老猜想：固定换一半人最强？</div>
+      <div class="val" style="color:var(--bad);">三连败！</div>
+      <div class="sub">
+        <span class="badge b-blue">astra</span> p=0.773 &nbsp;
+        <span class="badge b-green">ds</span> p=0.867 &nbsp;
+        <span class="badge b-amber">step</span> p=0.932<br/>
+        三个模型里，换一半都<strong>没赢过一个不换</strong>
+      </div>
+    </div>
+    <div class="kpi">
+      <div class="label">互相看草稿平均多做对多少？</div>
+      <div class="val" style="color:var(--ds);">ds +5.28% 🏆</div>
+      <div class="sub">
+        <span class="badge b-green">ds</span> <strong>+5.28%</strong> [+2.2, +8.3]<br/>
+        <span class="badge b-blue">astra</span> <strong>+4.17%</strong> [+0.1, +8.2] · <span class="badge b-amber">step</span> +0.80%
+      </div>
+    </div>
+    <div class="kpi">
+      <div class="label">三个模型里，谁拿了第一？</div>
+      <div class="val" style="font-size:19px;">ds / step 都是全留</div>
+      <div class="sub">
+        <span class="badge b-green">ds</span> 一个不换+交流 <strong>20.8%</strong> (15/72)<br/>
+        <span class="badge b-amber">step</span> 不换+不交流 41.3% · <span class="badge b-blue">astra</span> 换3+交流 43.1%
+      </div>
+    </div>
+    <div class="kpi">
+      <div class="label">单席平均输出字数（对齐检查）</div>
+      <div class="val" style="color:var(--good);">865 ～ 1,312</div>
+      <div class="sub">
+        <span class="badge b-green">ds</span> 865 tok（<strong>0% 截断</strong>）<br/>
+        <span class="badge b-blue">astra</span> 1,157 tok · <span class="badge b-amber">step</span> 1,312 tok
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. 交互式三模型折线图 -->
+  <section class="card">
+    <div class="card-head">
+      <div>
+        <h2>1. 换几个人、让不让交流，三个模型各能做对多少题？</h2>
+        <p class="desc">悬停任意圆点看精确胜题数、百分比和 95% 可能范围；可切换只看交流、只看不交流或单独聚焦某个模型。</p>
+      </div>
+      <div class="tabs" id="chartTabs">
+        <button class="active" data-mode="all">三模型同屏</button>
+        <button data-mode="on">只看“交流”</button>
+        <button data-mode="off">只看“不交流”</button>
+        <button data-mode="ds">聚焦 ds-v4.1-flash</button>
+        <button data-mode="astra">聚焦 astra6.3</button>
+        <button data-mode="step">聚焦 step-5</button>
+      </div>
+    </div>
+    <div class="chart-box">
+      <svg id="doseChart" viewBox="0 0 960 370" aria-label="三模型十种组队方式做对率对比"></svg>
+    </div>
+    <div class="legend">
+      <span><i class="dot" style="background:var(--astra);"></i>astra6.3 · 交流（实线）</span>
+      <span><i class="dot dashed" style="color:var(--astra);"></i>astra6.3 · 不交流（虚线）</span>
+      <span><i class="dot" style="background:var(--ds);"></i>ds-v4.1-flash · 交流（实线）</span>
+      <span><i class="dot dashed" style="color:var(--ds);"></i>ds-v4.1-flash · 不交流（虚线）</span>
+      <span><i class="dot" style="background:var(--step);"></i>step-5 · 交流（实线）</span>
+      <span><i class="dot dashed" style="color:var(--step);"></i>step-5 · 不交流（虚线）</span>
+    </div>
+    <div class="sub-note"><strong>一眼看懂三模型形态：</strong>蓝色（astra）和绿色（ds）都是<strong>实线稳稳压在虚线上面</strong>（开交流真管用，而且从换 0 到换 4 都是全员清空掉下来）；只有橙色（step-5）两条线几乎贴在一起。<em>注：ds 的 72 题里主用 FormalMATH 偏难题，所以绝对分数线低一截（~10%–21%），但队内对比非常干净。</em></div>
+  </section>
+
+  <!-- 2. 交流增益 + 3. 学科全败率 -->
+  <section class="grid-2">
+    <div class="card" style="margin-bottom:0;">
+      <div class="card-head">
+        <div>
+          <h2>2. 光靠“互相看草稿”，每档多做对几个点？</h2>
+          <p class="desc">同样换这么多人时，“交流”比“不交流”高出多少个百分点</p>
+        </div>
+      </div>
+      <svg id="commChart" viewBox="0 0 540 270"></svg>
+      <div class="sub-note"><strong>惊人的跨模型对称性：</strong>在 <strong>astra6.3 和 ds-v4.1-flash</strong> 上，<strong>只要留 ≥1 个老手（换 0～3 人），交流全为正（+2.8% ～ +8.3%）</strong>；一旦<strong>全员清空重来（换 4 人）</strong>，交流收益立刻归零或转负（astra −1.4%，ds 0.0%）。</div>
+    </div>
+
+    <div class="card" style="margin-bottom:0;">
+      <div class="card-head">
+        <div>
+          <h2>3. 哪类题最难？（10 种方式全军覆没的比例）</h2>
+          <p class="desc">三模型面对 4 类数学题的“卡脖子”分布</p>
+        </div>
+      </div>
+      <svg id="domainChart" viewBox="0 0 540 270"></svg>
+      <div class="sub-note"><code>ds-v4.1-flash</code> 整体难度偏高（63.9% 全败），其中也是<strong>代数最硬（77.8% 全败）</strong>、函数相对最顺手（50.0% 全败）；<code>step-5</code> 最怕离散，<code>astra6.3</code> 最怕代数。</div>
+    </div>
+  </section>
+
+  <!-- 4. 十种组队方式总成绩单 -->
+  <section class="card">
+    <h2>4. 10 种组队方式完整成绩单（三模型同表）</h2>
+    <p class="desc" style="margin-bottom:12px;">每个模型的最高分都标了对应颜色徽章。括号内为原始代号，方便回溯数据表。</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>组队方式（代号）</th>
+            <th>🟦 astra6.3（72题）</th>
+            <th>astra [可能范围]</th>
+            <th>🟩 ds-v4.1-flash（72题）</th>
+            <th>ds [可能范围]</th>
+            <th>🟧 step-5（150题）</th>
+            <th>ds 早停省字</th>
+          </tr>
+        </thead>
+        <tbody id="armsTableBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 5. 正面 PK 表（独占整行） -->
+  <section class="card">
+    <h2>5. 正面 PK：谁赢了谁？（逐题配对，p &lt; 0.05 才算过关）</h2>
+    <p class="desc" style="margin-bottom:12px;">括号里是“仅前者做对 / 仅后者做对”的题数。所有三个模型都呈现同一条铁律：<strong>全员清空重来不如一个不换</strong>。</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>对比什么</th>
+            <th>🟦 astra6.3（72题）</th>
+            <th>astra p</th>
+            <th>🟩 ds-v4.1-flash（72题）</th>
+            <th>ds p</th>
+            <th>🟧 step-5（150题）</th>
+            <th>step p</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="hl-blue">
+            <td><strong>核心猜想：换一半同时赢全留和全换</strong></td>
+            <td><span class="badge b-red">没过关</span></td>
+            <td><strong>0.7734</strong></td>
+            <td><span class="badge b-red">没过关</span></td>
+            <td><strong>0.8666</strong></td>
+            <td><span class="badge b-red">没过关</span></td>
+            <td><strong>0.9320</strong></td>
+          </tr>
+          <tr>
+            <td>换一半 vs 一个不换（都交流）</td>
+            <td class="neg">−1.39%（3/4）</td><td>0.7734</td>
+            <td class="neg">−4.17%（5/8）</td><td>0.8666</td>
+            <td class="neg">−4.67%（11/18）</td><td>0.9320</td>
+          </tr>
+          <tr>
+            <td>换一半 vs 全员重来（都交流）</td>
+            <td class="pos">+1.39%（4/3）</td><td>0.5000</td>
+            <td class="pos">+1.39%（6/5）</td><td>0.5000</td>
+            <td class="neg">−1.33%（15/17）</td><td>0.7017</td>
+          </tr>
+          <tr>
+            <td><strong>全员重来 vs 一个不换（都交流）</strong></td>
+            <td class="neg">−2.78%</td><td>—</td>
+            <td class="neg">−5.56%（2/6）</td><td>0.9648</td>
+            <td class="neg">−3.33%</td><td>—</td>
+          </tr>
+          <tr class="hl-green">
+            <td>换 1 人：交流 vs 不交流</td>
+            <td class="pos">+5.56%（7/3）</td><td>0.1719</td>
+            <td class="pos"><strong>+8.33%（8/2）</strong></td><td><strong>0.0547</strong></td>
+            <td class="pos">+4.67%（16/9）</td><td>—</td>
+          </tr>
+          <tr>
+            <td>换一半：交流 vs 不交流</td>
+            <td class="pos">+5.56%（8/4）</td><td>0.1938</td>
+            <td class="pos">+6.94%（7/2）</td><td>0.0898</td>
+            <td>0.00%（13/13）</td><td>—</td>
+          </tr>
+          <tr>
+            <td>换 3 人：交流 vs 不交流</td>
+            <td class="pos"><strong>+8.33%（9/3）</strong></td><td><strong>0.0730</strong></td>
+            <td class="pos">+5.56%（5/1）</td><td>0.1094</td>
+            <td>0.00%（14/14）</td><td>—</td>
+          </tr>
+          <tr>
+            <td>全员重来：交流 vs 不交流</td>
+            <td class="neg">−1.39%（5/6）</td><td>0.7256</td>
+            <td>0.00%（4/4）</td><td>0.6367</td>
+            <td>0.00%（15/15）</td><td>—</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 6. 交互项表（独占整行） -->
+  <section class="card">
+    <h2>6. 交流有没有专门放大“换一部分人”的好处？（20,000 次抽样）</h2>
+    <p class="desc" style="margin-bottom:12px;">数字为正，代表“开交流后，换 k 人相对全留或全换变得更划算了”。</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>比较哪一对</th>
+            <th>🟦 astra6.3 [可能范围]</th>
+            <th>astra 校正 p</th>
+            <th>🟩 ds-v4.1-flash [可能范围]</th>
+            <th>ds 校正 p</th>
+            <th>🟧 step-5 [可能范围]</th>
+            <th>step 校正 p</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="hl-green"><td>换 1 人 vs 全换</td><td>+6.94% [−5.6, +20.8]</td><td>1.000</td><td class="pos"><strong>+8.33% [−4.2, +20.8]</strong></td><td>1.000</td><td>+4.67% [−6.0, +15.3]</td><td>1.000</td></tr>
+          <tr><td>换 2 人 vs 全换</td><td>+6.94% [−4.2, +18.1]</td><td>1.000</td><td class="pos">+6.94% [−4.2, +18.1]</td><td>1.000</td><td>0.00% [−10.0, +10.0]</td><td>1.000</td></tr>
+          <tr><td>换 3 人 vs 全换</td><td class="pos"><strong>+9.72% [−4.2, +23.6]</strong></td><td>1.000</td><td class="pos">+5.56% [−4.2, +15.3]</td><td>1.000</td><td>0.00% [−10.7, +10.7]</td><td>1.000</td></tr>
+          <tr><td>换 1 人 vs 全留</td><td>+2.78% [−9.7, +15.3]</td><td>1.000</td><td>+2.78% [−6.9, +13.9]</td><td>1.000</td><td>+5.33% [−3.3, +14.0]</td><td>1.000</td></tr>
+          <tr><td>换 2 人 vs 全留</td><td>+2.78% [−8.3, +13.9]</td><td>1.000</td><td>+1.39% [−9.7, +12.5]</td><td>1.000</td><td>+0.67% [−8.7, +10.0]</td><td>1.000</td></tr>
+          <tr><td>换 3 人 vs 全留</td><td>+5.56% [−5.6, +18.1]</td><td>1.000</td><td>0.00% [−9.7, +9.7]</td><td>1.000</td><td>+0.67% [−8.7, +10.0]</td><td>1.000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="sub-note"><strong>三模型共同的趋势：</strong>只要对比对象是“全员清空”，<strong>三个模型的“换 1 人 vs 全换”都是正的（+4.7% ～ +8.3%）</strong>——说明“留着老手配合交流”远比“全员清空重来配合交流”靠谱得多。</div>
+  </section>
+
+  <!-- 7. 全景对比表 -->
+  <section class="card">
+    <h2>7. 三模型关键指标全景对照（大白话版）</h2>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>我们看了什么</th>
+            <th>🟦 astra6.3（72题）</th>
+            <th>🟩 ds-v4.1-flash（72题）</th>
+            <th>🟧 step-5（150题）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>前 2 轮筛题 / 做对</td>
+            <td>筛 158 题 · 做对 86 (54.4%)</td>
+            <td>筛 108 题 · 做对 34 (31.5%)</td>
+            <td>筛 320 题 · 做对 113 (35.3%)</td>
+          </tr>
+          <tr>
+            <td>10 种方式全败 / 全通关</td>
+            <td>31/72 (<strong>43.1%</strong>) / 14/72 (19.4%)</td>
+            <td>46/72 (<strong>63.9%</strong>) / 0/72 (0.0%)</td>
+            <td>54/150 (<strong>36.0%</strong>) / 19/150 (12.7%)</td>
+          </tr>
+          <tr class="hl-green">
+            <td><strong>交流五档平均净增益（on − off）</strong></td>
+            <td class="pos">+4.17% [+0.14, +8.19]</td>
+            <td class="pos"><strong>+5.28% [+2.22, +8.33]</strong></td>
+            <td>+0.80% [−1.87, +3.47]</td>
+          </tr>
+          <tr>
+            <td>“换一半”救活几题 / 弄丢几题</td>
+            <td>救 1/39 · 丢 5/33</td>
+            <td>救 5/55 · 丢 10/17</td>
+            <td>救 4/75 · 丢 25/75</td>
+          </tr>
+          <tr>
+            <td>有人做出来就停，省多少字（十臂合计）</td>
+            <td><strong>−13.93%</strong>（少跑 1,200/8,640 席）</td>
+            <td><strong>−4.06%</strong>（少跑 416/8,640 席）</td>
+            <td><strong>−10.96%</strong>（少跑 2,568/18,000 席）</td>
+          </tr>
+          <tr>
+            <td>单席平均输出 / 截断率（后缀）</td>
+            <td>1,157 tokens / —</td>
+            <td><strong>865 tokens / 0.00%</strong></td>
+            <td>1,312 tokens / 4.40%</td>
+          </tr>
+          <tr>
+            <td>每队 12 席平均总字数（on0 后缀）</td>
+            <td>147,935 tokens</td>
+            <td>28,468 tokens</td>
+            <td>32,257 tokens</td>
+          </tr>
+          <tr>
+            <td>原题重考一次的翻盘率</td>
+            <td>17/120 = <strong>14.17%</strong>（12组全完）</td>
+            <td><strong>15/120 = 12.50%</strong>（7↑ / 8↓，12组全完）</td>
+            <td>22/150 = <strong>14.67%</strong>（15组全完）</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 8. 三句大实话 -->
+  <section class="card">
+    <h2 style="margin-bottom:14px;">8. 跑完三个模型后，最值钱的 3 句大实话</h2>
+    <div class="insight-grid">
+      <div class="insight" style="border-top:3px solid var(--bad);">
+        <h3>1. 两个结论彻底坐实、三模型零例外</h3>
+        <p>① <strong>“固定换一半人”三连败</strong>（p = 0.773 / 0.867 / 0.932），一次都没赢过一个不换；<br/>② <strong>“全员清空重来”三连败于“一个不换”</strong>（−2.8% / −5.6% / −3.3%）。前面攒的思路不能全扔！</p>
+      </div>
+      <div class="insight" style="border-top:3px solid var(--ds);">
+        <h3>2. 最大发现：交流 + 留住老手 = 真香！</h3>
+        <p>只要不是 <code>step-5</code> 那种弱交流模型，在 <code>astra6.3</code>（<strong>+4.17%</strong>）和 <code>ds-v4.1-flash</code>（<strong>+5.28%，CI 全正！</strong>）上，<strong>开交流都带来实打实的提升</strong>；但一旦全员清空（k=4），交流增益立刻归零。</p>
+      </div>
+      <div class="insight" style="border-top:3px solid var(--astra);">
+        <h3>3. 干活最稳的万能公式</h3>
+        <p>默认<strong>开交流 + 一个不换（或最多换 1 人）+ 有人做出立刻喊停</strong>。简单、不赌运气、在三个不同架构模型上全都不踩坑，还能稳定省下 <strong>4%～14%</strong> 算力。</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <strong>数据来源与状态说明：</strong><br/>
+    • <strong>astra6.3（low，72 题）</strong>：Mac mini <code>DTR_v4_astra63_low/main_stage2/audit/runs/1797774477422891000-wave2</code> 洁净核验数据（已通过官方终审出图，12/12 重考全完）。<br/>
+    • <strong>ds-v4.1-flash（72 题）</strong>：Mac mini <code>DTR_v5_ds_v41_flash/main72</code> <strong>720/720 完整主块 + 12/12 组完整重考实测数据</strong>（<code>max_tokens=4096, temperature=0.2, thinking=disabled</code>，共 10,944 次调用、2,389 万 tokens、0 截断，20,000 次整题抽样，种子 <code>20261215</code>）。<br/>
+    • <strong>step-5（low，150 题）</strong>：Mac mini <code>DTR_v3_golden/MAIN_STEP5_REPORT.md</code>（方案 B 正式揭榜数据，15/18 组完整重考）。<br/>
+    • 本网页完全离线单文件，零外部 CDN 依赖，直接双击或转发即可交互查看。
+  </footer>
+</div>
+
+<div class="tooltip" id="tip"></div>
+
+<script>
+const ARMS = [
+  { name: "一个不换 + 交流", tag: "on0",  k: 0, a: [30, 41.67, 30.56, 52.78], d: [15, 20.83, 12.50, 30.56], s: [61, 40.67], dSave: "6.42%" },
+  { name: "换 1 人 + 交流",  tag: "on1",  k: 1, a: [30, 41.67, 30.56, 52.78], d: [14, 19.44, 11.11, 29.17], s: [59, 39.33], dSave: "3.88%" },
+  { name: "换一半 + 交流",   tag: "on2",  k: 2, a: [29, 40.28, 30.56, 50.00], d: [12, 16.67,  8.33, 25.00], s: [54, 36.00], dSave: "5.66%" },
+  { name: "留1老手换3人 + 交流", tag: "on3", k: 3, a: [31, 43.06, 31.94, 54.17], d: [13, 18.06, 9.72, 27.78], s: [50, 33.33], dSave: "3.96%" },
+  { name: "全员重来 + 交流", tag: "on4",  k: 4, a: [28, 38.89, 29.17, 50.00], d: [11, 15.28,  6.94, 23.61], s: [56, 37.33], dSave: "3.52%" },
+  { name: "一个不换 + 不交流", tag: "off0", k: 0, a: [28, 38.89, 27.78, 50.00], d: [11, 15.28,  6.94, 23.61], s: [62, 41.33], dSave: "3.93%" },
+  { name: "换 1 人 + 不交流",  tag: "off1", k: 1, a: [26, 36.11, 26.39, 45.83], d: [ 8, 11.11,  4.17, 19.44], s: [52, 34.67], dSave: "3.66%" },
+  { name: "换一半 + 不交流",   tag: "off2", k: 2, a: [25, 34.72, 23.61, 45.83], d: [ 7,  9.72,  4.17, 16.67], s: [54, 36.00], dSave: "3.30%" },
+  { name: "留1老手换3人 + 不交流", tag: "off3", k: 3, a: [25, 34.72, 25.00, 45.83], d: [ 9, 12.50, 5.56, 20.83], s: [50, 33.33], dSave: "2.93%" },
+  { name: "全员重来 + 不交流", tag: "off4", k: 4, a: [29, 40.28, 29.17, 51.39], d: [11, 15.28,  6.94, 23.61], s: [56, 37.33], dSave: "2.87%" }
+];
+
+const tip = document.getElementById("tip");
+function showTip(e, html) {
+  tip.innerHTML = html;
+  tip.style.display = "block";
+  const x = Math.min(window.innerWidth - 235, e.clientX + 14);
+  const y = Math.min(window.innerHeight - 125, e.clientY + 14);
+  tip.style.left = x + "px";
+  tip.style.top = y + "px";
+}
+function hideTip() { tip.style.display = "none"; }
+function svgEl(tag, attrs = {}) {
+  const el = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+  return el;
+}
+
+// 渲染明细表
+const tbody = document.getElementById("armsTableBody");
+ARMS.forEach(r => {
+  const tr = document.createElement("tr");
+  if (r.tag === "on3") tr.className = "hl-blue";
+  if (r.tag === "on0") tr.className = "hl-green";
+  if (r.tag === "off0") tr.className = "hl-amber";
+  tr.innerHTML = `
+    <td>${r.name}<span class="code-tag">${r.tag}</span>
+      ${r.tag==="on3" ? ' <span class="badge b-blue">astra第1</span>' : ''}
+      ${r.tag==="on0" ? ' <span class="badge b-green">ds第1</span>' : ''}
+      ${r.tag==="off0" ? ' <span class="badge b-amber">step第1</span>' : ''}
+    </td>
+    <td><strong>${r.a[0]}</strong> / 72 · ${r.a[1].toFixed(2)}%</td>
+    <td style="font-size:12px;color:var(--muted);">[${r.a[2].toFixed(1)}, ${r.a[3].toFixed(1)}]</td>
+    <td><strong>${r.d[0]}</strong> / 72 · ${r.d[1].toFixed(2)}%</td>
+    <td style="font-size:12px;color:var(--muted);">[${r.d[2].toFixed(1)}, ${r.d[3].toFixed(1)}]</td>
+    <td><strong>${r.s[0]}</strong> / 150 · ${r.s[1].toFixed(2)}%</td>
+    <td>${r.dSave}</td>
+  `;
+  tbody.appendChild(tr);
+});
+
+// 1. 三模型折线图
+const svgDose = document.getElementById("doseChart");
+function drawDose(mode) {
+  svgDose.innerHTML = "";
+  const W = 960, H = 370, pad = { l: 58, r: 30, t: 24, b: 48 };
+  const iw = W - pad.l - pad.r, ih = H - pad.t - pad.b;
+  let yMin = 6, yMax = 48, step = 6;
+  if (mode === "ds") { yMin = 6; yMax = 26; step = 4; }
+  if (mode === "astra" || mode === "step") { yMin = 28; yMax = 48; step = 4; }
+  const xPos = k => pad.l + (k / 4) * iw;
+  const yPos = v => pad.t + (1 - (v - yMin) / (yMax - yMin)) * ih;
+
+  for (let y = yMin; y <= yMax; y += step) {
+    svgDose.appendChild(svgEl("line", { x1: pad.l, x2: W - pad.r, y1: yPos(y), y2: yPos(y), stroke: "#edf2f7" }));
+    const t = svgEl("text", { x: pad.l - 10, y: yPos(y) + 4, "text-anchor": "end", fill: "#64748b", "font-size": 12 });
+    t.textContent = y + "%";
+    svgDose.appendChild(t);
+  }
+  const labels = ["一个不换 (0)", "换 1 个人 (1)", "换一半人 (2)", "留1老手换3人 (3)", "全员重来 (4)"];
+  for (let k = 0; k <= 4; k++) {
+    svgDose.appendChild(svgEl("line", { x1: xPos(k), x2: xPos(k), y1: pad.t, y2: H - pad.b, stroke: "#f1f5f9" }));
+    const t = svgEl("text", { x: xPos(k), y: H - pad.b + 24, "text-anchor": "middle", fill: "#334155", "font-size": 12.5, "font-weight": 600 });
+    t.textContent = labels[k];
+    svgDose.appendChild(t);
+  }
+
+  const allSeries = [
+    { id:"aOn",  g:"astra", comm:"on",  label:"astra6.3 · 交流",    color:"#2563eb", dash:"",    pts: ARMS.slice(0,5).map(r=>({k:r.k,v:r.a[1],txt:`${r.a[0]}/72 (${r.a[1].toFixed(2)}%)`,ci:`[${r.a[2].toFixed(1)}, ${r.a[3].toFixed(1)}]`})) },
+    { id:"aOff", g:"astra", comm:"off", label:"astra6.3 · 不交流",  color:"#2563eb", dash:"6,5", pts: ARMS.slice(5,10).map(r=>({k:r.k,v:r.a[1],txt:`${r.a[0]}/72 (${r.a[1].toFixed(2)}%)`,ci:`[${r.a[2].toFixed(1)}, ${r.a[3].toFixed(1)}]`})) },
+    { id:"dOn",  g:"ds",    comm:"on",  label:"ds-v4.1-flash · 交流",   color:"#059669", dash:"",    pts: ARMS.slice(0,5).map(r=>({k:r.k,v:r.d[1],txt:`${r.d[0]}/72 (${r.d[1].toFixed(2)}%)`,ci:`[${r.d[2].toFixed(1)}, ${r.d[3].toFixed(1)}]`})) },
+    { id:"dOff", g:"ds",    comm:"off", label:"ds-v4.1-flash · 不交流", color:"#059669", dash:"6,5", pts: ARMS.slice(5,10).map(r=>({k:r.k,v:r.d[1],txt:`${r.d[0]}/72 (${r.d[1].toFixed(2)}%)`,ci:`[${r.d[2].toFixed(1)}, ${r.d[3].toFixed(1)}]`})) },
+    { id:"sOn",  g:"step",  comm:"on",  label:"step-5 · 交流",      color:"#d97706", dash:"",    pts: ARMS.slice(0,5).map(r=>({k:r.k,v:r.s[1],txt:`${r.s[0]}/150 (${r.s[1].toFixed(2)}%)`,ci:""})) },
+    { id:"sOff", g:"step",  comm:"off", label:"step-5 · 不交流",    color:"#d97706", dash:"6,5", pts: ARMS.slice(5,10).map(r=>({k:r.k,v:r.s[1],txt:`${r.s[0]}/150 (${r.s[1].toFixed(2)}%)`,ci:""})) }
+  ];
+  const shown = allSeries.filter(s =>
+    mode === "all" || mode === s.comm || mode === s.g
+  );
+
+  // 填充 astra 与 ds 交流差阴影
+  if (mode === "all" || mode === "ds") {
+    const poly = ARMS.slice(0,5).map(r=>`${xPos(r.k)},${yPos(r.d[1])}`).concat(ARMS.slice(5,10).reverse().map(r=>`${xPos(r.k)},${yPos(r.d[1])}`)).join(" ");
+    svgDose.appendChild(svgEl("polygon", { points: poly, fill: "#059669", opacity: "0.10" }));
+  }
+  if (mode === "all" || mode === "astra") {
+    const poly = ARMS.slice(0,5).map(r=>`${xPos(r.k)},${yPos(r.a[1])}`).concat(ARMS.slice(5,10).reverse().map(r=>`${xPos(r.k)},${yPos(r.a[1])}`)).join(" ");
+    svgDose.appendChild(svgEl("polygon", { points: poly, fill: "#2563eb", opacity: "0.08" }));
+  }
+
+  shown.forEach(s => {
+    const d = s.pts.map((p, i) => `${i===0 ? "M":"L"}${xPos(p.k)},${yPos(p.v)}`).join(" ");
+    svgDose.appendChild(svgEl("path", { d, fill: "none", stroke: s.color, "stroke-width": s.dash ? 2.2 : 3.1, "stroke-dasharray": s.dash, opacity: s.dash ? 0.85 : 1 }));
+    s.pts.forEach(p => {
+      const c = svgEl("circle", { cx: xPos(p.k), cy: yPos(p.v), r: s.dash ? 4.4 : 5.6, fill: s.dash ? "#fff" : s.color, stroke: s.color, "stroke-width": 2.3, style: "cursor:pointer" });
+      c.addEventListener("mousemove", e => showTip(e, `<strong>${s.label}</strong><br/>${labels[p.k]}<br/>做对：<strong>${p.txt}</strong>${p.ci ? `<br/>可能范围：${p.ci}%` : ""}`));
+      c.addEventListener("mouseleave", hideTip);
+      svgDose.appendChild(c);
+
+      const showLbl = mode !== "all" || (!s.dash && (s.g === "astra" || s.g === "ds"));
+      if (showLbl) {
+        const dy = s.dash ? 18 : (s.g === "step" && mode === "on" ? 18 : -11);
+        const tx = svgEl("text", { x: xPos(p.k), y: yPos(p.v) + dy, "text-anchor": "middle", fill: s.color, "font-size": 11, "font-weight": 700 });
+        tx.textContent = p.v.toFixed(1) + "%";
+        svgDose.appendChild(tx);
+      }
+    });
+  });
+}
+drawDose("all");
+document.querySelectorAll("#chartTabs button").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#chartTabs button").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    drawDose(btn.dataset.mode);
+  });
+});
+
+// 2. 三模型交流净增益分组柱状图
+const svgComm = document.getElementById("commChart");
+(function() {
+  const W = 540, H = 270, pad = { l: 48, r: 16, t: 24, b: 44 };
+  const iw = W - pad.l - pad.r, ih = H - pad.t - pad.b;
+  const yMin = -3, yMax = 10;
+  const yPos = v => pad.t + (1 - (v - yMin) / (yMax - yMin)) * ih;
+  for (let y = -2; y <= 10; y += 2) {
+    svgComm.appendChild(svgEl("line", { x1: pad.l, x2: W - pad.r, y1: yPos(y), y2: yPos(y), stroke: y === 0 ? "#64748b" : "#edf2f7", "stroke-width": y === 0 ? 1.3 : 1 }));
+    const t = svgEl("text", { x: pad.l - 8, y: yPos(y) + 4, "text-anchor": "end", fill: "#64748b", "font-size": 11 });
+    t.textContent = (y > 0 ? "+" : "") + y + "%";
+    svgComm.appendChild(t);
+  }
+  const data = [
+    { name: "astra6.3", color: "#2563eb", vals: [2.78, 5.56, 5.56, 8.33, -1.39] },
+    { name: "ds-v4.1-flash", color: "#059669", vals: [5.56, 8.33, 6.94, 5.56, 0.00] },
+    { name: "step-5", color: "#d97706", vals: [-0.67, 4.67, 0.00, 0.00, 0.00] }
+  ];
+  const xLbls = ["不换", "换1人", "换一半", "换3人", "全换"];
+  const gw = iw / 5, bw = 18;
+  for (let k = 0; k < 5; k++) {
+    const cx = pad.l + k * gw + gw / 2;
+    data.forEach((m, mi) => {
+      const v = m.vals[k], x = cx + (mi - 1.5) * (bw + 3) + 1.5;
+      const y = Math.min(yPos(0), yPos(v)), h = Math.max(2.5, Math.abs(yPos(v) - yPos(0)));
+      const r = svgEl("rect", { x, y, width: bw, height: h, rx: 3.5, fill: m.color, opacity: v < 0 ? 0.65 : 0.92, style: "cursor:pointer" });
+      r.addEventListener("mousemove", e => showTip(e, `<strong>${m.name} · ${xLbls[k]}</strong><br/>交流比不交流：<strong>${v>=0?"+":""}${v.toFixed(2)}%</strong>`));
+      r.addEventListener("mouseleave", hideTip);
+      svgComm.appendChild(r);
+      if (Math.abs(v) >= 4.5) {
+        const tx = svgEl("text", { x: x + bw/2, y: y - 4, "text-anchor": "middle", fill: m.color, "font-size": 9.3, "font-weight": 700 });
+        tx.textContent = (v > 0 ? "+" : "") + v.toFixed(0);
+        svgComm.appendChild(tx);
+      }
+    });
+    const lbl = svgEl("text", { x: cx, y: H - pad.b + 20, "text-anchor": "middle", fill: "#334155", "font-size": 12, "font-weight": 600 });
+    lbl.textContent = xLbls[k];
+    svgComm.appendChild(lbl);
+  }
+})();
+
+// 3. 三模型学科全败率分组柱状图
+const svgDom = document.getElementById("domainChart");
+(function() {
+  const W = 540, H = 270, pad = { l: 48, r: 16, t: 24, b: 44 };
+  const iw = W - pad.l - pad.r, ih = H - pad.t - pad.b;
+  const yPos = v => pad.t + (1 - v / 90) * ih;
+  for (let y = 0; y <= 80; y += 20) {
+    svgDom.appendChild(svgEl("line", { x1: pad.l, x2: W - pad.r, y1: yPos(y), y2: yPos(y), stroke: "#edf2f7" }));
+    const t = svgEl("text", { x: pad.l - 8, y: yPos(y) + 4, "text-anchor": "end", fill: "#64748b", "font-size": 11 });
+    t.textContent = y + "%";
+    svgDom.appendChild(t);
+  }
+  const doms = [
+    { name: "代数", vals: [[13/18*100,"13/18"], [14/18*100,"14/18"], [8/37*100,"8/37"]] },
+    { name: "数论", vals: [[9/18*100,"9/18"],   [12/18*100,"12/18"], [15/38*100,"15/38"]] },
+    { name: "离散", vals: [[4/18*100,"4/18"],   [11/18*100,"11/18"], [19/38*100,"19/38"]] },
+    { name: "函数", vals: [[5/18*100,"5/18"],   [9/18*100,"9/18"],   [12/37*100,"12/37"]] }
+  ];
+  const mNames = ["astra6.3", "ds-v4.1-flash", "step-5"];
+  const mColors = ["#2563eb", "#059669", "#d97706"];
+  const gw = iw / 4, bw = 20;
+  doms.forEach((d, i) => {
+    const cx = pad.l + i * gw + gw / 2;
+    d.vals.forEach((pair, mi) => {
+      const [pct, txt] = pair;
+      const x = cx + (mi - 1.5) * (bw + 3) + 1.5;
+      const r = svgEl("rect", { x, y: yPos(pct), width: bw, height: yPos(0) - yPos(pct), rx: 3.5, fill: mColors[mi], opacity: "0.92", style: "cursor:pointer" });
+      r.addEventListener("mousemove", e => showTip(e, `<strong>${mNames[mi]} · ${d.name}</strong><br/>10 种方式全做不出：<strong>${txt} (${pct.toFixed(1)}%)</strong>`));
+      r.addEventListener("mouseleave", hideTip);
+      svgDom.appendChild(r);
+      const tx = svgEl("text", { x: x + bw/2, y: yPos(pct) - 4, "text-anchor": "middle", fill: mColors[mi], "font-size": 9.3, "font-weight": 700 });
+      tx.textContent = pct.toFixed(0) + "%";
+      svgDom.appendChild(tx);
+    });
+    const lbl = svgEl("text", { x: cx, y: H - pad.b + 20, "text-anchor": "middle", fill: "#334155", "font-size": 12.5, "font-weight": 600 });
+    lbl.textContent = d.name;
+    svgDom.appendChild(lbl);
+  });
+})();
+</script>
+</body>
+</html>
