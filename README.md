@@ -10,13 +10,14 @@
 | `deepseek-v4.1-flash` | `DTR_v5_ds_v41_flash/` | 72 题 + 12 重考 | 未过 (`p = 0.8666`) | **`+5.28 pp` (`[+2.22, +8.33]`)** | `15/120 = 12.50%` |
 | `step-5 (low)` | `DTR_v3_golden/` | 150 题 + 15/18 重考 | 未过 (`p = 0.9320`) | `+0.80 pp` (`[-1.87, +3.47]`) | `22/150 = 14.67%` |
 
-## 单席知识移植预实验（v6 Pilot20）
+## 单席知识移植实验（v6）
 
-| 模型 | 目录 | 题量 | 五组胜题率（`T0_blank_on` / `T1_lemma_on` / `T2_idea_on` / `T3_fail_on` / `T4_all_off`） |
+| 模型 | 目录 | 题量 | 各组胜题率 |
 | --- | --- | --- | --- |
-| `deepseek-v4.1-flash` | `DTR_v6_transplant_ds_pilot20/` | 20 题（筛 39 题入组，4 域各 5 题） | `4/20 (20%)` / `2/20 (10%)` / `2/20 (10%)` / `1/20 (5%)` / `3/20 (15%)` |
+| `deepseek-v4.1-flash` | `DTR_v6_transplant_ds_pilot20/` | 20 题（筛 39 题，4 域各 5 题） | `T0 4/20` · `T1 2/20` · `T2 2/20` · `T3 1/20` · `T4 3/20` |
+| `deepseek-v4.1-flash` | `DTR_v6_transplant_ds_main50/` | 50 题（筛 87 题，13/13/12/12） | `T0 8/50 (16%)` · `T1 6/50` · `T2 6/50` · `T3 6/50` · `T4 6/50` · `T5_keep1_on 7/50 (席1胜5/席2-4胜3)` |
 
-详见 `DTR_v6_transplant_ds_pilot20/dtr_v6_transplant_pilot_report.md`。20 题预实验未观察到静态交接笔记相对空白基线的正向增益；下一步将扩跑至 `n=50` 并补入 `T5_keep1_on` 正对照，同时在 `gpt-6.3-astra (low)` 上同步复现。
+详见 `DTR_v6_transplant_ds_main50/main50/report.md`。50 题深挖显示：静态笔记未带来正向收益且提高旧报错重现率（+7~9pp）；`T5_keep1_on` 个人优势明显但出现 `F4528` 自然语言 TIP 错误传播案例。下一步在 `gpt-6.3-astra (low)` 上换用全新高难度题池并加入 `T6_keep1_fact_only`（只传已证 FACT、禁发自然语言 TIP）。
 
 ## 交互式报告
 
