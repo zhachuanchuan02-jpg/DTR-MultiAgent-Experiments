@@ -1,0 +1,15 @@
+raw=[]
+for q in ids:
+    ev=[e for r in (1,2) for e,_,_ in read(out/q/'prefix'/f'r{r}.json')['items']]
+    raw.append(dict(id=q,verified=sum(bool(e['lemma'] and e['lemma']['ok']) for e in ev),quarantine=sum(e['quarantined'] for e in ev),attempts=sum(e['attempted'] for e in ev)))
+put(out/'raw.json',raw)
+add(f"\n过滤及去重前，有 {sum(x['verified']>0 for x in raw)} 题获得过核验通过的中间命题，共 {sum(x['verified'] for x in raw)} 条。通过核验不保证命题有用。前缀受 v5 过滤影响的回复共 {sum(x['quarantine'] for x in raw)} 席。F3611 题面数字 2013 触发年份规则，8 席材料均被隔离，保留空注入。")
+add('\n|领域|池内可用|实筛|未解入组|按观察比例估计正式所需筛题|\n|---|---:|---:|---:|---:|')
+estimate=0
+for j,d in enumerate(DOM):
+    candidates=[x for x in plan if x['domain']==d]
+    screened=sum((out/x['id']/'prefix/snapshot.json').exists() for x in candidates)
+    need=screened*(37+int(j<2))/counts[d]
+    estimate+=need
+    add(f'|{d}|{len(candidates)}|{screened}|{counts[d]}|{need:.1f}|')
+add(f'\n按 38/38/37/37 分配约需筛 {estimate:.1f} 题。样本为按序停止抽取，后部题目难度可能变化。')
