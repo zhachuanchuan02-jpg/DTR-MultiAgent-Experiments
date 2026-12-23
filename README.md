@@ -15,9 +15,10 @@
 | 模型 | 目录 | 题量 | 各组胜题率 |
 | --- | --- | --- | --- |
 | `deepseek-v4.1-flash` | `DTR_v6_transplant_ds_pilot20/` | 20 题（筛 39 题，4 域各 5 题） | `T0 4/20` · `T1 2/20` · `T2 2/20` · `T3 1/20` · `T4 3/20` |
-| `deepseek-v4.1-flash` | `DTR_v6_transplant_ds_main50/` | 50 题（筛 87 题，13/13/12/12） | `T0 8/50 (16%)` · `T1 6/50` · `T2 6/50` · `T3 6/50` · `T4 6/50` · `T5_keep1_on 7/50 (席1胜5/席2-4胜3)` |
+| `deepseek-v4.1-flash` | `DTR_v6_transplant_ds_main50/` | 50 题（筛 87 题，13/13/12/12） | `T0 8/50 (16%)` · `T1 6/50` · `T2 6/50` · `T3 6/50` · `T4 6/50` · `T5_keep1_on 7/50` |
+| `gpt-6.3-astra (low)` | `DTR_v6_transplant_astra63_low/` | 50 题（全新 180 题高难池筛 124 题，14/10/13/13） | `T0 10/50 (20%)` · `T1 10/50` · **`T2_idea_on 15/50 (30%, 5胜0负)`** · `T3 13/50` · `T4 13/50` · `T5 13/50` · **`T6_keep1_fact_only 15/50 (30%, 6胜1负)`** |
 
-详见 `DTR_v6_transplant_ds_main50/main50/report.md`。50 题深挖显示：静态笔记未带来正向收益且提高旧报错重现率（+7~9pp）；`T5_keep1_on` 个人优势明显但出现 `F4528` 自然语言 TIP 错误传播案例。下一步在 `gpt-6.3-astra (low)` 上换用全新高难度题池并加入 `T6_keep1_fact_only`（只传已证 FACT、禁发自然语言 TIP）。
+详见 `DTR_v6_transplant_ds_main50/main50/report.md` 与 `DTR_v6_transplant_astra63_low/main50/report.md`。两模型呈现鲜明的能力分化：弱/关思考模型（DS）消化静态笔记反而加剧旧错锚定，而强模型（Astra6.3 low）在移植文字思路（`T2`，+10pp）和“真老手仅发已证 FACT、屏蔽自然语言 TIP”（`T6`，+10pp，新人胜题达全场最高 14/50）上均取得显著增益。
 
 ## 交互式报告
 
