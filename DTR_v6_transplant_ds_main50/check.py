@@ -3,7 +3,7 @@ from pilot import *
 def inspect_arm(q,base,a,snap=None):
     prev=[]
     rounds=[]
-    r2=history(base,snap) if a==KEEP else []
+    r2=history(base,snap) if a in RETAIN else []
     for r in ((1,2) if a=='prefix' else (3,4,5)):
         obj=read(base/a/f'r{r}.json')
         require(obj['parent']==sha(prev or snap) and len(obj['items'])==4,'broken parent')
@@ -24,10 +24,14 @@ def inspect_arm(q,base,a,snap=None):
         require(s==dict(history=sha(rounds),notes=notes(rounds),solved=any(e['verified'] for e,_,_ in sum(rounds,[]))),'snapshot drift')
         return s
 
-def audit(out):
+def audit(out,baseline=False):
     ids=read(out/'cohort.json')
     meta=read(out/'plan.json')
-    require(meta['arms']==arms(out) and meta['params']==PARAM,'configuration drift')
+    if out.name=='main50':
+        frozen(out)
+        require(len(ids)==50,'cohort size')
+    else:require(meta['arms']==arms(out) and meta['params']==PARAM,'configuration drift')
+    active=meta['arms'] if baseline else arms(out)
     selected=[]
     gaps=set()
     for q in meta['pool']:
@@ -39,7 +43,7 @@ def audit(out):
         s=inspect_arm(q,base,'prefix')
         if not s['solved']:
             selected.append(q['id'])
-            for a in arms(out):inspect_arm(q,base,a,s)
+            for a in active:inspect_arm(q,base,a,s)
     require(selected==ids,'cohort drift')
     require(collections.Counter(q['domain'] for q in meta['pool'] if q['id'] in ids)=={d:len(ids)//4+int(j<len(ids)%4) for j,d in enumerate(DOM)},'quota')
     return ids

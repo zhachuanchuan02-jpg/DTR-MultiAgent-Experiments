@@ -7,13 +7,26 @@ import argparse
 ARMS=['T0_blank_on','T1_lemma_on','T2_idea_on','T3_fail_on','T4_all_off']
 OFF=ARMS[4]
 KEEP='T5_keep1_on'
-ALL=ARMS+[KEEP]
+FACT_ONLY='T6_keep1_fact_only'
+RETAIN=(KEEP,FACT_ONLY)
+ALL=ARMS+list(RETAIN)
 def arms(out):return ALL if out.name=='main50' else ARMS
 def output(n):return ROOT/{20:'pilot',50:'main50',150:'formal'}[n]
 def guard():pass
 REFDIR=ROOT/'_ref/DTR_v5_ds_v41_flash'
 configure(read(ROOT/'shield.json'))
+def frozen(out):
+    manifest=ROOT/'frozen.sha256'
+    require(fhash(manifest)=='bfaba182365720eb7b251f593861e25d9c4631c2424b521a82079fae2ce4352f','manifest drift')
+    for line in manifest.read_text().splitlines():
+        digest,name=line.split('  ',1)
+        require(fhash(out/name)==digest,'frozen file drift: '+name)
+    meta=read(out/'plan.json')
+    require(meta['arms']==ALL[:-1] and meta['params']==PARAM,'baseline drift')
+    return meta
+
 def plan(out):
+    if out.name=='main50':return frozen(out)['pool']
     used={x['id'] for x in read(REFDIR/'main72/plan.json')}
     rows=lambda p:list(map(json.loads,p.read_text().splitlines()))
     old=[x for x in rows(REFDIR/'pool/candidate_pool_v2_72.jsonl') if x['id'] in used]
@@ -66,10 +79,12 @@ def history(base,snap):
     return chain[-1]
 
 def state(a,r,i,prev,snap,r2):
-    keep=r==3 and a==KEEP and i==1
+    keep=r==3 and a in RETAIN and i==1
     source=r2 if keep else prev
     me=source[i-1][1] if source else initial(a,snap and snap['notes'],i)
     peers=[c for _,_,c in source if c['seat']!=i and a!=OFF]
+    if a==FACT_ONLY and r in (4,5) and i!=1:
+        peers=[dict(c,tip='') if c['seat']==1 else c for c in peers]
     expected=r==2 or keep or (r>=4 and a!=OFF)
     require([c['seat'] for c in peers]==([j for j in SEATS if j!=i] if expected else []),'visibility')
     if r==3 and not keep:
@@ -95,7 +110,7 @@ def validate(folder,q,a,r,i,prev,snap,r2):
 def run(q,a,snap=None):
     folder=out/q['id']/a
     prefix=a=='prefix'
-    r2=history(folder.parent,snap) if a==KEEP else []
+    r2=history(folder.parent,snap) if a in RETAIN else []
     prev=[]
     rounds=[]
     for r in ([1,2] if prefix else [3,4,5]):
@@ -121,7 +136,21 @@ def run(q,a,snap=None):
         snap=dict(notes=notes(rounds),history=sha(rounds),solved=any(e['verified'] for e,_,_ in sum(rounds,[])))
         pin(folder/'snapshot.json',snap)
         return snap
+def incremental():
+    from check import audit
+    ids=audit(out,baseline=True)
+    questions={q['id']:q for q in read(out/'plan.json')['pool']}
+    extra=out/'t6_extension'
+    pin(extra/'plan.json',dict(cohort=ids,arms=ALL,params=PARAM,baseline=fhash(out/'plan.json')))
+    if not (extra/'clock.json').exists():pin(extra/'clock.json',dict(start=time.time()))
+    def extend(key):
+        run(questions[key],FACT_ONLY,read(out/key/'prefix/snapshot.json'))
+    with ThreadPoolExecutor(6) as jobs:
+        list(jobs.map(extend,ids))
+    if not (extra/'end.json').exists():pin(extra/'end.json',dict(end=time.time()))
+
 def main(n):
+    if n==50:return incremental()
     pool=plan(out)
     if not (out/'clock.json').exists():put(out/'clock.json',dict(start=time.time()))
     quota={d:n//4+int(j<n%4) for j,d in enumerate(DOM)}
@@ -154,6 +183,7 @@ if __name__=='__main__':
     parser.add_argument('--n',type=int,choices=[50,150],default=50)
     n=parser.parse_args().n
     out=output(n)
-    with exclusive():
+    with exclusive(), (ROOT.parent/'.dtr_ds50.lock').open('a') as shared:
+        fcntl.flock(shared,fcntl.LOCK_EX|fcntl.LOCK_NB)
         print(lean_version(),flush=True)
         with LeanPool() as lean,ThreadPoolExecutor(16) as net:main(n)
