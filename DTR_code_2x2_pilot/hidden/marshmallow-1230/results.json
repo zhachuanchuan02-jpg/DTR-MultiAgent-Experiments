@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.2512,
+    "out": "......................................                                   [100%]\n38 passed, 1 warning in 0.05s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.2863,
+    "out": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n_________ TestListNested.test_list_nested_partial_propagated_to_nested _________\ntests/test_fields.py:262: in test_list_nested_partial_propagated_to_nested\n    result = Family(partial=val).load(payload)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/marshmallow/schema.py:704: in load\n    return self._do_load(\nsrc/marshmallow/schema.py:870: in _do_load\n    raise exc\nE   marshmallow.exceptions.ValidationError: {'children': {0: {'age': ['Missing data for required field.']}}}\n________ TestTupleNested.test_tuple_nested_partial_propagated_to_nested ________\ntests/test_fields.py:294: in test_tuple_nested_partial_propagated_to_nested\n    result = Family(partial=val).load(payload)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/marshmallow/schema.py:704: in load\n    return self._do_load(\nsrc/marshmallow/schema.py:870: in _do_load\n    raise exc\nE   marshmallow.exceptions.ValidationError: {'children': {0: {'age': ['Missing data for required field.']}}}\n_________ TestDictNested.test_dict_nested_partial_propagated_to_nested _________\ntests/test_fields.py:326: in test_dict_nested_partial_propagated_to_nested\n    result = Family(partial=val).load(payload)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/marshmallow/schema.py:704: in load\n    return self._do_load(\nsrc/marshmallow/schema.py:870: in _do_load\n    raise exc\nE   marshmallow.exceptions.ValidationError: {'children': defaultdict(<class 'dict'>, {'daughter': {'value': {'age': ['Missing data for required field.']}}})}\n=========================== short test summary info ============================\nFAILED tests/test_fields.py::TestListNested::test_list_nested_partial_propagated_to_nested\nFAILED tests/test_fields.py::TestTupleNested::test_tuple_nested_partial_propagated_to_nested\nFAILED tests/test_fields.py::TestDictNested::test_dict_nested_partial_propagated_to_nested\n3 failed, 52 deselected, 1 warning in 0.05s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.2283,
+    "out": "...                                                                      [100%]\n3 passed, 52 deselected, 1 warning in 0.02s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.2486,
+    "out": "......................................                                   [100%]\n38 passed, 1 warning in 0.05s\n"
+  }
+}

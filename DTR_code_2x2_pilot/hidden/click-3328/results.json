@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.2972,
+    "out": "........................................................................ [ 63%]\n...............................x.........                                [100%]\n112 passed, 1 xfailed in 0.11s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.3697,
+    "out": "FFFFFFFF                                                                 [100%]\n=================================== FAILURES ===================================\n____________ test_string_show_default_shows_custom_string_in_prompt ____________\ntests/test_options.py:1271: in test_string_show_default_shows_custom_string_in_prompt\n    assert \"(custom)\" in result.output\nE   AssertionError: assert '(custom)' in 'Arg1 [my-default-value]: my-input\\n'\nE    +  where 'Arg1 [my-default-value]: my-input\\n' = <Result okay>.output\n______________ test_string_show_default_in_prompt[simple-string] _______________\ntests/test_termui.py:768: in test_string_show_default_in_prompt\n    assert in_prompt in prompt_line\nE   AssertionError: assert '(custom)' in 'Arg1 [actual]: '\n____________ test_string_show_default_in_prompt[string-with-spaces] ____________\ntests/test_termui.py:768: in test_string_show_default_in_prompt\n    assert in_prompt in prompt_line\nE   AssertionError: assert '(custom label)' in 'Arg1 [actual]: '\n_________________ test_string_show_default_in_prompt[unicode] __________________\ntests/test_termui.py:768: in test_string_show_default_in_prompt\n    assert in_prompt in prompt_line\nE   AssertionError: assert '(∞)' in 'Arg1 [0]: '\n_____________ test_string_show_default_in_prompt[numeric-default] ______________\ntests/test_termui.py:768: in test_string_show_default_in_prompt\n    assert in_prompt in prompt_line\nE   AssertionError: assert '(unlimited)' in 'Arg1 [42]: '\n_____________ test_string_show_default_in_prompt[default-is-none] ______________\ntests/test_termui.py:768: in test_string_show_default_in_prompt\n    assert in_prompt in prompt_line\nE   AssertionError: assert '(computed at runtime)' in 'Arg1: value'\n_____________ test_string_show_default_in_prompt[default-is-unset] _____________\ntests/test_termui.py:768: in test_string_show_default_in_prompt\n    assert in_prompt in prompt_line\nE   AssertionError: assert '(computed at runtime)' in 'Arg1: value'\n__________ test_string_show_default_in_prompt[empty-string-is-falsy] ___________\ntests/test_termui.py:770: in test_string_show_default_in_prompt\n    assert not_in_prompt not in prompt_line\nE   AssertionError: assert 'actual' not in 'Arg1 [actual]: '\nE     \nE     'actual' is contained here:\nE       Arg1 [actual]: \nE     ?       ++++++\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_string_show_default_shows_custom_string_in_prompt\nFAILED tests/test_termui.py::test_string_show_default_in_prompt[simple-string]\nFAILED tests/test_termui.py::test_string_show_default_in_prompt[string-with-spaces]\nFAILED tests/test_termui.py::test_string_show_default_in_prompt[unicode] - As...\nFAILED tests/test_termui.py::test_string_show_default_in_prompt[numeric-default]\nFAILED tests/test_termui.py::test_string_show_default_in_prompt[default-is-none]\nFAILED tests/test_termui.py::test_string_show_default_in_prompt[default-is-unset]\nFAILED tests/test_termui.py::test_string_show_default_in_prompt[empty-string-is-falsy]\n8 failed, 759 deselected in 0.17s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.2924,
+    "out": "........                                                                 [100%]\n8 passed, 759 deselected in 0.10s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.3018,
+    "out": "........................................................................ [ 63%]\n...............................x.........                                [100%]\n112 passed, 1 xfailed in 0.11s\n"
+  }
+}

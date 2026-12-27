@@ -1,0 +1,12 @@
+{
+  "diff": "--- a/click/formatting.py\n+++ b/click/formatting.py\n@@ -198,12 +198,14 @@\n                 self.write(' ' * (first_col + self.current_indent))\n \n             text_width = max(self.width - first_col - 2, 10)\n-            lines = iter(wrap_text(second, text_width).splitlines())\n+            lines = wrap_text(second, text_width,\n+                              preserve_paragraphs=True).splitlines()\n             if lines:\n-                self.write(next(lines) + '\\n')\n-                for line in lines:\n-                    self.write('%*s%s\\n' % (\n-                        first_col + self.current_indent, '', line))\n+                self.write(lines[0] + '\\n')\n+                for line in lines[1:]:\n+                    if line:\n+                        self.write(' ' * (first_col + self.current_indent))\n+                    self.write(line + '\\n')\n             else:\n                 self.write('\\n')\n \n",
+  "facts": {
+    "pytest": "...............................................x                         [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_2x2_pilot/tmpznzv2sfo/.scratch/report.xml -\n47 passed, 1 xfailed in 0.10s\n",
+    "diff": "--- a/click/formatting.py\n+++ b/click/formatting.py\n@@ -198,12 +198,14 @@\n                 self.write(' ' * (first_col + self.current_indent))\n \n             text_width = max(self.width - first_col - 2, 10)\n-            lines = iter(wrap_text(second, text_width).splitlines())\n+            lines = wrap_text(second, text_width,\n+                              preserve_paragraphs=True).splitlines()\n             if lines:\n-                self.write(next(lines) + '\\n')\n-                for line in lines:\n-                    self.write('%*s%s\\n' % (\n-                        first_col + self.current_indent, '', line))\n+                self.write(lines[0] + '\\n')\n+                for line in lines[1:]:\n+                    if line:\n+                        self.write(' ' * (first_col + self.current_indent))\n+                    self.write(line + '\\n')\n             else:\n                 self.write('\\n')\n \n"
+  },
+  "tip": "选项帮助文本可能没有启用段落感知的换行处理，导致普通换行和需要保留原格式的段落显示异常。",
+  "tokens": 436,
+  "pytest": 4,
+  "submitted": true,
+  "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+}

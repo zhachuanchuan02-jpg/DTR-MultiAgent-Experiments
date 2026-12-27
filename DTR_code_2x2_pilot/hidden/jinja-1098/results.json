@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.3165,
+    "out": "..................................................................s      [100%]\n66 passed, 1 skipped, 10 warnings in 0.12s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.2478,
+    "out": "......F.                                                                 [100%]\n=================================== FAILURES ===================================\n______________ TestFilter.test_urlencode[value6-a+b%2Fc=a+b%2Fc] _______________\ntests/test_filters.py:615: in test_urlencode\n    assert t.render(value=value) == expect\nE   AssertionError: assert 'a%20b/c=a+b%2Fc' == 'a+b%2Fc=a+b%2Fc'\nE     \nE     - a+b%2Fc=a+b%2Fc\nE     ?  --  ^\nE     + a%20b/c=a+b%2Fc\nE     ?    ^^^\n=========================== short test summary info ============================\nFAILED tests/test_filters.py::TestFilter::test_urlencode[value6-a+b%2Fc=a+b%2Fc]\n1 failed, 7 passed, 104 deselected, 1 warning in 0.05s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.229,
+    "out": "........                                                                 [100%]\n8 passed, 104 deselected, 1 warning in 0.04s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.315,
+    "out": "..................................................................s      [100%]\n66 passed, 1 skipped, 10 warnings in 0.12s\n"
+  }
+}

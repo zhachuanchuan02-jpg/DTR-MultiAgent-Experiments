@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.2919,
+    "out": ".......................................................................x [ 88%]\n.........                                                                [100%]\n80 passed, 1 xfailed in 0.10s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.2303,
+    "out": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_files_closed _______________________________\ntests/test_shell_completion.py:442: in test_files_closed\n    assert not current_warnings, \"There should be no warnings after either\"\nE   AssertionError: There should be no warnings after either\nE   assert not [<warnings.WarningMessage object at 0x109852990>]\n=========================== short test summary info ============================\nFAILED tests/test_shell_completion.py::test_files_closed - AssertionError: Th...\n1 failed, 40 deselected in 0.04s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.2201,
+    "out": ".                                                                        [100%]\n1 passed, 40 deselected in 0.03s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.2849,
+    "out": ".......................................................................x [ 88%]\n.........                                                                [100%]\n80 passed, 1 xfailed in 0.09s\n"
+  }
+}

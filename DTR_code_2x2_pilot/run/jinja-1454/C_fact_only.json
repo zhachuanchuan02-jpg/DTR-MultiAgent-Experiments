@@ -1,0 +1,9 @@
+{
+  "diff": "--- a/src/jinja2/compiler.py\n+++ b/src/jinja2/compiler.py\n@@ -556,7 +556,7 @@\n             visitor.tests,\n             \"tests\",\n         ):\n-            for name in names:\n+            for name in sorted(names):\n                 if name not in id_map:\n                     id_map[name] = self.temporary_identifier()\n \n@@ -781,7 +781,7 @@\n         \"\"\"Pops the topmost level for assignment tracking and updates the\n         context variables if necessary.\n         \"\"\"\n-        vars = self._assign_stack.pop()\n+        vars = sorted(self._assign_stack.pop())\n         if (\n             not frame.block_frame\n             and not frame.loop_frame\n--- a/src/jinja2/environment.py\n+++ b/src/jinja2/environment.py\n@@ -859,7 +859,7 @@\n             log_function(f\"Compiling into folder {target!r}\")\n \n         try:\n-            for name in self.list_templates(extensions, filter_func):\n+            for name in sorted(self.list_templates(extensions, filter_func)):\n                 source, filename, _ = self.loader.get_source(self, name)\n                 try:\n                     code = self.compile(source, name, filename, True, True)\n--- a/src/jinja2/idtracking.py\n+++ b/src/jinja2/idtracking.py\n@@ -149,7 +149,7 @@\n         node: t.Optional[\"Symbols\"] = self\n \n         while node is not None:\n-            for name in node.stores:\n+            for name in sorted(node.stores):\n                 if name not in rv:\n                     rv[name] = self.find_ref(name)  # type: ignore\n \n",
+  "facts": {},
+  "tip": "",
+  "tokens": 416,
+  "pytest": 1,
+  "submitted": true,
+  "source": "1f1c98356c56942fc16e6f0e9409c0e6a493c07fade2d6133a0bd471cc1e2a11"
+}

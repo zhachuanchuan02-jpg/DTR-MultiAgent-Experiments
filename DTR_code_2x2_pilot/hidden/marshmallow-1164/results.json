@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.3493,
+    "out": "........................................................................ [ 34%]\n........................................................................ [ 69%]\n..............................................................           [100%]\n206 passed, 7 warnings in 0.14s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.2634,
+    "out": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________ test_nested_field_many_serializing_generator _________________\ntests/test_serialization.py:802: in test_nested_field_many_serializing_generator\n    assert data.get('objects') == [{'name': 'foo'}, {'name': 'bar'}]\nE   AssertionError: assert [{'name': 'bar'}] == [{'name': 'fo...name': 'bar'}]\nE     \nE     At index 0 diff: {'name': 'bar'} != {'name': 'foo'}\nE     Right contains one more item: {'name': 'bar'}\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_serialization.py::test_nested_field_many_serializing_generator\n1 failed, 101 deselected, 4 warnings in 0.06s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.2444,
+    "out": ".                                                                        [100%]\n1 passed, 101 deselected, 4 warnings in 0.05s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.336,
+    "out": "........................................................................ [ 34%]\n........................................................................ [ 69%]\n..............................................................           [100%]\n206 passed, 7 warnings in 0.13s\n"
+  }
+}

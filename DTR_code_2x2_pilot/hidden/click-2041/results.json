@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.2872,
+    "out": ".......................................................................x [ 96%]\n...                                                                      [100%]\n74 passed, 1 xfailed in 0.09s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.2603,
+    "out": "FFFF..F...                                                               [100%]\n=================================== FAILURES ===================================\n_______________ test_command_parse_args_collects_option_prefixes _______________\ntests/test_commands.py:367: in test_command_parse_args_collects_option_prefixes\n    assert ctx._opt_prefixes == {\"-\", \"--\", \"+\", \"!\"}\n           ^^^^^^^^^^^^^^^^^\nE   AttributeError: 'Context' object has no attribute '_opt_prefixes'\n_____________ test_group_parse_args_collects_base_option_prefixes ______________\ntests/test_commands.py:389: in test_group_parse_args_collects_base_option_prefixes\n    assert ctx._opt_prefixes == {\"-\", \"--\", \"~\"}\n           ^^^^^^^^^^^^^^^^^\nE   AttributeError: 'Context' object has no attribute '_opt_prefixes'\n_______________ test_group_invoke_collects_used_option_prefixes ________________\ntests/test_commands.py:413: in test_group_invoke_collects_used_option_prefixes\n    assert opt_prefixes == {\"-\", \"--\", \"~\", \"+\"}\nE   AssertionError: assert set() == {'+', '-', '--', '~'}\nE     \nE     Extra items in the right set:\nE     '--'\nE     '-'\nE     '+'\nE     '~'\nE     Use -v to get more diff\n_________________________ test_propagate_opt_prefixes __________________________\ntests/test_context.py:375: in test_propagate_opt_prefixes\n    assert ctx._opt_prefixes == {\"-\", \"--\", \"!\"}\n           ^^^^^^^^^^^^^^^^^\nE   AttributeError: 'Context' object has no attribute '_opt_prefixes'\n________________________ test_choice_special_characters ________________________\ntests/test_shell_completion.py:116: in test_choice_special_characters\n    assert _get_words(cli, [\"-c\"], \"!\") == [\"!1\", \"!2\"]\nE   AssertionError: assert [] == ['!1', '!2']\nE     \nE     Right contains 2 more items, first extra item: '!1'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_command_parse_args_collects_option_prefixes\nFAILED tests/test_commands.py::test_group_parse_args_collects_base_option_prefixes\nFAILED tests/test_commands.py::test_group_invoke_collects_used_option_prefixes\nFAILED tests/test_context.py::test_propagate_opt_prefixes - AttributeError: '...\nFAILED tests/test_shell_completion.py::test_choice_special_characters - Asser...\n5 failed, 5 passed, 81 deselected in 0.07s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.2399,
+    "out": "..........                                                               [100%]\n10 passed, 81 deselected in 0.05s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.2831,
+    "out": ".......................................................................x [ 96%]\n...                                                                      [100%]\n74 passed, 1 xfailed in 0.09s\n"
+  }
+}

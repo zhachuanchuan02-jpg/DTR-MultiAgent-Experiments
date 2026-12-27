@@ -1,0 +1,1253 @@
+{
+  "sha256": "bfeee143d9a652bfaad1bcceec07fcf2cde07bdc084ce570cff4e850fa51aeaa",
+  "scores": {
+    "click-3902": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3235,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2542,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3179,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2467,
+        "patch": true,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3003,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2562,
+        "patch": true,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3077,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.249,
+        "patch": true,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3129,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.253,
+        "patch": true,
+        "asset": false
+      }
+    },
+    "click-3420": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3171,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2443,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2963,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2287,
+        "patch": false,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2866,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2341,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3009,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2331,
+        "patch": false,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2888,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2264,
+        "patch": true,
+        "asset": false
+      }
+    },
+    "click-3328": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2861,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.3692,
+        "patch": true,
+        "asset": true
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3127,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.3836,
+        "patch": true,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3109,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.3596,
+        "patch": true,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2814,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.3635,
+        "patch": true,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2988,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.3762,
+        "patch": true,
+        "asset": false
+      }
+    },
+    "click-2956": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2574,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.8497,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2598,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.8761,
+        "patch": false,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2753,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.96,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2565,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.8246,
+        "patch": false,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2594,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.875,
+        "patch": false,
+        "asset": false
+      }
+    },
+    "click-2800": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.269,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2519,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2707,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2449,
+        "patch": false,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2914,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2405,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2774,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2343,
+        "patch": true,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2773,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2428,
+        "patch": false,
+        "asset": false
+      }
+    },
+    "click-1489": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2715,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2155,
+        "patch": true,
+        "asset": true
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2863,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2362,
+        "patch": false,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2709,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2201,
+        "patch": true,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2703,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2308,
+        "patch": true,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2772,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.208,
+        "patch": true,
+        "asset": false
+      }
+    },
+    "click-2555": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2685,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2236,
+        "patch": true,
+        "asset": true
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2724,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2291,
+        "patch": true,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2765,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2264,
+        "patch": true,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2672,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2236,
+        "patch": true,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2707,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2209,
+        "patch": true,
+        "asset": false
+      }
+    },
+    "click-2553": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2665,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2849,
+        "patch": true,
+        "asset": true
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2769,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2684,
+        "patch": true,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2699,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.266,
+        "patch": true,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2732,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2769,
+        "patch": true,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2942,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2707,
+        "patch": true,
+        "asset": false
+      }
+    },
+    "click-2041": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2639,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.3007,
+        "patch": true,
+        "asset": true
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2682,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2798,
+        "patch": true,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2889,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2705,
+        "patch": true,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2639,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2699,
+        "patch": true,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2615,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2686,
+        "patch": true,
+        "asset": false
+      }
+    },
+    "click-1913": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2758,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2478,
+        "patch": true,
+        "asset": true
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3181,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2429,
+        "patch": true,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2776,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2267,
+        "patch": true,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3164,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2653,
+        "patch": true,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.297,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2343,
+        "patch": true,
+        "asset": false
+      }
+    },
+    "click-1478": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2799,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2481,
+        "patch": true,
+        "asset": true
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2927,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2338,
+        "patch": true,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2748,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2272,
+        "patch": true,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2805,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2295,
+        "patch": true,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2813,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2414,
+        "patch": true,
+        "asset": false
+      }
+    },
+    "jinja-1454": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3559,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2354,
+        "patch": true,
+        "asset": true
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3468,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2354,
+        "patch": false,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3587,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2679,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3888,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.261,
+        "patch": true,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3488,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2252,
+        "patch": true,
+        "asset": false
+      }
+    },
+    "jinja-1242": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3538,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2815,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3462,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2784,
+        "patch": false,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.362,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.3171,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.4037,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.323,
+        "patch": false,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3818,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.3192,
+        "patch": false,
+        "asset": false
+      }
+    },
+    "jinja-1241": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3577,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2436,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3616,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2527,
+        "patch": false,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3849,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2513,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3567,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2305,
+        "patch": false,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3395,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2432,
+        "patch": false,
+        "asset": false
+      }
+    },
+    "jinja-1146": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3472,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2208,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3443,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.229,
+        "patch": false,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.339,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2292,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3436,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2403,
+        "patch": false,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.357,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2313,
+        "patch": false,
+        "asset": false
+      }
+    },
+    "jinja-1114": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3379,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.255,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.336,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2569,
+        "patch": false,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3334,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2531,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3373,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2601,
+        "patch": false,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3355,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2525,
+        "patch": false,
+        "asset": false
+      }
+    },
+    "jinja-1101": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.33,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2844,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3239,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2826,
+        "patch": false,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3416,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2804,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3361,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.287,
+        "patch": false,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3341,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2799,
+        "patch": false,
+        "asset": false
+      }
+    },
+    "jinja-1098": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3292,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2633,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3321,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2579,
+        "patch": true,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3569,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2879,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3641,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2902,
+        "patch": false,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3355,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2589,
+        "patch": false,
+        "asset": false
+      }
+    },
+    "marshmallow-2792": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.4553,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.254,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.447,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2486,
+        "patch": true,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.4518,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2558,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.4545,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2522,
+        "patch": false,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.4366,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2487,
+        "patch": false,
+        "asset": false
+      }
+    },
+    "marshmallow-1810": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.4605,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2586,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.4515,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2598,
+        "patch": false,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.4597,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2537,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.4504,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2593,
+        "patch": false,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.4491,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2548,
+        "patch": false,
+        "asset": false
+      }
+    },
+    "marshmallow-1385": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.4246,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2588,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.4264,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2657,
+        "patch": false,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.4182,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2587,
+        "patch": false,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.4278,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2592,
+        "patch": false,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.4243,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2583,
+        "patch": false,
+        "asset": false
+      }
+    },
+    "marshmallow-1164": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3598,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2685,
+        "patch": true,
+        "asset": true
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3652,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2688,
+        "patch": true,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3675,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2662,
+        "patch": true,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3587,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2915,
+        "patch": true,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3845,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2836,
+        "patch": true,
+        "asset": false
+      }
+    },
+    "jinja-1095": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3452,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2203,
+        "patch": true,
+        "asset": true
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3536,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2164,
+        "patch": true,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3393,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2227,
+        "patch": true,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3323,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2373,
+        "patch": true,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3655,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2225,
+        "patch": true,
+        "asset": false
+      }
+    },
+    "marshmallow-1230": {
+      "senior": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2916,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2683,
+        "patch": true,
+        "asset": true
+      },
+      "C_fact_off": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2782,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2409,
+        "patch": true,
+        "asset": false
+      },
+      "C_tip_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.2747,
+        "regression": false,
+        "regression_rc": 1,
+        "regression_s": 0.2937,
+        "patch": true,
+        "asset": false
+      },
+      "C_fact_only": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3315,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.3083,
+        "patch": true,
+        "asset": false
+      },
+      "C_both": {
+        "visible": true,
+        "visible_rc": 0,
+        "visible_s": 0.3751,
+        "regression": true,
+        "regression_rc": 0,
+        "regression_s": 0.2844,
+        "patch": true,
+        "asset": false
+      }
+    }
+  }
+}

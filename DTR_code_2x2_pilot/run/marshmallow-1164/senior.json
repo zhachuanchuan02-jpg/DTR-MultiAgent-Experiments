@@ -1,0 +1,12 @@
+{
+  "diff": "--- a/src/marshmallow/fields.py\n+++ b/src/marshmallow/fields.py\n@@ -443,11 +443,9 @@\n         schema = self.schema\n         if nested_obj is None:\n             return None\n-        if not self.__updated_fields:\n-            schema._update_fields(obj=nested_obj, many=self.many)\n-            self.__updated_fields = True\n         ret, errors = schema.dump(nested_obj, many=self.many,\n                 update_fields=not self.__updated_fields)\n+        self.__updated_fields = True\n         if isinstance(self.only, basestring):  # self.only is a field name\n             only_field = self.schema.fields[self.only]\n             key = ''.join([self.schema.prefix or '', only_field.dump_to or self.only])\n",
+  "facts": {
+    "pytest": "........................................................................ [ 34%]\n........................................................................ [ 69%]\n..............................................................           [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_2x2_pilot/tmpf2iwbx76/.scratch/report.xml -\n206 passed, 7 warnings in 0.14s\n",
+    "diff": "--- a/src/marshmallow/fields.py\n+++ b/src/marshmallow/fields.py\n@@ -443,11 +443,9 @@\n         schema = self.schema\n         if nested_obj is None:\n             return None\n-        if not self.__updated_fields:\n-            schema._update_fields(obj=nested_obj, many=self.many)\n-            self.__updated_fields = True\n         ret, errors = schema.dump(nested_obj, many=self.many,\n                 update_fields=not self.__updated_fields)\n+        self.__updated_fields = True\n         if isinstance(self.only, basestring):  # self.only is a field name\n             only_field = self.schema.fields[self.only]\n             key = ''.join([self.schema.prefix or '', only_field.dump_to or self.only])\n"
+  },
+  "tip": "嵌套字段在序列化前推断字段类型时提前消耗了生成器的首个元素，交由模式在收集全部元素后更新字段即可避免丢失。",
+  "tokens": 401,
+  "pytest": 4,
+  "submitted": true,
+  "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+}

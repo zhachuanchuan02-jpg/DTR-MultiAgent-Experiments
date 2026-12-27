@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.2909,
+    "out": ".......................................................................x [ 94%]\n....                                                                     [100%]\n75 passed, 1 xfailed in 0.10s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.2251,
+    "out": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________________ test_echo_no_streams _____________________________\ntests/test_utils.py:51: in test_echo_no_streams\n    click.echo(\"test\")\nsrc/click/utils.py:313: in echo\n    file.write(out)  # type: ignore\n    ^^^^^^^^^^\nE   AttributeError: 'NoneType' object has no attribute 'write'\n=========================== short test summary info ============================\nFAILED tests/test_utils.py::test_echo_no_streams - AttributeError: 'NoneType'...\n1 failed, 95 deselected in 0.04s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.2087,
+    "out": ".                                                                        [100%]\n1 passed, 95 deselected in 0.02s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.2869,
+    "out": ".......................................................................x [ 94%]\n....                                                                     [100%]\n75 passed, 1 xfailed in 0.09s\n"
+  }
+}

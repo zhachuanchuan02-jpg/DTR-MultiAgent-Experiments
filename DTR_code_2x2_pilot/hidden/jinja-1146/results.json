@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.3435,
+    "out": "..................................................................s      [100%]\n66 passed, 1 skipped, 10 warnings in 0.13s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.2166,
+    "out": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_mock_not_contextfunction _________________________\ntests/test_runtime.py:75: in test_mock_not_contextfunction\n    assert out == \"0\"\nE   AssertionError: assert '1' == '0'\nE     \nE     - 0\nE     + 1\n=========================== short test summary info ============================\nFAILED tests/test_runtime.py::test_mock_not_contextfunction - AssertionError:...\n1 failed, 6 deselected, 1 warning in 0.01s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.209,
+    "out": ".                                                                        [100%]\n1 passed, 6 deselected, 1 warning in 0.01s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.3441,
+    "out": "..................................................................s      [100%]\n66 passed, 1 skipped, 10 warnings in 0.12s\n"
+  }
+}

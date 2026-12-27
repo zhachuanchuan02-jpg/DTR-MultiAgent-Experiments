@@ -1,0 +1,9 @@
+{
+  "diff": "--- a/click/formatting.py\n+++ b/click/formatting.py\n@@ -198,10 +198,11 @@\n                 self.write(' ' * (first_col + self.current_indent))\n \n             text_width = max(self.width - first_col - 2, 10)\n-            lines = iter(wrap_text(second, text_width).splitlines())\n+            lines = wrap_text(second, text_width,\n+                              preserve_paragraphs=True).splitlines()\n             if lines:\n-                self.write(next(lines) + '\\n')\n-                for line in lines:\n+                self.write(lines[0] + '\\n')\n+                for line in lines[1:]:\n                     self.write('%*s%s\\n' % (\n                         first_col + self.current_indent, '', line))\n             else:\n",
+  "facts": {},
+  "tip": "",
+  "tokens": 200,
+  "pytest": 1,
+  "submitted": true,
+  "source": "2d4c3e6ec19296cf86a0b3aac2b159424850f49a08fae4587c396e2c2fa32536"
+}

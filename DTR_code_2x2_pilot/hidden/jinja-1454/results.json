@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.3414,
+    "out": "..................................................................       [100%]\n66 passed in 0.13s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.2573,
+    "out": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n__________________________ test_filters_deterministic __________________________\ntests/test_compile.py:17: in test_filters_deterministic\n    assert found == expect\nE   assert [\"filters['fi...lter8']\", ...] == [\"filters['fi...lter5']\", ...]\nE     \nE     At index 0 diff: \"filters['filter3']\" != \"filters['filter0']\"\nE     Use -v to get more diff\n__________________ test_import_as_with_context_deterministic ___________________\ntests/test_compile.py:28: in test_import_as_with_context_deterministic\n    assert found == expect\nE   assert [\"'bar5': \", ...bar6': \", ...] == [\"'bar0': \", ...bar5': \", ...]\nE     \nE     At index 0 diff: \"'bar5': \" != \"'bar0': \"\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_compile.py::test_filters_deterministic - assert [\"filters['...\nFAILED tests/test_compile.py::test_import_as_with_context_deterministic - ass...\n2 failed in 0.02s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.2185,
+    "out": "..                                                                       [100%]\n2 passed in 0.01s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.3448,
+    "out": "..................................................................       [100%]\n66 passed in 0.13s\n"
+  }
+}

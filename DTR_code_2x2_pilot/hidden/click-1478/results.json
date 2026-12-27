@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.2799,
+    "out": "...............................................x                         [100%]\n47 passed, 1 xfailed in 0.10s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.217,
+    "out": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_option_help_preserve_paragraphs _____________________\ntests/test_options.py:428: in test_option_help_preserve_paragraphs\n    assert (\nE   AssertionError: assert '  -C, --config PATH  Configuration file to use.\\n                     \\n                     If not given, the enviro...        consulted and used if set. If neither are given, a default\\n                     configuration file is loaded.' in 'Usage: cmd [OPTIONS]\\n\\nOptions:\\n  -C, --config PATH  Configuration file to use.  If not given, the environment\\n   ...        neither are given, a default configuration file is loaded.\\n  --help             Show this message and exit.\\n'\nE    +  where '  -C, --config PATH  Configuration file to use.\\n                     \\n                     If not given, the enviro...        consulted and used if set. If neither are given, a default\\n                     configuration file is loaded.' = <built-in method format of str object at 0x10b7db130>(i=(' ' * 21))\nE    +    where <built-in method format of str object at 0x10b7db130> = '  -C, --config PATH  Configuration file to use.\\n{i}\\n{i}If not given, the environment variable CONFIG_FILE is\\n{i}consulted and used if set. If neither are given, a default\\n{i}configuration file is loaded.'.format\nE    +  and   'Usage: cmd [OPTIONS]\\n\\nOptions:\\n  -C, --config PATH  Configuration file to use.  If not given, the environment\\n   ...        neither are given, a default configuration file is loaded.\\n  --help             Show this message and exit.\\n' = <Result okay>.output\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_option_help_preserve_paragraphs - Assertio...\n1 failed, 41 deselected in 0.04s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.2078,
+    "out": ".                                                                        [100%]\n1 passed, 41 deselected in 0.03s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.284,
+    "out": "...............................................x                         [100%]\n47 passed, 1 xfailed in 0.10s\n"
+  }
+}

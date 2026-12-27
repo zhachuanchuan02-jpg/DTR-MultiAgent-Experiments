@@ -1,0 +1,9 @@
+{
+  "diff": "--- a/src/marshmallow/fields.py\n+++ b/src/marshmallow/fields.py\n@@ -443,11 +443,9 @@\n         schema = self.schema\n         if nested_obj is None:\n             return None\n-        if not self.__updated_fields:\n-            schema._update_fields(obj=nested_obj, many=self.many)\n-            self.__updated_fields = True\n         ret, errors = schema.dump(nested_obj, many=self.many,\n                 update_fields=not self.__updated_fields)\n+        self.__updated_fields = True\n         if isinstance(self.only, basestring):  # self.only is a field name\n             only_field = self.schema.fields[self.only]\n             key = ''.join([self.schema.prefix or '', only_field.dump_to or self.only])\n",
+  "facts": {},
+  "tip": "",
+  "tokens": 213,
+  "pytest": 1,
+  "submitted": true,
+  "source": "33666c518968138b1ae5d6fe837843c96d4fe83a3826ebb66969a035abd81326"
+}

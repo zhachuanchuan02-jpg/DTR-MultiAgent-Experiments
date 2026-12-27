@@ -1,0 +1,9 @@
+{
+  "diff": "--- a/src/marshmallow/schema.py\n+++ b/src/marshmallow/schema.py\n@@ -840,7 +840,11 @@\n             else:\n                 validator_func(output, partial=partial, many=many)\n         except ValidationError as err:\n-            error_store.store_error(err.messages, err.field_name, index=index)\n+            field_name = err.field_name\n+            field_obj = self.fields.get(field_name)\n+            if field_obj is not None and field_obj.data_key is not None:\n+                field_name = field_obj.data_key\n+            error_store.store_error(err.messages, field_name, index=index)\n \n     def validate(\n         self,\n",
+  "facts": {},
+  "tip": "",
+  "tokens": 249,
+  "pytest": 1,
+  "submitted": true,
+  "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+}

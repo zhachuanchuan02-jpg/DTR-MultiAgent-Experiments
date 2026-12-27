@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.3308,
+    "out": "..................................................................       [100%]\n66 passed, 1 warning in 0.13s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.2557,
+    "out": "FF.FF                                                                    [100%]\n=================================== FAILURES ===================================\n_____________________ TestBug.test_scoped_block_loop_vars ______________________\ntests/test_regression.py:634: in test_scoped_block_loop_vars\n    assert tmpl.render() == \"Start\\n1) foo\\n2) bar last\\nEnd\"\n           ^^^^^^^^^^^^^\nsrc/jinja2/environment.py:1048: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:790: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:3: in <module>\n    ???\n<template>:4: in <module>\n    ???\nsrc/jinja2/environment.py:464: in getattr\n    return getattr(obj, attribute)\n           ^^^^^^^^^^^^^^^^^^^^^^^\nE   jinja2.exceptions.UndefinedError: 'loop' is undefined\n____________________ TestBug.test_contextfunction_loop_vars ____________________\ntests/test_regression.py:654: in test_contextfunction_loop_vars\n    assert tmpl.render() == \"42\\n01\\n01\\n42\\n12\\n12\\n42\"\n           ^^^^^^^^^^^^^\nsrc/jinja2/environment.py:1048: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:790: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:6: in <module>\n    ???\ntests/test_regression.py:639: in test\n    return f\"{ctx['i']}{ctx['j']}\"\n                        ^^^^^^^^\nsrc/jinja2/runtime.py:335: in __getitem__\n    raise KeyError(key)\nE   KeyError: 'j'\n____________________ TestBug.test_contextfunction_in_blocks ____________________\ntests/test_regression.py:692: in test_contextfunction_in_blocks\n    assert tmpl.render() == \"42\\n24\\n42\"\nE   AssertionError: assert '42\\n42\\n42' == '42\\n24\\n42'\nE     \nE       42\nE     - 24\nE     + 42\nE       42\n_________________ TestBug.test_contextfunction_block_and_loop __________________\ntests/test_regression.py:718: in test_contextfunction_block_and_loop\n    assert tmpl.render() == \"42\\n0\\n24\\n0\\n42\\n1\\n24\\n1\\n42\"\nE   AssertionError: assert '42\\n0\\n0\\n42...n1\\n1\\n42\\n42' == '42\\n0\\n24\\n0...n1\\n24\\n1\\n42'\nE     \nE       42\nE       0\nE     - 24\nE       0\nE       42\nE     + 42...\nE     \nE     ...Full output truncated (5 lines hidden), use '-vv' to show\n=========================== short test summary info ============================\nFAILED tests/test_regression.py::TestBug::test_scoped_block_loop_vars - jinja...\nFAILED tests/test_regression.py::TestBug::test_contextfunction_loop_vars - Ke...\nFAILED tests/test_regression.py::TestBug::test_contextfunction_in_blocks - As...\nFAILED tests/test_regression.py::TestBug::test_contextfunction_block_and_loop\n4 failed, 1 passed, 43 deselected, 1 warning in 0.06s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.2302,
+    "out": ".....                                                                    [100%]\n5 passed, 43 deselected, 1 warning in 0.03s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.3236,
+    "out": "..................................................................       [100%]\n66 passed, 1 warning in 0.12s\n"
+  }
+}

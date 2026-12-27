@@ -1,0 +1,9 @@
+{
+  "diff": "--- a/jinja2/filters.py\n+++ b/jinja2/filters.py\n@@ -129,8 +129,15 @@\n \n \n def do_urlencode(value):\n-    \"\"\"Escape strings for use in URLs (uses UTF-8 encoding).  It accepts both\n-    dictionaries and regular strings as well as pairwise iterables.\n+    \"\"\"Quote data for use in a URL path or query string using UTF-8.\n+\n+    When given a string, spaces are quoted as ``%20`` and slashes\n+    are left unchanged. To quote slashes as well, use\n+    ``|urlencode|replace('/', '%2F')``.\n+\n+    When given a dictionary or an iterable of key-value pairs, build\n+    a query string. In both keys and values, spaces are quoted as\n+    ``+`` and slashes as ``%2F``.\n \n     .. versionadded:: 2.7\n     \"\"\"\n@@ -144,7 +151,7 @@\n             pass\n     if itemiter is None:\n         return unicode_urlencode(value)\n-    return u'&'.join(unicode_urlencode(k) + '=' +\n+    return u'&'.join(unicode_urlencode(k, for_qs=True) + '=' +\n                      unicode_urlencode(v, for_qs=True)\n                      for k, v in itemiter)\n \n",
+  "facts": {},
+  "tip": "",
+  "tokens": 424,
+  "pytest": 1,
+  "submitted": true,
+  "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+}

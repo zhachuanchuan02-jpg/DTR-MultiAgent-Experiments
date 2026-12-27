@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.3269,
+    "out": "..................................................................s      [100%]\n66 passed, 1 skipped, 10 warnings in 0.12s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.2839,
+    "out": "....FF                                                                   [100%]\n=================================== FAILURES ===================================\n________________ TestAsyncForLoop.test_context_vars[auto_aiter] ________________\ntests/test_async.py:287: in test_context_vars\n    out = t.render(seq=transform([42, 24]))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\njinja2/asyncsupport.py:78: in render\n    return loop.run_until_complete(self.render_async(*args, **kwargs))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../../.local/share/uv/python/cpython-3.11.18-macos-aarch64-none/lib/python3.11/asyncio/base_events.py:654: in run_until_complete\n    return future.result()\n           ^^^^^^^^^^^^^^^\njinja2/asyncsupport.py:70: in render_async\n    return self.environment.handle_exception(exc_info, True)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\njinja2/environment.py:784: in handle_exception\n    reraise(exc_type, exc_value, tb)\njinja2/_compat.py:37: in reraise\n    raise value.with_traceback(tb)\njinja2/asyncsupport.py:27: in concat_async\n    await collect()\njinja2/asyncsupport.py:25: in collect\n    async for event in async_gen:\n<template>:19: in root\n    ???\njinja2/environment.py:434: in getattr\n    return getattr(obj, attribute)\n           ^^^^^^^^^^^^^^^^^^^^^^^\njinja2/runtime.py:377: in <lambda>\n    revindex = property(lambda x: x.length - x.index0)\n                                  ^^^^^^^^\njinja2/asyncsupport.py:202: in length\n    raise TypeError('Loop length for some iterators cannot be '\nE   TypeError: Loop length for some iterators cannot be lazily calculated in async mode\n_______________________ test_iterator_not_advanced_early _______________________\ntests/test_runtime.py:60: in test_iterator_not_advanced_early\n    assert out == \"1 [(1, 'a'), (1, 'b')]\\n2 [(2, 'c')]\\n3 [(3, 'd')]\\n\"\nE   assert '1 []\\n2 []\\n3 []\\n' == \"1 [(1, 'a'),... [(3, 'd')]\\n\"\nE     \nE     - 1 [(1, 'a'), (1, 'b')]\nE     - 2 [(2, 'c')]\nE     - 3 [(3, 'd')]\nE     + 1 []\nE     + 2 []\nE     + 3 []\n=========================== short test summary info ============================\nFAILED tests/test_async.py::TestAsyncForLoop::test_context_vars[auto_aiter]\nFAILED tests/test_runtime.py::test_iterator_not_advanced_early - assert '1 []...\n2 failed, 4 passed, 48 deselected, 1 warning in 0.07s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.2324,
+    "out": "......                                                                   [100%]\n6 passed, 48 deselected, 1 warning in 0.03s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.3178,
+    "out": "..................................................................s      [100%]\n66 passed, 1 skipped, 10 warnings in 0.12s\n"
+  }
+}

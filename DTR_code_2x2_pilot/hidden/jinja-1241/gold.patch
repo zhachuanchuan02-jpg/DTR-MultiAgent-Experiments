@@ -1,0 +1,100 @@
+diff --git a/src/jinja2/asyncsupport.py b/src/jinja2/asyncsupport.py
+index 3aef7ad..e46a85a 100644
+--- a/src/jinja2/asyncsupport.py
++++ b/src/jinja2/asyncsupport.py
+@@ -116,10 +116,10 @@ async def get_default_module_async(self):
+ 
+ def wrap_default_module(original_default_module):
+     @internalcode
+-    def _get_default_module(self):
++    def _get_default_module(self, ctx=None):
+         if self.environment.is_async:
+             raise RuntimeError("Template module attribute is unavailable in async mode")
+-        return original_default_module(self)
++        return original_default_module(self, ctx)
+ 
+     return _get_default_module
+ 
+diff --git a/src/jinja2/compiler.py b/src/jinja2/compiler.py
+index 045a3a8..abdbe6d 100644
+--- a/src/jinja2/compiler.py
++++ b/src/jinja2/compiler.py
+@@ -925,7 +925,7 @@ class CodeGenerator(NodeVisitor):
+         elif self.environment.is_async:
+             self.write("_get_default_module_async()")
+         else:
+-            self.write("_get_default_module()")
++            self.write("_get_default_module(context)")
+         if frame.toplevel and not node.target.startswith("_"):
+             self.writeline(f"context.exported_vars.discard({node.target!r})")
+ 
+@@ -944,7 +944,7 @@ class CodeGenerator(NodeVisitor):
+         elif self.environment.is_async:
+             self.write("_get_default_module_async()")
+         else:
+-            self.write("_get_default_module()")
++            self.write("_get_default_module(context)")
+ 
+         var_names = []
+         discarded_names = []
+diff --git a/src/jinja2/environment.py b/src/jinja2/environment.py
+index 3c93c48..556f725 100644
+--- a/src/jinja2/environment.py
++++ b/src/jinja2/environment.py
+@@ -1120,7 +1120,24 @@ class Template:
+         )
+ 
+     @internalcode
+-    def _get_default_module(self):
++    def _get_default_module(self, ctx=None):
++        """If a context is passed in, this means that the template was
++        imported.  Imported templates have access to the current template's
++        globals by default, but they can only be accessed via the context
++        during runtime.
++
++        If there are new globals, we need to create a new
++        module because the cached module is already rendered and will not have
++        access to globals from the current context.  This new module is not
++        cached as :attr:`_module` because the template can be imported elsewhere,
++        and it should have access to only the current template's globals.
++        """
++        if ctx is not None:
++            globals = {
++                key: ctx.parent[key] for key in ctx.globals_keys - self.globals.keys()
++            }
++            if globals:
++                return self.make_module(globals)
+         if self._module is not None:
+             return self._module
+         self._module = rv = self.make_module()
+diff --git a/src/jinja2/runtime.py b/src/jinja2/runtime.py
+index 00f1f59..7b5925b 100644
+--- a/src/jinja2/runtime.py
++++ b/src/jinja2/runtime.py
+@@ -97,7 +97,9 @@ def new_context(
+         for key, value in locals.items():
+             if value is not missing:
+                 parent[key] = value
+-    return environment.context_class(environment, parent, template_name, blocks)
++    return environment.context_class(
++        environment, parent, template_name, blocks, globals=globals
++    )
+ 
+ 
+ class TemplateReference:
+@@ -179,13 +181,14 @@ class Context(metaclass=ContextMeta):
+     _legacy_resolve_mode = False
+     _fast_resolve_mode = False
+ 
+-    def __init__(self, environment, parent, name, blocks):
++    def __init__(self, environment, parent, name, blocks, globals=None):
+         self.parent = parent
+         self.vars = {}
+         self.environment = environment
+         self.eval_ctx = EvalContext(self.environment, name)
+         self.exported_vars = set()
+         self.name = name
++        self.globals_keys = set() if globals is None else set(globals)
+ 
+         # create the initial mapping of blocks.  Whenever template inheritance
+         # takes place the runtime will update this mapping with the new blocks

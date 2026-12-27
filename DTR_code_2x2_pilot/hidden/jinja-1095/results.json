@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.3272,
+    "out": "..................................................................s      [100%]\n66 passed, 1 skipped, 10 warnings in 0.12s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.2206,
+    "out": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________________ test_spontaneous_env _____________________________\ntests/test_nativetypes.py:136: in test_spontaneous_env\n    assert isinstance(t.environment, NativeEnvironment)\nE   assert False\nE    +  where False = isinstance(<jinja2.environment.Environment object at 0x10b005f10>, NativeEnvironment)\nE    +    where <jinja2.environment.Environment object at 0x10b005f10> = <NativeTemplate memory:10b015890>.environment\n=========================== short test summary info ============================\nFAILED tests/test_nativetypes.py::test_spontaneous_env - assert False\n1 failed, 22 deselected, 1 warning in 0.02s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.204,
+    "out": ".                                                                        [100%]\n1 passed, 22 deselected, 1 warning in 0.01s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.3183,
+    "out": "..................................................................s      [100%]\n66 passed, 1 skipped, 10 warnings in 0.12s\n"
+  }
+}

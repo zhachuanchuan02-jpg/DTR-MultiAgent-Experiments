@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.3005,
+    "out": "........................................................................ [ 63%]\n...............................x.........                                [100%]\n112 passed, 1 xfailed in 0.11s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.2199,
+    "out": "FFFF                                                                     [100%]\n=================================== FAILURES ===================================\n___ test_wrap_text_visible_width[styled-initial-indent-does-not-break-body] ____\ntests/test_formatting.py:487: in test_wrap_text_visible_width\n    assert styled_visible == plain.splitlines()\nE   AssertionError: assert ['Usage: [', 'OPTIONS]'] == ['Usage: [OPTIONS]']\nE     \nE     At index 0 diff: 'Usage: [' != 'Usage: [OPTIONS]'\nE     Left contains one more item: 'OPTIONS]'\nE     Use -v to get more diff\n_______ test_wrap_text_visible_width[styled-body-wraps-on-visible-width] _______\ntests/test_formatting.py:487: in test_wrap_text_visible_width\n    assert styled_visible == plain.splitlines()\nE   AssertionError: assert ['alpha', 'be...mma', 'delta'] == ['alpha beta', 'gamma delta']\nE     \nE     At index 0 diff: 'alpha' != 'alpha beta'\nE     Left contains 2 more items, first extra item: 'gamma'\nE     Use -v to get more diff\n____ test_wrap_text_visible_width[styled-long-word-breaks-on-visible-width] ____\ntests/test_formatting.py:487: in test_wrap_text_visible_width\n    assert styled_visible == plain.splitlines()\nE   AssertionError: assert ['', 'abcde', 'fghij', ''] == ['abcde', 'fghij']\nE     \nE     At index 0 diff: '' != 'abcde'\nE     Left contains 2 more items, first extra item: 'fghij'\nE     Use -v to get more diff\n___________ test_write_usage_styled_prefix_keeps_options_on_one_line ___________\ntests/test_formatting.py:501: in test_write_usage_styled_prefix_keeps_options_on_one_line\n    assert visible == \"Usage: cli [OPTIONS]\\n\"\nE   AssertionError: assert 'Usage: cli [...     TIONS]\\n' == 'Usage: cli [OPTIONS]\\n'\nE     \nE     - Usage: cli [OPTIONS]\nE     ?               ------\nE     + Usage: cli [OP\nE     +            TIONS]\n=========================== short test summary info ============================\nFAILED tests/test_formatting.py::test_wrap_text_visible_width[styled-initial-indent-does-not-break-body]\nFAILED tests/test_formatting.py::test_wrap_text_visible_width[styled-body-wraps-on-visible-width]\nFAILED tests/test_formatting.py::test_wrap_text_visible_width[styled-long-word-breaks-on-visible-width]\nFAILED tests/test_formatting.py::test_write_usage_styled_prefix_keeps_options_on_one_line\n4 failed, 23 deselected in 0.03s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.2001,
+    "out": "....                                                                     [100%]\n4 passed, 23 deselected in 0.01s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.3042,
+    "out": "........................................................................ [ 63%]\n...............................x.........                                [100%]\n112 passed, 1 xfailed in 0.11s\n"
+  }
+}

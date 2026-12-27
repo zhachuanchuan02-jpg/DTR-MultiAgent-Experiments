@@ -1,0 +1,97 @@
+diff --git a/src/marshmallow/fields.py b/src/marshmallow/fields.py
+index 8ddf8640..96e62167 100644
+--- a/src/marshmallow/fields.py
++++ b/src/marshmallow/fields.py
+@@ -600,7 +600,7 @@ class List(Field):
+         errors = {}
+         for idx, each in enumerate(value):
+             try:
+-                result.append(self.container.deserialize(each))
++                result.append(self.container.deserialize(each, **kwargs))
+             except ValidationError as error:
+                 if error.valid_data is not None:
+                     result.append(error.valid_data)
+@@ -682,7 +682,7 @@ class Tuple(Field):
+ 
+         for idx, (container, each) in enumerate(zip(self.tuple_fields, value)):
+             try:
+-                result.append(container.deserialize(each))
++                result.append(container.deserialize(each, **kwargs))
+             except ValidationError as error:
+                 if error.valid_data is not None:
+                     result.append(error.valid_data)
+@@ -1346,7 +1346,7 @@ class Mapping(Field):
+             keys = {}
+             for key in value.keys():
+                 try:
+-                    keys[key] = self.key_container.deserialize(key)
++                    keys[key] = self.key_container.deserialize(key, **kwargs)
+                 except ValidationError as error:
+                     errors[key]['key'] = error.messages
+ 
+@@ -1359,7 +1359,7 @@ class Mapping(Field):
+         else:
+             for key, val in value.items():
+                 try:
+-                    deser_val = self.value_container.deserialize(val)
++                    deser_val = self.value_container.deserialize(val, **kwargs)
+                 except ValidationError as error:
+                     errors[key]['value'] = error.messages
+                     if error.valid_data is not None and key in keys:
+diff --git a/src/marshmallow/schema.py b/src/marshmallow/schema.py
+index 41b4d16e..dc2df7e2 100644
+--- a/src/marshmallow/schema.py
++++ b/src/marshmallow/schema.py
+@@ -1,5 +1,6 @@
+ """The :class:`Schema` class, including its metaclass and options (class Meta)."""
+ from collections import defaultdict, OrderedDict
++from collections.abc import Mapping
+ import datetime as dt
+ import uuid
+ import decimal
+@@ -7,11 +8,9 @@ import copy
+ import inspect
+ import json
+ import warnings
+-from collections.abc import Mapping
+ 
+ from marshmallow import base, fields as ma_fields, class_registry
+ from marshmallow.error_store import ErrorStore
+-from marshmallow.fields import Nested
+ from marshmallow.exceptions import ValidationError, StringNotCollectionError
+ from marshmallow.orderedset import OrderedSet
+ from marshmallow.decorators import (
+@@ -635,22 +634,18 @@ class BaseSchema(base.SchemaABC):
+                     ):
+                         continue
+                 d_kwargs = {}
+-                if isinstance(field_obj, Nested):
+-                    # Allow partial loading of nested schemas.
+-                    if partial_is_collection:
+-                        prefix = field_name + '.'
+-                        len_prefix = len(prefix)
+-                        sub_partial = [
+-                            f[len_prefix:]
+-                            for f in partial if f.startswith(prefix)
+-                        ]
+-                    else:
+-                        sub_partial = partial
++                # Allow partial loading of nested schemas.
++                if partial_is_collection:
++                    prefix = field_name + '.'
++                    len_prefix = len(prefix)
++                    sub_partial = [
++                        f[len_prefix:]
++                        for f in partial if f.startswith(prefix)
++                    ]
+                     d_kwargs['partial'] = sub_partial
+-                getter = lambda val: field_obj.deserialize(
+-                    val, field_name,
+-                    data, **d_kwargs
+-                )
++                else:
++                    d_kwargs['partial'] = partial
++                getter = lambda val: field_obj.deserialize(val, field_name, data, **d_kwargs)
+                 value = self._call_and_store(
+                     getter_func=getter,
+                     data=raw_value,

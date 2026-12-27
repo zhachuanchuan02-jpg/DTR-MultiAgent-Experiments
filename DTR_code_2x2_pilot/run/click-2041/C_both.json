@@ -1,0 +1,9 @@
+{
+  "diff": "--- a/src/click/shell_completion.py\n+++ b/src/click/shell_completion.py\n@@ -555,20 +555,14 @@\n         name, _, incomplete = incomplete.partition(\"=\")\n         args.append(name)\n \n-    # The \"--\" marker tells Click to stop treating values as options\n-    # even if they start with the option character. If it hasn't been\n-    # given and the incomplete arg looks like an option, the current\n-    # command will provide option name completions.\n-    if \"--\" not in args and _start_of_option(incomplete):\n-        return ctx.command, incomplete\n-\n     params = ctx.command.get_params(ctx)\n \n-    # If the last complete arg is an option name with an incomplete\n-    # value, the option will provide value completions.\n     for param in params:\n         if _is_incomplete_option(args, param):\n             return param, incomplete\n+\n+    if \"--\" not in args and _start_of_option(incomplete):\n+        return ctx.command, incomplete\n \n     # It's not an option name or value. The first argument without a\n     # parsed value will provide value completions.\n",
+  "facts": {},
+  "tip": "",
+  "tokens": 295,
+  "pytest": 1,
+  "submitted": true,
+  "source": "5ec1ff08d8fa9c1a08e92884dc4b5db3fa673636b5ac2625e783b964ca14b9cf"
+}

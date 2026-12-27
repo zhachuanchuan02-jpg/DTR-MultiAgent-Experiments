@@ -1,0 +1,9 @@
+{
+  "diff": "--- a/src/click/_compat.py\n+++ b/src/click/_compat.py\n@@ -576,12 +576,15 @@\n \n \n def _make_cached_stream_func(\n-    src_func: t.Callable[[], t.TextIO], wrapper_func: t.Callable[[], t.TextIO]\n-) -> t.Callable[[], t.TextIO]:\n+    src_func: t.Callable[[], t.Optional[t.TextIO]], wrapper_func: t.Callable[[], t.TextIO]\n+) -> t.Callable[[], t.Optional[t.TextIO]]:\n     cache: t.MutableMapping[t.TextIO, t.TextIO] = WeakKeyDictionary()\n \n-    def func() -> t.TextIO:\n+    def func() -> t.Optional[t.TextIO]:\n         stream = src_func()\n+        if stream is None:\n+            return None\n+\n         try:\n             rv = cache.get(stream)\n         except Exception:\n--- a/src/click/utils.py\n+++ b/src/click/utils.py\n@@ -266,6 +266,9 @@\n             file = _default_text_stderr()\n         else:\n             file = _default_text_stdout()\n+\n+        if file is None:\n+            return\n \n     # Convert non bytes/text into the native string type.\n     if message is not None and not isinstance(message, (str, bytes, bytearray)):\n",
+  "facts": {},
+  "tip": "",
+  "tokens": 370,
+  "pytest": 1,
+  "submitted": true,
+  "source": "6c83ad6f374237acafb683dd28df7d1583d136dbb07fb79f3572ae7f6a99b32e"
+}

@@ -1,0 +1,9 @@
+{
+  "diff": "--- a/jinja2/environment.py\n+++ b/jinja2/environment.py\n@@ -41,18 +41,19 @@\n _make_traceback = None\n \n \n-def get_spontaneous_environment(*args):\n+def get_spontaneous_environment(cls, *args):\n     \"\"\"Return a new spontaneous environment.  A spontaneous environment is an\n     unnamed and unaccessible (in theory) environment that is used for\n     templates generated from a string and not from the file system.\n     \"\"\"\n+    key = (cls,) + args\n     try:\n-        env = _spontaneous_environments.get(args)\n+        env = _spontaneous_environments.get(key)\n     except TypeError:\n-        return Environment(*args)\n+        return cls(*args)\n     if env is not None:\n         return env\n-    _spontaneous_environments[args] = env = Environment(*args)\n+    _spontaneous_environments[key] = env = cls(*args)\n     env.shared = True\n     return env\n \n@@ -918,6 +919,8 @@\n     StopIteration\n     \"\"\"\n \n+    environment_class = Environment\n+\n     def __new__(cls, source,\n                 block_start_string=BLOCK_START_STRING,\n                 block_end_string=BLOCK_END_STRING,\n@@ -938,6 +941,7 @@\n                 autoescape=False,\n                 enable_async=False):\n         env = get_spontaneous_environment(\n+            cls.environment_class,\n             block_start_string, block_end_string, variable_start_string,\n             variable_end_string, comment_start_string, comment_end_string,\n             line_statement_prefix, line_comment_prefix, trim_blocks,\n--- a/jinja2/nativetypes.py\n+++ b/jinja2/nativetypes.py\n@@ -236,3 +236,6 @@\n \n     code_generator_class = NativeCodeGenerator\n     template_class = NativeTemplate\n+\n+\n+NativeTemplate.environment_class = NativeEnvironment\n",
+  "facts": {},
+  "tip": "",
+  "tokens": 589,
+  "pytest": 1,
+  "submitted": true,
+  "source": "3c0fabcd69a4c8c7b46c3840130d5f95618435709dbe7e92adf0c90bf8808d7e"
+}

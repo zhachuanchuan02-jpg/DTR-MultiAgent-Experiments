@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.2843,
+    "out": ".......................................................................x [ 88%]\n.........                                                                [100%]\n80 passed, 1 xfailed in 0.10s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.2121,
+    "out": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_command_no_args_is_help _________________________\ntests/test_commands.py:100: in test_command_no_args_is_help\n    assert result.exit_code == 2\nE   assert 0 == 2\nE    +  where 0 = <Result okay>.exit_code\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_command_no_args_is_help - assert 0 == 2\n1 failed, 24 deselected in 0.02s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.197,
+    "out": ".                                                                        [100%]\n1 passed, 24 deselected in 0.01s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.2841,
+    "out": ".......................................................................x [ 88%]\n.........                                                                [100%]\n80 passed, 1 xfailed in 0.10s\n"
+  }
+}

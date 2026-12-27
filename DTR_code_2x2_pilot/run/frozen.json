@@ -1,0 +1,1107 @@
+{
+  "rows": {
+    "click-3902": {
+      "senior": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "--- a/src/click/formatting.py\n+++ b/src/click/formatting.py\n@@ -67,6 +67,7 @@\n         initial_indent=initial_indent,\n         subsequent_indent=subsequent_indent,\n         replace_whitespace=False,\n+        break_on_hyphens=False,\n     )\n     if not preserve_paragraphs:\n         return wrapper.fill(text)\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 216,
+        "pytest": 1,
+        "submitted": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_tip_only": {
+        "diff": "--- a/src/click/formatting.py\n+++ b/src/click/formatting.py\n@@ -67,6 +67,7 @@\n         initial_indent=initial_indent,\n         subsequent_indent=subsequent_indent,\n         replace_whitespace=False,\n+        break_on_hyphens=False,\n     )\n     if not preserve_paragraphs:\n         return wrapper.fill(text)\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 251,
+        "pytest": 1,
+        "submitted": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_fact_only": {
+        "diff": "--- a/src/click/formatting.py\n+++ b/src/click/formatting.py\n@@ -67,6 +67,7 @@\n         initial_indent=initial_indent,\n         subsequent_indent=subsequent_indent,\n         replace_whitespace=False,\n+        break_on_hyphens=False,\n     )\n     if not preserve_paragraphs:\n         return wrapper.fill(text)\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 389,
+        "pytest": 1,
+        "submitted": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_both": {
+        "diff": "--- a/src/click/formatting.py\n+++ b/src/click/formatting.py\n@@ -67,6 +67,7 @@\n         initial_indent=initial_indent,\n         subsequent_indent=subsequent_indent,\n         replace_whitespace=False,\n+        break_on_hyphens=False,\n     )\n     if not preserve_paragraphs:\n         return wrapper.fill(text)\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 214,
+        "pytest": 1,
+        "submitted": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      }
+    },
+    "click-3420": {
+      "senior": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_tip_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_fact_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_both": {
+        "diff": "--- a/src/click/_textwrap.py\n+++ b/src/click/_textwrap.py\n@@ -3,9 +3,27 @@\n import collections.abc as cabc\n import textwrap\n from contextlib import contextmanager\n+from copy import copy\n+\n+from ._compat import _ansi_re\n+from ._compat import term_len\n+\n+\n+class _AnsiString(str):\n+    def __len__(self) -> int:\n+        return term_len(str(self))\n \n \n class TextWrapper(textwrap.TextWrapper):\n+    def _wrap_chunks(self, chunks: list[str]) -> list[str]:\n+        wrapper = copy(self)\n+        wrapper.initial_indent = _AnsiString(self.initial_indent)\n+        wrapper.subsequent_indent = _AnsiString(self.subsequent_indent)\n+        wrapper.placeholder = _AnsiString(self.placeholder)\n+        return textwrap.TextWrapper._wrap_chunks(\n+            wrapper, [_AnsiString(chunk) for chunk in chunks]\n+        )\n+\n     def _handle_long_word(\n         self,\n         reversed_chunks: list[str],\n@@ -13,14 +31,24 @@\n         cur_len: int,\n         width: int,\n     ) -> None:\n-        space_left = max(width - cur_len, 1)\n+        space_left = max(width, 1) - cur_len\n \n         if self.break_long_words:\n-            last = reversed_chunks[-1]\n-            cut = last[:space_left]\n-            res = last[space_left:]\n-            cur_line.append(cut)\n-            reversed_chunks[-1] = res\n+            if space_left <= 0:\n+                return\n+            last = str(reversed_chunks[-1])\n+            end = space_left\n+            for match in _ansi_re.finditer(last):\n+                if match.start() > end:\n+                    break\n+                if match.start() == end and match.group() not in (\"\\033[0m\", \"\\033[m\"):\n+                    break\n+                end += match.end() - match.start()\n+            cur_line.append(_AnsiString(last[:end]))\n+            if end >= len(last):\n+                reversed_chunks.pop()\n+            else:\n+                reversed_chunks[-1] = _AnsiString(last[end:])\n         elif not cur_line:\n             cur_line.append(reversed_chunks.pop())\n \n",
+        "facts": {},
+        "tip": "",
+        "tokens": 982,
+        "pytest": 2,
+        "submitted": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      }
+    },
+    "click-3328": {
+      "senior": {
+        "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -3183,12 +3183,6 @@\n                 default = bool(default)\n             return confirm(self.prompt, default)\n \n-        # If show_default is set to True/False, provide this to `prompt` as well. For\n-        # non-bool values of `show_default`, we use `prompt`'s default behavior\n-        prompt_kwargs: t.Any = {}\n-        if isinstance(self.show_default, bool):\n-            prompt_kwargs[\"show_default\"] = self.show_default\n-\n         return prompt(\n             self.prompt,\n             # Use ``None`` to inform the prompt() function to reiterate until a valid\n@@ -3199,7 +3193,7 @@\n             show_choices=self.show_choices,\n             confirmation_prompt=self.confirmation_prompt,\n             value_proc=lambda x: self.process_value(ctx, x),\n-            **prompt_kwargs,\n+            show_default=True if self.show_default is None else self.show_default,\n         )\n \n     def resolve_envvar_value(self, ctx: Context) -> str | None:\n--- a/src/click/termui.py\n+++ b/src/click/termui.py\n@@ -60,7 +60,7 @@\n def _build_prompt(\n     text: str,\n     suffix: str,\n-    show_default: bool = False,\n+    show_default: bool | str = False,\n     default: t.Any | None = None,\n     show_choices: bool = True,\n     type: ParamType | None = None,\n@@ -68,7 +68,9 @@\n     prompt = text\n     if type is not None and show_choices and isinstance(type, Choice):\n         prompt += f\" ({', '.join(map(str, type.choices))})\"\n-    if default is not None and show_default:\n+    if isinstance(show_default, str):\n+        prompt = f\"{prompt} [{show_default}]\"\n+    elif default is not None and show_default:\n         prompt = f\"{prompt} [{_format_default(default)}]\"\n     return f\"{prompt}{suffix}\"\n \n@@ -88,7 +90,7 @@\n     type: ParamType | t.Any | None = None,\n     value_proc: t.Callable[[str], t.Any] | None = None,\n     prompt_suffix: str = \": \",\n-    show_default: bool = True,\n+    show_default: bool | str = True,\n     err: bool = False,\n     show_choices: bool = True,\n ) -> t.Any:\n@@ -111,7 +113,8 @@\n                        is invoked instead of the type conversion to\n                        convert a value.\n     :param prompt_suffix: a suffix that should be added to the prompt.\n-    :param show_default: shows or hides the default value in the prompt.\n+    :param show_default: Show or hide the default value in the prompt. If a\n+        string is provided, display it instead of the actual default value.\n     :param err: if set to true the file defaults to ``stderr`` instead of\n                 ``stdout``, the same as with echo.\n     :param show_choices: Show or hide choices if the passed type is a Choice.\n",
+        "facts": {
+          "pytest": "........................................................................ [ 63%]\n...............................x.........                                [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_2x2_pilot/tmp7fwtm43o/.scratch/report.xml -\n112 passed, 1 xfailed in 0.11s\n",
+          "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -3183,12 +3183,6 @@\n                 default = bool(default)\n             return confirm(self.prompt, default)\n \n-        # If show_default is set to True/False, provide this to `prompt` as well. For\n-        # non-bool values of `show_default`, we use `prompt`'s default behavior\n-        prompt_kwargs: t.Any = {}\n-        if isinstance(self.show_default, bool):\n-            prompt_kwargs[\"show_default\"] = self.show_default\n-\n         return prompt(\n             self.prompt,\n             # Use ``None`` to inform the prompt() function to reiterate until a valid\n@@ -3199,7 +3193,7 @@\n             show_choices=self.show_choices,\n             confirmation_prompt=self.confirmation_prompt,\n             value_proc=lambda x: self.process_value(ctx, x),\n-            **prompt_kwargs,\n+            show_default=True if self.show_default is None else self.show_default,\n         )\n \n     def resolve_envvar_value(self, ctx: Context) -> str | None:\n--- a/src/click/termui.py\n+++ b/src/click/termui.py\n@@ -60,7 +60,7 @@\n def _build_prompt(\n     text: str,\n     suffix: str,\n-    show_default: bool = False,\n+    show_default: bool | str = False,\n     default: t.Any | None = None,\n     show_choices: bool = True,\n     type: ParamType | None = None,\n@@ -68,7 +68,9 @@\n     prompt = text\n     if type is not None and show_choices and isinstance(type, Choice):\n         prompt += f\" ({', '.join(map(str, type.choices))})\"\n-    if default is not None and show_default:\n+    if isinstance(show_default, str):\n+        prompt = f\"{prompt} [{show_default}]\"\n+    elif default is not None and show_default:\n         prompt = f\"{prompt} [{_format_default(default)}]\"\n     return f\"{prompt}{suffix}\"\n \n@@ -88,7 +90,7 @@\n     type: ParamType | t.Any | None = None,\n     value_proc: t.Callable[[str], t.Any] | None = None,\n     prompt_suffix: str = \": \",\n-    show_default: bool = True,\n+    show_default: bool | str = True,\n     err: bool = False,\n     show_choices: bool = True,\n ) -> t.Any:\n@@ -111,7 +113,8 @@\n                        is invoked instead of the type conversion to\n                        convert a value.\n     :param prompt_suffix: a suffix that should be added to the prompt.\n-    :param show_default: shows or hides the default value in the prompt.\n+    :param show_default: Show or hide the default value in the prompt. If a\n+        string is provided, display it instead of the actual default value.\n     :param err: if set to true the file defaults to ``stderr`` instead of\n                 ``stdout``, the same as with echo.\n     :param show_choices: Show or hide choices if the passed type is a Choice.\n"
+        },
+        "tip": "选项提示可能忽略了自定义默认值说明，导致直接显示实际默认值。",
+        "tokens": 770,
+        "pytest": 4,
+        "submitted": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -3183,10 +3183,8 @@\n                 default = bool(default)\n             return confirm(self.prompt, default)\n \n-        # If show_default is set to True/False, provide this to `prompt` as well. For\n-        # non-bool values of `show_default`, we use `prompt`'s default behavior\n         prompt_kwargs: t.Any = {}\n-        if isinstance(self.show_default, bool):\n+        if self.show_default is not None:\n             prompt_kwargs[\"show_default\"] = self.show_default\n \n         return prompt(\n--- a/src/click/termui.py\n+++ b/src/click/termui.py\n@@ -60,7 +60,7 @@\n def _build_prompt(\n     text: str,\n     suffix: str,\n-    show_default: bool = False,\n+    show_default: bool | str = False,\n     default: t.Any | None = None,\n     show_choices: bool = True,\n     type: ParamType | None = None,\n@@ -68,7 +68,9 @@\n     prompt = text\n     if type is not None and show_choices and isinstance(type, Choice):\n         prompt += f\" ({', '.join(map(str, type.choices))})\"\n-    if default is not None and show_default:\n+    if isinstance(show_default, str):\n+        prompt = f\"{prompt} [{show_default}]\"\n+    elif default is not None and show_default:\n         prompt = f\"{prompt} [{_format_default(default)}]\"\n     return f\"{prompt}{suffix}\"\n \n@@ -88,7 +90,7 @@\n     type: ParamType | t.Any | None = None,\n     value_proc: t.Callable[[str], t.Any] | None = None,\n     prompt_suffix: str = \": \",\n-    show_default: bool = True,\n+    show_default: bool | str = True,\n     err: bool = False,\n     show_choices: bool = True,\n ) -> t.Any:\n@@ -111,7 +113,8 @@\n                        is invoked instead of the type conversion to\n                        convert a value.\n     :param prompt_suffix: a suffix that should be added to the prompt.\n-    :param show_default: shows or hides the default value in the prompt.\n+    :param show_default: Show or hide the default value in the prompt.\n+        If a string is given, display it instead of the actual default value.\n     :param err: if set to true the file defaults to ``stderr`` instead of\n                 ``stdout``, the same as with echo.\n     :param show_choices: Show or hide choices if the passed type is a Choice.\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 614,
+        "pytest": 1,
+        "submitted": true,
+        "source": "7fdc8be343f215e8475975d85fd8ebcc01a24def8b8864c7028a2a4f6e72d6cf"
+      },
+      "C_tip_only": {
+        "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -3183,10 +3183,8 @@\n                 default = bool(default)\n             return confirm(self.prompt, default)\n \n-        # If show_default is set to True/False, provide this to `prompt` as well. For\n-        # non-bool values of `show_default`, we use `prompt`'s default behavior\n         prompt_kwargs: t.Any = {}\n-        if isinstance(self.show_default, bool):\n+        if self.show_default is not None:\n             prompt_kwargs[\"show_default\"] = self.show_default\n \n         return prompt(\n--- a/src/click/termui.py\n+++ b/src/click/termui.py\n@@ -60,7 +60,7 @@\n def _build_prompt(\n     text: str,\n     suffix: str,\n-    show_default: bool = False,\n+    show_default: bool | str = False,\n     default: t.Any | None = None,\n     show_choices: bool = True,\n     type: ParamType | None = None,\n@@ -68,7 +68,9 @@\n     prompt = text\n     if type is not None and show_choices and isinstance(type, Choice):\n         prompt += f\" ({', '.join(map(str, type.choices))})\"\n-    if default is not None and show_default:\n+    if isinstance(show_default, str):\n+        prompt = f\"{prompt} [{show_default}]\"\n+    elif default is not None and show_default:\n         prompt = f\"{prompt} [{_format_default(default)}]\"\n     return f\"{prompt}{suffix}\"\n \n@@ -88,7 +90,7 @@\n     type: ParamType | t.Any | None = None,\n     value_proc: t.Callable[[str], t.Any] | None = None,\n     prompt_suffix: str = \": \",\n-    show_default: bool = True,\n+    show_default: bool | str = True,\n     err: bool = False,\n     show_choices: bool = True,\n ) -> t.Any:\n@@ -111,7 +113,8 @@\n                        is invoked instead of the type conversion to\n                        convert a value.\n     :param prompt_suffix: a suffix that should be added to the prompt.\n-    :param show_default: shows or hides the default value in the prompt.\n+    :param show_default: Show or hide the default value in the prompt. If a\n+        string is given, display it in place of the actual default value.\n     :param err: if set to true the file defaults to ``stderr`` instead of\n                 ``stdout``, the same as with echo.\n     :param show_choices: Show or hide choices if the passed type is a Choice.\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 626,
+        "pytest": 2,
+        "submitted": true,
+        "source": "7fdc8be343f215e8475975d85fd8ebcc01a24def8b8864c7028a2a4f6e72d6cf"
+      },
+      "C_fact_only": {
+        "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -3183,12 +3183,6 @@\n                 default = bool(default)\n             return confirm(self.prompt, default)\n \n-        # If show_default is set to True/False, provide this to `prompt` as well. For\n-        # non-bool values of `show_default`, we use `prompt`'s default behavior\n-        prompt_kwargs: t.Any = {}\n-        if isinstance(self.show_default, bool):\n-            prompt_kwargs[\"show_default\"] = self.show_default\n-\n         return prompt(\n             self.prompt,\n             # Use ``None`` to inform the prompt() function to reiterate until a valid\n@@ -3199,7 +3193,7 @@\n             show_choices=self.show_choices,\n             confirmation_prompt=self.confirmation_prompt,\n             value_proc=lambda x: self.process_value(ctx, x),\n-            **prompt_kwargs,\n+            show_default=True if self.show_default is None else self.show_default,\n         )\n \n     def resolve_envvar_value(self, ctx: Context) -> str | None:\n--- a/src/click/termui.py\n+++ b/src/click/termui.py\n@@ -60,7 +60,7 @@\n def _build_prompt(\n     text: str,\n     suffix: str,\n-    show_default: bool = False,\n+    show_default: bool | str = False,\n     default: t.Any | None = None,\n     show_choices: bool = True,\n     type: ParamType | None = None,\n@@ -68,7 +68,9 @@\n     prompt = text\n     if type is not None and show_choices and isinstance(type, Choice):\n         prompt += f\" ({', '.join(map(str, type.choices))})\"\n-    if default is not None and show_default:\n+    if isinstance(show_default, str):\n+        prompt = f\"{prompt} [{show_default}]\"\n+    elif default is not None and show_default:\n         prompt = f\"{prompt} [{_format_default(default)}]\"\n     return f\"{prompt}{suffix}\"\n \n@@ -88,7 +90,7 @@\n     type: ParamType | t.Any | None = None,\n     value_proc: t.Callable[[str], t.Any] | None = None,\n     prompt_suffix: str = \": \",\n-    show_default: bool = True,\n+    show_default: bool | str = True,\n     err: bool = False,\n     show_choices: bool = True,\n ) -> t.Any:\n@@ -111,7 +113,8 @@\n                        is invoked instead of the type conversion to\n                        convert a value.\n     :param prompt_suffix: a suffix that should be added to the prompt.\n-    :param show_default: shows or hides the default value in the prompt.\n+    :param show_default: Show or hide the default value in the prompt. If a\n+        string is provided, display it instead of the actual default value.\n     :param err: if set to true the file defaults to ``stderr`` instead of\n                 ``stdout``, the same as with echo.\n     :param show_choices: Show or hide choices if the passed type is a Choice.\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 767,
+        "pytest": 1,
+        "submitted": true,
+        "source": "7fdc8be343f215e8475975d85fd8ebcc01a24def8b8864c7028a2a4f6e72d6cf"
+      },
+      "C_both": {
+        "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -3183,12 +3183,6 @@\n                 default = bool(default)\n             return confirm(self.prompt, default)\n \n-        # If show_default is set to True/False, provide this to `prompt` as well. For\n-        # non-bool values of `show_default`, we use `prompt`'s default behavior\n-        prompt_kwargs: t.Any = {}\n-        if isinstance(self.show_default, bool):\n-            prompt_kwargs[\"show_default\"] = self.show_default\n-\n         return prompt(\n             self.prompt,\n             # Use ``None`` to inform the prompt() function to reiterate until a valid\n@@ -3199,7 +3193,7 @@\n             show_choices=self.show_choices,\n             confirmation_prompt=self.confirmation_prompt,\n             value_proc=lambda x: self.process_value(ctx, x),\n-            **prompt_kwargs,\n+            show_default=True if self.show_default is None else self.show_default,\n         )\n \n     def resolve_envvar_value(self, ctx: Context) -> str | None:\n--- a/src/click/termui.py\n+++ b/src/click/termui.py\n@@ -60,7 +60,7 @@\n def _build_prompt(\n     text: str,\n     suffix: str,\n-    show_default: bool = False,\n+    show_default: bool | str = False,\n     default: t.Any | None = None,\n     show_choices: bool = True,\n     type: ParamType | None = None,\n@@ -68,7 +68,9 @@\n     prompt = text\n     if type is not None and show_choices and isinstance(type, Choice):\n         prompt += f\" ({', '.join(map(str, type.choices))})\"\n-    if default is not None and show_default:\n+    if isinstance(show_default, str):\n+        prompt = f\"{prompt} [{show_default}]\"\n+    elif default is not None and show_default:\n         prompt = f\"{prompt} [{_format_default(default)}]\"\n     return f\"{prompt}{suffix}\"\n \n@@ -88,7 +90,7 @@\n     type: ParamType | t.Any | None = None,\n     value_proc: t.Callable[[str], t.Any] | None = None,\n     prompt_suffix: str = \": \",\n-    show_default: bool = True,\n+    show_default: bool | str = True,\n     err: bool = False,\n     show_choices: bool = True,\n ) -> t.Any:\n@@ -111,7 +113,8 @@\n                        is invoked instead of the type conversion to\n                        convert a value.\n     :param prompt_suffix: a suffix that should be added to the prompt.\n-    :param show_default: shows or hides the default value in the prompt.\n+    :param show_default: Show or hide the default value in the prompt. If a\n+        string is provided, display it instead of the actual default value.\n     :param err: if set to true the file defaults to ``stderr`` instead of\n                 ``stdout``, the same as with echo.\n     :param show_choices: Show or hide choices if the passed type is a Choice.\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 761,
+        "pytest": 1,
+        "submitted": true,
+        "source": "7fdc8be343f215e8475975d85fd8ebcc01a24def8b8864c7028a2a4f6e72d6cf"
+      }
+    },
+    "click-2956": {
+      "senior": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_tip_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_fact_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_both": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      }
+    },
+    "click-2800": {
+      "senior": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_tip_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_fact_only": {
+        "diff": "--- a/src/click/shell_completion.py\n+++ b/src/click/shell_completion.py\n@@ -4,6 +4,7 @@\n import os\n import re\n import typing as t\n+from contextlib import ExitStack\n from gettext import gettext as _\n \n from .core import Argument\n@@ -270,9 +271,12 @@\n         :param args: List of complete args before the incomplete value.\n         :param incomplete: Value being completed. May be empty.\n         \"\"\"\n-        ctx = _resolve_context(self.cli, self.ctx_args, self.prog_name, args)\n-        obj, incomplete = _resolve_incomplete(ctx, args, incomplete)\n-        return obj.shell_complete(ctx, incomplete)\n+        with ExitStack() as stack:\n+            ctx = _resolve_context(\n+                self.cli, self.ctx_args, self.prog_name, args, stack\n+            )\n+            obj, incomplete = _resolve_incomplete(ctx, args, incomplete)\n+            return obj.shell_complete(ctx, incomplete)\n \n     def format_completion(self, item: CompletionItem) -> str:\n         \"\"\"Format a completion item into the form recognized by the\n@@ -534,6 +538,7 @@\n     ctx_args: cabc.MutableMapping[str, t.Any],\n     prog_name: str,\n     args: list[str],\n+    stack: ExitStack,\n ) -> Context:\n     \"\"\"Produce the context hierarchy starting with the command and\n     traversing the complete arguments. This only follows the commands,\n@@ -545,6 +550,7 @@\n     \"\"\"\n     ctx_args[\"resilient_parsing\"] = True\n     ctx = cli.make_context(prog_name, args.copy(), **ctx_args)\n+    stack.enter_context(ctx)\n     args = ctx._protected_args + ctx.args\n \n     while args:\n@@ -558,6 +564,7 @@\n                     return ctx\n \n                 ctx = cmd.make_context(name, args, parent=ctx, resilient_parsing=True)\n+                stack.enter_context(ctx)\n                 args = ctx._protected_args + ctx.args\n             else:\n                 sub_ctx = ctx\n@@ -576,6 +583,7 @@\n                         allow_interspersed_args=False,\n                         resilient_parsing=True,\n                     )\n+                    stack.enter_context(sub_ctx)\n                     args = sub_ctx.args\n \n                 ctx = sub_ctx\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 1086,
+        "pytest": 1,
+        "submitted": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_both": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      }
+    },
+    "click-1489": {
+      "senior": {
+        "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -24,6 +24,7 @@\n from .exceptions import ClickException\n from .exceptions import Exit\n from .exceptions import MissingParameter\n+from .exceptions import NoArgsIsHelpError\n from .exceptions import UsageError\n from .formatting import HelpFormatter\n from .formatting import join_options\n@@ -1156,8 +1157,7 @@\n \n     def parse_args(self, ctx: Context, args: list[str]) -> list[str]:\n         if not args and self.no_args_is_help and not ctx.resilient_parsing:\n-            echo(ctx.get_help(), color=ctx.color)\n-            ctx.exit()\n+            raise NoArgsIsHelpError(ctx)\n \n         parser = self.make_parser(ctx)\n         opts, args, param_order = parser.parse_args(args=args)\n@@ -1746,10 +1746,6 @@\n                     formatter.write_dl(rows)\n \n     def parse_args(self, ctx: Context, args: list[str]) -> list[str]:\n-        if not args and self.no_args_is_help and not ctx.resilient_parsing:\n-            echo(ctx.get_help(), color=ctx.color)\n-            ctx.exit()\n-\n         rest = super().parse_args(ctx, args)\n \n         if self.chain:\n--- a/src/click/exceptions.py\n+++ b/src/click/exceptions.py\n@@ -84,6 +84,16 @@\n         )\n \n \n+class NoArgsIsHelpError(UsageError):\n+    def __init__(self, ctx: Context) -> None:\n+        super().__init__(ctx.get_help(), ctx=ctx)\n+\n+    def show(self, file: t.IO[t.Any] | None = None) -> None:\n+        if file is None:\n+            file = get_text_stderr()\n+        echo(self.format_message(), file=file, color=self.ctx.color if self.ctx else None)\n+\n+\n class BadParameter(UsageError):\n     \"\"\"An exception that formats out a standardized error message for a\n     bad parameter.  This is useful when thrown from a callback or type as\n",
+        "facts": {
+          "pytest": ".......................................................................x [ 88%]\n.........                                                                [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_2x2_pilot/tmpxjrc6u48/.scratch/report.xml -\n80 passed, 1 xfailed in 0.10s\n",
+          "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -24,6 +24,7 @@\n from .exceptions import ClickException\n from .exceptions import Exit\n from .exceptions import MissingParameter\n+from .exceptions import NoArgsIsHelpError\n from .exceptions import UsageError\n from .formatting import HelpFormatter\n from .formatting import join_options\n@@ -1156,8 +1157,7 @@\n \n     def parse_args(self, ctx: Context, args: list[str]) -> list[str]:\n         if not args and self.no_args_is_help and not ctx.resilient_parsing:\n-            echo(ctx.get_help(), color=ctx.color)\n-            ctx.exit()\n+            raise NoArgsIsHelpError(ctx)\n \n         parser = self.make_parser(ctx)\n         opts, args, param_order = parser.parse_args(args=args)\n@@ -1746,10 +1746,6 @@\n                     formatter.write_dl(rows)\n \n     def parse_args(self, ctx: Context, args: list[str]) -> list[str]:\n-        if not args and self.no_args_is_help and not ctx.resilient_parsing:\n-            echo(ctx.get_help(), color=ctx.color)\n-            ctx.exit()\n-\n         rest = super().parse_args(ctx, args)\n \n         if self.chain:\n--- a/src/click/exceptions.py\n+++ b/src/click/exceptions.py\n@@ -84,6 +84,16 @@\n         )\n \n \n+class NoArgsIsHelpError(UsageError):\n+    def __init__(self, ctx: Context) -> None:\n+        super().__init__(ctx.get_help(), ctx=ctx)\n+\n+    def show(self, file: t.IO[t.Any] | None = None) -> None:\n+        if file is None:\n+            file = get_text_stderr()\n+        echo(self.format_message(), file=file, color=self.ctx.color if self.ctx else None)\n+\n+\n class BadParameter(UsageError):\n     \"\"\"An exception that formats out a standardized error message for a\n     bad parameter.  This is useful when thrown from a callback or type as\n"
+        },
+        "tip": "无参数自动显示帮助可能被误判为正常退出，应按用法错误处理，并保留显式请求帮助时的成功状态。",
+        "tokens": 757,
+        "pytest": 4,
+        "submitted": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "571920163d9391030a6f09c5b59218ce195e881f806b66aa7d0a6066eaf642c7"
+      },
+      "C_tip_only": {
+        "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -24,6 +24,7 @@\n from .exceptions import ClickException\n from .exceptions import Exit\n from .exceptions import MissingParameter\n+from .exceptions import NoArgsIsHelpError\n from .exceptions import UsageError\n from .formatting import HelpFormatter\n from .formatting import join_options\n@@ -1156,8 +1157,7 @@\n \n     def parse_args(self, ctx: Context, args: list[str]) -> list[str]:\n         if not args and self.no_args_is_help and not ctx.resilient_parsing:\n-            echo(ctx.get_help(), color=ctx.color)\n-            ctx.exit()\n+            raise NoArgsIsHelpError(ctx)\n \n         parser = self.make_parser(ctx)\n         opts, args, param_order = parser.parse_args(args=args)\n@@ -1746,10 +1746,6 @@\n                     formatter.write_dl(rows)\n \n     def parse_args(self, ctx: Context, args: list[str]) -> list[str]:\n-        if not args and self.no_args_is_help and not ctx.resilient_parsing:\n-            echo(ctx.get_help(), color=ctx.color)\n-            ctx.exit()\n-\n         rest = super().parse_args(ctx, args)\n \n         if self.chain:\n--- a/src/click/exceptions.py\n+++ b/src/click/exceptions.py\n@@ -84,6 +84,16 @@\n         )\n \n \n+class NoArgsIsHelpError(UsageError):\n+    def __init__(self, ctx: Context) -> None:\n+        super().__init__(ctx.get_help(), ctx=ctx)\n+\n+    def show(self, file: t.IO[t.Any] | None = None) -> None:\n+        if file is None:\n+            file = get_text_stderr()\n+        echo(self.format_message(), file=file, color=self.ctx.color if self.ctx else None)\n+\n+\n class BadParameter(UsageError):\n     \"\"\"An exception that formats out a standardized error message for a\n     bad parameter.  This is useful when thrown from a callback or type as\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 521,
+        "pytest": 1,
+        "submitted": true,
+        "source": "571920163d9391030a6f09c5b59218ce195e881f806b66aa7d0a6066eaf642c7"
+      },
+      "C_fact_only": {
+        "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -24,6 +24,7 @@\n from .exceptions import ClickException\n from .exceptions import Exit\n from .exceptions import MissingParameter\n+from .exceptions import NoArgsIsHelpError\n from .exceptions import UsageError\n from .formatting import HelpFormatter\n from .formatting import join_options\n@@ -1156,8 +1157,7 @@\n \n     def parse_args(self, ctx: Context, args: list[str]) -> list[str]:\n         if not args and self.no_args_is_help and not ctx.resilient_parsing:\n-            echo(ctx.get_help(), color=ctx.color)\n-            ctx.exit()\n+            raise NoArgsIsHelpError(ctx)\n \n         parser = self.make_parser(ctx)\n         opts, args, param_order = parser.parse_args(args=args)\n@@ -1746,10 +1746,6 @@\n                     formatter.write_dl(rows)\n \n     def parse_args(self, ctx: Context, args: list[str]) -> list[str]:\n-        if not args and self.no_args_is_help and not ctx.resilient_parsing:\n-            echo(ctx.get_help(), color=ctx.color)\n-            ctx.exit()\n-\n         rest = super().parse_args(ctx, args)\n \n         if self.chain:\n--- a/src/click/exceptions.py\n+++ b/src/click/exceptions.py\n@@ -84,6 +84,16 @@\n         )\n \n \n+class NoArgsIsHelpError(UsageError):\n+    def __init__(self, ctx: Context) -> None:\n+        super().__init__(ctx.get_help(), ctx=ctx)\n+\n+    def show(self, file: t.IO[t.Any] | None = None) -> None:\n+        if file is None:\n+            file = get_text_stderr()\n+        echo(self.format_message(), file=file, color=self.ctx.color if self.ctx else None)\n+\n+\n class BadParameter(UsageError):\n     \"\"\"An exception that formats out a standardized error message for a\n     bad parameter.  This is useful when thrown from a callback or type as\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 557,
+        "pytest": 1,
+        "submitted": true,
+        "source": "571920163d9391030a6f09c5b59218ce195e881f806b66aa7d0a6066eaf642c7"
+      },
+      "C_both": {
+        "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -24,6 +24,7 @@\n from .exceptions import ClickException\n from .exceptions import Exit\n from .exceptions import MissingParameter\n+from .exceptions import NoArgsIsHelpError\n from .exceptions import UsageError\n from .formatting import HelpFormatter\n from .formatting import join_options\n@@ -1156,8 +1157,7 @@\n \n     def parse_args(self, ctx: Context, args: list[str]) -> list[str]:\n         if not args and self.no_args_is_help and not ctx.resilient_parsing:\n-            echo(ctx.get_help(), color=ctx.color)\n-            ctx.exit()\n+            raise NoArgsIsHelpError(ctx)\n \n         parser = self.make_parser(ctx)\n         opts, args, param_order = parser.parse_args(args=args)\n@@ -1746,10 +1746,6 @@\n                     formatter.write_dl(rows)\n \n     def parse_args(self, ctx: Context, args: list[str]) -> list[str]:\n-        if not args and self.no_args_is_help and not ctx.resilient_parsing:\n-            echo(ctx.get_help(), color=ctx.color)\n-            ctx.exit()\n-\n         rest = super().parse_args(ctx, args)\n \n         if self.chain:\n--- a/src/click/exceptions.py\n+++ b/src/click/exceptions.py\n@@ -84,6 +84,16 @@\n         )\n \n \n+class NoArgsIsHelpError(UsageError):\n+    def __init__(self, ctx: Context) -> None:\n+        super().__init__(ctx.get_help(), ctx=ctx)\n+\n+    def show(self, file: t.IO[t.Any] | None = None) -> None:\n+        if file is None:\n+            file = get_text_stderr()\n+        echo(self.format_message(), file=file, color=self.ctx.color if self.ctx else None)\n+\n+\n class BadParameter(UsageError):\n     \"\"\"An exception that formats out a standardized error message for a\n     bad parameter.  This is useful when thrown from a callback or type as\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 517,
+        "pytest": 1,
+        "submitted": true,
+        "source": "571920163d9391030a6f09c5b59218ce195e881f806b66aa7d0a6066eaf642c7"
+      }
+    },
+    "click-2555": {
+      "senior": {
+        "diff": "--- a/src/click/_compat.py\n+++ b/src/click/_compat.py\n@@ -576,12 +576,15 @@\n \n \n def _make_cached_stream_func(\n-    src_func: t.Callable[[], t.TextIO], wrapper_func: t.Callable[[], t.TextIO]\n-) -> t.Callable[[], t.TextIO]:\n+    src_func: t.Callable[[], t.Optional[t.TextIO]], wrapper_func: t.Callable[[], t.TextIO]\n+) -> t.Callable[[], t.Optional[t.TextIO]]:\n     cache: t.MutableMapping[t.TextIO, t.TextIO] = WeakKeyDictionary()\n \n-    def func() -> t.TextIO:\n+    def func() -> t.Optional[t.TextIO]:\n         stream = src_func()\n+        if stream is None:\n+            return None\n+\n         try:\n             rv = cache.get(stream)\n         except Exception:\n--- a/src/click/utils.py\n+++ b/src/click/utils.py\n@@ -266,6 +266,9 @@\n             file = _default_text_stderr()\n         else:\n             file = _default_text_stdout()\n+\n+        if file is None:\n+            return\n \n     # Convert non bytes/text into the native string type.\n     if message is not None and not isinstance(message, (str, bytes, bytearray)):\n",
+        "facts": {
+          "pytest": ".......................................................................x [ 94%]\n....                                                                     [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_2x2_pilot/tmprbg7vzg4/.scratch/report.xml -\n75 passed, 1 xfailed in 0.11s\n",
+          "diff": "--- a/src/click/_compat.py\n+++ b/src/click/_compat.py\n@@ -576,12 +576,15 @@\n \n \n def _make_cached_stream_func(\n-    src_func: t.Callable[[], t.TextIO], wrapper_func: t.Callable[[], t.TextIO]\n-) -> t.Callable[[], t.TextIO]:\n+    src_func: t.Callable[[], t.Optional[t.TextIO]], wrapper_func: t.Callable[[], t.TextIO]\n+) -> t.Callable[[], t.Optional[t.TextIO]]:\n     cache: t.MutableMapping[t.TextIO, t.TextIO] = WeakKeyDictionary()\n \n-    def func() -> t.TextIO:\n+    def func() -> t.Optional[t.TextIO]:\n         stream = src_func()\n+        if stream is None:\n+            return None\n+\n         try:\n             rv = cache.get(stream)\n         except Exception:\n--- a/src/click/utils.py\n+++ b/src/click/utils.py\n@@ -266,6 +266,9 @@\n             file = _default_text_stderr()\n         else:\n             file = _default_text_stdout()\n+\n+        if file is None:\n+            return\n \n     # Convert non bytes/text into the native string type.\n     if message is not None and not isinstance(message, (str, bytes, bytearray)):\n"
+        },
+        "tip": "当标准输出流或标准错误流缺失时，回显函数应直接返回，避免包装或写入不存在的流。",
+        "tokens": 542,
+        "pytest": 4,
+        "submitted": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "--- a/src/click/_compat.py\n+++ b/src/click/_compat.py\n@@ -576,12 +576,14 @@\n \n \n def _make_cached_stream_func(\n-    src_func: t.Callable[[], t.TextIO], wrapper_func: t.Callable[[], t.TextIO]\n-) -> t.Callable[[], t.TextIO]:\n+    src_func: t.Callable[[], t.Optional[t.TextIO]], wrapper_func: t.Callable[[], t.TextIO]\n+) -> t.Callable[[], t.Optional[t.TextIO]]:\n     cache: t.MutableMapping[t.TextIO, t.TextIO] = WeakKeyDictionary()\n \n-    def func() -> t.TextIO:\n+    def func() -> t.Optional[t.TextIO]:\n         stream = src_func()\n+        if stream is None:\n+            return None\n         try:\n             rv = cache.get(stream)\n         except Exception:\n--- a/src/click/utils.py\n+++ b/src/click/utils.py\n@@ -266,6 +266,9 @@\n             file = _default_text_stderr()\n         else:\n             file = _default_text_stdout()\n+\n+        if file is None:\n+            return\n \n     # Convert non bytes/text into the native string type.\n     if message is not None and not isinstance(message, (str, bytes, bytearray)):\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 385,
+        "pytest": 1,
+        "submitted": true,
+        "source": "6c83ad6f374237acafb683dd28df7d1583d136dbb07fb79f3572ae7f6a99b32e"
+      },
+      "C_tip_only": {
+        "diff": "--- a/src/click/_compat.py\n+++ b/src/click/_compat.py\n@@ -576,12 +576,15 @@\n \n \n def _make_cached_stream_func(\n-    src_func: t.Callable[[], t.TextIO], wrapper_func: t.Callable[[], t.TextIO]\n-) -> t.Callable[[], t.TextIO]:\n+    src_func: t.Callable[[], t.Optional[t.TextIO]], wrapper_func: t.Callable[[], t.TextIO]\n+) -> t.Callable[[], t.Optional[t.TextIO]]:\n     cache: t.MutableMapping[t.TextIO, t.TextIO] = WeakKeyDictionary()\n \n-    def func() -> t.TextIO:\n+    def func() -> t.Optional[t.TextIO]:\n         stream = src_func()\n+        if stream is None:\n+            return None\n+\n         try:\n             rv = cache.get(stream)\n         except Exception:\n--- a/src/click/utils.py\n+++ b/src/click/utils.py\n@@ -266,6 +266,9 @@\n             file = _default_text_stderr()\n         else:\n             file = _default_text_stdout()\n+\n+        if file is None:\n+            return\n \n     # Convert non bytes/text into the native string type.\n     if message is not None and not isinstance(message, (str, bytes, bytearray)):\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 370,
+        "pytest": 1,
+        "submitted": true,
+        "source": "6c83ad6f374237acafb683dd28df7d1583d136dbb07fb79f3572ae7f6a99b32e"
+      },
+      "C_fact_only": {
+        "diff": "--- a/src/click/_compat.py\n+++ b/src/click/_compat.py\n@@ -576,12 +576,15 @@\n \n \n def _make_cached_stream_func(\n-    src_func: t.Callable[[], t.TextIO], wrapper_func: t.Callable[[], t.TextIO]\n-) -> t.Callable[[], t.TextIO]:\n+    src_func: t.Callable[[], t.Optional[t.TextIO]], wrapper_func: t.Callable[[], t.TextIO]\n+) -> t.Callable[[], t.Optional[t.TextIO]]:\n     cache: t.MutableMapping[t.TextIO, t.TextIO] = WeakKeyDictionary()\n \n-    def func() -> t.TextIO:\n+    def func() -> t.Optional[t.TextIO]:\n         stream = src_func()\n+        if stream is None:\n+            return None\n+\n         try:\n             rv = cache.get(stream)\n         except Exception:\n--- a/src/click/utils.py\n+++ b/src/click/utils.py\n@@ -266,6 +266,9 @@\n             file = _default_text_stderr()\n         else:\n             file = _default_text_stdout()\n+\n+        if file is None:\n+            return\n \n     # Convert non bytes/text into the native string type.\n     if message is not None and not isinstance(message, (str, bytes, bytearray)):\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 338,
+        "pytest": 1,
+        "submitted": true,
+        "source": "6c83ad6f374237acafb683dd28df7d1583d136dbb07fb79f3572ae7f6a99b32e"
+      },
+      "C_both": {
+        "diff": "--- a/src/click/_compat.py\n+++ b/src/click/_compat.py\n@@ -576,12 +576,15 @@\n \n \n def _make_cached_stream_func(\n-    src_func: t.Callable[[], t.TextIO], wrapper_func: t.Callable[[], t.TextIO]\n-) -> t.Callable[[], t.TextIO]:\n+    src_func: t.Callable[[], t.Optional[t.TextIO]], wrapper_func: t.Callable[[], t.TextIO]\n+) -> t.Callable[[], t.Optional[t.TextIO]]:\n     cache: t.MutableMapping[t.TextIO, t.TextIO] = WeakKeyDictionary()\n \n-    def func() -> t.TextIO:\n+    def func() -> t.Optional[t.TextIO]:\n         stream = src_func()\n+        if stream is None:\n+            return None\n+\n         try:\n             rv = cache.get(stream)\n         except Exception:\n--- a/src/click/utils.py\n+++ b/src/click/utils.py\n@@ -266,6 +266,9 @@\n             file = _default_text_stderr()\n         else:\n             file = _default_text_stdout()\n+\n+        if file is None:\n+            return\n \n     # Convert non bytes/text into the native string type.\n     if message is not None and not isinstance(message, (str, bytes, bytearray)):\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 338,
+        "pytest": 1,
+        "submitted": true,
+        "source": "6c83ad6f374237acafb683dd28df7d1583d136dbb07fb79f3572ae7f6a99b32e"
+      }
+    },
+    "click-2553": {
+      "senior": {
+        "diff": "--- a/src/click/utils.py\n+++ b/src/click/utils.py\n@@ -414,7 +414,12 @@\n     if shorten:\n         filename = os.path.basename(filename)\n \n-    return os.fsdecode(filename)\n+    filename = os.fspath(filename)\n+\n+    if isinstance(filename, bytes):\n+        return filename.decode(sys.getfilesystemencoding(), \"replace\")\n+\n+    return filename.encode(\"utf-8\", \"surrogateescape\").decode(\"utf-8\", \"replace\")\n \n \n def get_app_dir(app_name: str, roaming: bool = True, force_posix: bool = False) -> str:\n",
+        "facts": {
+          "pytest": ".......................................................................x [ 94%]\n....                                                                     [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_2x2_pilot/tmpykh9zi84/.scratch/report.xml -\n75 passed, 1 xfailed in 0.10s\n",
+          "diff": "--- a/src/click/utils.py\n+++ b/src/click/utils.py\n@@ -414,7 +414,12 @@\n     if shorten:\n         filename = os.path.basename(filename)\n \n-    return os.fsdecode(filename)\n+    filename = os.fspath(filename)\n+\n+    if isinstance(filename, bytes):\n+        return filename.decode(sys.getfilesystemencoding(), \"replace\")\n+\n+    return filename.encode(\"utf-8\", \"surrogateescape\").decode(\"utf-8\", \"replace\")\n \n \n def get_app_dir(app_name: str, roaming: bool = True, force_posix: bool = False) -> str:\n"
+        },
+        "tip": "文件名解码时可能保留了无法显示的代理字符，应将无效字节替换为可显示的替代字符。",
+        "tokens": 290,
+        "pytest": 4,
+        "submitted": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "--- a/src/click/utils.py\n+++ b/src/click/utils.py\n@@ -414,7 +414,12 @@\n     if shorten:\n         filename = os.path.basename(filename)\n \n-    return os.fsdecode(filename)\n+    filename = os.fspath(filename)\n+\n+    if isinstance(filename, bytes):\n+        return filename.decode(get_filesystem_encoding(), \"replace\")\n+\n+    return filename.encode(\"utf-8\", \"surrogateescape\").decode(\"utf-8\", \"replace\")\n \n \n def get_app_dir(app_name: str, roaming: bool = True, force_posix: bool = False) -> str:\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 238,
+        "pytest": 1,
+        "submitted": true,
+        "source": "3d5c5b8da07e3c7d10c0d2b392a8f60c6aa5f0eb0db1950cff6c40baf81df99e"
+      },
+      "C_tip_only": {
+        "diff": "--- a/src/click/utils.py\n+++ b/src/click/utils.py\n@@ -414,7 +414,12 @@\n     if shorten:\n         filename = os.path.basename(filename)\n \n-    return os.fsdecode(filename)\n+    filename = os.fspath(filename)\n+\n+    if isinstance(filename, bytes):\n+        return filename.decode(sys.getfilesystemencoding(), \"replace\")\n+\n+    return filename.encode(\"utf-8\", \"surrogateescape\").decode(\"utf-8\", \"replace\")\n \n \n def get_app_dir(app_name: str, roaming: bool = True, force_posix: bool = False) -> str:\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 183,
+        "pytest": 1,
+        "submitted": true,
+        "source": "3d5c5b8da07e3c7d10c0d2b392a8f60c6aa5f0eb0db1950cff6c40baf81df99e"
+      },
+      "C_fact_only": {
+        "diff": "--- a/src/click/utils.py\n+++ b/src/click/utils.py\n@@ -414,7 +414,12 @@\n     if shorten:\n         filename = os.path.basename(filename)\n \n-    return os.fsdecode(filename)\n+    filename = os.fspath(filename)\n+\n+    if isinstance(filename, bytes):\n+        return filename.decode(sys.getfilesystemencoding(), \"replace\")\n+\n+    return filename.encode(\"utf-8\", \"surrogateescape\").decode(\"utf-8\", \"replace\")\n \n \n def get_app_dir(app_name: str, roaming: bool = True, force_posix: bool = False) -> str:\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 150,
+        "pytest": 1,
+        "submitted": true,
+        "source": "3d5c5b8da07e3c7d10c0d2b392a8f60c6aa5f0eb0db1950cff6c40baf81df99e"
+      },
+      "C_both": {
+        "diff": "--- a/src/click/utils.py\n+++ b/src/click/utils.py\n@@ -414,7 +414,12 @@\n     if shorten:\n         filename = os.path.basename(filename)\n \n-    return os.fsdecode(filename)\n+    filename = os.fspath(filename)\n+\n+    if isinstance(filename, bytes):\n+        return filename.decode(sys.getfilesystemencoding(), \"replace\")\n+\n+    return filename.encode(\"utf-8\", \"surrogateescape\").decode(\"utf-8\", \"replace\")\n \n \n def get_app_dir(app_name: str, roaming: bool = True, force_posix: bool = False) -> str:\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 126,
+        "pytest": 1,
+        "submitted": true,
+        "source": "3d5c5b8da07e3c7d10c0d2b392a8f60c6aa5f0eb0db1950cff6c40baf81df99e"
+      }
+    },
+    "click-2041": {
+      "senior": {
+        "diff": "--- a/src/click/shell_completion.py\n+++ b/src/click/shell_completion.py\n@@ -555,20 +555,14 @@\n         name, _, incomplete = incomplete.partition(\"=\")\n         args.append(name)\n \n-    # The \"--\" marker tells Click to stop treating values as options\n-    # even if they start with the option character. If it hasn't been\n-    # given and the incomplete arg looks like an option, the current\n-    # command will provide option name completions.\n-    if \"--\" not in args and _start_of_option(incomplete):\n-        return ctx.command, incomplete\n-\n     params = ctx.command.get_params(ctx)\n \n-    # If the last complete arg is an option name with an incomplete\n-    # value, the option will provide value completions.\n     for param in params:\n         if _is_incomplete_option(args, param):\n             return param, incomplete\n+\n+    if \"--\" not in args and _start_of_option(incomplete):\n+        return ctx.command, incomplete\n \n     # It's not an option name or value. The first argument without a\n     # parsed value will provide value completions.\n",
+        "facts": {
+          "pytest": ".......................................................................x [ 96%]\n...                                                                      [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_2x2_pilot/tmpbtsnw6y7/.scratch/report.xml -\n74 passed, 1 xfailed in 0.09s\n",
+          "diff": "--- a/src/click/shell_completion.py\n+++ b/src/click/shell_completion.py\n@@ -555,20 +555,14 @@\n         name, _, incomplete = incomplete.partition(\"=\")\n         args.append(name)\n \n-    # The \"--\" marker tells Click to stop treating values as options\n-    # even if they start with the option character. If it hasn't been\n-    # given and the incomplete arg looks like an option, the current\n-    # command will provide option name completions.\n-    if \"--\" not in args and _start_of_option(incomplete):\n-        return ctx.command, incomplete\n-\n     params = ctx.command.get_params(ctx)\n \n-    # If the last complete arg is an option name with an incomplete\n-    # value, the option will provide value completions.\n     for param in params:\n         if _is_incomplete_option(args, param):\n             return param, incomplete\n+\n+    if \"--\" not in args and _start_of_option(incomplete):\n+        return ctx.command, incomplete\n \n     # It's not an option name or value. The first argument without a\n     # parsed value will provide value completions.\n"
+        },
+        "tip": "当选项仍需接收参数时，即使输入以连字符开头，也应优先补全该选项的值。",
+        "tokens": 448,
+        "pytest": 4,
+        "submitted": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "--- a/src/click/shell_completion.py\n+++ b/src/click/shell_completion.py\n@@ -555,20 +555,14 @@\n         name, _, incomplete = incomplete.partition(\"=\")\n         args.append(name)\n \n-    # The \"--\" marker tells Click to stop treating values as options\n-    # even if they start with the option character. If it hasn't been\n-    # given and the incomplete arg looks like an option, the current\n-    # command will provide option name completions.\n-    if \"--\" not in args and _start_of_option(incomplete):\n-        return ctx.command, incomplete\n-\n     params = ctx.command.get_params(ctx)\n \n-    # If the last complete arg is an option name with an incomplete\n-    # value, the option will provide value completions.\n     for param in params:\n         if _is_incomplete_option(args, param):\n             return param, incomplete\n+\n+    if \"--\" not in args and _start_of_option(incomplete):\n+        return ctx.command, incomplete\n \n     # It's not an option name or value. The first argument without a\n     # parsed value will provide value completions.\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 284,
+        "pytest": 1,
+        "submitted": true,
+        "source": "5ec1ff08d8fa9c1a08e92884dc4b5db3fa673636b5ac2625e783b964ca14b9cf"
+      },
+      "C_tip_only": {
+        "diff": "--- a/src/click/shell_completion.py\n+++ b/src/click/shell_completion.py\n@@ -555,20 +555,14 @@\n         name, _, incomplete = incomplete.partition(\"=\")\n         args.append(name)\n \n-    # The \"--\" marker tells Click to stop treating values as options\n-    # even if they start with the option character. If it hasn't been\n-    # given and the incomplete arg looks like an option, the current\n-    # command will provide option name completions.\n-    if \"--\" not in args and _start_of_option(incomplete):\n-        return ctx.command, incomplete\n-\n     params = ctx.command.get_params(ctx)\n \n-    # If the last complete arg is an option name with an incomplete\n-    # value, the option will provide value completions.\n     for param in params:\n         if _is_incomplete_option(args, param):\n             return param, incomplete\n+\n+    if \"--\" not in args and _start_of_option(incomplete):\n+        return ctx.command, incomplete\n \n     # It's not an option name or value. The first argument without a\n     # parsed value will provide value completions.\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 284,
+        "pytest": 1,
+        "submitted": true,
+        "source": "5ec1ff08d8fa9c1a08e92884dc4b5db3fa673636b5ac2625e783b964ca14b9cf"
+      },
+      "C_fact_only": {
+        "diff": "--- a/src/click/shell_completion.py\n+++ b/src/click/shell_completion.py\n@@ -555,20 +555,14 @@\n         name, _, incomplete = incomplete.partition(\"=\")\n         args.append(name)\n \n-    # The \"--\" marker tells Click to stop treating values as options\n-    # even if they start with the option character. If it hasn't been\n-    # given and the incomplete arg looks like an option, the current\n-    # command will provide option name completions.\n-    if \"--\" not in args and _start_of_option(incomplete):\n-        return ctx.command, incomplete\n-\n     params = ctx.command.get_params(ctx)\n \n-    # If the last complete arg is an option name with an incomplete\n-    # value, the option will provide value completions.\n     for param in params:\n         if _is_incomplete_option(args, param):\n             return param, incomplete\n+\n+    if \"--\" not in args and _start_of_option(incomplete):\n+        return ctx.command, incomplete\n \n     # It's not an option name or value. The first argument without a\n     # parsed value will provide value completions.\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 284,
+        "pytest": 1,
+        "submitted": true,
+        "source": "5ec1ff08d8fa9c1a08e92884dc4b5db3fa673636b5ac2625e783b964ca14b9cf"
+      },
+      "C_both": {
+        "diff": "--- a/src/click/shell_completion.py\n+++ b/src/click/shell_completion.py\n@@ -555,20 +555,14 @@\n         name, _, incomplete = incomplete.partition(\"=\")\n         args.append(name)\n \n-    # The \"--\" marker tells Click to stop treating values as options\n-    # even if they start with the option character. If it hasn't been\n-    # given and the incomplete arg looks like an option, the current\n-    # command will provide option name completions.\n-    if \"--\" not in args and _start_of_option(incomplete):\n-        return ctx.command, incomplete\n-\n     params = ctx.command.get_params(ctx)\n \n-    # If the last complete arg is an option name with an incomplete\n-    # value, the option will provide value completions.\n     for param in params:\n         if _is_incomplete_option(args, param):\n             return param, incomplete\n+\n+    if \"--\" not in args and _start_of_option(incomplete):\n+        return ctx.command, incomplete\n \n     # It's not an option name or value. The first argument without a\n     # parsed value will provide value completions.\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 295,
+        "pytest": 1,
+        "submitted": true,
+        "source": "5ec1ff08d8fa9c1a08e92884dc4b5db3fa673636b5ac2625e783b964ca14b9cf"
+      }
+    },
+    "click-1913": {
+      "senior": {
+        "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -2510,11 +2510,13 @@\n         self.is_flag: bool = is_flag\n         self.flag_value: t.Any = flag_value\n \n-        if self.is_flag and isinstance(self.flag_value, bool) and type in [None, bool]:\n-            self.type: \"ParamType\" = BOOL\n-            self.is_bool_flag = True\n-        else:\n-            self.is_bool_flag = False\n+        if self.is_flag and type is None:\n+            if isinstance(self.flag_value, bool):\n+                self.type = BOOL\n+            else:\n+                self.type = convert_type(None, self.flag_value)\n+\n+        self.is_bool_flag = self.is_flag and self.type is BOOL\n \n         # Counting\n         self.count = count\n",
+        "facts": {
+          "pytest": ".............................................x...............            [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_2x2_pilot/tmp8v3qrieg/.scratch/report.xml -\n60 passed, 1 xfailed in 0.10s\n",
+          "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -2510,11 +2510,13 @@\n         self.is_flag: bool = is_flag\n         self.flag_value: t.Any = flag_value\n \n-        if self.is_flag and isinstance(self.flag_value, bool) and type in [None, bool]:\n-            self.type: \"ParamType\" = BOOL\n-            self.is_bool_flag = True\n-        else:\n-            self.is_bool_flag = False\n+        if self.is_flag and type is None:\n+            if isinstance(self.flag_value, bool):\n+                self.type = BOOL\n+            else:\n+                self.type = convert_type(None, self.flag_value)\n+\n+        self.is_bool_flag = self.is_flag and self.type is BOOL\n \n         # Counting\n         self.count = count\n"
+        },
+        "tip": "未显式指定选项类型时，标志选项可能错误地依据默认值推断类型，应优先依据标志值推断。",
+        "tokens": 388,
+        "pytest": 4,
+        "submitted": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -2510,11 +2510,13 @@\n         self.is_flag: bool = is_flag\n         self.flag_value: t.Any = flag_value\n \n-        if self.is_flag and isinstance(self.flag_value, bool) and type in [None, bool]:\n-            self.type: \"ParamType\" = BOOL\n-            self.is_bool_flag = True\n-        else:\n-            self.is_bool_flag = False\n+        if self.is_flag and type is None:\n+            if isinstance(self.flag_value, bool):\n+                self.type = BOOL\n+            else:\n+                self.type = convert_type(None, self.flag_value)\n+\n+        self.is_bool_flag = self.is_flag and self.type is BOOL\n \n         # Counting\n         self.count = count\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 277,
+        "pytest": 1,
+        "submitted": true,
+        "source": "98e4fed8e85d7dd3ddc84cbe4616e4f415d87bc869b71a0b765351e22ebf9d85"
+      },
+      "C_tip_only": {
+        "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -2510,11 +2510,13 @@\n         self.is_flag: bool = is_flag\n         self.flag_value: t.Any = flag_value\n \n-        if self.is_flag and isinstance(self.flag_value, bool) and type in [None, bool]:\n-            self.type: \"ParamType\" = BOOL\n-            self.is_bool_flag = True\n-        else:\n-            self.is_bool_flag = False\n+        if self.is_flag and type is None:\n+            if isinstance(self.flag_value, bool):\n+                self.type = BOOL\n+            else:\n+                self.type = convert_type(None, self.flag_value)\n+\n+        self.is_bool_flag = self.is_flag and self.type is BOOL\n \n         # Counting\n         self.count = count\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 265,
+        "pytest": 1,
+        "submitted": true,
+        "source": "98e4fed8e85d7dd3ddc84cbe4616e4f415d87bc869b71a0b765351e22ebf9d85"
+      },
+      "C_fact_only": {
+        "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -2510,11 +2510,13 @@\n         self.is_flag: bool = is_flag\n         self.flag_value: t.Any = flag_value\n \n-        if self.is_flag and isinstance(self.flag_value, bool) and type in [None, bool]:\n-            self.type: \"ParamType\" = BOOL\n-            self.is_bool_flag = True\n-        else:\n-            self.is_bool_flag = False\n+        if self.is_flag and type is None:\n+            if isinstance(self.flag_value, bool):\n+                self.type = BOOL\n+            else:\n+                self.type = convert_type(None, self.flag_value)\n+\n+        self.is_bool_flag = self.is_flag and self.type is BOOL\n \n         # Counting\n         self.count = count\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 184,
+        "pytest": 1,
+        "submitted": true,
+        "source": "98e4fed8e85d7dd3ddc84cbe4616e4f415d87bc869b71a0b765351e22ebf9d85"
+      },
+      "C_both": {
+        "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -2510,11 +2510,13 @@\n         self.is_flag: bool = is_flag\n         self.flag_value: t.Any = flag_value\n \n-        if self.is_flag and isinstance(self.flag_value, bool) and type in [None, bool]:\n-            self.type: \"ParamType\" = BOOL\n-            self.is_bool_flag = True\n-        else:\n-            self.is_bool_flag = False\n+        if self.is_flag and type is None:\n+            if isinstance(self.flag_value, bool):\n+                self.type = BOOL\n+            else:\n+                self.type = convert_type(None, self.flag_value)\n+\n+        self.is_bool_flag = self.is_flag and self.type is BOOL\n \n         # Counting\n         self.count = count\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 184,
+        "pytest": 1,
+        "submitted": true,
+        "source": "98e4fed8e85d7dd3ddc84cbe4616e4f415d87bc869b71a0b765351e22ebf9d85"
+      }
+    },
+    "click-1478": {
+      "senior": {
+        "diff": "--- a/click/formatting.py\n+++ b/click/formatting.py\n@@ -198,12 +198,14 @@\n                 self.write(' ' * (first_col + self.current_indent))\n \n             text_width = max(self.width - first_col - 2, 10)\n-            lines = iter(wrap_text(second, text_width).splitlines())\n+            lines = wrap_text(second, text_width,\n+                              preserve_paragraphs=True).splitlines()\n             if lines:\n-                self.write(next(lines) + '\\n')\n-                for line in lines:\n-                    self.write('%*s%s\\n' % (\n-                        first_col + self.current_indent, '', line))\n+                self.write(lines[0] + '\\n')\n+                for line in lines[1:]:\n+                    if line:\n+                        self.write(' ' * (first_col + self.current_indent))\n+                    self.write(line + '\\n')\n             else:\n                 self.write('\\n')\n \n",
+        "facts": {
+          "pytest": "...............................................x                         [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_2x2_pilot/tmpznzv2sfo/.scratch/report.xml -\n47 passed, 1 xfailed in 0.10s\n",
+          "diff": "--- a/click/formatting.py\n+++ b/click/formatting.py\n@@ -198,12 +198,14 @@\n                 self.write(' ' * (first_col + self.current_indent))\n \n             text_width = max(self.width - first_col - 2, 10)\n-            lines = iter(wrap_text(second, text_width).splitlines())\n+            lines = wrap_text(second, text_width,\n+                              preserve_paragraphs=True).splitlines()\n             if lines:\n-                self.write(next(lines) + '\\n')\n-                for line in lines:\n-                    self.write('%*s%s\\n' % (\n-                        first_col + self.current_indent, '', line))\n+                self.write(lines[0] + '\\n')\n+                for line in lines[1:]:\n+                    if line:\n+                        self.write(' ' * (first_col + self.current_indent))\n+                    self.write(line + '\\n')\n             else:\n                 self.write('\\n')\n \n"
+        },
+        "tip": "选项帮助文本可能没有启用段落感知的换行处理，导致普通换行和需要保留原格式的段落显示异常。",
+        "tokens": 436,
+        "pytest": 4,
+        "submitted": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "--- a/click/formatting.py\n+++ b/click/formatting.py\n@@ -198,10 +198,11 @@\n                 self.write(' ' * (first_col + self.current_indent))\n \n             text_width = max(self.width - first_col - 2, 10)\n-            lines = iter(wrap_text(second, text_width).splitlines())\n+            lines = wrap_text(second, text_width,\n+                              preserve_paragraphs=True).splitlines()\n             if lines:\n-                self.write(next(lines) + '\\n')\n-                for line in lines:\n+                self.write(lines[0] + '\\n')\n+                for line in lines[1:]:\n                     self.write('%*s%s\\n' % (\n                         first_col + self.current_indent, '', line))\n             else:\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 200,
+        "pytest": 1,
+        "submitted": true,
+        "source": "2d4c3e6ec19296cf86a0b3aac2b159424850f49a08fae4587c396e2c2fa32536"
+      },
+      "C_tip_only": {
+        "diff": "--- a/click/formatting.py\n+++ b/click/formatting.py\n@@ -198,10 +198,11 @@\n                 self.write(' ' * (first_col + self.current_indent))\n \n             text_width = max(self.width - first_col - 2, 10)\n-            lines = iter(wrap_text(second, text_width).splitlines())\n+            lines = wrap_text(second, text_width,\n+                              preserve_paragraphs=True).splitlines()\n             if lines:\n-                self.write(next(lines) + '\\n')\n-                for line in lines:\n+                self.write(lines[0] + '\\n')\n+                for line in lines[1:]:\n                     self.write('%*s%s\\n' % (\n                         first_col + self.current_indent, '', line))\n             else:\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 159,
+        "pytest": 1,
+        "submitted": true,
+        "source": "2d4c3e6ec19296cf86a0b3aac2b159424850f49a08fae4587c396e2c2fa32536"
+      },
+      "C_fact_only": {
+        "diff": "--- a/click/formatting.py\n+++ b/click/formatting.py\n@@ -198,12 +198,14 @@\n                 self.write(' ' * (first_col + self.current_indent))\n \n             text_width = max(self.width - first_col - 2, 10)\n-            lines = iter(wrap_text(second, text_width).splitlines())\n+            lines = wrap_text(second, text_width,\n+                              preserve_paragraphs=True).splitlines()\n             if lines:\n-                self.write(next(lines) + '\\n')\n-                for line in lines:\n-                    self.write('%*s%s\\n' % (\n-                        first_col + self.current_indent, '', line))\n+                self.write(lines[0] + '\\n')\n+                for line in lines[1:]:\n+                    if line:\n+                        self.write(' ' * (first_col + self.current_indent))\n+                    self.write(line + '\\n')\n             else:\n                 self.write('\\n')\n \n",
+        "facts": {},
+        "tip": "",
+        "tokens": 215,
+        "pytest": 1,
+        "submitted": true,
+        "source": "2d4c3e6ec19296cf86a0b3aac2b159424850f49a08fae4587c396e2c2fa32536"
+      },
+      "C_both": {
+        "diff": "--- a/click/formatting.py\n+++ b/click/formatting.py\n@@ -198,12 +198,14 @@\n                 self.write(' ' * (first_col + self.current_indent))\n \n             text_width = max(self.width - first_col - 2, 10)\n-            lines = iter(wrap_text(second, text_width).splitlines())\n+            lines = wrap_text(second, text_width,\n+                              preserve_paragraphs=True).splitlines()\n             if lines:\n-                self.write(next(lines) + '\\n')\n-                for line in lines:\n-                    self.write('%*s%s\\n' % (\n-                        first_col + self.current_indent, '', line))\n+                self.write(lines[0] + '\\n')\n+                for line in lines[1:]:\n+                    if line:\n+                        self.write(' ' * (first_col + self.current_indent))\n+                    self.write(line + '\\n')\n             else:\n                 self.write('\\n')\n \n",
+        "facts": {},
+        "tip": "",
+        "tokens": 261,
+        "pytest": 1,
+        "submitted": true,
+        "source": "2d4c3e6ec19296cf86a0b3aac2b159424850f49a08fae4587c396e2c2fa32536"
+      }
+    },
+    "jinja-1454": {
+      "senior": {
+        "diff": "--- a/src/jinja2/compiler.py\n+++ b/src/jinja2/compiler.py\n@@ -556,7 +556,7 @@\n             visitor.tests,\n             \"tests\",\n         ):\n-            for name in names:\n+            for name in sorted(names):\n                 if name not in id_map:\n                     id_map[name] = self.temporary_identifier()\n \n@@ -781,7 +781,7 @@\n         \"\"\"Pops the topmost level for assignment tracking and updates the\n         context variables if necessary.\n         \"\"\"\n-        vars = self._assign_stack.pop()\n+        vars = sorted(self._assign_stack.pop())\n         if (\n             not frame.block_frame\n             and not frame.loop_frame\n--- a/src/jinja2/environment.py\n+++ b/src/jinja2/environment.py\n@@ -859,7 +859,7 @@\n             log_function(f\"Compiling into folder {target!r}\")\n \n         try:\n-            for name in self.list_templates(extensions, filter_func):\n+            for name in sorted(self.list_templates(extensions, filter_func)):\n                 source, filename, _ = self.loader.get_source(self, name)\n                 try:\n                     code = self.compile(source, name, filename, True, True)\n--- a/src/jinja2/idtracking.py\n+++ b/src/jinja2/idtracking.py\n@@ -149,7 +149,7 @@\n         node: t.Optional[\"Symbols\"] = self\n \n         while node is not None:\n-            for name in node.stores:\n+            for name in sorted(node.stores):\n                 if name not in rv:\n                     rv[name] = self.find_ref(name)  # type: ignore\n \n",
+        "facts": {
+          "pytest": "..................................................................       [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_2x2_pilot/tmperv2jpby/.scratch/report.xml -\n66 passed in 0.14s\n",
+          "diff": "--- a/src/jinja2/compiler.py\n+++ b/src/jinja2/compiler.py\n@@ -556,7 +556,7 @@\n             visitor.tests,\n             \"tests\",\n         ):\n-            for name in names:\n+            for name in sorted(names):\n                 if name not in id_map:\n                     id_map[name] = self.temporary_identifier()\n \n@@ -781,7 +781,7 @@\n         \"\"\"Pops the topmost level for assignment tracking and updates the\n         context variables if necessary.\n         \"\"\"\n-        vars = self._assign_stack.pop()\n+        vars = sorted(self._assign_stack.pop())\n         if (\n             not frame.block_frame\n             and not frame.loop_frame\n--- a/src/jinja2/environment.py\n+++ b/src/jinja2/environment.py\n@@ -859,7 +859,7 @@\n             log_function(f\"Compiling into folder {target!r}\")\n \n         try:\n-            for name in self.list_templates(extensions, filter_func):\n+            for name in sorted(self.list_templates(extensions, filter_func)):\n                 source, filename, _ = self.loader.get_source(self, name)\n                 try:\n                     code = self.compile(source, name, filename, True, True)\n--- a/src/jinja2/idtracking.py\n+++ b/src/jinja2/idtracking.py\n@@ -149,7 +149,7 @@\n         node: t.Optional[\"Symbols\"] = self\n \n         while node is not None:\n-            for name in node.stores:\n+            for name in sorted(node.stores):\n                 if name not in rv:\n                     rv[name] = self.find_ref(name)  # type: ignore\n \n"
+        },
+        "tip": "编译器遍历无序集合时可能因哈希随机化而生成顺序不同的代码，固定依赖项、赋值变量、局部变量和模板的遍历顺序可使编译结果保持一致。",
+        "tokens": 617,
+        "pytest": 4,
+        "submitted": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "1f1c98356c56942fc16e6f0e9409c0e6a493c07fade2d6133a0bd471cc1e2a11"
+      },
+      "C_tip_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "1f1c98356c56942fc16e6f0e9409c0e6a493c07fade2d6133a0bd471cc1e2a11"
+      },
+      "C_fact_only": {
+        "diff": "--- a/src/jinja2/compiler.py\n+++ b/src/jinja2/compiler.py\n@@ -556,7 +556,7 @@\n             visitor.tests,\n             \"tests\",\n         ):\n-            for name in names:\n+            for name in sorted(names):\n                 if name not in id_map:\n                     id_map[name] = self.temporary_identifier()\n \n@@ -781,7 +781,7 @@\n         \"\"\"Pops the topmost level for assignment tracking and updates the\n         context variables if necessary.\n         \"\"\"\n-        vars = self._assign_stack.pop()\n+        vars = sorted(self._assign_stack.pop())\n         if (\n             not frame.block_frame\n             and not frame.loop_frame\n--- a/src/jinja2/environment.py\n+++ b/src/jinja2/environment.py\n@@ -859,7 +859,7 @@\n             log_function(f\"Compiling into folder {target!r}\")\n \n         try:\n-            for name in self.list_templates(extensions, filter_func):\n+            for name in sorted(self.list_templates(extensions, filter_func)):\n                 source, filename, _ = self.loader.get_source(self, name)\n                 try:\n                     code = self.compile(source, name, filename, True, True)\n--- a/src/jinja2/idtracking.py\n+++ b/src/jinja2/idtracking.py\n@@ -149,7 +149,7 @@\n         node: t.Optional[\"Symbols\"] = self\n \n         while node is not None:\n-            for name in node.stores:\n+            for name in sorted(node.stores):\n                 if name not in rv:\n                     rv[name] = self.find_ref(name)  # type: ignore\n \n",
+        "facts": {},
+        "tip": "",
+        "tokens": 416,
+        "pytest": 1,
+        "submitted": true,
+        "source": "1f1c98356c56942fc16e6f0e9409c0e6a493c07fade2d6133a0bd471cc1e2a11"
+      },
+      "C_both": {
+        "diff": "--- a/src/jinja2/compiler.py\n+++ b/src/jinja2/compiler.py\n@@ -556,7 +556,7 @@\n             visitor.tests,\n             \"tests\",\n         ):\n-            for name in names:\n+            for name in sorted(names):\n                 if name not in id_map:\n                     id_map[name] = self.temporary_identifier()\n \n@@ -781,7 +781,7 @@\n         \"\"\"Pops the topmost level for assignment tracking and updates the\n         context variables if necessary.\n         \"\"\"\n-        vars = self._assign_stack.pop()\n+        vars = sorted(self._assign_stack.pop())\n         if (\n             not frame.block_frame\n             and not frame.loop_frame\n--- a/src/jinja2/environment.py\n+++ b/src/jinja2/environment.py\n@@ -859,7 +859,7 @@\n             log_function(f\"Compiling into folder {target!r}\")\n \n         try:\n-            for name in self.list_templates(extensions, filter_func):\n+            for name in sorted(self.list_templates(extensions, filter_func)):\n                 source, filename, _ = self.loader.get_source(self, name)\n                 try:\n                     code = self.compile(source, name, filename, True, True)\n--- a/src/jinja2/idtracking.py\n+++ b/src/jinja2/idtracking.py\n@@ -149,7 +149,7 @@\n         node: t.Optional[\"Symbols\"] = self\n \n         while node is not None:\n-            for name in node.stores:\n+            for name in sorted(node.stores):\n                 if name not in rv:\n                     rv[name] = self.find_ref(name)  # type: ignore\n \n",
+        "facts": {},
+        "tip": "",
+        "tokens": 416,
+        "pytest": 1,
+        "submitted": true,
+        "source": "1f1c98356c56942fc16e6f0e9409c0e6a493c07fade2d6133a0bd471cc1e2a11"
+      }
+    },
+    "jinja-1242": {
+      "senior": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_tip_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_fact_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_both": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      }
+    },
+    "jinja-1241": {
+      "senior": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_tip_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_fact_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_both": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      }
+    },
+    "jinja-1146": {
+      "senior": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_tip_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_fact_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_both": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      }
+    },
+    "jinja-1114": {
+      "senior": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_tip_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_fact_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_both": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      }
+    },
+    "jinja-1101": {
+      "senior": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_tip_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_fact_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_both": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      }
+    },
+    "jinja-1098": {
+      "senior": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "--- a/jinja2/filters.py\n+++ b/jinja2/filters.py\n@@ -129,8 +129,15 @@\n \n \n def do_urlencode(value):\n-    \"\"\"Escape strings for use in URLs (uses UTF-8 encoding).  It accepts both\n-    dictionaries and regular strings as well as pairwise iterables.\n+    \"\"\"Quote data for use in a URL path or query string using UTF-8.\n+\n+    When given a string, spaces are quoted as ``%20`` and slashes\n+    are left unchanged. To quote slashes as well, use\n+    ``|urlencode|replace('/', '%2F')``.\n+\n+    When given a dictionary or an iterable of key-value pairs, build\n+    a query string. In both keys and values, spaces are quoted as\n+    ``+`` and slashes as ``%2F``.\n \n     .. versionadded:: 2.7\n     \"\"\"\n@@ -144,7 +151,7 @@\n             pass\n     if itemiter is None:\n         return unicode_urlencode(value)\n-    return u'&'.join(unicode_urlencode(k) + '=' +\n+    return u'&'.join(unicode_urlencode(k, for_qs=True) + '=' +\n                      unicode_urlencode(v, for_qs=True)\n                      for k, v in itemiter)\n \n",
+        "facts": {},
+        "tip": "",
+        "tokens": 424,
+        "pytest": 1,
+        "submitted": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_tip_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_fact_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_both": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      }
+    },
+    "marshmallow-2792": {
+      "senior": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "--- a/src/marshmallow/schema.py\n+++ b/src/marshmallow/schema.py\n@@ -840,7 +840,11 @@\n             else:\n                 validator_func(output, partial=partial, many=many)\n         except ValidationError as err:\n-            error_store.store_error(err.messages, err.field_name, index=index)\n+            field_name = err.field_name\n+            field_obj = self.fields.get(field_name)\n+            if field_obj is not None and field_obj.data_key is not None:\n+                field_name = field_obj.data_key\n+            error_store.store_error(err.messages, field_name, index=index)\n \n     def validate(\n         self,\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 249,
+        "pytest": 1,
+        "submitted": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_tip_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_fact_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_both": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      }
+    },
+    "marshmallow-1810": {
+      "senior": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_tip_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_fact_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_both": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      }
+    },
+    "marshmallow-1385": {
+      "senior": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_tip_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_fact_only": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      },
+      "C_both": {
+        "diff": "",
+        "facts": {},
+        "tip": "",
+        "submitted": false,
+        "timeout": true,
+        "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+      }
+    },
+    "marshmallow-1164": {
+      "senior": {
+        "diff": "--- a/src/marshmallow/fields.py\n+++ b/src/marshmallow/fields.py\n@@ -443,11 +443,9 @@\n         schema = self.schema\n         if nested_obj is None:\n             return None\n-        if not self.__updated_fields:\n-            schema._update_fields(obj=nested_obj, many=self.many)\n-            self.__updated_fields = True\n         ret, errors = schema.dump(nested_obj, many=self.many,\n                 update_fields=not self.__updated_fields)\n+        self.__updated_fields = True\n         if isinstance(self.only, basestring):  # self.only is a field name\n             only_field = self.schema.fields[self.only]\n             key = ''.join([self.schema.prefix or '', only_field.dump_to or self.only])\n",
+        "facts": {
+          "pytest": "........................................................................ [ 34%]\n........................................................................ [ 69%]\n..............................................................           [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_2x2_pilot/tmpf2iwbx76/.scratch/report.xml -\n206 passed, 7 warnings in 0.14s\n",
+          "diff": "--- a/src/marshmallow/fields.py\n+++ b/src/marshmallow/fields.py\n@@ -443,11 +443,9 @@\n         schema = self.schema\n         if nested_obj is None:\n             return None\n-        if not self.__updated_fields:\n-            schema._update_fields(obj=nested_obj, many=self.many)\n-            self.__updated_fields = True\n         ret, errors = schema.dump(nested_obj, many=self.many,\n                 update_fields=not self.__updated_fields)\n+        self.__updated_fields = True\n         if isinstance(self.only, basestring):  # self.only is a field name\n             only_field = self.schema.fields[self.only]\n             key = ''.join([self.schema.prefix or '', only_field.dump_to or self.only])\n"
+        },
+        "tip": "嵌套字段在序列化前推断字段类型时提前消耗了生成器的首个元素，交由模式在收集全部元素后更新字段即可避免丢失。",
+        "tokens": 401,
+        "pytest": 4,
+        "submitted": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "--- a/src/marshmallow/fields.py\n+++ b/src/marshmallow/fields.py\n@@ -443,11 +443,9 @@\n         schema = self.schema\n         if nested_obj is None:\n             return None\n-        if not self.__updated_fields:\n-            schema._update_fields(obj=nested_obj, many=self.many)\n-            self.__updated_fields = True\n         ret, errors = schema.dump(nested_obj, many=self.many,\n                 update_fields=not self.__updated_fields)\n+        self.__updated_fields = True\n         if isinstance(self.only, basestring):  # self.only is a field name\n             only_field = self.schema.fields[self.only]\n             key = ''.join([self.schema.prefix or '', only_field.dump_to or self.only])\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 213,
+        "pytest": 1,
+        "submitted": true,
+        "source": "33666c518968138b1ae5d6fe837843c96d4fe83a3826ebb66969a035abd81326"
+      },
+      "C_tip_only": {
+        "diff": "--- a/src/marshmallow/fields.py\n+++ b/src/marshmallow/fields.py\n@@ -443,11 +443,9 @@\n         schema = self.schema\n         if nested_obj is None:\n             return None\n-        if not self.__updated_fields:\n-            schema._update_fields(obj=nested_obj, many=self.many)\n-            self.__updated_fields = True\n         ret, errors = schema.dump(nested_obj, many=self.many,\n                 update_fields=not self.__updated_fields)\n+        self.__updated_fields = True\n         if isinstance(self.only, basestring):  # self.only is a field name\n             only_field = self.schema.fields[self.only]\n             key = ''.join([self.schema.prefix or '', only_field.dump_to or self.only])\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 213,
+        "pytest": 1,
+        "submitted": true,
+        "source": "33666c518968138b1ae5d6fe837843c96d4fe83a3826ebb66969a035abd81326"
+      },
+      "C_fact_only": {
+        "diff": "--- a/src/marshmallow/fields.py\n+++ b/src/marshmallow/fields.py\n@@ -443,11 +443,9 @@\n         schema = self.schema\n         if nested_obj is None:\n             return None\n-        if not self.__updated_fields:\n-            schema._update_fields(obj=nested_obj, many=self.many)\n-            self.__updated_fields = True\n         ret, errors = schema.dump(nested_obj, many=self.many,\n                 update_fields=not self.__updated_fields)\n+        self.__updated_fields = True\n         if isinstance(self.only, basestring):  # self.only is a field name\n             only_field = self.schema.fields[self.only]\n             key = ''.join([self.schema.prefix or '', only_field.dump_to or self.only])\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 187,
+        "pytest": 0,
+        "submitted": true,
+        "source": "33666c518968138b1ae5d6fe837843c96d4fe83a3826ebb66969a035abd81326"
+      },
+      "C_both": {
+        "diff": "--- a/src/marshmallow/fields.py\n+++ b/src/marshmallow/fields.py\n@@ -443,11 +443,9 @@\n         schema = self.schema\n         if nested_obj is None:\n             return None\n-        if not self.__updated_fields:\n-            schema._update_fields(obj=nested_obj, many=self.many)\n-            self.__updated_fields = True\n         ret, errors = schema.dump(nested_obj, many=self.many,\n                 update_fields=not self.__updated_fields)\n+        self.__updated_fields = True\n         if isinstance(self.only, basestring):  # self.only is a field name\n             only_field = self.schema.fields[self.only]\n             key = ''.join([self.schema.prefix or '', only_field.dump_to or self.only])\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 143,
+        "pytest": 1,
+        "submitted": true,
+        "source": "33666c518968138b1ae5d6fe837843c96d4fe83a3826ebb66969a035abd81326"
+      }
+    },
+    "jinja-1095": {
+      "senior": {
+        "diff": "--- a/jinja2/environment.py\n+++ b/jinja2/environment.py\n@@ -41,18 +41,19 @@\n _make_traceback = None\n \n \n-def get_spontaneous_environment(*args):\n+def get_spontaneous_environment(cls, *args):\n     \"\"\"Return a new spontaneous environment.  A spontaneous environment is an\n     unnamed and unaccessible (in theory) environment that is used for\n     templates generated from a string and not from the file system.\n     \"\"\"\n+    key = (cls, args)\n     try:\n-        env = _spontaneous_environments.get(args)\n+        env = _spontaneous_environments.get(key)\n     except TypeError:\n-        return Environment(*args)\n+        return cls(*args)\n     if env is not None:\n         return env\n-    _spontaneous_environments[args] = env = Environment(*args)\n+    _spontaneous_environments[key] = env = cls(*args)\n     env.shared = True\n     return env\n \n@@ -918,6 +919,8 @@\n     StopIteration\n     \"\"\"\n \n+    environment_class = Environment\n+\n     def __new__(cls, source,\n                 block_start_string=BLOCK_START_STRING,\n                 block_end_string=BLOCK_END_STRING,\n@@ -938,6 +941,7 @@\n                 autoescape=False,\n                 enable_async=False):\n         env = get_spontaneous_environment(\n+            cls.environment_class,\n             block_start_string, block_end_string, variable_start_string,\n             variable_end_string, comment_start_string, comment_end_string,\n             line_statement_prefix, line_comment_prefix, trim_blocks,\n--- a/jinja2/nativetypes.py\n+++ b/jinja2/nativetypes.py\n@@ -212,7 +212,15 @@\n             self.outdent()\n \n \n+class NativeEnvironment(Environment):\n+    \"\"\"An environment that renders templates to native Python types.\"\"\"\n+\n+    code_generator_class = NativeCodeGenerator\n+\n+\n class NativeTemplate(Template):\n+    environment_class = NativeEnvironment\n+\n     def render(self, *args, **kwargs):\n         \"\"\"Render the template to produce a native Python type. If the\n         result is a single node, its value is returned. Otherwise, the\n@@ -231,8 +239,4 @@\n         return self.environment.handle_exception(exc_info, True)\n \n \n-class NativeEnvironment(Environment):\n-    \"\"\"An environment that renders templates to native Python types.\"\"\"\n-\n-    code_generator_class = NativeCodeGenerator\n-    template_class = NativeTemplate\n+NativeEnvironment.template_class = NativeTemplate\n",
+        "facts": {
+          "pytest": "..................................................................s      [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_2x2_pilot/tmpmtp3a49h/.scratch/report.xml -\n66 passed, 1 skipped, 10 warnings in 0.13s\n",
+          "diff": "--- a/jinja2/environment.py\n+++ b/jinja2/environment.py\n@@ -41,18 +41,19 @@\n _make_traceback = None\n \n \n-def get_spontaneous_environment(*args):\n+def get_spontaneous_environment(cls, *args):\n     \"\"\"Return a new spontaneous environment.  A spontaneous environment is an\n     unnamed and unaccessible (in theory) environment that is used for\n     templates generated from a string and not from the file system.\n     \"\"\"\n+    key = (cls, args)\n     try:\n-        env = _spontaneous_environments.get(args)\n+        env = _spontaneous_environments.get(key)\n     except TypeError:\n-        return Environment(*args)\n+        return cls(*args)\n     if env is not None:\n         return env\n-    _spontaneous_environments[args] = env = Environment(*args)\n+    _spontaneous_environments[key] = env = cls(*args)\n     env.shared = True\n     return env\n \n@@ -918,6 +919,8 @@\n     StopIteration\n     \"\"\"\n \n+    environment_class = Environment\n+\n     def __new__(cls, source,\n                 block_start_string=BLOCK_START_STRING,\n                 block_end_string=BLOCK_END_STRING,\n@@ -938,6 +941,7 @@\n                 autoescape=False,\n                 enable_async=False):\n         env = get_spontaneous_environment(\n+            cls.environment_class,\n             block_start_string, block_end_string, variable_start_string,\n             variable_end_string, comment_start_string, comment_end_string,\n             line_statement_prefix, line_comment_prefix, trim_blocks,\n--- a/jinja2/nativetypes.py\n+++ b/jinja2/nativetypes.py\n@@ -212,7 +212,15 @@\n             self.outdent()\n \n \n+class NativeEnvironment(Environment):\n+    \"\"\"An environment that renders templates to native Python types.\"\"\"\n+\n+    code_generator_class = NativeCodeGenerator\n+\n+\n class NativeTemplate(Template):\n+    environment_class = NativeEnvironment\n+\n     def render(self, *args, **kwargs):\n         \"\"\"Render the template to produce a native Python type. If the\n         result is a single node, its value is returned. Otherwise, the\n@@ -231,8 +239,4 @@\n         return self.environment.handle_exception(exc_info, True)\n \n \n-class NativeEnvironment(Environment):\n-    \"\"\"An environment that renders templates to native Python types.\"\"\"\n-\n-    code_generator_class = NativeCodeGenerator\n-    template_class = NativeTemplate\n+NativeEnvironment.template_class = NativeTemplate\n"
+        },
+        "tip": "直接构造原生模板时可能错误地使用了普通环境，且环境缓存未区分环境类型。",
+        "tokens": 871,
+        "pytest": 4,
+        "submitted": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "--- a/jinja2/environment.py\n+++ b/jinja2/environment.py\n@@ -41,18 +41,19 @@\n _make_traceback = None\n \n \n-def get_spontaneous_environment(*args):\n+def get_spontaneous_environment(cls, *args):\n     \"\"\"Return a new spontaneous environment.  A spontaneous environment is an\n     unnamed and unaccessible (in theory) environment that is used for\n     templates generated from a string and not from the file system.\n     \"\"\"\n+    key = (cls,) + args\n     try:\n-        env = _spontaneous_environments.get(args)\n+        env = _spontaneous_environments.get(key)\n     except TypeError:\n-        return Environment(*args)\n+        return cls(*args)\n     if env is not None:\n         return env\n-    _spontaneous_environments[args] = env = Environment(*args)\n+    _spontaneous_environments[key] = env = cls(*args)\n     env.shared = True\n     return env\n \n@@ -918,6 +919,8 @@\n     StopIteration\n     \"\"\"\n \n+    environment_class = Environment\n+\n     def __new__(cls, source,\n                 block_start_string=BLOCK_START_STRING,\n                 block_end_string=BLOCK_END_STRING,\n@@ -938,6 +941,7 @@\n                 autoescape=False,\n                 enable_async=False):\n         env = get_spontaneous_environment(\n+            cls.environment_class,\n             block_start_string, block_end_string, variable_start_string,\n             variable_end_string, comment_start_string, comment_end_string,\n             line_statement_prefix, line_comment_prefix, trim_blocks,\n--- a/jinja2/nativetypes.py\n+++ b/jinja2/nativetypes.py\n@@ -236,3 +236,6 @@\n \n     code_generator_class = NativeCodeGenerator\n     template_class = NativeTemplate\n+\n+\n+NativeTemplate.environment_class = NativeEnvironment\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 589,
+        "pytest": 1,
+        "submitted": true,
+        "source": "3c0fabcd69a4c8c7b46c3840130d5f95618435709dbe7e92adf0c90bf8808d7e"
+      },
+      "C_tip_only": {
+        "diff": "--- a/jinja2/environment.py\n+++ b/jinja2/environment.py\n@@ -41,18 +41,19 @@\n _make_traceback = None\n \n \n-def get_spontaneous_environment(*args):\n+def get_spontaneous_environment(cls, *args):\n     \"\"\"Return a new spontaneous environment.  A spontaneous environment is an\n     unnamed and unaccessible (in theory) environment that is used for\n     templates generated from a string and not from the file system.\n     \"\"\"\n+    key = (cls,) + args\n     try:\n-        env = _spontaneous_environments.get(args)\n+        env = _spontaneous_environments.get(key)\n     except TypeError:\n-        return Environment(*args)\n+        return cls(*args)\n     if env is not None:\n         return env\n-    _spontaneous_environments[args] = env = Environment(*args)\n+    _spontaneous_environments[key] = env = cls(*args)\n     env.shared = True\n     return env\n \n@@ -918,6 +919,8 @@\n     StopIteration\n     \"\"\"\n \n+    environment_class = Environment\n+\n     def __new__(cls, source,\n                 block_start_string=BLOCK_START_STRING,\n                 block_end_string=BLOCK_END_STRING,\n@@ -938,6 +941,7 @@\n                 autoescape=False,\n                 enable_async=False):\n         env = get_spontaneous_environment(\n+            cls.environment_class,\n             block_start_string, block_end_string, variable_start_string,\n             variable_end_string, comment_start_string, comment_end_string,\n             line_statement_prefix, line_comment_prefix, trim_blocks,\n--- a/jinja2/nativetypes.py\n+++ b/jinja2/nativetypes.py\n@@ -236,3 +236,6 @@\n \n     code_generator_class = NativeCodeGenerator\n     template_class = NativeTemplate\n+\n+\n+NativeTemplate.environment_class = NativeEnvironment\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 629,
+        "pytest": 1,
+        "submitted": true,
+        "source": "3c0fabcd69a4c8c7b46c3840130d5f95618435709dbe7e92adf0c90bf8808d7e"
+      },
+      "C_fact_only": {
+        "diff": "--- a/jinja2/environment.py\n+++ b/jinja2/environment.py\n@@ -41,18 +41,19 @@\n _make_traceback = None\n \n \n-def get_spontaneous_environment(*args):\n+def get_spontaneous_environment(cls, *args):\n     \"\"\"Return a new spontaneous environment.  A spontaneous environment is an\n     unnamed and unaccessible (in theory) environment that is used for\n     templates generated from a string and not from the file system.\n     \"\"\"\n+    key = (cls, args)\n     try:\n-        env = _spontaneous_environments.get(args)\n+        env = _spontaneous_environments.get(key)\n     except TypeError:\n-        return Environment(*args)\n+        return cls(*args)\n     if env is not None:\n         return env\n-    _spontaneous_environments[args] = env = Environment(*args)\n+    _spontaneous_environments[key] = env = cls(*args)\n     env.shared = True\n     return env\n \n@@ -918,6 +919,8 @@\n     StopIteration\n     \"\"\"\n \n+    environment_class = Environment\n+\n     def __new__(cls, source,\n                 block_start_string=BLOCK_START_STRING,\n                 block_end_string=BLOCK_END_STRING,\n@@ -938,6 +941,7 @@\n                 autoescape=False,\n                 enable_async=False):\n         env = get_spontaneous_environment(\n+            cls.environment_class,\n             block_start_string, block_end_string, variable_start_string,\n             variable_end_string, comment_start_string, comment_end_string,\n             line_statement_prefix, line_comment_prefix, trim_blocks,\n--- a/jinja2/nativetypes.py\n+++ b/jinja2/nativetypes.py\n@@ -212,7 +212,15 @@\n             self.outdent()\n \n \n+class NativeEnvironment(Environment):\n+    \"\"\"An environment that renders templates to native Python types.\"\"\"\n+\n+    code_generator_class = NativeCodeGenerator\n+\n+\n class NativeTemplate(Template):\n+    environment_class = NativeEnvironment\n+\n     def render(self, *args, **kwargs):\n         \"\"\"Render the template to produce a native Python type. If the\n         result is a single node, its value is returned. Otherwise, the\n@@ -231,8 +239,4 @@\n         return self.environment.handle_exception(exc_info, True)\n \n \n-class NativeEnvironment(Environment):\n-    \"\"\"An environment that renders templates to native Python types.\"\"\"\n-\n-    code_generator_class = NativeCodeGenerator\n-    template_class = NativeTemplate\n+NativeEnvironment.template_class = NativeTemplate\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 642,
+        "pytest": 1,
+        "submitted": true,
+        "source": "3c0fabcd69a4c8c7b46c3840130d5f95618435709dbe7e92adf0c90bf8808d7e"
+      },
+      "C_both": {
+        "diff": "--- a/jinja2/environment.py\n+++ b/jinja2/environment.py\n@@ -41,18 +41,19 @@\n _make_traceback = None\n \n \n-def get_spontaneous_environment(*args):\n+def get_spontaneous_environment(cls, *args):\n     \"\"\"Return a new spontaneous environment.  A spontaneous environment is an\n     unnamed and unaccessible (in theory) environment that is used for\n     templates generated from a string and not from the file system.\n     \"\"\"\n+    key = (cls, args)\n     try:\n-        env = _spontaneous_environments.get(args)\n+        env = _spontaneous_environments.get(key)\n     except TypeError:\n-        return Environment(*args)\n+        return cls(*args)\n     if env is not None:\n         return env\n-    _spontaneous_environments[args] = env = Environment(*args)\n+    _spontaneous_environments[key] = env = cls(*args)\n     env.shared = True\n     return env\n \n@@ -918,6 +919,8 @@\n     StopIteration\n     \"\"\"\n \n+    environment_class = Environment\n+\n     def __new__(cls, source,\n                 block_start_string=BLOCK_START_STRING,\n                 block_end_string=BLOCK_END_STRING,\n@@ -938,6 +941,7 @@\n                 autoescape=False,\n                 enable_async=False):\n         env = get_spontaneous_environment(\n+            cls.environment_class,\n             block_start_string, block_end_string, variable_start_string,\n             variable_end_string, comment_start_string, comment_end_string,\n             line_statement_prefix, line_comment_prefix, trim_blocks,\n--- a/jinja2/nativetypes.py\n+++ b/jinja2/nativetypes.py\n@@ -212,7 +212,15 @@\n             self.outdent()\n \n \n+class NativeEnvironment(Environment):\n+    \"\"\"An environment that renders templates to native Python types.\"\"\"\n+\n+    code_generator_class = NativeCodeGenerator\n+\n+\n class NativeTemplate(Template):\n+    environment_class = NativeEnvironment\n+\n     def render(self, *args, **kwargs):\n         \"\"\"Render the template to produce a native Python type. If the\n         result is a single node, its value is returned. Otherwise, the\n@@ -231,8 +239,4 @@\n         return self.environment.handle_exception(exc_info, True)\n \n \n-class NativeEnvironment(Environment):\n-    \"\"\"An environment that renders templates to native Python types.\"\"\"\n-\n-    code_generator_class = NativeCodeGenerator\n-    template_class = NativeTemplate\n+NativeEnvironment.template_class = NativeTemplate\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 642,
+        "pytest": 1,
+        "submitted": true,
+        "source": "3c0fabcd69a4c8c7b46c3840130d5f95618435709dbe7e92adf0c90bf8808d7e"
+      }
+    },
+    "marshmallow-1230": {
+      "senior": {
+        "diff": "--- a/src/marshmallow/fields.py\n+++ b/src/marshmallow/fields.py\n@@ -600,7 +600,7 @@\n         errors = {}\n         for idx, each in enumerate(value):\n             try:\n-                result.append(self.container.deserialize(each))\n+                result.append(self.container.deserialize(each, **kwargs))\n             except ValidationError as error:\n                 if error.valid_data is not None:\n                     result.append(error.valid_data)\n@@ -682,7 +682,7 @@\n \n         for idx, (container, each) in enumerate(zip(self.tuple_fields, value)):\n             try:\n-                result.append(container.deserialize(each))\n+                result.append(container.deserialize(each, **kwargs))\n             except ValidationError as error:\n                 if error.valid_data is not None:\n                     result.append(error.valid_data)\n@@ -1346,7 +1346,7 @@\n             keys = {}\n             for key in value.keys():\n                 try:\n-                    keys[key] = self.key_container.deserialize(key)\n+                    keys[key] = self.key_container.deserialize(key, **kwargs)\n                 except ValidationError as error:\n                     errors[key]['key'] = error.messages\n \n@@ -1359,7 +1359,7 @@\n         else:\n             for key, val in value.items():\n                 try:\n-                    deser_val = self.value_container.deserialize(val)\n+                    deser_val = self.value_container.deserialize(val, **kwargs)\n                 except ValidationError as error:\n                     errors[key]['value'] = error.messages\n                     if error.valid_data is not None and key in keys:\n--- a/src/marshmallow/schema.py\n+++ b/src/marshmallow/schema.py\n@@ -635,7 +635,7 @@\n                     ):\n                         continue\n                 d_kwargs = {}\n-                if isinstance(field_obj, Nested):\n+                if isinstance(field_obj, (Nested, ma_fields.List, ma_fields.Tuple, ma_fields.Mapping)):\n                     # Allow partial loading of nested schemas.\n                     if partial_is_collection:\n                         prefix = field_name + '.'\n",
+        "facts": {
+          "pytest": "......................................                                   [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_2x2_pilot/tmp62msz6n3/.scratch/report.xml -\n38 passed, 1 warning in 0.05s\n",
+          "diff": "--- a/src/marshmallow/fields.py\n+++ b/src/marshmallow/fields.py\n@@ -600,7 +600,7 @@\n         errors = {}\n         for idx, each in enumerate(value):\n             try:\n-                result.append(self.container.deserialize(each))\n+                result.append(self.container.deserialize(each, **kwargs))\n             except ValidationError as error:\n                 if error.valid_data is not None:\n                     result.append(error.valid_data)\n@@ -682,7 +682,7 @@\n \n         for idx, (container, each) in enumerate(zip(self.tuple_fields, value)):\n             try:\n-                result.append(container.deserialize(each))\n+                result.append(container.deserialize(each, **kwargs))\n             except ValidationError as error:\n                 if error.valid_data is not None:\n                     result.append(error.valid_data)\n@@ -1346,7 +1346,7 @@\n             keys = {}\n             for key in value.keys():\n                 try:\n-                    keys[key] = self.key_container.deserialize(key)\n+                    keys[key] = self.key_container.deserialize(key, **kwargs)\n                 except ValidationError as error:\n                     errors[key]['key'] = error.messages\n \n@@ -1359,7 +1359,7 @@\n         else:\n             for key, val in value.items():\n                 try:\n-                    deser_val = self.value_container.deserialize(val)\n+                    deser_val = self.value_container.deserialize(val, **kwargs)\n                 except ValidationError as error:\n                     errors[key]['value'] = error.messages\n                     if error.valid_data is not None and key in keys:\n--- a/src/marshmallow/schema.py\n+++ b/src/marshmallow/schema.py\n@@ -635,7 +635,7 @@\n                     ):\n                         continue\n                 d_kwargs = {}\n-                if isinstance(field_obj, Nested):\n+                if isinstance(field_obj, (Nested, ma_fields.List, ma_fields.Tuple, ma_fields.Mapping)):\n                     # Allow partial loading of nested schemas.\n                     if partial_is_collection:\n                         prefix = field_name + '.'\n"
+        },
+        "tip": "容器字段可能在反序列化时遗漏了部分加载参数，导致内部嵌套模式仍然校验缺失的必填字段。",
+        "tokens": 799,
+        "pytest": 4,
+        "submitted": true,
+        "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "C_fact_off": {
+        "diff": "--- a/src/marshmallow/fields.py\n+++ b/src/marshmallow/fields.py\n@@ -600,7 +600,7 @@\n         errors = {}\n         for idx, each in enumerate(value):\n             try:\n-                result.append(self.container.deserialize(each))\n+                result.append(self.container.deserialize(each, **kwargs))\n             except ValidationError as error:\n                 if error.valid_data is not None:\n                     result.append(error.valid_data)\n@@ -682,7 +682,7 @@\n \n         for idx, (container, each) in enumerate(zip(self.tuple_fields, value)):\n             try:\n-                result.append(container.deserialize(each))\n+                result.append(container.deserialize(each, **kwargs))\n             except ValidationError as error:\n                 if error.valid_data is not None:\n                     result.append(error.valid_data)\n@@ -1346,7 +1346,7 @@\n             keys = {}\n             for key in value.keys():\n                 try:\n-                    keys[key] = self.key_container.deserialize(key)\n+                    keys[key] = self.key_container.deserialize(key, **kwargs)\n                 except ValidationError as error:\n                     errors[key]['key'] = error.messages\n \n@@ -1359,7 +1359,7 @@\n         else:\n             for key, val in value.items():\n                 try:\n-                    deser_val = self.value_container.deserialize(val)\n+                    deser_val = self.value_container.deserialize(val, **kwargs)\n                 except ValidationError as error:\n                     errors[key]['value'] = error.messages\n                     if error.valid_data is not None and key in keys:\n--- a/src/marshmallow/schema.py\n+++ b/src/marshmallow/schema.py\n@@ -635,7 +635,7 @@\n                     ):\n                         continue\n                 d_kwargs = {}\n-                if isinstance(field_obj, Nested):\n+                if isinstance(field_obj, (Nested, ma_fields.List, ma_fields.Tuple, ma_fields.Mapping)):\n                     # Allow partial loading of nested schemas.\n                     if partial_is_collection:\n                         prefix = field_name + '.'\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 648,
+        "pytest": 1,
+        "submitted": true,
+        "source": "12553d62c71dab2c1427f76eb7aa3e7a31f3159be87667872fae5b8fa64f0a87"
+      },
+      "C_tip_only": {
+        "diff": "--- a/src/marshmallow/fields.py\n+++ b/src/marshmallow/fields.py\n@@ -600,7 +600,7 @@\n         errors = {}\n         for idx, each in enumerate(value):\n             try:\n-                result.append(self.container.deserialize(each))\n+                result.append(self.container.deserialize(each, **kwargs))\n             except ValidationError as error:\n                 if error.valid_data is not None:\n                     result.append(error.valid_data)\n@@ -682,7 +682,7 @@\n \n         for idx, (container, each) in enumerate(zip(self.tuple_fields, value)):\n             try:\n-                result.append(container.deserialize(each))\n+                result.append(container.deserialize(each, **kwargs))\n             except ValidationError as error:\n                 if error.valid_data is not None:\n                     result.append(error.valid_data)\n@@ -1346,7 +1346,7 @@\n             keys = {}\n             for key in value.keys():\n                 try:\n-                    keys[key] = self.key_container.deserialize(key)\n+                    keys[key] = self.key_container.deserialize(key, **kwargs)\n                 except ValidationError as error:\n                     errors[key]['key'] = error.messages\n \n@@ -1359,7 +1359,7 @@\n         else:\n             for key, val in value.items():\n                 try:\n-                    deser_val = self.value_container.deserialize(val)\n+                    deser_val = self.value_container.deserialize(val, **kwargs)\n                 except ValidationError as error:\n                     errors[key]['value'] = error.messages\n                     if error.valid_data is not None and key in keys:\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 425,
+        "pytest": 1,
+        "submitted": true,
+        "source": "12553d62c71dab2c1427f76eb7aa3e7a31f3159be87667872fae5b8fa64f0a87"
+      },
+      "C_fact_only": {
+        "diff": "--- a/src/marshmallow/fields.py\n+++ b/src/marshmallow/fields.py\n@@ -600,7 +600,7 @@\n         errors = {}\n         for idx, each in enumerate(value):\n             try:\n-                result.append(self.container.deserialize(each))\n+                result.append(self.container.deserialize(each, **kwargs))\n             except ValidationError as error:\n                 if error.valid_data is not None:\n                     result.append(error.valid_data)\n@@ -682,7 +682,7 @@\n \n         for idx, (container, each) in enumerate(zip(self.tuple_fields, value)):\n             try:\n-                result.append(container.deserialize(each))\n+                result.append(container.deserialize(each, **kwargs))\n             except ValidationError as error:\n                 if error.valid_data is not None:\n                     result.append(error.valid_data)\n@@ -1346,7 +1346,7 @@\n             keys = {}\n             for key in value.keys():\n                 try:\n-                    keys[key] = self.key_container.deserialize(key)\n+                    keys[key] = self.key_container.deserialize(key, **kwargs)\n                 except ValidationError as error:\n                     errors[key]['key'] = error.messages\n \n@@ -1359,7 +1359,7 @@\n         else:\n             for key, val in value.items():\n                 try:\n-                    deser_val = self.value_container.deserialize(val)\n+                    deser_val = self.value_container.deserialize(val, **kwargs)\n                 except ValidationError as error:\n                     errors[key]['value'] = error.messages\n                     if error.valid_data is not None and key in keys:\n--- a/src/marshmallow/schema.py\n+++ b/src/marshmallow/schema.py\n@@ -635,7 +635,7 @@\n                     ):\n                         continue\n                 d_kwargs = {}\n-                if isinstance(field_obj, Nested):\n+                if isinstance(field_obj, (Nested, ma_fields.List, ma_fields.Tuple, ma_fields.Mapping)):\n                     # Allow partial loading of nested schemas.\n                     if partial_is_collection:\n                         prefix = field_name + '.'\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 551,
+        "pytest": 1,
+        "submitted": true,
+        "source": "12553d62c71dab2c1427f76eb7aa3e7a31f3159be87667872fae5b8fa64f0a87"
+      },
+      "C_both": {
+        "diff": "--- a/src/marshmallow/fields.py\n+++ b/src/marshmallow/fields.py\n@@ -600,7 +600,7 @@\n         errors = {}\n         for idx, each in enumerate(value):\n             try:\n-                result.append(self.container.deserialize(each))\n+                result.append(self.container.deserialize(each, **kwargs))\n             except ValidationError as error:\n                 if error.valid_data is not None:\n                     result.append(error.valid_data)\n@@ -682,7 +682,7 @@\n \n         for idx, (container, each) in enumerate(zip(self.tuple_fields, value)):\n             try:\n-                result.append(container.deserialize(each))\n+                result.append(container.deserialize(each, **kwargs))\n             except ValidationError as error:\n                 if error.valid_data is not None:\n                     result.append(error.valid_data)\n@@ -1346,7 +1346,7 @@\n             keys = {}\n             for key in value.keys():\n                 try:\n-                    keys[key] = self.key_container.deserialize(key)\n+                    keys[key] = self.key_container.deserialize(key, **kwargs)\n                 except ValidationError as error:\n                     errors[key]['key'] = error.messages\n \n@@ -1359,7 +1359,7 @@\n         else:\n             for key, val in value.items():\n                 try:\n-                    deser_val = self.value_container.deserialize(val)\n+                    deser_val = self.value_container.deserialize(val, **kwargs)\n                 except ValidationError as error:\n                     errors[key]['value'] = error.messages\n                     if error.valid_data is not None and key in keys:\n--- a/src/marshmallow/schema.py\n+++ b/src/marshmallow/schema.py\n@@ -635,7 +635,7 @@\n                     ):\n                         continue\n                 d_kwargs = {}\n-                if isinstance(field_obj, Nested):\n+                if isinstance(field_obj, (Nested, ma_fields.List, ma_fields.Tuple, ma_fields.Mapping)):\n                     # Allow partial loading of nested schemas.\n                     if partial_is_collection:\n                         prefix = field_name + '.'\n",
+        "facts": {},
+        "tip": "",
+        "tokens": 511,
+        "pytest": 1,
+        "submitted": true,
+        "source": "12553d62c71dab2c1427f76eb7aa3e7a31f3159be87667872fae5b8fa64f0a87"
+      }
+    }
+  },
+  "sha256": "bfeee143d9a652bfaad1bcceec07fcf2cde07bdc084ce570cff4e850fa51aeaa",
+  "pool": "5520122e1abf3d4d1ea7b4db99bfaf18e071ab11e7d50e1034ea8838d286b31e"
+}

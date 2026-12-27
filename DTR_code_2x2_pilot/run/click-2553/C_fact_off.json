@@ -1,0 +1,9 @@
+{
+  "diff": "--- a/src/click/utils.py\n+++ b/src/click/utils.py\n@@ -414,7 +414,12 @@\n     if shorten:\n         filename = os.path.basename(filename)\n \n-    return os.fsdecode(filename)\n+    filename = os.fspath(filename)\n+\n+    if isinstance(filename, bytes):\n+        return filename.decode(get_filesystem_encoding(), \"replace\")\n+\n+    return filename.encode(\"utf-8\", \"surrogateescape\").decode(\"utf-8\", \"replace\")\n \n \n def get_app_dir(app_name: str, roaming: bool = True, force_posix: bool = False) -> str:\n",
+  "facts": {},
+  "tip": "",
+  "tokens": 238,
+  "pytest": 1,
+  "submitted": true,
+  "source": "3d5c5b8da07e3c7d10c0d2b392a8f60c6aa5f0eb0db1950cff6c40baf81df99e"
+}

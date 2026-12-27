@@ -1,0 +1,9 @@
+{
+  "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -2510,11 +2510,13 @@\n         self.is_flag: bool = is_flag\n         self.flag_value: t.Any = flag_value\n \n-        if self.is_flag and isinstance(self.flag_value, bool) and type in [None, bool]:\n-            self.type: \"ParamType\" = BOOL\n-            self.is_bool_flag = True\n-        else:\n-            self.is_bool_flag = False\n+        if self.is_flag and type is None:\n+            if isinstance(self.flag_value, bool):\n+                self.type = BOOL\n+            else:\n+                self.type = convert_type(None, self.flag_value)\n+\n+        self.is_bool_flag = self.is_flag and self.type is BOOL\n \n         # Counting\n         self.count = count\n",
+  "facts": {},
+  "tip": "",
+  "tokens": 184,
+  "pytest": 1,
+  "submitted": true,
+  "source": "98e4fed8e85d7dd3ddc84cbe4616e4f415d87bc869b71a0b765351e22ebf9d85"
+}

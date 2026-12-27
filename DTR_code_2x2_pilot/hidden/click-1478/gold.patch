@@ -1,0 +1,38 @@
+diff --git a/click/core.py b/click/core.py
+index a4351e87..95c07b01 100644
+--- a/click/core.py
++++ b/click/core.py
+@@ -945,8 +945,7 @@ class Command(BaseCommand):
+         for param in self.get_params(ctx):
+             rv = param.get_help_record(ctx)
+             if rv is not None:
+-                part_a, part_b = rv
+-                opts.append((part_a, part_b.replace('\n', ' ')))
++                opts.append(rv)
+ 
+         if opts:
+             with formatter.section('Options'):
+diff --git a/click/formatting.py b/click/formatting.py
+index a3d6a4d3..79aa5f11 100644
+--- a/click/formatting.py
++++ b/click/formatting.py
+@@ -198,12 +198,14 @@ class HelpFormatter(object):
+                 self.write(' ' * (first_col + self.current_indent))
+ 
+             text_width = max(self.width - first_col - 2, 10)
+-            lines = iter(wrap_text(second, text_width).splitlines())
++            wrapped_text = wrap_text(second, text_width, preserve_paragraphs=True)
++            lines = wrapped_text.splitlines()
++
+             if lines:
+-                self.write(next(lines) + '\n')
+-                for line in lines:
+-                    self.write('%*s%s\n' % (
+-                        first_col + self.current_indent, '', line))
++                self.write(lines[0] + '\n')
++
++                for line in lines[1:]:
++                    self.write('%*s%s\n' % (first_col + self.current_indent, '', line))
+             else:
+                 self.write('\n')
+ 

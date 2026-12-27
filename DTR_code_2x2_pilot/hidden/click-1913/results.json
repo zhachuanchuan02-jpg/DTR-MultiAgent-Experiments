@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.2891,
+    "out": ".............................................x...............            [100%]\n60 passed, 1 xfailed in 0.10s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.233,
+    "out": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_type_from_flag_value ___________________________\ntests/test_options.py:763: in test_type_from_flag_value\n    assert param.type is click.INT\nE   assert STRING is INT\nE    +  where STRING = <Option x>.type\nE    +  and   INT = click.INT\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_type_from_flag_value - assert STRING is INT\n1 failed, 82 deselected in 0.04s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.2193,
+    "out": ".                                                                        [100%]\n1 passed, 82 deselected in 0.03s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.2877,
+    "out": ".............................................x...............            [100%]\n60 passed, 1 xfailed in 0.10s\n"
+  }
+}

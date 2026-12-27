@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.3431,
+    "out": "..................................................................       [100%]\n66 passed, 1 warning in 0.13s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.2239,
+    "out": "F.F                                                                      [100%]\n=================================== FAILURES ===================================\n_____________________ TestImports.test_import_with_globals _____________________\ntests/test_imports.py:112: in test_import_with_globals\n    assert tmpl.render() == \"foo: bar\"\nE   AssertionError: assert 'foo: ' == 'foo: bar'\nE     \nE     - foo: bar\nE     ?      ---\nE     + foo:\n__________________ TestImports.test_from_import_with_globals ___________________\ntests/test_imports.py:140: in test_from_import_with_globals\n    assert tmpl.render() == \"foo: bar\"\nE   AssertionError: assert 'foo: ' == 'foo: bar'\nE     \nE     - foo: bar\nE     ?      ---\nE     + foo:\n=========================== short test summary info ============================\nFAILED tests/test_imports.py::TestImports::test_import_with_globals - Asserti...\nFAILED tests/test_imports.py::TestImports::test_from_import_with_globals - As...\n2 failed, 1 passed, 12 deselected, 1 warning in 0.02s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.2085,
+    "out": "...                                                                      [100%]\n3 passed, 12 deselected, 1 warning in 0.01s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.3347,
+    "out": "..................................................................       [100%]\n66 passed, 1 warning in 0.13s\n"
+  }
+}

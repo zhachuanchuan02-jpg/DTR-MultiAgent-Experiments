@@ -1,0 +1,12 @@
+{
+  "diff": "--- a/src/click/utils.py\n+++ b/src/click/utils.py\n@@ -414,7 +414,12 @@\n     if shorten:\n         filename = os.path.basename(filename)\n \n-    return os.fsdecode(filename)\n+    filename = os.fspath(filename)\n+\n+    if isinstance(filename, bytes):\n+        return filename.decode(sys.getfilesystemencoding(), \"replace\")\n+\n+    return filename.encode(\"utf-8\", \"surrogateescape\").decode(\"utf-8\", \"replace\")\n \n \n def get_app_dir(app_name: str, roaming: bool = True, force_posix: bool = False) -> str:\n",
+  "facts": {
+    "pytest": ".......................................................................x [ 94%]\n....                                                                     [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_2x2_pilot/tmpykh9zi84/.scratch/report.xml -\n75 passed, 1 xfailed in 0.10s\n",
+    "diff": "--- a/src/click/utils.py\n+++ b/src/click/utils.py\n@@ -414,7 +414,12 @@\n     if shorten:\n         filename = os.path.basename(filename)\n \n-    return os.fsdecode(filename)\n+    filename = os.fspath(filename)\n+\n+    if isinstance(filename, bytes):\n+        return filename.decode(sys.getfilesystemencoding(), \"replace\")\n+\n+    return filename.encode(\"utf-8\", \"surrogateescape\").decode(\"utf-8\", \"replace\")\n \n \n def get_app_dir(app_name: str, roaming: bool = True, force_posix: bool = False) -> str:\n"
+  },
+  "tip": "文件名解码时可能保留了无法显示的代理字符，应将无效字节替换为可显示的替代字符。",
+  "tokens": 290,
+  "pytest": 4,
+  "submitted": true,
+  "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+}

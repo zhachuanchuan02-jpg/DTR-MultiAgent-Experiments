@@ -1,0 +1,9 @@
+{
+  "diff": "--- a/src/click/formatting.py\n+++ b/src/click/formatting.py\n@@ -67,6 +67,7 @@\n         initial_indent=initial_indent,\n         subsequent_indent=subsequent_indent,\n         replace_whitespace=False,\n+        break_on_hyphens=False,\n     )\n     if not preserve_paragraphs:\n         return wrapper.fill(text)\n",
+  "facts": {},
+  "tip": "",
+  "tokens": 389,
+  "pytest": 1,
+  "submitted": true,
+  "source": "88bc210eef34f71790786863134a42d6648a5d2f71a73a198ffe0ba08e167017"
+}

@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.3173,
+    "out": "..................................................................s      [100%]\n66 passed, 1 skipped, 10 warnings in 0.12s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.2397,
+    "out": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________ TestExtendedAPI.test_get_template_undefined __________________\ntests/test_api.py:137: in test_get_template_undefined\n    env.get_template(t)\njinja2/environment.py:807: in get_template\n    return self._load_template(name, self.make_globals(globals))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\njinja2/environment.py:781: in _load_template\n    template = self.loader.load(self, name, globals)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\njinja2/loaders.py:115: in load\n    source, filename, uptodate = self.get_source(environment, name)\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\njinja2/loaders.py:369: in get_source\n    raise TemplateNotFound(template)\nE   jinja2.exceptions.TemplateNotFound: <exception str() failed>\n=========================== short test summary info ============================\nFAILED tests/test_api.py::TestExtendedAPI::test_get_template_undefined - jinj...\n1 failed, 32 deselected, 1 warning in 0.04s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.2223,
+    "out": ".                                                                        [100%]\n1 passed, 32 deselected, 1 warning in 0.03s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.3204,
+    "out": "..................................................................s      [100%]\n66 passed, 1 skipped, 10 warnings in 0.12s\n"
+  }
+}

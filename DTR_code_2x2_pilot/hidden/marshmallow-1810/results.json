@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.4362,
+    "out": "........................................................................ [ 18%]\n........................................................................ [ 36%]\n........................................................................ [ 54%]\n........................................................................ [ 73%]\n........................................................................ [ 91%]\n.................................                                        [100%]\n393 passed, 1 warning in 0.22s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.2476,
+    "out": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________ TestParentAndName.test_field_named_parent_has_root ______________\ntests/test_fields.py:196: in test_field_named_parent_has_root\n    assert schema.fields[\"parent\"].root == schema\nE   AssertionError: assert None == <MySchema(many=False)>\nE    +  where None = <fields.Field(default=<marshmallow.missing>, attribute=None, validate=None, required=False, load_only=False, dump_only...equired': 'Missing data for required field.', 'null': 'Field may not be null.', 'validator_failed': 'Invalid value.'})>.root\n=========================== short test summary info ============================\nFAILED tests/test_fields.py::TestParentAndName::test_field_named_parent_has_root\n1 failed, 111 deselected, 1 warning in 0.04s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.2283,
+    "out": ".                                                                        [100%]\n1 passed, 111 deselected, 1 warning in 0.03s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.4303,
+    "out": "........................................................................ [ 18%]\n........................................................................ [ 36%]\n........................................................................ [ 54%]\n........................................................................ [ 73%]\n........................................................................ [ 91%]\n.................................                                        [100%]\n393 passed, 1 warning in 0.22s\n"
+  }
+}

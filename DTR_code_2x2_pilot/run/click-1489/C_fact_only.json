@@ -1,0 +1,9 @@
+{
+  "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -24,6 +24,7 @@\n from .exceptions import ClickException\n from .exceptions import Exit\n from .exceptions import MissingParameter\n+from .exceptions import NoArgsIsHelpError\n from .exceptions import UsageError\n from .formatting import HelpFormatter\n from .formatting import join_options\n@@ -1156,8 +1157,7 @@\n \n     def parse_args(self, ctx: Context, args: list[str]) -> list[str]:\n         if not args and self.no_args_is_help and not ctx.resilient_parsing:\n-            echo(ctx.get_help(), color=ctx.color)\n-            ctx.exit()\n+            raise NoArgsIsHelpError(ctx)\n \n         parser = self.make_parser(ctx)\n         opts, args, param_order = parser.parse_args(args=args)\n@@ -1746,10 +1746,6 @@\n                     formatter.write_dl(rows)\n \n     def parse_args(self, ctx: Context, args: list[str]) -> list[str]:\n-        if not args and self.no_args_is_help and not ctx.resilient_parsing:\n-            echo(ctx.get_help(), color=ctx.color)\n-            ctx.exit()\n-\n         rest = super().parse_args(ctx, args)\n \n         if self.chain:\n--- a/src/click/exceptions.py\n+++ b/src/click/exceptions.py\n@@ -84,6 +84,16 @@\n         )\n \n \n+class NoArgsIsHelpError(UsageError):\n+    def __init__(self, ctx: Context) -> None:\n+        super().__init__(ctx.get_help(), ctx=ctx)\n+\n+    def show(self, file: t.IO[t.Any] | None = None) -> None:\n+        if file is None:\n+            file = get_text_stderr()\n+        echo(self.format_message(), file=file, color=self.ctx.color if self.ctx else None)\n+\n+\n class BadParameter(UsageError):\n     \"\"\"An exception that formats out a standardized error message for a\n     bad parameter.  This is useful when thrown from a callback or type as\n",
+  "facts": {},
+  "tip": "",
+  "tokens": 557,
+  "pytest": 1,
+  "submitted": true,
+  "source": "571920163d9391030a6f09c5b59218ce195e881f806b66aa7d0a6066eaf642c7"
+}

@@ -1,0 +1,22 @@
+{
+  "old": {
+    "rc": 0,
+    "s": 0.3732,
+    "out": "........................................................................ [ 54%]\n............................................................x            [100%]\n132 passed, 1 xfailed in 0.13s\n"
+  },
+  "base": {
+    "rc": 1,
+    "s": 0.2359,
+    "out": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n______________ test_wrap_text_keeps_words_whole[hyphenated-word] _______________\ntests/test_formatting.py:527: in test_wrap_text_keeps_words_whole\n    assert click.formatting.wrap_text(text, width).splitlines() == expected\nE   AssertionError: assert ['Add --avoid...untry roads.'] == ['Add', '--av...ry', 'roads.']\nE     \nE     At index 0 diff: 'Add --avoid-' != 'Add'\nE     Right contains one more item: 'roads.'\nE     Use -v to get more diff\n_________________ test_wrap_text_keeps_words_whole[long-word] __________________\ntests/test_formatting.py:527: in test_wrap_text_keeps_words_whole\n    assert click.formatting.wrap_text(text, width).splitlines() == expected\nE   AssertionError: assert ['Visit Llan'...in', 'Wales.'] == ['Visit', 'Ll..., 'in Wales.']\nE     \nE     At index 0 diff: 'Visit Llan' != 'Visit'\nE     Left contains one more item: 'Wales.'\nE     Use -v to get more diff\n______________ test_wrap_text_keeps_words_whole[styled-long-word] ______________\ntests/test_formatting.py:527: in test_wrap_text_keeps_words_whole\n    assert click.formatting.wrap_text(text, width).splitlines() == expected\nE   AssertionError: assert ['Visit \\x1b[...in', 'Wales.'] == ['Visit', '\\x..., 'in Wales.']\nE     \nE     At index 0 diff: 'Visit \\x1b[31mLlan' != 'Visit'\nE     Left contains one more item: 'Wales.'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_formatting.py::test_wrap_text_keeps_words_whole[hyphenated-word]\nFAILED tests/test_formatting.py::test_wrap_text_keeps_words_whole[long-word]\nFAILED tests/test_formatting.py::test_wrap_text_keeps_words_whole[styled-long-word]\n3 failed, 212 deselected in 0.05s\n"
+  },
+  "gold": {
+    "rc": 0,
+    "s": 0.2226,
+    "out": "...                                                                      [100%]\n3 passed, 212 deselected in 0.03s\n"
+  },
+  "fixed_old": {
+    "rc": 0,
+    "s": 0.3231,
+    "out": "........................................................................ [ 54%]\n............................................................x            [100%]\n132 passed, 1 xfailed in 0.13s\n"
+  }
+}
