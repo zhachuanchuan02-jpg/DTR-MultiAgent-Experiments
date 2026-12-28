@@ -1,0 +1,391 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Italian navigator sailed for England explored eastern coast\"}",
+      "usage": {
+        "prompt_tokens": 288,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 336
+      },
+      "seconds": 1.076833249999936,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0413",
+            "score": 16.764429093531987
+          },
+          {
+            "doc_id": "D0318",
+            "score": 14.763159723508803
+          },
+          {
+            "doc_id": "D0380",
+            "score": 12.510628115585877
+          },
+          {
+            "doc_id": "D0480",
+            "score": 11.833941220652214
+          },
+          {
+            "doc_id": "D0344",
+            "score": 11.742150584016915
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eduardo Cuervo birthplace\"}",
+      "usage": {
+        "prompt_tokens": 435,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 462
+      },
+      "seconds": 2.239041499999985,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0264",
+            "score": 15.45090334592546
+          },
+          {
+            "doc_id": "D0166",
+            "score": 5.741329639929991
+          },
+          {
+            "doc_id": "D0516",
+            "score": 5.132046176912318
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0002",
+            "score": 0.0
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0264\"}",
+      "usage": {
+        "prompt_tokens": 573,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 570
+      },
+      "seconds": 1.599899708999942,
+      "result": {
+        "ok": true,
+        "doc_id": "D0264",
+        "text": "Eduardo Cuervo (born August 2, 1977 in Guadalajara, Jalisco) is a Mexican actor. Best known for his participation in various telenovelas produced by Televisa, such as Abrázame muy fuerte, Amigas y Rivales, and Mujer de Madera.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Guadalajara Jalisco eastern coast continent\"}",
+      "usage": {
+        "prompt_tokens": 703,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 682
+      },
+      "seconds": 1.2254761250000001,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0264",
+            "score": 14.343986064107058
+          },
+          {
+            "doc_id": "D0368",
+            "score": 10.38281364424967
+          },
+          {
+            "doc_id": "D0123",
+            "score": 8.880083436246466
+          },
+          {
+            "doc_id": "D0139",
+            "score": 8.848479899634508
+          },
+          {
+            "doc_id": "D0344",
+            "score": 8.767330678303178
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0368\"}",
+      "usage": {
+        "prompt_tokens": 852,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 804
+      },
+      "seconds": 1.1392545420000033,
+      "result": {
+        "ok": true,
+        "doc_id": "D0368",
+        "text": "Wilkins Runway is a single runway aerodrome operated by Australia, located on upper glacier of the ice sheet Preston Heath, Budd Coast, Wilkes Land, on the continent of Antarctica, but southeast of the actual coast. It is named after Sir Hubert Wilkins, a pioneer of Antarctic aviation and exploration.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sebastian Cabot son explorer\"}",
+      "usage": {
+        "prompt_tokens": 974,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 938
+      },
+      "seconds": 1.201469999999972,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0160",
+            "score": 29.71059340383519
+          },
+          {
+            "doc_id": "D0318",
+            "score": 11.618109692516255
+          },
+          {
+            "doc_id": "D0380",
+            "score": 9.197738379064765
+          },
+          {
+            "doc_id": "D0266",
+            "score": 7.439436631440699
+          },
+          {
+            "doc_id": "D0360",
+            "score": 7.10347596761561
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0160\"}",
+      "usage": {
+        "prompt_tokens": 1120,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1054
+      },
+      "seconds": 1.5026193329999842,
+      "result": {
+        "ok": true,
+        "doc_id": "D0160",
+        "text": "Sebastian Cabot (Italian and , ; , \"Gaboto\" or \"Cabot\"; 1474 – December 1557) was an Italian explorer, likely born in the Venetian Republic. He was the son of Italian explorer John Cabot (Giovanni Caboto) and his Venetian wife Mattea.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Sebastian Cabot\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1246,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1169
+      },
+      "seconds": 1.9141647919999514,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"John Cabot Venetian Mattea son explorer\"}",
+      "usage": {
+        "prompt_tokens": 1319,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1243
+      },
+      "seconds": 1.6253541659999655,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0160",
+            "score": 42.59089400326859
+          },
+          {
+            "doc_id": "D0318",
+            "score": 19.6145624989469
+          },
+          {
+            "doc_id": "D0380",
+            "score": 12.379895172054098
+          },
+          {
+            "doc_id": "D0001",
+            "score": 11.577069598336214
+          },
+          {
+            "doc_id": "D0266",
+            "score": 10.238556343883651
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0318\"}",
+      "usage": {
+        "prompt_tokens": 1466,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1363
+      },
+      "seconds": 1.278902665999908,
+      "result": {
+        "ok": true,
+        "doc_id": "D0318",
+        "text": "John Cabot (Italian: Giovanni Caboto; c. 1450 -- c. 1500) was a Venetian navigator and explorer whose 1497 discovery of the coast of North America under the commission of Henry VII of England was the first European exploration of coastal North America since the Norse visits to Vinland in the eleventh century. To mark the celebration of the 500th anniversary of Cabot's expedition, both the Canadian and British governments elected Cape Bonavista, Newfoundland, as representing Cabot's first landing site. However, alternative locations have also been proposed.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0380\"}",
+      "usage": {
+        "prompt_tokens": 1643,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1571
+      },
+      "seconds": 1.5297923749999427,
+      "result": {
+        "ok": true,
+        "doc_id": "D0380",
+        "text": "Italian navigator and explorer Giovanni Caboto (known in English as John Cabot) is credited with the discovery of continental North America on June 24, 1497, under the commission of Henry VII of England. Though the exact location of his discovery remains disputed, the Canadian and United Kingdom governments' official position is that he landed on the island of Newfoundland. The English presence through Giovanni Caboto was signaled in Juan de la Cosa's map of 1500.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Sebastian Cabot\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1798,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1752
+      },
+      "seconds": 1.0997221250000848,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 0,
+          "rounds": 4
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0264",
+    "D0368",
+    "D0160",
+    "D0318",
+    "D0380"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 5,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 12417,
+    "experiment_input_tokens": 11944,
+    "completion_tokens": 197,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 17.453429667000023,
+  "status": "submitted",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "Sebastian Cabot",
+  "compliant": false,
+  "identity": "b7ad62f00adeb7ad02504003422004fcbd8a44d59f497fcefafc2e96ba7ac863",
+  "complete": true,
+  "qid": "4hop1__341777_508773_85832_745702",
+  "parent": "958dec699a56b86c03e7dbd4fb7b4dbe8a882556ac856874545de06284dfcfac",
+  "sha256": "7dd102805a71fa08c8c0dee569b92f4f045d4533f80b509018a0ac9c87d72d30"
+}

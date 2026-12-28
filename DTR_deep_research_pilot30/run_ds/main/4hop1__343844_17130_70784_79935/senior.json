@@ -1,0 +1,495 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Urim country region Persian Gulf\"}",
+      "usage": {
+        "prompt_tokens": 260,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 302
+      },
+      "seconds": 1.4252809170000091,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 16.154762812848546
+          },
+          {
+            "doc_id": "D0355",
+            "score": 11.840691905094136
+          },
+          {
+            "doc_id": "D0334",
+            "score": 11.361444482280927
+          },
+          {
+            "doc_id": "D0551",
+            "score": 10.140886255361192
+          },
+          {
+            "doc_id": "D0150",
+            "score": 9.847576174717519
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Urim country region Persian Gulf\"}",
+      "usage": {
+        "prompt_tokens": 404,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 420
+      },
+      "seconds": 1.2796389590000103,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 16.154762812848546
+          },
+          {
+            "doc_id": "D0355",
+            "score": 11.840691905094136
+          },
+          {
+            "doc_id": "D0334",
+            "score": 11.361444482280927
+          },
+          {
+            "doc_id": "D0551",
+            "score": 10.140886255361192
+          },
+          {
+            "doc_id": "D0150",
+            "score": 9.847576174717519
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0009\"}",
+      "usage": {
+        "prompt_tokens": 549,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 539
+      },
+      "seconds": 1.4590012080000179,
+      "result": {
+        "ok": true,
+        "doc_id": "D0009",
+        "text": "Ur (Sumerian: Urim; Sumerian Cuneiform: 𒋀𒀕𒆠 URIM or 𒋀𒀊𒆠 URIM; Akkadian: Uru; Arabic: أور ‎ ‎) was an important Sumerian city - state in ancient Mesopotamia, located at the site of modern Tell el - Muqayyar (Arabic: تل المقير ‎ ‎) in south Iraq's Dhi Qar Governorate. Although Ur was once a coastal city near the mouth of the Euphrates on the Persian Gulf, the coastline has shifted and the city is now well inland, on the south bank of the Euphrates, 16 kilometres (9.9 mi) from Nasiriyah in modern - day Iraq.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ur Iraq Dhi Qar governorate north region created\"}",
+      "usage": {
+        "prompt_tokens": 778,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 732
+      },
+      "seconds": 2.1836903330000155,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 31.79924222335188
+          },
+          {
+            "doc_id": "D0392",
+            "score": 12.094622102962953
+          },
+          {
+            "doc_id": "D0085",
+            "score": 10.393169357293655
+          },
+          {
+            "doc_id": "D0033",
+            "score": 10.152868301940035
+          },
+          {
+            "doc_id": "D0470",
+            "score": 7.248292899127482
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0392\"}",
+      "usage": {
+        "prompt_tokens": 928,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 856
+      },
+      "seconds": 1.0280857079999919,
+      "result": {
+        "ok": true,
+        "doc_id": "D0392",
+        "text": "The Amman Governorate has the largest population of the 12 governorates of Jordan. It borders Zarqa Governorate to the north and north east, the governorates of Balqa and Madaba to the west, Karak and Ma'an governorates to the south. It also shares an international border with Saudi Arabia from the east.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dhi Qar Governorate Iraq created history\"}",
+      "usage": {
+        "prompt_tokens": 1056,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 990
+      },
+      "seconds": 1.6033188750000136,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 23.380570714210297
+          },
+          {
+            "doc_id": "D0085",
+            "score": 10.393169357293655
+          },
+          {
+            "doc_id": "D0392",
+            "score": 8.693935599802176
+          },
+          {
+            "doc_id": "D0033",
+            "score": 8.171849071334709
+          },
+          {
+            "doc_id": "D0001",
+            "score": 6.024813205341832
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dhi Qar Governorate established 1976\"}",
+      "usage": {
+        "prompt_tokens": 1204,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1111
+      },
+      "seconds": 1.1696935420000045,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 16.811604300404042
+          },
+          {
+            "doc_id": "D0085",
+            "score": 10.393169357293655
+          },
+          {
+            "doc_id": "D0392",
+            "score": 8.693935599802176
+          },
+          {
+            "doc_id": "D0071",
+            "score": 6.3014300489376485
+          },
+          {
+            "doc_id": "D0051",
+            "score": 6.2417380517398575
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0085\"}",
+      "usage": {
+        "prompt_tokens": 1355,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1230
+      },
+      "seconds": 1.400718041999994,
+      "result": {
+        "ok": true,
+        "doc_id": "D0085",
+        "text": "Zarqa Governorate (Arabic \"محافظة الزرقاء\" \"Muħāfazat az-Zarqāʔ\", local dialects \"ez-Zergā\" or \"ez-Zer'a\") is the third largest governorate in Jordan by population. The capital of Zarqa governorate is Zarqa City, which is the largest city in the governorate. It is located east of the Jordanian capital Amman. The second largest city in the governorate is Russeifa.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dhi Qar Governorate established date\"}",
+      "usage": {
+        "prompt_tokens": 1517,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1384
+      },
+      "seconds": 1.0222119999999677,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 16.811604300404042
+          },
+          {
+            "doc_id": "D0085",
+            "score": 10.393169357293655
+          },
+          {
+            "doc_id": "D0392",
+            "score": 8.693935599802176
+          },
+          {
+            "doc_id": "D0161",
+            "score": 7.439436631440699
+          },
+          {
+            "doc_id": "D0358",
+            "score": 5.308607496420737
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0161\"}",
+      "usage": {
+        "prompt_tokens": 1664,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1504
+      },
+      "seconds": 1.441524209000022,
+      "result": {
+        "ok": true,
+        "doc_id": "D0161",
+        "text": "The National Car Test (the NCT) was introduced in 2000, since when all cars four years and older must undergo an NCT. The NCT due date is calculated by reference to the date of first registration of the car, with tests due every two years for cars younger than 10 years. Annual Testing was introduced in June 2011 and is now a legal requirement for vehicles that present for their 10th anniversary test and each subsequent test. Vehicles can be inspected up to 90 days in advance of the anniversary of the registration date. The waiting lists have proven to be long, with the 'priority list' taking in excess of a month.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0033\"}",
+      "usage": {
+        "prompt_tokens": 1856,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1728
+      },
+      "seconds": 1.3939277089999678,
+      "result": {
+        "ok": true,
+        "doc_id": "D0033",
+        "text": "The Persian Gulf War was a conflict between Iraq and a coalition force of 34 nations led by the United States. The lead up to the war began with the Iraqi invasion of Kuwait in August 1990 which was met with immediate economic sanctions by the United Nations against Iraq. The coalition commenced hostilities in January 1991, resulting in a decisive victory for the U.S. led coalition forces, which drove Iraqi forces out of Kuwait with minimal coalition deaths. Despite the low death toll, over 180,000 US veterans would later be classified as \"permanently disabled\" according to the US Department of Veterans Affairs (see Gulf War Syndrome). The main battles were aerial and ground combat within Iraq, Kuwait and bordering areas of Saudi Arabia. Land combat did not expand outside of the immediate Iraq/Kuwait/Saudi border region, although the coalition bombed cities and strategic targets across Iraq, and Iraq fired missiles on Israeli and Saudi cities.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0355\"}",
+      "usage": {
+        "prompt_tokens": 2103,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2050
+      },
+      "seconds": 1.4468187910000552,
+      "result": {
+        "ok": true,
+        "doc_id": "D0355",
+        "text": "The Arabian Sea is a region of the northern Indian Ocean bounded on the northeast and east by the Indian Peninsula on the west by Somalia and the Arabian Peninsula, on the north by Pakistan and Iran and on the South by the Maldives. Historically the sea has been known by other names including the Erythraean Sea and the Persian Sea. Its total area is 3,862,000 km (1,491,000 sq mi) and its maximum depth is 4,652 metres (15,262 ft). The Gulf of Aden is in the southwest, connecting the Arabian Sea to the Red Sea through the strait of Bab - el - Mandeb, and the Gulf of Oman is in the northwest, connecting it to the Persian Gulf.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1976\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2313,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2277
+      },
+      "seconds": 1.3309459170000082,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1976\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2383,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2346
+      },
+      "seconds": 1.3168579999999679,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1976\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2453,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2416
+      },
+      "seconds": 1.3062629170000264,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1976\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2523,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2485
+      },
+      "seconds": 1.0685951250000016,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0009",
+    "D0392",
+    "D0085",
+    "D0161",
+    "D0033",
+    "D0355"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 23346,
+    "experiment_input_tokens": 22370,
+    "completion_tokens": 253,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 21.902262459000042,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "2b17bce9c5bcd75c4e95480e0fcdb1bc58c5e5135b155b6ea54fc64e7ee8c411",
+  "complete": true,
+  "qid": "4hop1__343844_17130_70784_79935",
+  "parent": null,
+  "sha256": "1e3afa3c09cb8109b9124aa9dd541ee38255d7e98725b8e746195260fe990083"
+}

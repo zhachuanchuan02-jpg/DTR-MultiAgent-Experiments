@@ -1,0 +1,221 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Genesis NES\"}",
+      "usage": {
+        "prompt_tokens": 15450,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 565
+      },
+      "seconds": 10.309370707999733,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0023",
+            "score": 10.749329673068118
+          },
+          {
+            "doc_id": "D0450",
+            "score": 5.211047414145847
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0002",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0003",
+            "score": 0.0
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"NFL Nintendo Entertainment System\"}",
+      "usage": {
+        "prompt_tokens": 15574,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 664
+      },
+      "seconds": 10.468488250000519,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0377",
+            "score": 24.412988499166843
+          },
+          {
+            "doc_id": "D0450",
+            "score": 17.667177371378408
+          },
+          {
+            "doc_id": "D0023",
+            "score": 9.065563435834553
+          },
+          {
+            "doc_id": "D0277",
+            "score": 6.933908992351047
+          },
+          {
+            "doc_id": "D0465",
+            "score": 6.306696340897089
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlus LJN NFL NES\"}",
+      "usage": {
+        "prompt_tokens": 15709,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 783
+      },
+      "seconds": 13.523540707999928,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0377",
+            "score": 24.31351072221281
+          },
+          {
+            "doc_id": "D0465",
+            "score": 6.306696340897089
+          },
+          {
+            "doc_id": "D0046",
+            "score": 5.485610254849805
+          },
+          {
+            "doc_id": "D0464",
+            "score": 5.2267893353331045
+          },
+          {
+            "doc_id": "D0450",
+            "score": 5.211047414145847
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0377\"}",
+      "usage": {
+        "prompt_tokens": 15849,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 897
+      },
+      "seconds": 12.827738832999785,
+      "result": {
+        "ok": true,
+        "doc_id": "D0377",
+        "text": "NFL is a 1989 football video game, developed by Atlus and published by LJN exclusively for the Nintendo Entertainment System.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0023\"}",
+      "usage": {
+        "prompt_tokens": 15930,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 980
+      },
+      "seconds": 11.062577916999544,
+      "result": {
+        "ok": true,
+        "doc_id": "D0023",
+        "text": "To compete with the popular Family Computer in Japan, NEC Home Electronics launched the PC Engine in 1987, and Sega Enterprises followed suit with the Mega Drive in 1988. The two platforms were later launched in North America in 1989 as the TurboGrafx-16 and the Genesis respectively. Both systems were built on 16-bit architectures and offered improved graphics and sound over the 8-bit NES. However, it took several years for Sega's system to become successful. Nintendo executives were in no rush to design a new system, but they reconsidered when they began to see their dominance in the market slipping.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Improved graphics and sound over the 8-bit NES, thanks to its 16-bit architecture.\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16108,
+        "completion_tokens": 35,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1202
+      },
+      "seconds": 20.082628332999775,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0377",
+    "D0023"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 94620,
+    "experiment_input_tokens": 5091,
+    "completion_tokens": 117,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 78.27819904199987,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Improved graphics and sound over the 8-bit NES, thanks to its 16-bit architecture.",
+  "compliant": true,
+  "identity": "9df12ae1a284903e8a101e722037d7e6982fe3a4bd060db5fafabc6882b66154",
+  "complete": true,
+  "qid": "4hop1__40316_497223_15840_36002",
+  "parent": "adc554569fa77a7280a2381024f3ed822a822baf8dea3042cbb8e675027917ac",
+  "sha256": "ab6ab6ad08d3a9b6b762dded68595b232713e3b39b8a3371ed21d570442f97b4"
+}

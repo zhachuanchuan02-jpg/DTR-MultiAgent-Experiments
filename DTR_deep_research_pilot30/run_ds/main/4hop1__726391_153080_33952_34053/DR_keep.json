@@ -1,0 +1,157 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson precipitation 1905 record wettest\"}",
+      "usage": {
+        "prompt_tokens": 1910,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1821
+      },
+      "seconds": 1.4461588330000001,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0178",
+            "score": 19.38482456404836
+          },
+          {
+            "doc_id": "D0244",
+            "score": 9.145462855684155
+          },
+          {
+            "doc_id": "D0060",
+            "score": 8.28527703706223
+          },
+          {
+            "doc_id": "D0319",
+            "score": 7.696956252420414
+          },
+          {
+            "doc_id": "D0322",
+            "score": 6.349699536774635
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson 1905 precipitation 24.17 wettest\"}",
+      "usage": {
+        "prompt_tokens": 2058,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1941
+      },
+      "seconds": 0.9132116250000006,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0178",
+            "score": 23.108744876727783
+          },
+          {
+            "doc_id": "D0244",
+            "score": 9.145462855684155
+          },
+          {
+            "doc_id": "D0060",
+            "score": 8.28527703706223
+          },
+          {
+            "doc_id": "D0319",
+            "score": 7.696956252420414
+          },
+          {
+            "doc_id": "D0322",
+            "score": 6.349699536774635
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0244\"}",
+      "usage": {
+        "prompt_tokens": 2210,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2060
+      },
+      "seconds": 1.0395059589999978,
+      "result": {
+        "ok": true,
+        "doc_id": "D0244",
+        "text": "Tucson (/ˈtuːsɒn/ /tuːˈsɒn/) is a city and the county seat of Pima County, Arizona, United States, and home to the University of Arizona. The 2010 United States Census put the population at 520,116, while the 2013 estimated population of the entire Tucson metropolitan statistical area (MSA) was 996,544. The Tucson MSA forms part of the larger Tucson-Nogales combined statistical area (CSA), with a total population of 980,263 as of the 2010 Census. Tucson is the second-largest populated city in Arizona behind Phoenix, both of which anchor the Arizona Sun Corridor. The city is  located 108 miles (174 km) southeast of Phoenix and 60 mi (97 km) north of the U.S.-Mexico border. Tucson is the 33rd largest city and the 59th largest metropolitan area in the United States. Roughly 150 Tucson companies are involved in the design and manufacture of optics and optoelectronics systems, earning Tucson the nickname Optics Valley.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1905\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2493,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2373
+      },
+      "seconds": 1.4006553329999996,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 12
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0244"
+  ],
+  "counts": {
+    "search": 2,
+    "read_doc": 1,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 8671,
+    "experiment_input_tokens": 8195,
+    "completion_tokens": 71,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 4.805115459,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "1905",
+  "compliant": true,
+  "identity": "e2f5f25e46eb387ee205b3d538d7a3226d2a6c6acf82b5771d02664943d19ade",
+  "complete": true,
+  "qid": "4hop1__726391_153080_33952_34053",
+  "parent": "e8c2281c183a79cdf987e6219ac631febea35892f430fa5b4eb53259443f6613",
+  "sha256": "47d63c5ee8ff8cf1f935cfd3a0f9931e40c953d76a23248947e1fb9a1f2d09a9"
+}

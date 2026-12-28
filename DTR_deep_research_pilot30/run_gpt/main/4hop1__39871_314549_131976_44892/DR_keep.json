@@ -1,0 +1,157 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic Ocean opening Pangea Jurassic rift North America Africa\"}",
+      "usage": {
+        "prompt_tokens": 16664,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1901
+      },
+      "seconds": 9.411641707999934,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0523",
+            "score": 34.291702812079585
+          },
+          {
+            "doc_id": "D0139",
+            "score": 12.985054771867198
+          },
+          {
+            "doc_id": "D0132",
+            "score": 12.667339569108698
+          },
+          {
+            "doc_id": "D0356",
+            "score": 12.337190277486162
+          },
+          {
+            "doc_id": "D0413",
+            "score": 12.269550375775308
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic Ocean expansion Pangea breakup Laurentia Eurasia Mesozoic\"}",
+      "usage": {
+        "prompt_tokens": 16810,
+        "completion_tokens": 27,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2029
+      },
+      "seconds": 13.376765417000115,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0523",
+            "score": 34.89137004388984
+          },
+          {
+            "doc_id": "D0132",
+            "score": 12.667339569108698
+          },
+          {
+            "doc_id": "D0396",
+            "score": 11.025730122269316
+          },
+          {
+            "doc_id": "D0139",
+            "score": 9.61667818106136
+          },
+          {
+            "doc_id": "D0356",
+            "score": 9.499887918641093
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0523\"}",
+      "usage": {
+        "prompt_tokens": 16958,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2157
+      },
+      "seconds": 12.96571400000039,
+      "result": {
+        "ok": true,
+        "doc_id": "D0523",
+        "text": "Rocks from the North Atlantic Igneous Province have been found in Greenland, the Irminger Basin, Faroe Islands, Vøring Plateau (off Norway), Faroe - Shetland Basin, Hebrides, Outer Moray Firth and Denmark. The supercontinent known as Pangea existed during the late Paleozoic and early Mesozoic eras and began to rift around 200 million years ago. Pangea had three major phases of breakup. The first major phase began in the Early - Middle Jurassic, taking place between North America and Africa. The second major phase of breakup began in the Early Cretaceous. The South Atlantic Ocean opened around 140 million years ago as Africa separated from South America, and about the same time, India separated from Antarctica and Australia, forming the central Indian Ocean. The final major phase of breakup occurred in the early Cenozoic, as Laurentia separated from Eurasia. As the two plates broke free from each other, the Atlantic Ocean continued to expand.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"About 200 million years ago.\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 17218,
+        "completion_tokens": 35,
+        "reasoning_tokens": 11,
+        "experiment_input_tokens": 2477
+      },
+      "seconds": 11.414929125000072,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 12
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0523"
+  ],
+  "counts": {
+    "search": 2,
+    "read_doc": 1,
+    "followups": 2,
+    "new_read": false,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 67650,
+    "experiment_input_tokens": 8564,
+    "completion_tokens": 103,
+    "reasoning_tokens": 11
+  },
+  "elapsed": 47.17095795799969,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "About 200 million years ago.",
+  "compliant": true,
+  "identity": "a0105b19ebdf4e5af15b1ece766f27ac553be6832a0e63d57ba0f8040290e2a9",
+  "complete": true,
+  "qid": "4hop1__39871_314549_131976_44892",
+  "parent": "f561ee0e673d0691511109ec863d062609844697109af77f782d58eb7c7c83e7",
+  "sha256": "6b8305046fdee17ecd9d3bdfc7df885259e5ccc081a7d5ca5424f854ea79cdbb"
+}

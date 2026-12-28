@@ -1,0 +1,221 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Williamsburg Main Street Station\"}",
+      "usage": {
+        "prompt_tokens": 15798,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1035
+      },
+      "seconds": 27.0595697079998,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0050",
+            "score": 17.38665342315477
+          },
+          {
+            "doc_id": "D0515",
+            "score": 14.481385440519572
+          },
+          {
+            "doc_id": "D0364",
+            "score": 13.447035392473225
+          },
+          {
+            "doc_id": "D0448",
+            "score": 11.357827881702065
+          },
+          {
+            "doc_id": "D0077",
+            "score": 10.738965751769545
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Richmond Virginia Newport News railroad\"}",
+      "usage": {
+        "prompt_tokens": 15943,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1154
+      },
+      "seconds": 14.393732999999884,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0050",
+            "score": 25.35354099487616
+          },
+          {
+            "doc_id": "D0437",
+            "score": 21.87609492521319
+          },
+          {
+            "doc_id": "D0186",
+            "score": 7.331802051425827
+          },
+          {
+            "doc_id": "D0398",
+            "score": 6.975553299512868
+          },
+          {
+            "doc_id": "D0291",
+            "score": 6.299064682342843
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic hurricane summer fall tropical cyclone\"}",
+      "usage": {
+        "prompt_tokens": 16078,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1274
+      },
+      "seconds": 17.372182374999284,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0132",
+            "score": 43.0869245354962
+          },
+          {
+            "doc_id": "D0396",
+            "score": 23.338107455119854
+          },
+          {
+            "doc_id": "D0496",
+            "score": 8.534796831323408
+          },
+          {
+            "doc_id": "D0209",
+            "score": 6.2690723724792345
+          },
+          {
+            "doc_id": "D0456",
+            "score": 6.178313293825734
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0050\"}",
+      "usage": {
+        "prompt_tokens": 16220,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1396
+      },
+      "seconds": 14.048069082999973,
+      "result": {
+        "ok": true,
+        "doc_id": "D0050",
+        "text": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular service from north of Richmond including Washington, D.C., Philadelphia, and New York. The suburban Staples Mill Road Station is located on a major north-south freight line and receives all service to and from all points south including, Raleigh, Durham, Savannah, Newport News, Williamsburg and Florida. Richmond's only railway station located within the city limits, the historic Main Street Station, was renovated in 2004. As of 2010, the station only receives trains headed to and from Newport News and Williamsburg due to track layout. As a result, the Staples Mill Road station receives more trains and serves more passengers overall.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0132\"}",
+      "usage": {
+        "prompt_tokens": 16414,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1654
+      },
+      "seconds": 20.02398104200074,
+      "result": {
+        "ok": true,
+        "doc_id": "D0132",
+        "text": "An Atlantic hurricane or tropical storm is a tropical cyclone that forms in the Atlantic Ocean, usually in the summer or fall. A hurricane differs from a cyclone or typhoon only on the basis of location. A hurricane is a storm that occurs in the Atlantic Ocean and northeastern Pacific Ocean, a typhoon occurs in the northwestern Pacific Ocean, and a cyclone occurs in the south Pacific or Indian Ocean.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Usually in the summer or fall.\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 16544,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1817
+      },
+      "seconds": 23.371732957999484,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0050",
+    "D0132"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 96997,
+    "experiment_input_tokens": 8330,
+    "completion_tokens": 109,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 116.27302475000033,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Usually in the summer or fall.",
+  "compliant": true,
+  "identity": "ef326b912f2084b35194bd4f34a2986116e21f14391bb93588119c334676fa16",
+  "complete": true,
+  "qid": "4hop1__39871_314549_131976_56103",
+  "parent": "520a99ea1bab9dcba3d2f2915d5a3f5fc098aa31b93a3e6d369d1efc1f8b1bff",
+  "sha256": "28f954b57c46fa011d65eb32fd9f1d3a8c00ac051953560eeee407f984373c04"
+}

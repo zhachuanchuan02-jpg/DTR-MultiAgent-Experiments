@@ -1,0 +1,435 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Urim country region Persian Gulf\"}",
+      "usage": {
+        "prompt_tokens": 272,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 317
+      },
+      "seconds": 1.209949583000025,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 16.154762812848546
+          },
+          {
+            "doc_id": "D0355",
+            "score": 11.840691905094136
+          },
+          {
+            "doc_id": "D0334",
+            "score": 11.361444482280927
+          },
+          {
+            "doc_id": "D0551",
+            "score": 10.140886255361192
+          },
+          {
+            "doc_id": "D0150",
+            "score": 9.847576174717519
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Urim country region Persian Gulf\"}",
+      "usage": {
+        "prompt_tokens": 416,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 436
+      },
+      "seconds": 1.5197681249999277,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 16.154762812848546
+          },
+          {
+            "doc_id": "D0355",
+            "score": 11.840691905094136
+          },
+          {
+            "doc_id": "D0334",
+            "score": 11.361444482280927
+          },
+          {
+            "doc_id": "D0551",
+            "score": 10.140886255361192
+          },
+          {
+            "doc_id": "D0150",
+            "score": 9.847576174717519
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0009\"}",
+      "usage": {
+        "prompt_tokens": 561,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 554
+      },
+      "seconds": 1.213552666000055,
+      "result": {
+        "ok": true,
+        "doc_id": "D0009",
+        "text": "Ur (Sumerian: Urim; Sumerian Cuneiform: 𒋀𒀕𒆠 URIM or 𒋀𒀊𒆠 URIM; Akkadian: Uru; Arabic: أور ‎ ‎) was an important Sumerian city - state in ancient Mesopotamia, located at the site of modern Tell el - Muqayyar (Arabic: تل المقير ‎ ‎) in south Iraq's Dhi Qar Governorate. Although Ur was once a coastal city near the mouth of the Euphrates on the Persian Gulf, the coastline has shifted and the city is now well inland, on the south bank of the Euphrates, 16 kilometres (9.9 mi) from Nasiriyah in modern - day Iraq.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ur Iraq Dhi Qar Governorate neighboring region north\"}",
+      "usage": {
+        "prompt_tokens": 790,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 748
+      },
+      "seconds": 1.5782928749999883,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 31.79924222335188
+          },
+          {
+            "doc_id": "D0392",
+            "score": 12.094622102962953
+          },
+          {
+            "doc_id": "D0085",
+            "score": 10.393169357293655
+          },
+          {
+            "doc_id": "D0033",
+            "score": 10.152868301940035
+          },
+          {
+            "doc_id": "D0128",
+            "score": 7.34271247982008
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0392\"}",
+      "usage": {
+        "prompt_tokens": 940,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 872
+      },
+      "seconds": 1.561692375000007,
+      "result": {
+        "ok": true,
+        "doc_id": "D0392",
+        "text": "The Amman Governorate has the largest population of the 12 governorates of Jordan. It borders Zarqa Governorate to the north and north east, the governorates of Balqa and Madaba to the west, Karak and Ma'an governorates to the south. It also shares an international border with Saudi Arabia from the east.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dhi Qar Governorate borders north governorate Iraq\"}",
+      "usage": {
+        "prompt_tokens": 1068,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1007
+      },
+      "seconds": 1.5111954169999535,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 28.422302296054728
+          },
+          {
+            "doc_id": "D0392",
+            "score": 25.231911494449264
+          },
+          {
+            "doc_id": "D0085",
+            "score": 20.78633871458731
+          },
+          {
+            "doc_id": "D0382",
+            "score": 9.73462909102105
+          },
+          {
+            "doc_id": "D0356",
+            "score": 8.515825417542933
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0085\"}",
+      "usage": {
+        "prompt_tokens": 1218,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1130
+      },
+      "seconds": 1.5717613330000404,
+      "result": {
+        "ok": true,
+        "doc_id": "D0085",
+        "text": "Zarqa Governorate (Arabic \"محافظة الزرقاء\" \"Muħāfazat az-Zarqāʔ\", local dialects \"ez-Zergā\" or \"ez-Zer'a\") is the third largest governorate in Jordan by population. The capital of Zarqa governorate is Zarqa City, which is the largest city in the governorate. It is located east of the Jordanian capital Amman. The second largest city in the governorate is Russeifa.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dhi Qar Governorate Iraq borders Maysan Wasit\"}",
+      "usage": {
+        "prompt_tokens": 1380,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1284
+      },
+      "seconds": 1.5000899590000927,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 23.380570714210297
+          },
+          {
+            "doc_id": "D0392",
+            "score": 13.137289391486314
+          },
+          {
+            "doc_id": "D0085",
+            "score": 10.393169357293655
+          },
+          {
+            "doc_id": "D0033",
+            "score": 8.171849071334709
+          },
+          {
+            "doc_id": "D0382",
+            "score": 6.744759615219813
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Maysan Governorate created 1976 Iraq\"}",
+      "usage": {
+        "prompt_tokens": 1532,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1406
+      },
+      "seconds": 1.49087499999996,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 11.610697995650685
+          },
+          {
+            "doc_id": "D0499",
+            "score": 11.032757196858828
+          },
+          {
+            "doc_id": "D0085",
+            "score": 10.393169357293655
+          },
+          {
+            "doc_id": "D0362",
+            "score": 8.827779630931776
+          },
+          {
+            "doc_id": "D0392",
+            "score": 8.693935599802176
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0499\"}",
+      "usage": {
+        "prompt_tokens": 1681,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1525
+      },
+      "seconds": 1.5035503750000316,
+      "result": {
+        "ok": true,
+        "doc_id": "D0499",
+        "text": "Jeremy Ray Staat (born October 10, 1976) is a former American football defensive end who played for the Pittsburgh Steelers from 1998 and the St. Louis Rams for two games in 2003. He also played for the Los Angeles Avengers arena football team. He is a United States Marine, and has served in Iraq.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0033\"}",
+      "usage": {
+        "prompt_tokens": 1811,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1658
+      },
+      "seconds": 1.7617928330000723,
+      "result": {
+        "ok": true,
+        "doc_id": "D0033",
+        "text": "The Persian Gulf War was a conflict between Iraq and a coalition force of 34 nations led by the United States. The lead up to the war began with the Iraqi invasion of Kuwait in August 1990 which was met with immediate economic sanctions by the United Nations against Iraq. The coalition commenced hostilities in January 1991, resulting in a decisive victory for the U.S. led coalition forces, which drove Iraqi forces out of Kuwait with minimal coalition deaths. Despite the low death toll, over 180,000 US veterans would later be classified as \"permanently disabled\" according to the US Department of Veterans Affairs (see Gulf War Syndrome). The main battles were aerial and ground combat within Iraq, Kuwait and bordering areas of Saudi Arabia. Land combat did not expand outside of the immediate Iraq/Kuwait/Saudi border region, although the coalition bombed cities and strategic targets across Iraq, and Iraq fired missiles on Israeli and Saudi cities.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0382\"}",
+      "usage": {
+        "prompt_tokens": 2058,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1979
+      },
+      "seconds": 1.0836705000000393,
+      "result": {
+        "ok": true,
+        "doc_id": "D0382",
+        "text": "Iran has an area of 1,648,195 km2 (636,372 sq mi). Iran lies between latitudes 24° and 40° N, and longitudes 44° and 64° E. Its borders are with Azerbaijan (611 km or 380 mi, with Azerbaijan-Naxcivan exclave, 179 km or 111 mi) and Armenia (35 km or 22 mi) to the north-west; the Caspian Sea to the north; Turkmenistan (992 km or 616 mi) to the north-east; Pakistan (909 km or 565 mi) and Afghanistan (936 km or 582 mi) to the east; Turkey (499 km or 310 mi) and Iraq (1,458 km or 906 mi) to the west; and finally the waters of the Persian Gulf and the Gulf of Oman to the south.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1976\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2296,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2192
+      },
+      "seconds": 0.934836832999963,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0009",
+    "D0392",
+    "D0085",
+    "D0499",
+    "D0033",
+    "D0382"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 16023,
+    "experiment_input_tokens": 15108,
+    "completion_tokens": 216,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 18.463435417000028,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "1976",
+  "compliant": true,
+  "identity": "c214b9b711a89815375223417f0796e6f61a1454bf7310a6304ebab479189916",
+  "complete": true,
+  "qid": "4hop1__343844_17130_70784_79935",
+  "parent": "1e3afa3c09cb8109b9124aa9dd541ee38255d7e98725b8e746195260fe990083",
+  "sha256": "2287c1584e17d1ca4f6cd7028992b2c7d931a824620f79a7f04146a319f63d56"
+}

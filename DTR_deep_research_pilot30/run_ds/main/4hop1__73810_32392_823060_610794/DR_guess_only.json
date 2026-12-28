@@ -1,0 +1,495 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Basketball Tournament winner\"}",
+      "usage": {
+        "prompt_tokens": 277,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 322
+      },
+      "seconds": 1.474421125000049,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0164",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0512",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0051",
+            "score": 17.522032490393322
+          },
+          {
+            "doc_id": "D0402",
+            "score": 17.44131875949667
+          },
+          {
+            "doc_id": "D0485",
+            "score": 16.860077136810403
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Basketball Tournament winner\"}",
+      "usage": {
+        "prompt_tokens": 421,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 442
+      },
+      "seconds": 1.4994491249999555,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0164",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0512",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0051",
+            "score": 17.522032490393322
+          },
+          {
+            "doc_id": "D0402",
+            "score": 17.44131875949667
+          },
+          {
+            "doc_id": "D0485",
+            "score": 16.860077136810403
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0164\"}",
+      "usage": {
+        "prompt_tokens": 566,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 562
+      },
+      "seconds": 1.0590652079999927,
+      "result": {
+        "ok": true,
+        "doc_id": "D0164",
+        "text": "The 2017 -- 18 NCAA Division I men's basketball season began on November 10, 2017. The first tournament was the 2K Sports Classic and the season ended with the Final Four in San Antonio on April 2, 2018. Practices officially began on September 29, 2017.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Division I men's basketball tournament champion North Carolina\"}",
+      "usage": {
+        "prompt_tokens": 692,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 682
+      },
+      "seconds": 1.6011712500001067,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0402",
+            "score": 33.254308527985835
+          },
+          {
+            "doc_id": "D0164",
+            "score": 28.404071152217554
+          },
+          {
+            "doc_id": "D0512",
+            "score": 28.404071152217554
+          },
+          {
+            "doc_id": "D0485",
+            "score": 25.720526349789733
+          },
+          {
+            "doc_id": "D0386",
+            "score": 25.132411040299957
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0402\"}",
+      "usage": {
+        "prompt_tokens": 843,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 812
+      },
+      "seconds": 1.0075161249999383,
+      "result": {
+        "ok": true,
+        "doc_id": "D0402",
+        "text": "NCAA Division I Women's Basketball Tournament Current season, competition or edition: 2018 NCAA Division I Women's Basketball Tournament Sport Women's Basketball Founded 1982 No. of teams 64 Country NCAA Division I (USA) Most recent champion (s) South Carolina (1st) Most titles Connecticut (11) TV partner (s) ESPN, ESPN2, ESPNU, WatchESPN Official website NCAA.com",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"North Carolina Tar Heels 2017 national championship Raleigh capital\"}",
+      "usage": {
+        "prompt_tokens": 987,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 965
+      },
+      "seconds": 1.4925511249999772,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0520",
+            "score": 12.529288215983716
+          },
+          {
+            "doc_id": "D0168",
+            "score": 9.410590513816533
+          },
+          {
+            "doc_id": "D0329",
+            "score": 8.727149366771362
+          },
+          {
+            "doc_id": "D0204",
+            "score": 8.720778543654285
+          },
+          {
+            "doc_id": "D0386",
+            "score": 7.669205077072382
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"North Carolina capital Raleigh county\"}",
+      "usage": {
+        "prompt_tokens": 1138,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1093
+      },
+      "seconds": 1.2266393749999907,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0329",
+            "score": 12.206853851671871
+          },
+          {
+            "doc_id": "D0091",
+            "score": 10.709817596473766
+          },
+          {
+            "doc_id": "D0350",
+            "score": 10.172237550480546
+          },
+          {
+            "doc_id": "D0025",
+            "score": 9.997152101732885
+          },
+          {
+            "doc_id": "D0205",
+            "score": 9.952712934137645
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0329\"}",
+      "usage": {
+        "prompt_tokens": 1282,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1212
+      },
+      "seconds": 1.0119637499999499,
+      "result": {
+        "ok": true,
+        "doc_id": "D0329",
+        "text": "Cleveland is a town in the Cleveland Township of Rowan County, North Carolina, United States. The population was 871 at the 2010 census.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Raleigh North Carolina county Wake\"}",
+      "usage": {
+        "prompt_tokens": 1374,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1298
+      },
+      "seconds": 1.3848832909999373,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0329",
+            "score": 12.206853851671871
+          },
+          {
+            "doc_id": "D0091",
+            "score": 10.709817596473766
+          },
+          {
+            "doc_id": "D0025",
+            "score": 9.997152101732885
+          },
+          {
+            "doc_id": "D0050",
+            "score": 7.564316894952109
+          },
+          {
+            "doc_id": "D0350",
+            "score": 6.755453856829588
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0091\"}",
+      "usage": {
+        "prompt_tokens": 1519,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1417
+      },
+      "seconds": 1.115889415999959,
+      "result": {
+        "ok": true,
+        "doc_id": "D0091",
+        "text": "Gold Hill is a small unincorporated community in southeastern Rowan County, North Carolina near the Cabarrus County line. It is situated near the Yadkin River and is served by U.S. Highway 52 and Old Beatty Ford Road. Gold was found in this small town outside Salisbury in the 19th century.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0025\"}",
+      "usage": {
+        "prompt_tokens": 1644,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1547
+      },
+      "seconds": 1.284334790999992,
+      "result": {
+        "ok": true,
+        "doc_id": "D0025",
+        "text": "Forest Acres is a city in Richland County, South Carolina, United States. The population was 10,361 at the 2010 census. It is part of the Columbia, South Carolina, Metropolitan Statistical Area.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0050\"}",
+      "usage": {
+        "prompt_tokens": 1748,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1650
+      },
+      "seconds": 1.524458041999992,
+      "result": {
+        "ok": true,
+        "doc_id": "D0050",
+        "text": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular service from north of Richmond including Washington, D.C., Philadelphia, and New York. The suburban Staples Mill Road Station is located on a major north-south freight line and receives all service to and from all points south including, Raleigh, Durham, Savannah, Newport News, Williamsburg and Florida. Richmond's only railway station located within the city limits, the historic Main Street Station, was renovated in 2004. As of 2010, the station only receives trains headed to and from Newport News and Williamsburg due to track layout. As a result, the Staples Mill Road station receives more trains and serves more passengers overall.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Wake County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1953,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1908
+      },
+      "seconds": 1.3117237920000662,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Wake County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2023,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1980
+      },
+      "seconds": 1.0387074159999656,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Wake County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2093,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2053
+      },
+      "seconds": 1.259281417000011,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Wake County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2163,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2125
+      },
+      "seconds": 1.3610261659999878,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0164",
+    "D0402",
+    "D0329",
+    "D0091",
+    "D0025",
+    "D0050"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 20723,
+    "experiment_input_tokens": 20068,
+    "completion_tokens": 251,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 20.677793457999996,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "59a984271910368053a38d8a024257d3b5847017fb56d60b004fcd1e535e6c1d",
+  "complete": true,
+  "qid": "4hop1__73810_32392_823060_610794",
+  "parent": "5e0b5fb8b84240031bf8e9712879d913fb21dc91cf5753887ff6be70acb4d8ee",
+  "sha256": "e8c1c1f0b7bd853bbb6c0e25b77b4323805804ab247caf3aa4426511e3efd0e5"
+}

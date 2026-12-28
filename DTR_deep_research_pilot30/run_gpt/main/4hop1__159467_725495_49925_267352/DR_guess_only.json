@@ -1,0 +1,309 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Zealand Christians 12.6%\"}",
+      "usage": {
+        "prompt_tokens": 15277,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 326
+      },
+      "seconds": 12.48821754100004,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0410",
+            "score": 12.565393625569481
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0218",
+            "score": 8.404367675685233
+          },
+          {
+            "doc_id": "D0517",
+            "score": 8.404367675685233
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0410\"}",
+      "usage": {
+        "prompt_tokens": 15419,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 443
+      },
+      "seconds": 16.286755374999984,
+      "result": {
+        "ok": true,
+        "doc_id": "D0410",
+        "text": "Christianity is the predominant religion in New Zealand, although its society is among the most secular in the world. In the 2013 census, 55.0% of the population identified with one or more religions, including 49.0% identifying as Christians. Another 41.9% indicated that they had no religion. The main Christian denominations are, by number of adherents, Roman Catholicism (12.6%), Anglicanism (11.8%), Presbyterianism (8.5%) and \"Christian not further defined\" (i.e. people identifying as Christian but not stating the denomination, 5.5%). The Māori-based Ringatū and Rātana religions (1.4%) are also Christian in origin. Immigration and demographic change in recent decades has contributed to the growth of minority religions, such as Hinduism (2.1%), Buddhism (1.5%), Islam (1.2%) and Sikhism (0.5%). The Auckland Region exhibited the greatest religious diversity.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Roman Catholicism Lesotho church\"}",
+      "usage": {
+        "prompt_tokens": 15675,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 740
+      },
+      "seconds": 20.165869292000025,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0408",
+            "score": 11.097029019866222
+          },
+          {
+            "doc_id": "D0455",
+            "score": 9.30092094927764
+          },
+          {
+            "doc_id": "D0497",
+            "score": 9.13593780095444
+          },
+          {
+            "doc_id": "D0252",
+            "score": 8.782184621673975
+          },
+          {
+            "doc_id": "D0263",
+            "score": 7.065885429608457
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0408\"}",
+      "usage": {
+        "prompt_tokens": 15812,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 857
+      },
+      "seconds": 24.60122299999989,
+      "result": {
+        "ok": true,
+        "doc_id": "D0408",
+        "text": "Nuestra Señora de la Porteria Parish Church (also \"Our Lady of the Gate Parish Church\"), commonly known as Daraga Church, is a Roman Catholic Church in the municipality of Daraga, Albay, Philippines under the jurisdiction of the Roman Catholic Diocese of Legazpi. The church was built by the Franciscans in 1772 under the patronage of the Our Lady of the Gate. Certain church sections were declared as a National Cultural Treasure of the Philippines in 2007.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"challenged Catholic Church movement led\"}",
+      "usage": {
+        "prompt_tokens": 15967,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1036
+      },
+      "seconds": 28.98690245900002,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0252",
+            "score": 14.653336191136841
+          },
+          {
+            "doc_id": "D0490",
+            "score": 11.351304644843127
+          },
+          {
+            "doc_id": "D0197",
+            "score": 11.191409286188087
+          },
+          {
+            "doc_id": "D0408",
+            "score": 11.182447801283207
+          },
+          {
+            "doc_id": "D0263",
+            "score": 11.162349018872076
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0252\"}",
+      "usage": {
+        "prompt_tokens": 16104,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1157
+      },
+      "seconds": 28.98175008299995,
+      "result": {
+        "ok": true,
+        "doc_id": "D0252",
+        "text": "Political and economic relations were drastically influenced by these theories as the concept of the guild was subordinated to the theory of free trade, and Roman Catholic dominance of theology was increasingly challenged by Protestant churches subordinate to each nation-state, which also (in a fashion the Roman Catholic Church often decried angrily) preached in the vulgar or native language of each region. However, the enlightenment was an outright attack on religion, particularly Christianity. The most outspoken critic of the church in France was François Marie Arouet de Voltaire, a representative figure of the enlightenment. After Voltaire, religion would never be the same again in France.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Protestant Reformation Martin Luther challenged Catholic Church\"}",
+      "usage": {
+        "prompt_tokens": 16287,
+        "completion_tokens": 42,
+        "reasoning_tokens": 18,
+        "experiment_input_tokens": 1405
+      },
+      "seconds": 19.185879040999907,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0180",
+            "score": 25.187045256919305
+          },
+          {
+            "doc_id": "D0239",
+            "score": 24.448137334283835
+          },
+          {
+            "doc_id": "D0497",
+            "score": 20.85220400890784
+          },
+          {
+            "doc_id": "D0455",
+            "score": 19.027491964332786
+          },
+          {
+            "doc_id": "D0252",
+            "score": 18.369233004987606
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0180\"}",
+      "usage": {
+        "prompt_tokens": 16428,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1532
+      },
+      "seconds": 13.84353887500015,
+      "result": {
+        "ok": true,
+        "doc_id": "D0180",
+        "text": "Katharina von Bora (; 29 January 1499 – 20 December 1552), after her wedding Katharina Luther, also referred to as \"die Lutherin\" (\"the Lutheress\"), was the wife of Martin Luther, German reformer and a seminal figure of the Protestant Reformation. Beyond what is found in the writings of Luther and some of his contemporaries, little is known about her. Despite this, Katharina is often considered one of the most important participants in the Reformation because of her role in helping to define Protestant family life and setting the tone for clergy marriages.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0497\"}",
+      "usage": {
+        "prompt_tokens": 16602,
+        "completion_tokens": 38,
+        "reasoning_tokens": 19,
+        "experiment_input_tokens": 1742
+      },
+      "seconds": 14.162285832999942,
+      "result": {
+        "ok": true,
+        "doc_id": "D0497",
+        "text": "During the Protestant Reformation, the Church of England (Anglicans) separated from the Roman Catholic Church. There were some Christians who were not content with the achievements of the mainstream Protestant Reformation. There also were Christians who were disappointed that the Church of England had not made corrections of what some considered to be errors and abuses. Of those most critical of the Church's direction, some chose to stay and try to make constructive changes from within the Anglican Church. They became known as \"Puritans\" and are described by Gourley as cousins of the English Separatists. Others decided they must leave the Church because of their dissatisfaction and became known as the Separatists.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0410",
+    "D0408",
+    "D0252",
+    "D0180",
+    "D0497"
+  ],
+  "counts": {
+    "search": 4,
+    "read_doc": 5,
+    "followups": 3,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 143571,
+    "experiment_input_tokens": 11234,
+    "completion_tokens": 204,
+    "reasoning_tokens": 37
+  },
+  "elapsed": 180.01500854100004,
+  "status": "timeout",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "9a89b56407078be53fc6c78a5d397a660f1ed76d42517fc62f9ce508ab83454c",
+  "complete": true,
+  "qid": "4hop1__159467_725495_49925_267352",
+  "parent": "eec161fc4f4b5ca127c6b390d7fa90cb77ecf92046ab4794d309515b2ee5a9b7",
+  "sha256": "61c7c0789c476de28e0e411958614c5c012458b048dc9f4e45352fe2d65e0602"
+}

@@ -1,0 +1,455 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"country secured southern Lebanon\"}",
+      "usage": {
+        "prompt_tokens": 262,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 310
+      },
+      "seconds": 1.5400308329999461,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0210",
+            "score": 11.969055480561057
+          },
+          {
+            "doc_id": "D0143",
+            "score": 6.65583050387697
+          },
+          {
+            "doc_id": "D0154",
+            "score": 6.1263547087930235
+          },
+          {
+            "doc_id": "D0232",
+            "score": 5.985033698885059
+          },
+          {
+            "doc_id": "D0265",
+            "score": 5.760587361076825
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0210\"}",
+      "usage": {
+        "prompt_tokens": 405,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 428
+      },
+      "seconds": 1.0956997079999837,
+      "result": {
+        "ok": true,
+        "doc_id": "D0210",
+        "text": "On 11 March 1978, a PLO guerilla raid from Lebanon led to the Coastal Road Massacre. Israel responded by launching an invasion of southern Lebanon to destroy the PLO bases south of the Litani River. Most PLO fighters withdrew, but Israel was able to secure southern Lebanon until a UN force and the Lebanese army could take over. The PLO soon resumed its policy of attacks against Israel. In the next few years, the PLO infiltrated the south and kept up a sporadic shelling across the border. Israel carried out numerous retaliatory attacks by air and on the ground.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Persian Gulf established region north\"}",
+      "usage": {
+        "prompt_tokens": 587,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 638
+      },
+      "seconds": 1.4703860420000865,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 13.681247815803962
+          },
+          {
+            "doc_id": "D0103",
+            "score": 11.366579686671031
+          },
+          {
+            "doc_id": "D0334",
+            "score": 10.492294058671026
+          },
+          {
+            "doc_id": "D0004",
+            "score": 9.75908854775852
+          },
+          {
+            "doc_id": "D0382",
+            "score": 9.49865715574052
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0355\"}",
+      "usage": {
+        "prompt_tokens": 732,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 757
+      },
+      "seconds": 0.9396404579999853,
+      "result": {
+        "ok": true,
+        "doc_id": "D0355",
+        "text": "The Arabian Sea is a region of the northern Indian Ocean bounded on the northeast and east by the Indian Peninsula on the west by Somalia and the Arabian Peninsula, on the north by Pakistan and Iran and on the South by the Maldives. Historically the sea has been known by other names including the Erythraean Sea and the Persian Sea. Its total area is 3,862,000 km (1,491,000 sq mi) and its maximum depth is 4,652 metres (15,262 ft). The Gulf of Aden is in the southwest, connecting the Arabian Sea to the Red Sea through the strait of Bab - el - Mandeb, and the Gulf of Oman is in the northwest, connecting it to the Persian Gulf.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Arabian Sea established\"}",
+      "usage": {
+        "prompt_tokens": 942,
+        "completion_tokens": 12,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 985
+      },
+      "seconds": 1.2650708329999816,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 14.802913987967177
+          },
+          {
+            "doc_id": "D0334",
+            "score": 7.03273758524683
+          },
+          {
+            "doc_id": "D0136",
+            "score": 5.186972198430602
+          },
+          {
+            "doc_id": "D0299",
+            "score": 4.465950666476862
+          },
+          {
+            "doc_id": "D0449",
+            "score": 4.126460677929425
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0334\"}",
+      "usage": {
+        "prompt_tokens": 1084,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1100
+      },
+      "seconds": 1.2989002499999742,
+      "result": {
+        "ok": true,
+        "doc_id": "D0334",
+        "text": "The Kingdom of Saudi Arabia is a country situated in Southwest Asia, the largest country of Arabia, bordering the Persian Gulf and the Red Sea, north of Yemen. Its extensive coastlines on the Persian Gulf and Red Sea provide great leverage on shipping (especially crude oil) through the Persian Gulf and Suez Canal. The kingdom occupies 80% of the Arabian Peninsula. Most of the country's boundaries with the United Arab Emirates (UAE), Oman, and the Republic of Yemen (formerly two separate countries: the Yemen Arab Republic or North Yemen; and the People's Democratic Republic of Yemen or South Yemen) are undefined, so the exact size of the country remains unknown. The Saudi government estimate is at 2,217,949 square kilometres, while other reputable estimates vary between 2,149,690 and 2,240,000 sq. kilometres. Less than 1% of the total area is suitable for cultivation, and in the early 1990s, population distribution varied greatly among the towns of the eastern and western coastal areas, the densely populated interior oases, and the vast, almost empty deserts.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Arabian Sea formation geological history\"}",
+      "usage": {
+        "prompt_tokens": 1369,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1455
+      },
+      "seconds": 2.1117105830001037,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 14.802913987967177
+          },
+          {
+            "doc_id": "D0086",
+            "score": 7.733172637562596
+          },
+          {
+            "doc_id": "D0241",
+            "score": 7.104979176522272
+          },
+          {
+            "doc_id": "D0334",
+            "score": 7.03273758524683
+          },
+          {
+            "doc_id": "D0145",
+            "score": 6.7099209285843555
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Arabian Sea formation geological history\"}",
+      "usage": {
+        "prompt_tokens": 1514,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1574
+      },
+      "seconds": 0.9924607919999744,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 14.802913987967177
+          },
+          {
+            "doc_id": "D0086",
+            "score": 7.733172637562596
+          },
+          {
+            "doc_id": "D0241",
+            "score": 7.104979176522272
+          },
+          {
+            "doc_id": "D0334",
+            "score": 7.03273758524683
+          },
+          {
+            "doc_id": "D0145",
+            "score": 6.7099209285843555
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0086\"}",
+      "usage": {
+        "prompt_tokens": 1659,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1694
+      },
+      "seconds": 1.1202685829999837,
+      "result": {
+        "ok": true,
+        "doc_id": "D0086",
+        "text": "Padus Vallis is a valley in the Memnonia quadrangle on Mars that empties into the Medusa Fossae Formation. It is located at 4.6° S and 150.1° W. It is 46.0 km long and was named for the classical name for modern Po Valley in Italy. Padus Vallis is one of many valleys that empty into the Medusae Fossae Formation.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Arabian Sea named after Arabia formation\"}\n\n{\"action\":\"read_doc\",\"doc_id\":\"D0241\"}\n\n{\"action\":\"read_doc\",\"doc_id\":\"D0145\"}\n\n{\"action\":\"submit\",\"answer\":\"The Arabian Sea was formed during the breakup of Gondwana and the opening of the Indian Ocean, roughly 150–60 million years ago; it is not a politically 'established' region with a single founding date.\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1807,
+        "completion_tokens": 101,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1831
+      },
+      "seconds": 1.6120523340000545,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Gondwana breakup Indian Ocean opening Arabian Sea\"}",
+      "usage": {
+        "prompt_tokens": 1979,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2010
+      },
+      "seconds": 3.027535708999949,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 22.877255414232124
+          },
+          {
+            "doc_id": "D0523",
+            "score": 14.072548861376536
+          },
+          {
+            "doc_id": "D0396",
+            "score": 11.548803396262358
+          },
+          {
+            "doc_id": "D0132",
+            "score": 10.953193989790964
+          },
+          {
+            "doc_id": "D0072",
+            "score": 8.206136014465079
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0523\"}",
+      "usage": {
+        "prompt_tokens": 2127,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2134
+      },
+      "seconds": 1.2637777920000417,
+      "result": {
+        "ok": true,
+        "doc_id": "D0523",
+        "text": "Rocks from the North Atlantic Igneous Province have been found in Greenland, the Irminger Basin, Faroe Islands, Vøring Plateau (off Norway), Faroe - Shetland Basin, Hebrides, Outer Moray Firth and Denmark. The supercontinent known as Pangea existed during the late Paleozoic and early Mesozoic eras and began to rift around 200 million years ago. Pangea had three major phases of breakup. The first major phase began in the Early - Middle Jurassic, taking place between North America and Africa. The second major phase of breakup began in the Early Cretaceous. The South Atlantic Ocean opened around 140 million years ago as Africa separated from South America, and about the same time, India separated from Antarctica and Australia, forming the central Indian Ocean. The final major phase of breakup occurred in the early Cenozoic, as Laurentia separated from Eurasia. As the two plates broke free from each other, the Atlantic Ocean continued to expand.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0396\"}",
+      "usage": {
+        "prompt_tokens": 2388,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2454
+      },
+      "seconds": 1.1555461670000113,
+      "result": {
+        "ok": true,
+        "doc_id": "D0396",
+        "text": "A typhoon differs from a cyclone or hurricane only on the basis of location. A hurricane is a storm that occurs in the Atlantic Ocean and northeastern Pacific Ocean, a typhoon occurs in the northwestern Pacific Ocean, and a cyclone occurs in the south Pacific or Indian Ocean.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The region immediately north of the country that secured southern Lebanon (Israel) is Lebanon; the region immediately north of Lebanon is Syria. The region immediately north of the Persian Gulf is Mesopotamia/Iraq. The question likely refers to the Arabian Sea, which lies north of the Persian Gulf region and was formed by the breakup of Gondwana and opening of the Indian Ocean around 140 million years ago (Early Cretaceous).\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2502,
+        "completion_tokens": 94,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2580
+      },
+      "seconds": 1.98076104200004,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 2
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0210",
+    "D0355",
+    "D0334",
+    "D0086",
+    "D0523",
+    "D0396"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 19357,
+    "experiment_input_tokens": 19950,
+    "completion_tokens": 371,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 20.897959375000028,
+  "status": "submitted",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "The region immediately north of the country that secured southern Lebanon (Israel) is Lebanon; the region immediately north of Lebanon is Syria. The region immediately north of the Persian Gulf is Mesopotamia/Iraq. The question likely refers to the Arabian Sea, which lies north of the Persian Gulf region and was formed by the breakup of Gondwana and opening of the Indian Ocean around 140 million years ago (Early Cretaceous).",
+  "compliant": false,
+  "identity": "755d220e485cc23dbcabfa1877223440658cb06d3a0fdd8be0bf49ae1278760f",
+  "complete": true,
+  "qid": "4hop1__17192_17130_70784_61381",
+  "parent": "662fb90e2a8f38d73167d26b177efeaf02f5bfbe5c23df9a86aaaeecf00f5857",
+  "sha256": "0e5c7fbef54b15f4f52f4970e140a9f37c450888a9d2a3cae37ba72f3b46a28e"
+}

@@ -1,0 +1,495 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"country between Lithuania and country where expelled French Jews relocated\"}",
+      "usage": {
+        "prompt_tokens": 279,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 330
+      },
+      "seconds": 1.3758348750000096,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0389",
+            "score": 15.015782586902267
+          },
+          {
+            "doc_id": "D0076",
+            "score": 13.309188819315489
+          },
+          {
+            "doc_id": "D0285",
+            "score": 12.238454639490282
+          },
+          {
+            "doc_id": "D0240",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0363",
+            "score": 11.229018668623203
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"expelled French Jews relocated country\"}",
+      "usage": {
+        "prompt_tokens": 427,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 460
+      },
+      "seconds": 1.3495762079999167,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0389",
+            "score": 15.015782586902267
+          },
+          {
+            "doc_id": "D0076",
+            "score": 13.309188819315489
+          },
+          {
+            "doc_id": "D0240",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0479",
+            "score": 10.773899495301734
+          },
+          {
+            "doc_id": "D0357",
+            "score": 10.66510545078659
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0389\"}",
+      "usage": {
+        "prompt_tokens": 572,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 580
+      },
+      "seconds": 1.5174847499999942,
+      "result": {
+        "ok": true,
+        "doc_id": "D0389",
+        "text": "By the Middle Ages, large numbers of Jews lived in the Holy Roman Empire and had assimilated into German culture, including many Jews who had previously assimilated into French culture and had spoken a mixed Judeo-French language. Upon assimilating into German culture, the Jewish German peoples incorporated major parts of the German language and elements of other European languages into a mixed language known as Yiddish. However tolerance and assimilation of Jews in German society suddenly ended during the Crusades with many Jews being forcefully expelled from Germany and Western Yiddish disappeared as a language in Germany over the centuries, with German Jewish people fully adopting the German language.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Marie Antoinette mother citizenship Austria\"}",
+      "usage": {
+        "prompt_tokens": 757,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 832
+      },
+      "seconds": 1.836338749999868,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0474",
+            "score": 19.187469890064058
+          },
+          {
+            "doc_id": "D0093",
+            "score": 17.765354279533483
+          },
+          {
+            "doc_id": "D0089",
+            "score": 14.451450731120199
+          },
+          {
+            "doc_id": "D0055",
+            "score": 12.31645527978884
+          },
+          {
+            "doc_id": "D0181",
+            "score": 11.962583325758008
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0474\"}",
+      "usage": {
+        "prompt_tokens": 903,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 954
+      },
+      "seconds": 1.0846285830000397,
+      "result": {
+        "ok": true,
+        "doc_id": "D0474",
+        "text": "Anne-Antoinette Diderot (born Anne-Antoinette Champion 22 February 1710 – 10 April 1796) was the wife of the pioneer encyclopedist Denis Diderot and the mother of his only surviving child, Marie-Angélique Diderot (1753–1824).",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"French Jews expelled relocated country history\"}",
+      "usage": {
+        "prompt_tokens": 1031,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1066
+      },
+      "seconds": 1.189977708000015,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0389",
+            "score": 15.015782586902267
+          },
+          {
+            "doc_id": "D0076",
+            "score": 13.309188819315489
+          },
+          {
+            "doc_id": "D0240",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0479",
+            "score": 10.773899495301734
+          },
+          {
+            "doc_id": "D0357",
+            "score": 10.66510545078659
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0076\"}",
+      "usage": {
+        "prompt_tokens": 1176,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1188
+      },
+      "seconds": 1.4964210830000866,
+      "result": {
+        "ok": true,
+        "doc_id": "D0076",
+        "text": "France's blended Jewish community is typical of the cultural recombination that is going on among Jews throughout the world. Although France expelled its original Jewish population in the Middle Ages, by the time of the French Revolution, there were two distinct Jewish populations. One consisted of Sephardic Jews, originally refugees from the Inquisition and concentrated in the southwest, while the other community was Ashkenazi, concentrated in formerly German Alsace, and speaking mainly Yiddish. The two communities were so separate and different that the National Assembly emancipated them separately in 1790 and 1791.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Marie Antoinette mother Maria Theresa Habsburg citizenship\"}",
+      "usage": {
+        "prompt_tokens": 1352,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1414
+      },
+      "seconds": 1.5157110410000314,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0474",
+            "score": 19.187469890064058
+          },
+          {
+            "doc_id": "D0093",
+            "score": 18.35573250126776
+          },
+          {
+            "doc_id": "D0331",
+            "score": 15.448157960161277
+          },
+          {
+            "doc_id": "D0089",
+            "score": 14.451450731120199
+          },
+          {
+            "doc_id": "D0055",
+            "score": 12.31645527978884
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0093\"}",
+      "usage": {
+        "prompt_tokens": 1501,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1540
+      },
+      "seconds": 1.08911845800003,
+      "result": {
+        "ok": true,
+        "doc_id": "D0093",
+        "text": "He was born in Liège, Belgium, to Antoine, comte de Mercy-Argenteau, and entered the diplomatic service of Austria in Paris in the train of Reichsfürst Kaunitz. He became Austrian minister in Turin at the court of King Charles Emmanuel III of Sardinia, in St. Petersburg at the court of Catherine the Great, and then Paris at the court of King Louis XV of France in 1766. In Paris, his first work was to strengthen the alliance between France and Austria, which was cemented in 1770 by the marriage of the dauphin, afterwards Louis XVI, with Archduchess Maria Antonia of Austria, youngest daughter of Empress Maria Theresa, afterwards known as Queen Marie Antoinette. When Louis and Marie Antoinette ascended the throne of France in 1774, Mercy-Argenteau became one of the most powerful personages at the French court due to his influence over Marie-Antoinette, which made her unpopular with the French nobility and French people. He was in Paris during the turbulent years that led up to the French Revolution, and gave powerful aid to the finance ministers Loménie de Brienne and Necker. In 1792, he became governor-general of the Austrian Netherlands, which had just been reduced to obedience by Austria. There, his ability and experience made him a very successful ruler. Although at first in favor of moderate courses, Mercy-Argenteau supported the action of Austria in making war upon its former ally after the outbreak of the French Revolution, and in July 1794, he was appointed Austrian ambassador to Britain, but he died a few days after his arrival in London.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Maria Theresa Austria citizenship Habsburg\"}",
+      "usage": {
+        "prompt_tokens": 1900,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2036
+      },
+      "seconds": 2.4993531249999705,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0331",
+            "score": 15.448157960161277
+          },
+          {
+            "doc_id": "D0093",
+            "score": 14.907863023659313
+          },
+          {
+            "doc_id": "D0144",
+            "score": 9.398632897603528
+          },
+          {
+            "doc_id": "D0498",
+            "score": 9.03448735308168
+          },
+          {
+            "doc_id": "D0106",
+            "score": 6.815932217170094
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0331\"}",
+      "usage": {
+        "prompt_tokens": 2045,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2156
+      },
+      "seconds": 1.184501457999886,
+      "result": {
+        "ok": true,
+        "doc_id": "D0331",
+        "text": "After having served in the Army, he was appointed in 1756 ambassador in Vienna, to emperor Francis I and to queen Maria Theresa of Hungary. In 1761, he was plenipotentiary to the Augsburg convention.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0240\"}",
+      "usage": {
+        "prompt_tokens": 2153,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2261
+      },
+      "seconds": 1.374237833000052,
+      "result": {
+        "ok": true,
+        "doc_id": "D0240",
+        "text": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some were allowed back into France, most were not, and many Jews emigrated eastwards, settling in Poland and Hungary. The Jews were expelled from Spain in 1492, and dispersed to Turkey, France, Italy, and Holland. The rise of banking in Italy during the 13th century continued throughout the 14th century, fuelled partly by the increasing warfare of the period and the needs of the papacy to move money between kingdoms. Many banking firms loaned money to royalty, at great risk, as some were bankrupted when kings defaulted on their loans.[AE]",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Poland\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2351,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2489
+      },
+      "seconds": 1.443327500000123,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Poland\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2421,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2560
+      },
+      "seconds": 1.9795481250000648,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Poland\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2491,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2630
+      },
+      "seconds": 1.0668602920000012,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Poland\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2561,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2701
+      },
+      "seconds": 1.4332380829998783,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0389",
+    "D0474",
+    "D0076",
+    "D0093",
+    "D0331",
+    "D0240"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 0,
+    "new_read": false,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 23920,
+    "experiment_input_tokens": 25197,
+    "completion_tokens": 247,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 23.45973720799998,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "2d67825c80cd23c022be9fe54270c2f3ec451cf3880345f7defd940b0cfa0e9d",
+  "complete": true,
+  "qid": "4hop1__370129_621192_10659_59955",
+  "parent": "e1d66a32a17522f49e5a12c3c60179d04a97363107912215875d3308c8dddd9b",
+  "sha256": "b64e0720d3fa3097e2bcb3bcc3591c9c8641bdafff0f3d9ccd75546369e5ee28"
+}

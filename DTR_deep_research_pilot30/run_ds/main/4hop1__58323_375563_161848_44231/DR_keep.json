@@ -1,0 +1,435 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Australian prime minister 1939 1945 wartime leader\"}",
+      "usage": {
+        "prompt_tokens": 2079,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2068
+      },
+      "seconds": 0.9931159589999652,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0540",
+            "score": 12.966363383920315
+          },
+          {
+            "doc_id": "D0524",
+            "score": 12.534325522685945
+          },
+          {
+            "doc_id": "D0049",
+            "score": 12.511178263544402
+          },
+          {
+            "doc_id": "D0080",
+            "score": 12.272021408836402
+          },
+          {
+            "doc_id": "D0288",
+            "score": 10.232827355487
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0540\"}",
+      "usage": {
+        "prompt_tokens": 2227,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2191
+      },
+      "seconds": 1.4179416670000364,
+      "result": {
+        "ok": true,
+        "doc_id": "D0540",
+        "text": "He left his country on a French steamer in 1911 and traveled extensively around the world participating actively in the Communist International before returning to Vietnam in 1941. He then organized and led the Viet Minh to fight for Vietnamese Independence. He became more popular for his declaration of Vietnam independence from France, which paraphrased a part of the U.S declaration of independence that says ``All men are created equal... ''Since 1945, he became a prime minister and president of the Democratic Republic of Vietnam (North Vietnam). In the late 1950s, Ho Chi Minh organized another communist guerrilla movement widely known as Viet Cong in South Vietnam.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Vietnam leader Ho Chi Minh World War II\"}",
+      "usage": {
+        "prompt_tokens": 2417,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2432
+      },
+      "seconds": 1.3686977499999102,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0540",
+            "score": 30.19573763007663
+          },
+          {
+            "doc_id": "D0366",
+            "score": 12.018988932170775
+          },
+          {
+            "doc_id": "D0036",
+            "score": 10.591319217795213
+          },
+          {
+            "doc_id": "D0311",
+            "score": 10.487551591469513
+          },
+          {
+            "doc_id": "D0425",
+            "score": 8.560516080184303
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0049\"}",
+      "usage": {
+        "prompt_tokens": 2565,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2552
+      },
+      "seconds": 1.3049910839999939,
+      "result": {
+        "ok": true,
+        "doc_id": "D0049",
+        "text": "In the Ubangi-Shari Territorial Assembly election in 1957, MESAN captured 347,000 out of the total 356,000 votes, and won every legislative seat, which led to Boganda being elected president of the Grand Council of French Equatorial Africa and vice-president of the Ubangi-Shari Government Council. Within a year, he declared the establishment of the Central African Republic and served as the country's first prime minister. MESAN continued to exist, but its role was limited. After Boganda's death in a plane crash on 29 March 1959, his cousin, David Dacko, took control of MESAN and became the country's first president after the CAR had formally received independence from France. Dacko threw out his political rivals, including former Prime Minister and Mouvement d'évolution démocratique de l'Afrique centrale (MEDAC), leader Abel Goumba, whom he forced into exile in France. With all opposition parties suppressed by November 1962, Dacko declared MESAN as the official party of the state.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Zealand prime minister 1940 1945 Peter Fraser wartime\"}",
+      "usage": {
+        "prompt_tokens": 2846,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2884
+      },
+      "seconds": 1.3298604169999635,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0288",
+            "score": 19.384025964979536
+          },
+          {
+            "doc_id": "D0540",
+            "score": 12.966363383920315
+          },
+          {
+            "doc_id": "D0524",
+            "score": 12.534325522685945
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0049",
+            "score": 9.732340911858161
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Zealand Prime Minister Michael Joseph Savage died 1940 Peter Fraser\"}",
+      "usage": {
+        "prompt_tokens": 2998,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3010
+      },
+      "seconds": 1.4053359160000127,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0288",
+            "score": 37.711769903956565
+          },
+          {
+            "doc_id": "D0524",
+            "score": 12.534325522685945
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0049",
+            "score": 9.732340911858161
+          },
+          {
+            "doc_id": "D0040",
+            "score": 9.586213569527699
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0288\"}",
+      "usage": {
+        "prompt_tokens": 3150,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3140
+      },
+      "seconds": 1.0337554999999838,
+      "result": {
+        "ok": true,
+        "doc_id": "D0288",
+        "text": "There was also a strong sentimental link between the former British colony and the United Kingdom, with many seeing Britain as the ``mother country ''or`` Home''. The New Zealand Prime Minister of the time Michael Joseph Savage summed this up at the outbreak of war with a broadcast on 5 September (largely written by the Solicitor - General Henry Cornish) that became a popular cry in New Zealand during the war:",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Peter Fraser New Zealand Prime Minister 1940\"}",
+      "usage": {
+        "prompt_tokens": 3294,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3305
+      },
+      "seconds": 1.4700398330001008,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0288",
+            "score": 19.384025964979536
+          },
+          {
+            "doc_id": "D0524",
+            "score": 12.534325522685945
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0049",
+            "score": 9.732340911858161
+          },
+          {
+            "doc_id": "D0219",
+            "score": 8.33489871802434
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0059\"}",
+      "usage": {
+        "prompt_tokens": 3442,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3426
+      },
+      "seconds": 1.2074576669999715,
+      "result": {
+        "ok": true,
+        "doc_id": "D0059",
+        "text": "The history of New Zealand dates back at least 700 years to when it was discovered and settled by Polynesians, who developed a distinct Māori culture centred on kinship links and land. The first European explorer to sight New Zealand was Dutch navigator Abel Tasman on 13 December 1642. The Dutch were also the first non-natives to explore and chart New Zealand's coastline. Captain James Cook, who reached New Zealand in October 1769 on the first of his three voyages, was the first European explorer to circumnavigate and map New Zealand. From the late 18th century, the country was regularly visited by explorers and other sailors, missionaries, traders and adventurers. In 1840 the Treaty of Waitangi was signed between the British Crown and various Māori chiefs, bringing New Zealand into the British Empire and giving Māori the same rights as British subjects. There was extensive British settlement throughout the rest of the century and into the early part of the next century. War and the imposition of a European economic and legal system led to most of New Zealand's land passing from Māori to Pākehā (European) ownership, and most Māori subsequently became impoverished.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Peter Fraser New Zealand Prime Minister 1940 1945\"}",
+      "usage": {
+        "prompt_tokens": 3738,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3812
+      },
+      "seconds": 1.349295374999997,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0288",
+            "score": 19.384025964979536
+          },
+          {
+            "doc_id": "D0540",
+            "score": 12.966363383920315
+          },
+          {
+            "doc_id": "D0524",
+            "score": 12.534325522685945
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0049",
+            "score": 9.732340911858161
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0524\"}",
+      "usage": {
+        "prompt_tokens": 3889,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3935
+      },
+      "seconds": 1.2554602499999419,
+      "result": {
+        "ok": true,
+        "doc_id": "D0524",
+        "text": "The 120th and current Governor is the Canadian Mark Carney, appointed in 2013. He is the first non-Briton to be appointed to the post, but made a commitment to the Prime Minister to take up British citizenship.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0540\"}",
+      "usage": {
+        "prompt_tokens": 3998,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4042
+      },
+      "seconds": 1.3612907909999876,
+      "result": {
+        "ok": true,
+        "doc_id": "D0540",
+        "text": "He left his country on a French steamer in 1911 and traveled extensively around the world participating actively in the Communist International before returning to Vietnam in 1941. He then organized and led the Viet Minh to fight for Vietnamese Independence. He became more popular for his declaration of Vietnam independence from France, which paraphrased a part of the U.S declaration of independence that says ``All men are created equal... ''Since 1945, he became a prime minister and president of the Democratic Republic of Vietnam (North Vietnam). In the late 1950s, Ho Chi Minh organized another communist guerrilla movement widely known as Viet Cong in South Vietnam.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Peter Fraser\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 4188,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4283
+      },
+      "seconds": 1.1366002910000361,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0540",
+    "D0049",
+    "D0288",
+    "D0059",
+    "D0524",
+    "D0540"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 40831,
+    "experiment_input_tokens": 41080,
+    "completion_tokens": 226,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 16.65949070900001,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Peter Fraser",
+  "compliant": true,
+  "identity": "a94c2b4390473b2d05ad1cdc503be0cf25f9b62dd53d645b73ec06b80f8081e0",
+  "complete": true,
+  "qid": "4hop1__58323_375563_161848_44231",
+  "parent": "84f22efce19e9cf2e733d66f5df64c7b909e4f785bb86686762ba73a2e40c2d4",
+  "sha256": "99d94c3a72fc82ecc5a6903025587e30fc3747c7866e188afd4c9e69dd0fe44a"
+}

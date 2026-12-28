@@ -1,0 +1,435 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"championship series MVP award league team wins hits\"}",
+      "usage": {
+        "prompt_tokens": 263,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 306
+      },
+      "seconds": 1.416328959000026,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0253",
+            "score": 19.384991312032433
+          },
+          {
+            "doc_id": "D0542",
+            "score": 19.15197921840177
+          },
+          {
+            "doc_id": "D0247",
+            "score": 18.886139458368163
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.810256953028492
+          },
+          {
+            "doc_id": "D0067",
+            "score": 16.59483156671729
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"championship series MVP award league team wins hits\"}",
+      "usage": {
+        "prompt_tokens": 411,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 430
+      },
+      "seconds": 1.3346095839999919,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0253",
+            "score": 19.384991312032433
+          },
+          {
+            "doc_id": "D0542",
+            "score": 19.15197921840177
+          },
+          {
+            "doc_id": "D0247",
+            "score": 18.886139458368163
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.810256953028492
+          },
+          {
+            "doc_id": "D0067",
+            "score": 16.59483156671729
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0253\"}",
+      "usage": {
+        "prompt_tokens": 560,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 554
+      },
+      "seconds": 1.4775797080000075,
+      "result": {
+        "ok": true,
+        "doc_id": "D0253",
+        "text": "The Dodgers as a franchise have won six World Series titles and 22 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 18 Rookie of the Year Award winners, twice as many as the next closest team, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series champions most hits team\"}",
+      "usage": {
+        "prompt_tokens": 727,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 736
+      },
+      "seconds": 1.530902249999997,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 8.994007184540092
+          },
+          {
+            "doc_id": "D0253",
+            "score": 8.7356834727725
+          },
+          {
+            "doc_id": "D0489",
+            "score": 8.149664497378446
+          },
+          {
+            "doc_id": "D0110",
+            "score": 7.882536267756951
+          },
+          {
+            "doc_id": "D0428",
+            "score": 7.764119011993157
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0247\"}",
+      "usage": {
+        "prompt_tokens": 872,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 854
+      },
+      "seconds": 1.571822792000006,
+      "result": {
+        "ok": true,
+        "doc_id": "D0247",
+        "text": "Willie Mays World Series MVP Award George Springer, 2017 World Series MVP Given for Annual Most Valuable Player of the World Series Country United States Presented by Major League Baseball History First award 1955 Most recent George Springer, 2017 Houston Astros",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series MVP George Springer Houston Astros hits\"}",
+      "usage": {
+        "prompt_tokens": 985,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 977
+      },
+      "seconds": 1.0565312919999883,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 43.89073909287866
+          },
+          {
+            "doc_id": "D0065",
+            "score": 12.941296829972837
+          },
+          {
+            "doc_id": "D0042",
+            "score": 11.06308135252159
+          },
+          {
+            "doc_id": "D0328",
+            "score": 11.06308135252159
+          },
+          {
+            "doc_id": "D0110",
+            "score": 10.213279653909208
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0065\"}",
+      "usage": {
+        "prompt_tokens": 1133,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1101
+      },
+      "seconds": 1.2487357919999909,
+      "result": {
+        "ok": true,
+        "doc_id": "D0065",
+        "text": "Pete Rose holds the Major League record for most career hits, with 4,256. Rose and Ty Cobb are the only players with 4,000 career hits. George Davis was the first switch hitter to collect 2,000 hits, doing so during the 1902 season. Ichiro Suzuki is the current active leader.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"George Springer 2017 World Series hits record\"}",
+      "usage": {
+        "prompt_tokens": 1261,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1227
+      },
+      "seconds": 1.3555569160000118,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 31.13933146478147
+          },
+          {
+            "doc_id": "D0065",
+            "score": 16.288892167656
+          },
+          {
+            "doc_id": "D0489",
+            "score": 10.515193608579144
+          },
+          {
+            "doc_id": "D0486",
+            "score": 7.988712821149448
+          },
+          {
+            "doc_id": "D0067",
+            "score": 7.649118499244114
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0489\"}",
+      "usage": {
+        "prompt_tokens": 1408,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1348
+      },
+      "seconds": 1.4223260419999804,
+      "result": {
+        "ok": true,
+        "doc_id": "D0489",
+        "text": "Buster Posey Posey in September 2013 at Petco Park San Francisco Giants -- No. 28 Catcher / First baseman Born: (1987 - 03 - 27) March 27, 1987 (age 30) Leesburg, Georgia Bats: Right Throws: Right MLB debut September 11, 2009, for the San Francisco Giants MLB statistics (through September 29, 2017) Batting average. 308 Hits 1,160 Home runs 128 Runs batted in 594 Teams San Francisco Giants (2009 -- present) Career highlights and awards 5 × All - Star (2012, 2013, 2015 -- 2017) 3 × World Series champion (2010, 2012, 2014) NL MVP (2012) NL Rookie of the Year (2010) 3 × Silver Slugger Award (2012, 2014, 2015) Gold Glove Award (2016) NL Hank Aaron Award (2012) NL Comeback Player of the Year (2012) NL batting champion (2012) Golden Spikes Award (2008) Dick Howser Trophy (2008) Medals (hide) Men's baseball Representing United States World Baseball Classic 2017 Los Angeles Team",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Astros 2017 World Series team hits leaders\"}",
+      "usage": {
+        "prompt_tokens": 1741,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1647
+      },
+      "seconds": 1.924865541999992,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 20.79784568995542
+          },
+          {
+            "doc_id": "D0489",
+            "score": 12.221168737584945
+          },
+          {
+            "doc_id": "D0428",
+            "score": 11.04471390118273
+          },
+          {
+            "doc_id": "D0253",
+            "score": 8.7356834727725
+          },
+          {
+            "doc_id": "D0501",
+            "score": 8.483244286184775
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0428\"}",
+      "usage": {
+        "prompt_tokens": 1890,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1767
+      },
+      "seconds": 1.067336417000007,
+      "result": {
+        "ok": true,
+        "doc_id": "D0428",
+        "text": "Immediately after the minor league Triple - A Montreal Royals folded in 1960, political leaders in Montreal sought an MLB franchise, and when the National League evaluated expansion candidates for the 1969 season, it awarded a team to Montreal. Named after the Expo 67 World's Fair, the Expos originally played at Jarry Park Stadium before moving to Olympic Stadium in 1977. The Expos failed to post a winning record in any of their first ten seasons. The team won its only division title in the strike - shortened 1981 season, but lost the 1981 National League Championship Series (NLCS) to the Los Angeles Dodgers. The team was sold in 1991 by its majority, founding owner, Charles Bronfman, to a consortium headed by Claude Brochu. Felipe Alou was promoted to the team's field manager in 1992, becoming MLB's first Dominican - born manager. He led the team to four winning seasons, including 1994, where the Expos had the best record in baseball before a players' strike ended the season. Alou became the Expos leader in games managed (1409).",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0110\"}",
+      "usage": {
+        "prompt_tokens": 2183,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2113
+      },
+      "seconds": 1.3442631660000188,
+      "result": {
+        "ok": true,
+        "doc_id": "D0110",
+        "text": "The Dodgers as a franchise have won six World Series titles and 21 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 17 Rookie of the Year Award winners, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"George Springer\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2341,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2283
+      },
+      "seconds": 1.221455125000034,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0253",
+    "D0247",
+    "D0065",
+    "D0489",
+    "D0428",
+    "D0110"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 15775,
+    "experiment_input_tokens": 15343,
+    "completion_tokens": 212,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 17.99770162500002,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "George Springer",
+  "compliant": true,
+  "identity": "6b443f9722735d4354a9d637c94fe4c6e70dc7d7afb63b18492554e055e07fd5",
+  "complete": true,
+  "qid": "4hop1__88342_49853_128008_80286",
+  "parent": "3a1332f78661720a70d00af4474d60cb5c8186365502425ea66386a826a5042d",
+  "sha256": "3a08de51043f4e55325e1ed3d727cc33d8457c0f6dd3455b008951651c771d2a"
+}

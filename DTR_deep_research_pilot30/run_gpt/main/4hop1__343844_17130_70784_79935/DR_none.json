@@ -1,0 +1,435 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Urim Persian Gulf\"}",
+      "usage": {
+        "prompt_tokens": 15256,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 302
+      },
+      "seconds": 10.074512583999876,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 16.154762812848546
+          },
+          {
+            "doc_id": "D0424",
+            "score": 9.379282485689757
+          },
+          {
+            "doc_id": "D0355",
+            "score": 9.287052408811753
+          },
+          {
+            "doc_id": "D0103",
+            "score": 8.665045076938522
+          },
+          {
+            "doc_id": "D0334",
+            "score": 8.379257882121431
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0009\"}",
+      "usage": {
+        "prompt_tokens": 15390,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 415
+      },
+      "seconds": 10.452028917000007,
+      "result": {
+        "ok": true,
+        "doc_id": "D0009",
+        "text": "Ur (Sumerian: Urim; Sumerian Cuneiform: 𒋀𒀕𒆠 URIM or 𒋀𒀊𒆠 URIM; Akkadian: Uru; Arabic: أور ‎ ‎) was an important Sumerian city - state in ancient Mesopotamia, located at the site of modern Tell el - Muqayyar (Arabic: تل المقير ‎ ‎) in south Iraq's Dhi Qar Governorate. Although Ur was once a coastal city near the mouth of the Euphrates on the Persian Gulf, the coastline has shifted and the city is now well inland, on the south bank of the Euphrates, 16 kilometres (9.9 mi) from Nasiriyah in modern - day Iraq.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Iraq region immediately north Persian Gulf\"}",
+      "usage": {
+        "prompt_tokens": 15614,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 608
+      },
+      "seconds": 14.39339870799995,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0033",
+            "score": 15.838560738797902
+          },
+          {
+            "doc_id": "D0355",
+            "score": 13.681247815803964
+          },
+          {
+            "doc_id": "D0382",
+            "score": 13.381400036291815
+          },
+          {
+            "doc_id": "D0009",
+            "score": 12.894398394012061
+          },
+          {
+            "doc_id": "D0072",
+            "score": 11.408563743124827
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0033\"}",
+      "usage": {
+        "prompt_tokens": 15752,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 730
+      },
+      "seconds": 15.26856541699999,
+      "result": {
+        "ok": true,
+        "doc_id": "D0033",
+        "text": "The Persian Gulf War was a conflict between Iraq and a coalition force of 34 nations led by the United States. The lead up to the war began with the Iraqi invasion of Kuwait in August 1990 which was met with immediate economic sanctions by the United Nations against Iraq. The coalition commenced hostilities in January 1991, resulting in a decisive victory for the U.S. led coalition forces, which drove Iraqi forces out of Kuwait with minimal coalition deaths. Despite the low death toll, over 180,000 US veterans would later be classified as \"permanently disabled\" according to the US Department of Veterans Affairs (see Gulf War Syndrome). The main battles were aerial and ground combat within Iraq, Kuwait and bordering areas of Saudi Arabia. Land combat did not expand outside of the immediate Iraq/Kuwait/Saudi border region, although the coalition bombed cities and strategic targets across Iraq, and Iraq fired missiles on Israeli and Saudi cities.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mesopotamia Iraq Western Asia Middle East region north Persian Gulf created\"}",
+      "usage": {
+        "prompt_tokens": 16001,
+        "completion_tokens": 65,
+        "reasoning_tokens": 38,
+        "experiment_input_tokens": 1052
+      },
+      "seconds": 13.198840042000029,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0072",
+            "score": 23.906028309332097
+          },
+          {
+            "doc_id": "D0009",
+            "score": 18.779334753291867
+          },
+          {
+            "doc_id": "D0382",
+            "score": 16.450421456018027
+          },
+          {
+            "doc_id": "D0004",
+            "score": 16.436912019777907
+          },
+          {
+            "doc_id": "D0355",
+            "score": 15.945076924194186
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0072\"}",
+      "usage": {
+        "prompt_tokens": 16143,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1184
+      },
+      "seconds": 10.58047604100011,
+      "result": {
+        "ok": true,
+        "doc_id": "D0072",
+        "text": "Iran (/aɪˈræn/ or i/ɪˈrɑːn/; Persian: Irān – ایران‎‎ [ʔiːˈɾɒːn] ( listen)), also known as Persia (/ˈpɜːrʒə/ or /ˈpɜːrʃə/), officially the Islamic Republic of Iran (جمهوری اسلامی ایران – Jomhuri ye Eslāmi ye Irān [d͡ʒomhuːˌɾije eslɒːˌmije ʔiːˈɾɒːn]), is a sovereign state in Western Asia. It is bordered to the northwest by Armenia, the de facto Nagorno-Karabakh Republic, and Azerbaijan; to the north by Kazakhstan and Russia across the Caspian Sea; to the northeast by Turkmenistan; to the east by Afghanistan and Pakistan; to the south by the Persian Gulf and the Gulf of Oman; and to the west by Turkey and Iraq. Comprising a land area of 1,648,195 km2 (636,372 sq mi), it is the second-largest country in the Middle East and the 18th-largest in the world. With 78.4 million inhabitants, Iran is the world's 17th-most-populous country. It is the only country that has both a Caspian Sea and an Indian Ocean coastline. Iran has long been of geostrategic importance because of its central location in Eurasia and Western Asia, and its proximity to the Strait of Hormuz.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0382\"}",
+      "usage": {
+        "prompt_tokens": 16538,
+        "completion_tokens": 46,
+        "reasoning_tokens": 27,
+        "experiment_input_tokens": 1537
+      },
+      "seconds": 14.272988958000042,
+      "result": {
+        "ok": true,
+        "doc_id": "D0382",
+        "text": "Iran has an area of 1,648,195 km2 (636,372 sq mi). Iran lies between latitudes 24° and 40° N, and longitudes 44° and 64° E. Its borders are with Azerbaijan (611 km or 380 mi, with Azerbaijan-Naxcivan exclave, 179 km or 111 mi) and Armenia (35 km or 22 mi) to the north-west; the Caspian Sea to the north; Turkmenistan (992 km or 616 mi) to the north-east; Pakistan (909 km or 565 mi) and Afghanistan (936 km or 582 mi) to the east; Turkey (499 km or 310 mi) and Iraq (1,458 km or 906 mi) to the west; and finally the waters of the Persian Gulf and the Gulf of Oman to the south.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Persian Gulf\\\" created Iran\"}",
+      "usage": {
+        "prompt_tokens": 16768,
+        "completion_tokens": 55,
+        "reasoning_tokens": 29,
+        "experiment_input_tokens": 1749
+      },
+      "seconds": 12.265467374999844,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 15.125167435679888
+          },
+          {
+            "doc_id": "D0382",
+            "score": 14.918056751161247
+          },
+          {
+            "doc_id": "D0072",
+            "score": 14.722599172962425
+          },
+          {
+            "doc_id": "D0445",
+            "score": 13.92658041872317
+          },
+          {
+            "doc_id": "D0551",
+            "score": 12.615851667470409
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0355\"}",
+      "usage": {
+        "prompt_tokens": 16921,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1876
+      },
+      "seconds": 10.45376158299996,
+      "result": {
+        "ok": true,
+        "doc_id": "D0355",
+        "text": "The Arabian Sea is a region of the northern Indian Ocean bounded on the northeast and east by the Indian Peninsula on the west by Somalia and the Arabian Peninsula, on the north by Pakistan and Iran and on the South by the Maldives. Historically the sea has been known by other names including the Erythraean Sea and the Persian Sea. Its total area is 3,862,000 km (1,491,000 sq mi) and its maximum depth is 4,652 metres (15,262 ft). The Gulf of Aden is in the southwest, connecting the Arabian Sea to the Red Sea through the strait of Bab - el - Mandeb, and the Gulf of Oman is in the northwest, connecting it to the Persian Gulf.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Persian Gulf\\\" Arabian Peninsula created formed\"}",
+      "usage": {
+        "prompt_tokens": 17122,
+        "completion_tokens": 106,
+        "reasoning_tokens": 78,
+        "experiment_input_tokens": 2103
+      },
+      "seconds": 11.761438167000051,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 25.59359212276112
+          },
+          {
+            "doc_id": "D0334",
+            "score": 17.07015656516733
+          },
+          {
+            "doc_id": "D0198",
+            "score": 13.24685860128361
+          },
+          {
+            "doc_id": "D0215",
+            "score": 12.64204778847926
+          },
+          {
+            "doc_id": "D0103",
+            "score": 11.366579686671031
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Arabian Peninsula formed rifting Red Sea Persian Gulf Mesopotamia north million years\"}",
+      "usage": {
+        "prompt_tokens": 17275,
+        "completion_tokens": 140,
+        "reasoning_tokens": 110,
+        "experiment_input_tokens": 2234
+      },
+      "seconds": 13.62792991699962,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 35.28304071496753
+          },
+          {
+            "doc_id": "D0334",
+            "score": 24.486401282724568
+          },
+          {
+            "doc_id": "D0215",
+            "score": 16.418540158096278
+          },
+          {
+            "doc_id": "D0149",
+            "score": 15.953983375408654
+          },
+          {
+            "doc_id": "D0399",
+            "score": 15.461713303798298
+          }
+        ],
+        "followups": 5,
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0334\"}",
+      "usage": {
+        "prompt_tokens": 17426,
+        "completion_tokens": 64,
+        "reasoning_tokens": 45,
+        "experiment_input_tokens": 2368
+      },
+      "seconds": 11.122864791000211,
+      "result": {
+        "ok": true,
+        "doc_id": "D0334",
+        "text": "The Kingdom of Saudi Arabia is a country situated in Southwest Asia, the largest country of Arabia, bordering the Persian Gulf and the Red Sea, north of Yemen. Its extensive coastlines on the Persian Gulf and Red Sea provide great leverage on shipping (especially crude oil) through the Persian Gulf and Suez Canal. The kingdom occupies 80% of the Arabian Peninsula. Most of the country's boundaries with the United Arab Emirates (UAE), Oman, and the Republic of Yemen (formerly two separate countries: the Yemen Arab Republic or North Yemen; and the People's Democratic Republic of Yemen or South Yemen) are undefined, so the exact size of the country remains unknown. The Saudi government estimate is at 2,217,949 square kilometres, while other reputable estimates vary between 2,149,690 and 2,240,000 sq. kilometres. Less than 1% of the total area is suitable for cultivation, and in the early 1990s, population distribution varied greatly among the towns of the eastern and western coastal areas, the densely populated interior oases, and the vast, almost empty deserts.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Not established by the supplied documents.\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 17698,
+        "completion_tokens": 230,
+        "reasoning_tokens": 206,
+        "experiment_input_tokens": 2722
+      },
+      "seconds": 22.34365475000004,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0009",
+    "D0033",
+    "D0072",
+    "D0382",
+    "D0355",
+    "D0334"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 5,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 213904,
+    "experiment_input_tokens": 18880,
+    "completion_tokens": 809,
+    "reasoning_tokens": 533
+  },
+  "elapsed": 169.82518779200018,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Not established by the supplied documents.",
+  "compliant": true,
+  "identity": "f43f6c60dcce4c1a27f5280c468ccbca65c589744201492a695f4c89431322dd",
+  "complete": true,
+  "qid": "4hop1__343844_17130_70784_79935",
+  "parent": "0d89f9d7fe0b3a0f198ff425078af3a442ae3deaad4cec153cfe56f1fd89fab6",
+  "sha256": "1f0ee783ef04b7f966075f3cafd7dcd6cdfcee3140ef5857dbbcf994c238b488"
+}

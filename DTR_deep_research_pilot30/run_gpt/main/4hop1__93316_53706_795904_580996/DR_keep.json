@@ -1,0 +1,157 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"gold rush prospecting work Sacramento California border\"}",
+      "usage": {
+        "prompt_tokens": 17172,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2372
+      },
+      "seconds": 11.780407875000009,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0505",
+            "score": 15.351775344491234
+          },
+          {
+            "doc_id": "D0340",
+            "score": 13.825426140662938
+          },
+          {
+            "doc_id": "D0548",
+            "score": 11.968898882013864
+          },
+          {
+            "doc_id": "D0135",
+            "score": 10.814741270646374
+          },
+          {
+            "doc_id": "D0488",
+            "score": 9.878511466977592
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"California gold rush 1848 merchant went work San Francisco\"}",
+      "usage": {
+        "prompt_tokens": 17314,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2497
+      },
+      "seconds": 12.255044583,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0505",
+            "score": 32.130412944671875
+          },
+          {
+            "doc_id": "D0135",
+            "score": 23.560647408511848
+          },
+          {
+            "doc_id": "D0270",
+            "score": 21.29526385449194
+          },
+          {
+            "doc_id": "D0548",
+            "score": 11.968898882013864
+          },
+          {
+            "doc_id": "D0340",
+            "score": 11.178423339043583
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0340\"}",
+      "usage": {
+        "prompt_tokens": 17458,
+        "completion_tokens": 44,
+        "reasoning_tokens": 25,
+        "experiment_input_tokens": 2623
+      },
+      "seconds": 13.430924291999986,
+      "result": {
+        "ok": true,
+        "doc_id": "D0340",
+        "text": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus Sutter, Jr. in 1848 around an embarcadero that his father, John Sutter, Sr. constructed at the confluence of the American and Sacramento Rivers a few years prior.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Daly City\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 17569,
+        "completion_tokens": 34,
+        "reasoning_tokens": 13,
+        "experiment_input_tokens": 2746
+      },
+      "seconds": 16.461232834000015,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 12
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0340"
+  ],
+  "counts": {
+    "search": 2,
+    "read_doc": 1,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 69513,
+    "experiment_input_tokens": 10238,
+    "completion_tokens": 121,
+    "reasoning_tokens": 38
+  },
+  "elapsed": 53.93050745900001,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Daly City",
+  "compliant": true,
+  "identity": "beb2dfed3f60e8edb4adac39809f065939a40d44b785281df58671edb12139b8",
+  "complete": true,
+  "qid": "4hop1__93316_53706_795904_580996",
+  "parent": "211b193c5ab6a02a92d04942881275b7a018f5529d858cf5cacc7d9d8bc65265",
+  "sha256": "5c2117d5a3985fa577cc85eea979e1c75ad1bc096597f8d41d12324df742fceb"
+}

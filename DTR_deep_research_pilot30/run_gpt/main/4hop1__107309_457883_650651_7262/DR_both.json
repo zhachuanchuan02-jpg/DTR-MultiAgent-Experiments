@@ -1,0 +1,263 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Biggest Loser Brunei creator\"}",
+      "usage": {
+        "prompt_tokens": 15888,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1106
+      },
+      "seconds": 15.66866645799928,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0147",
+            "score": 23.417028902028832
+          },
+          {
+            "doc_id": "D0376",
+            "score": 14.43239489334752
+          },
+          {
+            "doc_id": "D0260",
+            "score": 13.748616355115765
+          },
+          {
+            "doc_id": "D0196",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0484",
+            "score": 10.338086103240212
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"NBC radio division prominent figure\"}",
+      "usage": {
+        "prompt_tokens": 16029,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1224
+      },
+      "seconds": 18.7685742499998,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0019",
+            "score": 10.665610098592257
+          },
+          {
+            "doc_id": "D0323",
+            "score": 9.147887016181144
+          },
+          {
+            "doc_id": "D0170",
+            "score": 6.3359158593437455
+          },
+          {
+            "doc_id": "D0217",
+            "score": 6.1315962495084255
+          },
+          {
+            "doc_id": "D0125",
+            "score": 6.100033986513527
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0147\"}",
+      "usage": {
+        "prompt_tokens": 16167,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1344
+      },
+      "seconds": 14.375525915999788,
+      "result": {
+        "ok": true,
+        "doc_id": "D0147",
+        "text": "The Biggest Loser Brunei (season 3): Lose It All is the third season of The Biggest Loser Brunei, which is the Bruneian version of the NBC reality television series The Biggest Loser. This season called Lose It All because this is the biggest show of this Brunei's series and to prove to people for keep losing weight weather on the ranch or outside the ranch. This season premiered March 13, 2012. This season introduce the new trainer, Cristine Phoebe for replacing Juliana Mikael which not return for her third season.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Bruneian Radio Television Brunei radio division prominent figure\"}",
+      "usage": {
+        "prompt_tokens": 16338,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1540
+      },
+      "seconds": 13.629256250000253,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0147",
+            "score": 17.92544697869429
+          },
+          {
+            "doc_id": "D0217",
+            "score": 16.20280369715108
+          },
+          {
+            "doc_id": "D0243",
+            "score": 14.822729219487751
+          },
+          {
+            "doc_id": "D0173",
+            "score": 13.515777032448241
+          },
+          {
+            "doc_id": "D0323",
+            "score": 13.433279250509536
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0243\"}",
+      "usage": {
+        "prompt_tokens": 16482,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1668
+      },
+      "seconds": 11.528820084000472,
+      "result": {
+        "ok": true,
+        "doc_id": "D0243",
+        "text": "\"American Bandstand\" premiered locally in late March 1950 as Bandstand on Philadelphia television station WFIL-TV Channel 6 (now WPVI-TV), as a replacement for a weekday movie that had shown predominantly British films. Hosted by Bob Horn as a television adjunct to his radio show of the same name on WFIL radio, \"Bandstand\" mainly featured short musical films produced by Snader Telescriptions and Official Films, with occasional studio guests. This incarnation was an early predecessor of sorts of the music video shows that became popular in the 1980s, featuring films that are themselves the ancestors of music videos.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Walter Sabo NBC radio division\"}",
+      "usage": {
+        "prompt_tokens": 16661,
+        "completion_tokens": 38,
+        "reasoning_tokens": 18,
+        "experiment_input_tokens": 1894
+      },
+      "seconds": 15.01172516599945,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0019",
+            "score": 19.544543600417736
+          },
+          {
+            "doc_id": "D0170",
+            "score": 6.3359158593437455
+          },
+          {
+            "doc_id": "D0217",
+            "score": 6.1315962495084255
+          },
+          {
+            "doc_id": "D0125",
+            "score": 6.100033986513527
+          },
+          {
+            "doc_id": "D0341",
+            "score": 6.0152097318116455
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Walter Sabo\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16803,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2013
+      },
+      "seconds": 17.447673541999393,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 9
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0147",
+    "D0243"
+  ],
+  "counts": {
+    "search": 4,
+    "read_doc": 2,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 114368,
+    "experiment_input_tokens": 10789,
+    "completion_tokens": 150,
+    "reasoning_tokens": 18
+  },
+  "elapsed": 106.4354655420002,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Walter Sabo",
+  "compliant": true,
+  "identity": "f9b3384a1319de8f5c2fae7a164cf5fd6033108587cd371fe657ae844b0b2b77",
+  "complete": true,
+  "qid": "4hop1__107309_457883_650651_7262",
+  "parent": "89d000c4409a3d7f48f15d118e7f3520be0cbe1d7cdb3f6381a0d1ffdf990482",
+  "sha256": "8ad6fd601bc2d51f5745f1c22a866976573eb7732c9bb5c8c16509c61e147bb4"
+}

@@ -1,0 +1,495 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century filmed in state A book author\"}",
+      "usage": {
+        "prompt_tokens": 273,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 316
+      },
+      "seconds": 1.3931674579999935,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0451",
+            "score": 11.139037226763811
+          },
+          {
+            "doc_id": "D0015",
+            "score": 9.670670421221079
+          },
+          {
+            "doc_id": "D0302",
+            "score": 8.888595284496771
+          },
+          {
+            "doc_id": "D0491",
+            "score": 7.98862282017665
+          },
+          {
+            "doc_id": "D0097",
+            "score": 7.471478986300316
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century filmed in state A book author\"}",
+      "usage": {
+        "prompt_tokens": 421,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 438
+      },
+      "seconds": 1.1404859169999781,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0451",
+            "score": 11.139037226763811
+          },
+          {
+            "doc_id": "D0015",
+            "score": 9.670670421221079
+          },
+          {
+            "doc_id": "D0302",
+            "score": 8.888595284496771
+          },
+          {
+            "doc_id": "D0491",
+            "score": 7.98862282017665
+          },
+          {
+            "doc_id": "D0097",
+            "score": 7.471478986300316
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0451\"}",
+      "usage": {
+        "prompt_tokens": 570,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 561
+      },
+      "seconds": 1.078004041999975,
+      "result": {
+        "ok": true,
+        "doc_id": "D0451",
+        "text": "Margo Tamez (born 28 January 1962 in Austin, Texas, United States) is a Lipan Apache author of the Hada'didla Nde' (\"Lightning Storm People\"), Konitsaii Nde' (\"Big Water People\") and an enrolled citizen of the Lipan Apache Band of Texas.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Stephen King Storm of the Century miniseries filming location\"}",
+      "usage": {
+        "prompt_tokens": 702,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 678
+      },
+      "seconds": 1.6747775840000259,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0005",
+            "score": 13.176868291773577
+          },
+          {
+            "doc_id": "D0132",
+            "score": 11.43474188732138
+          },
+          {
+            "doc_id": "D0097",
+            "score": 11.33539704146214
+          },
+          {
+            "doc_id": "D0396",
+            "score": 10.694389082766815
+          },
+          {
+            "doc_id": "D0014",
+            "score": 6.284174989978831
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0005\"}",
+      "usage": {
+        "prompt_tokens": 852,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 804
+      },
+      "seconds": 1.1598549999999932,
+      "result": {
+        "ok": true,
+        "doc_id": "D0005",
+        "text": "\"Herman Wouk Is Still Alive\" is a short story by American author Stephen King. It was originally published in the May 2011 issue of \"The Atlantic\" magazine. The short story won the 2011 Best Short Fiction Bram Stoker Award.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century miniseries filming location Nova Scotia\"}",
+      "usage": {
+        "prompt_tokens": 965,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 917
+      },
+      "seconds": 1.3705011249999188,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0132",
+            "score": 11.43474188732138
+          },
+          {
+            "doc_id": "D0396",
+            "score": 10.694389082766815
+          },
+          {
+            "doc_id": "D0097",
+            "score": 7.471478986300316
+          },
+          {
+            "doc_id": "D0014",
+            "score": 6.284174989978831
+          },
+          {
+            "doc_id": "D0451",
+            "score": 5.845246859663392
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0132\"}",
+      "usage": {
+        "prompt_tokens": 1115,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1043
+      },
+      "seconds": 1.6278360410000232,
+      "result": {
+        "ok": true,
+        "doc_id": "D0132",
+        "text": "An Atlantic hurricane or tropical storm is a tropical cyclone that forms in the Atlantic Ocean, usually in the summer or fall. A hurricane differs from a cyclone or typhoon only on the basis of location. A hurricane is a storm that occurs in the Atlantic Ocean and northeastern Pacific Ocean, a typhoon occurs in the northwestern Pacific Ocean, and a cyclone occurs in the south Pacific or Indian Ocean.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nova Scotia alcohol sales start time\"}",
+      "usage": {
+        "prompt_tokens": 1253,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1205
+      },
+      "seconds": 1.1940307090000033,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0430",
+            "score": 10.02651166692588
+          },
+          {
+            "doc_id": "D0436",
+            "score": 8.421713984979872
+          },
+          {
+            "doc_id": "D0274",
+            "score": 8.04316968826762
+          },
+          {
+            "doc_id": "D0541",
+            "score": 5.8274752214559875
+          },
+          {
+            "doc_id": "D0314",
+            "score": 5.412158137016318
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0430\"}",
+      "usage": {
+        "prompt_tokens": 1400,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1324
+      },
+      "seconds": 1.539574000000016,
+      "result": {
+        "ok": true,
+        "doc_id": "D0430",
+        "text": "Alcohol may be sold between the hours of 5am and 1am each day of the week. On New Year's Day, alcohol may be sold until 2 a.m.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0436\"}",
+      "usage": {
+        "prompt_tokens": 1497,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1407
+      },
+      "seconds": 1.302149125000028,
+      "result": {
+        "ok": true,
+        "doc_id": "D0436",
+        "text": "Kathmandu has a larger proportion of tea drinkers than coffee drinkers. Tea is widely served but is extremely weak by western standards. It is richer and contains tea leaves boiled with milk, sugar and spices. Alcohol is widely drunk, and there are numerous local variants of alcoholic beverages. Drinking and driving is illegal, and authorities have a zero tolerance policy. Ailaa and thwon (alcohol made from rice) are the alcoholic beverages of Kathmandu, found in all the local bhattis (alcohol serving eateries). Chhyaang, tongba (fermented millet or barley) and rakshi are alcoholic beverages from other parts of Nepal which are found in Kathmandu. However, shops and bars in Kathmandu widely sell western and Nepali beers.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nova Scotia liquor sales hours 5am 1am\"}",
+      "usage": {
+        "prompt_tokens": 1717,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1663
+      },
+      "seconds": 1.6956009169999788,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0430",
+            "score": 24.174278278381188
+          },
+          {
+            "doc_id": "D0174",
+            "score": 8.24244664057361
+          },
+          {
+            "doc_id": "D0314",
+            "score": 5.412158137016318
+          },
+          {
+            "doc_id": "D0536",
+            "score": 4.342111644014903
+          },
+          {
+            "doc_id": "D0518",
+            "score": 3.5812803175892887
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0174\"}",
+      "usage": {
+        "prompt_tokens": 1869,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1782
+      },
+      "seconds": 1.1095610419999957,
+      "result": {
+        "ok": true,
+        "doc_id": "D0174",
+        "text": "During summer months -- from the last Sunday in September until the first Sunday in April -- daylight saving time is observed and clocks are advanced one hour. New Zealand Daylight Time (NZDT) is 13 hours ahead of UTC, and Chatham Daylight Time (CHADT) 13 hours 45 minutes ahead.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5am\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1992,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1909
+      },
+      "seconds": 1.1902983339999764,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5am\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2062,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1979
+      },
+      "seconds": 1.0399060839999947,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5am\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2132,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2049
+      },
+      "seconds": 1.3514536249999765,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5am\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2202,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2119
+      },
+      "seconds": 1.9495188330000701,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0451",
+    "D0005",
+    "D0132",
+    "D0430",
+    "D0436",
+    "D0174"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 21022,
+    "experiment_input_tokens": 20194,
+    "completion_tokens": 265,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 21.83980812499999,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "158c0d009440a89a669b4f663db9e7a5798ad6e41fd1c34e3d437d6abf0b6324",
+  "complete": true,
+  "qid": "4hop1__625463_229349_66759_54221",
+  "parent": "3932ac23089a0049c3c6e7169422a746b5c055cb136062711e63ecab83f0cdb0",
+  "sha256": "4f9e97d44f1bafbab42afe08d85e45a476672aa6ee6c45c82f0f30d8c989acc3"
+}

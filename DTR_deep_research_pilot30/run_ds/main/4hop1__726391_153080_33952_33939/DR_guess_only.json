@@ -1,0 +1,435 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Oh Yeah performer band song\"}",
+      "usage": {
+        "prompt_tokens": 278,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 318
+      },
+      "seconds": 1.3514093339999818,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0475",
+            "score": 18.68128879477954
+          },
+          {
+            "doc_id": "D0312",
+            "score": 14.316803609361212
+          },
+          {
+            "doc_id": "D0081",
+            "score": 12.914575168010979
+          },
+          {
+            "doc_id": "D0406",
+            "score": 9.171089036826789
+          },
+          {
+            "doc_id": "D0529",
+            "score": 8.580143606203992
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"Oh Yeah\\\" song performer\"}",
+      "usage": {
+        "prompt_tokens": 421,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 434
+      },
+      "seconds": 1.228243207999867,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0475",
+            "score": 15.010231649162835
+          },
+          {
+            "doc_id": "D0081",
+            "score": 12.914575168010979
+          },
+          {
+            "doc_id": "D0406",
+            "score": 9.171089036826789
+          },
+          {
+            "doc_id": "D0312",
+            "score": 8.693935599802176
+          },
+          {
+            "doc_id": "D0529",
+            "score": 8.580143606203992
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0475\"}",
+      "usage": {
+        "prompt_tokens": 568,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 552
+      },
+      "seconds": 1.394743415999983,
+      "result": {
+        "ok": true,
+        "doc_id": "D0475",
+        "text": "\"Turn Around (5, 4, 3, 2, 1)\" is a song by American rapper Flo Rida from his third studio album, \"Only One Flo (Part 1)\". It was released as the second single on 8 November 2010 in the United States. The song contains samples of \"Din Daa Daa\" by German dance singer George Kranz, and \"Oh Yeah\" by Swiss electronica band Yello. It debuted at number 98 on the \"Billboard\" Hot 100 and was featured prominently in the closing credits of \"The Hangover Part II\". It was the second such use of a Flo Rida song in the closing credits of a film from \"The Hangover\" franchise—the first was \"Right Round\", which also featured DJ Frank E and was used in the closing credits of \"The Hangover\".",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Yello Swiss band origin city\"}",
+      "usage": {
+        "prompt_tokens": 814,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 799
+      },
+      "seconds": 1.1108075420002024,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0475",
+            "score": 13.322942972866583
+          },
+          {
+            "doc_id": "D0251",
+            "score": 9.020125752500228
+          },
+          {
+            "doc_id": "D0301",
+            "score": 6.496431305730449
+          },
+          {
+            "doc_id": "D0539",
+            "score": 5.867544823774689
+          },
+          {
+            "doc_id": "D0460",
+            "score": 5.719974823777081
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0251\"}",
+      "usage": {
+        "prompt_tokens": 959,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 916
+      },
+      "seconds": 1.3287124579999272,
+      "result": {
+        "ok": true,
+        "doc_id": "D0251",
+        "text": "Christianity is the predominant religion of Switzerland (about 71% of resident population and 75% of Swiss citizens), divided between the Catholic Church (38.21% of the population), the Swiss Reformed Church (26.93%), further Protestant churches (2.89%) and other Christian denominations (2.79%). There has been a recent rise in Evangelicalism. Immigration has brought Islam (4.95%) and Eastern Orthodoxy (around 2%) as sizeable minority religions. According to a 2015 poll by Gallup International, 12% of Swiss people self-identified as \"convinced atheists.\"",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Yello band formed Zurich Switzerland\"}",
+      "usage": {
+        "prompt_tokens": 1147,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1124
+      },
+      "seconds": 1.316990166999858,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0537",
+            "score": 11.975076670534595
+          },
+          {
+            "doc_id": "D0475",
+            "score": 8.714848769203208
+          },
+          {
+            "doc_id": "D0233",
+            "score": 7.981599258277839
+          },
+          {
+            "doc_id": "D0301",
+            "score": 6.496431305730449
+          },
+          {
+            "doc_id": "D0183",
+            "score": 6.291221942746991
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0537\"}",
+      "usage": {
+        "prompt_tokens": 1292,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1243
+      },
+      "seconds": 1.2863289169999916,
+      "result": {
+        "ok": true,
+        "doc_id": "D0537",
+        "text": "Bülach District (\"Bezirk Bülach\") is one of 12 districts of the Canton of Zürich in Switzerland, with some 117,000 inhabitants the third largest in the canton. Its administrative capital is Bülach, the largest municipality is Kloten, the location of Zurich Airport. It includes the Rafzerfeld north of the Rhine, with Rafz, Wil, Hüntwangen and Wasterkingen.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Yello band members origin Switzerland city\"}",
+      "usage": {
+        "prompt_tokens": 1444,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1393
+      },
+      "seconds": 1.3858006250000017,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0301",
+            "score": 10.596985958285693
+          },
+          {
+            "doc_id": "D0475",
+            "score": 8.714848769203208
+          },
+          {
+            "doc_id": "D0354",
+            "score": 6.0062293431273535
+          },
+          {
+            "doc_id": "D0539",
+            "score": 5.867544823774689
+          },
+          {
+            "doc_id": "D0460",
+            "score": 5.719974823777081
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0301\"}",
+      "usage": {
+        "prompt_tokens": 1591,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1514
+      },
+      "seconds": 1.030481208000083,
+      "result": {
+        "ok": true,
+        "doc_id": "D0301",
+        "text": "Genius + Soul = Jazz is a 1961 album by Ray Charles featuring big band arrangements by Quincy Jones and Ralph Burns. Charles is accompanied by two groups drawn from members of The Count Basie Band and from the ranks of top New York session players. It was recorded at the Rudy Van Gelder Studio in two sessions on December 26 and 27, 1960 and originally released on the Impulse! label as Impulse! A–2.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Yello band Zurich origin\"}",
+      "usage": {
+        "prompt_tokens": 1745,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1676
+      },
+      "seconds": 1.1314441249999163,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0475",
+            "score": 8.714848769203208
+          },
+          {
+            "doc_id": "D0537",
+            "score": 6.930675792802177
+          },
+          {
+            "doc_id": "D0301",
+            "score": 6.496431305730449
+          },
+          {
+            "doc_id": "D0539",
+            "score": 5.867544823774689
+          },
+          {
+            "doc_id": "D0460",
+            "score": 5.719974823777081
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0539\"}",
+      "usage": {
+        "prompt_tokens": 1889,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1791
+      },
+      "seconds": 1.3563442910001413,
+      "result": {
+        "ok": true,
+        "doc_id": "D0539",
+        "text": "MCA Records picked up the reissue rights for \"Con-Test\", as well as Nash's \"American Band-ages\" in 1986, but the abrupt change in record labels led to a near-absence of promotion for both records.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0460\"}",
+      "usage": {
+        "prompt_tokens": 1998,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1895
+      },
+      "seconds": 1.5740570420000495,
+      "result": {
+        "ok": true,
+        "doc_id": "D0460",
+        "text": "``Cold shoulder ''is a phrase used to express dismissal or the act of disregarding someone. Its origin is attributed to both 19th - century literary works and as a result of folk etymology.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"7,531\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2098,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1997
+      },
+      "seconds": 1.3700307919998522,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0475",
+    "D0251",
+    "D0537",
+    "D0301",
+    "D0539",
+    "D0460"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 16244,
+    "experiment_input_tokens": 15652,
+    "completion_tokens": 195,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 16.885283957999945,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "7,531",
+  "compliant": true,
+  "identity": "29860ae8068d83d555a900100767686cf62268f26f11d9ab99ed2f0c07f440b8",
+  "complete": true,
+  "qid": "4hop1__726391_153080_33952_33939",
+  "parent": "c4ea95fb4c140059b090661c2694985741d6ac7ce3554ca8de52afaa82f2c1f4",
+  "sha256": "c11155144a03f8fc90d52dc150707ccf8c7dc69a734bb46eb9758fa2aa64b2cc"
+}

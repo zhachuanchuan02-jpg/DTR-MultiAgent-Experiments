@@ -1,0 +1,157 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Zealand Michael Joseph Savage outbreak war broadcast\"}",
+      "usage": {
+        "prompt_tokens": 16691,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1835
+      },
+      "seconds": 10.80674533299998,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0288",
+            "score": 44.08772854595869
+          },
+          {
+            "doc_id": "D0059",
+            "score": 12.430013699042618
+          },
+          {
+            "doc_id": "D0036",
+            "score": 8.82089372991387
+          },
+          {
+            "doc_id": "D0040",
+            "score": 8.69976147625136
+          },
+          {
+            "doc_id": "D0286",
+            "score": 8.314752456305504
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Zealand wartime Prime Minister Britain Henry Cornish September\"}",
+      "usage": {
+        "prompt_tokens": 16839,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1959
+      },
+      "seconds": 9.812496834000285,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0288",
+            "score": 40.10026813608924
+          },
+          {
+            "doc_id": "D0524",
+            "score": 12.534325522685945
+          },
+          {
+            "doc_id": "D0174",
+            "score": 11.317376603280998
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0152",
+            "score": 9.772556251375455
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0288\"}",
+      "usage": {
+        "prompt_tokens": 16977,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2087
+      },
+      "seconds": 10.033120749999853,
+      "result": {
+        "ok": true,
+        "doc_id": "D0288",
+        "text": "There was also a strong sentimental link between the former British colony and the United Kingdom, with many seeing Britain as the ``mother country ''or`` Home''. The New Zealand Prime Minister of the time Michael Joseph Savage summed this up at the outbreak of war with a broadcast on 5 September (largely written by the Solicitor - General Henry Cornish) that became a popular cry in New Zealand during the war:",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Michael Joseph Savage\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 17118,
+        "completion_tokens": 35,
+        "reasoning_tokens": 14,
+        "experiment_input_tokens": 2253
+      },
+      "seconds": 13.558475082999848,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 12
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0288"
+  ],
+  "counts": {
+    "search": 2,
+    "read_doc": 1,
+    "followups": 2,
+    "new_read": false,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 67625,
+    "experiment_input_tokens": 8134,
+    "completion_tokens": 95,
+    "reasoning_tokens": 14
+  },
+  "elapsed": 44.21326395799997,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Michael Joseph Savage",
+  "compliant": true,
+  "identity": "d6d5ed714baa2c6876b0c80be9ab7a671b8e53b4f0af7d820d742cfe0ddc9a98",
+  "complete": true,
+  "qid": "4hop1__58323_375563_161848_44231",
+  "parent": "3c5f2734e8063bac4c736d69a330f29aa4ba38261b7b80bece0bbfbe04ba45e1",
+  "sha256": "45e94b89fac40202ce1b818001a21e01f904a71f97db67249404298617376cb4"
+}

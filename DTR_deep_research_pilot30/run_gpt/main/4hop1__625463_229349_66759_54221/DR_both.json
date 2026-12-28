@@ -1,0 +1,221 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century filmed\"}",
+      "usage": {
+        "prompt_tokens": 15566,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 699
+      },
+      "seconds": 11.49562587499986,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0097",
+            "score": 7.471478986300316
+          },
+          {
+            "doc_id": "D0132",
+            "score": 7.410876406447912
+          },
+          {
+            "doc_id": "D0419",
+            "score": 6.353589497860915
+          },
+          {
+            "doc_id": "D0396",
+            "score": 6.156418529617991
+          },
+          {
+            "doc_id": "D0451",
+            "score": 5.845246859663392
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Maine alcohol sales hours\"}",
+      "usage": {
+        "prompt_tokens": 15707,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 815
+      },
+      "seconds": 12.179398583999955,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0430",
+            "score": 17.502337013103073
+          },
+          {
+            "doc_id": "D0436",
+            "score": 8.421713984979872
+          },
+          {
+            "doc_id": "D0174",
+            "score": 8.24244664057361
+          },
+          {
+            "doc_id": "D0530",
+            "score": 5.357796255077791
+          },
+          {
+            "doc_id": "D0062",
+            "score": 4.742579816779541
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century Little Tall Island King filming locations\"}",
+      "usage": {
+        "prompt_tokens": 15845,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 931
+      },
+      "seconds": 12.100869874999717,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0097",
+            "score": 26.684396319964684
+          },
+          {
+            "doc_id": "D0014",
+            "score": 11.667941538762808
+          },
+          {
+            "doc_id": "D0318",
+            "score": 7.865751255577486
+          },
+          {
+            "doc_id": "D0132",
+            "score": 7.410876406447912
+          },
+          {
+            "doc_id": "D0275",
+            "score": 7.388819430913094
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0430\"}",
+      "usage": {
+        "prompt_tokens": 15986,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1058
+      },
+      "seconds": 12.676697417000014,
+      "result": {
+        "ok": true,
+        "doc_id": "D0430",
+        "text": "Alcohol may be sold between the hours of 5am and 1am each day of the week. On New Year's Day, alcohol may be sold until 2 a.m.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0097\"}",
+      "usage": {
+        "prompt_tokens": 16075,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1142
+      },
+      "seconds": 10.657543209000323,
+      "result": {
+        "ok": true,
+        "doc_id": "D0097",
+        "text": "A very powerful blizzard hits the fictional small town of Little Tall Island (also the setting of King's novel Dolores Claiborne) off the coast of Maine. The storm is so powerful that all access off the island is blocked, and no one is able to leave the island until the storm is over. While trying to deal with the storm, tragedy strikes when one of the town's residents is brutally murdered by André Linoge (Colm Feore), a menacing stranger who appears to know the town members' darkest secrets, and who gives no hint of his motives other than the cryptic statement ``Give me what I want, and I'll go away. ''",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5 a.m.\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16262,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1364
+      },
+      "seconds": 12.664626750000025,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0430",
+    "D0097"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 95441,
+    "experiment_input_tokens": 6009,
+    "completion_tokens": 109,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 71.77800695900032,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "5 a.m.",
+  "compliant": true,
+  "identity": "cf75f1adaf067fb28a5ef551b3fc39495c9ea301cb356c6310fb44e93f2260bd",
+  "complete": true,
+  "qid": "4hop1__625463_229349_66759_54221",
+  "parent": "22c0a652d409c1f29bdbf3ba65b7d503c336927786544132d526b164a4cf75ef",
+  "sha256": "060255703b621f627558f75adfb03cca60c2182081787f3a8e57e95dfd7c8e42"
+}

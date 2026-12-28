@@ -1,0 +1,435 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dukes of Hazzard Hazzard County Georgia\"}",
+      "usage": {
+        "prompt_tokens": 1324,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1583
+      },
+      "seconds": 1.322050499999989,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0038",
+            "score": 26.06473946520935
+          },
+          {
+            "doc_id": "D0026",
+            "score": 22.16461549621194
+          },
+          {
+            "doc_id": "D0163",
+            "score": 7.331635101441952
+          },
+          {
+            "doc_id": "D0121",
+            "score": 7.258468879032179
+          },
+          {
+            "doc_id": "D0046",
+            "score": 5.8044007889574685
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Georgia counties bordering Fulton County\"}",
+      "usage": {
+        "prompt_tokens": 1474,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1703
+      },
+      "seconds": 1.1872121659999948,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0365",
+            "score": 9.505477492146165
+          },
+          {
+            "doc_id": "D0404",
+            "score": 8.817933352842278
+          },
+          {
+            "doc_id": "D0163",
+            "score": 7.331635101441952
+          },
+          {
+            "doc_id": "D0121",
+            "score": 7.258468879032179
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fulton County Georgia bordering counties\"}",
+      "usage": {
+        "prompt_tokens": 1618,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1823
+      },
+      "seconds": 1.302324666000004,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0365",
+            "score": 9.505477492146165
+          },
+          {
+            "doc_id": "D0404",
+            "score": 8.817933352842278
+          },
+          {
+            "doc_id": "D0163",
+            "score": 7.331635101441952
+          },
+          {
+            "doc_id": "D0121",
+            "score": 7.258468879032179
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0163\"}",
+      "usage": {
+        "prompt_tokens": 1763,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1943
+      },
+      "seconds": 1.3743263339999885,
+      "result": {
+        "ok": true,
+        "doc_id": "D0163",
+        "text": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the smallest municipality by population is Edge Hill with 24 residents. The largest municipality by land area is Augusta, a consolidated city - county, which spans 302.47 sq mi (783.4 km), while Edge Hill and Santa Claus are tied for the smallest at 0.18 sq mi (0.47 km) each.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fulton County Georgia neighboring counties\"}",
+      "usage": {
+        "prompt_tokens": 1908,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2095
+      },
+      "seconds": 1.4563401669999791,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0365",
+            "score": 9.505477492146165
+          },
+          {
+            "doc_id": "D0404",
+            "score": 8.817933352842278
+          },
+          {
+            "doc_id": "D0128",
+            "score": 7.34271247982008
+          },
+          {
+            "doc_id": "D0163",
+            "score": 7.331635101441952
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fulton County Georgia adjacent counties list\"}",
+      "usage": {
+        "prompt_tokens": 2053,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2216
+      },
+      "seconds": 1.1346761249999986,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0365",
+            "score": 9.505477492146165
+          },
+          {
+            "doc_id": "D0404",
+            "score": 8.817933352842278
+          },
+          {
+            "doc_id": "D0163",
+            "score": 7.331635101441952
+          },
+          {
+            "doc_id": "D0121",
+            "score": 7.258468879032179
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0285\"}",
+      "usage": {
+        "prompt_tokens": 2199,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2337
+      },
+      "seconds": 1.438620874999998,
+      "result": {
+        "ok": true,
+        "doc_id": "D0285",
+        "text": "Kaunas County () is one of ten counties of Lithuania. It is in the centre of the country, and its capital is Kaunas. On 1 July 2010, the county administration was abolished .",
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fulton County borders Cobb DeKalb Clayton Gwinnett\"}",
+      "usage": {
+        "prompt_tokens": 2301,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2434
+      },
+      "seconds": 1.4976628340000104,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 8.180455194988754
+          },
+          {
+            "doc_id": "D0503",
+            "score": 7.77571867766318
+          },
+          {
+            "doc_id": "D0065",
+            "score": 7.200029128431634
+          },
+          {
+            "doc_id": "D0356",
+            "score": 5.6785230586978654
+          },
+          {
+            "doc_id": "D0526",
+            "score": 5.606354027175615
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0503\"}",
+      "usage": {
+        "prompt_tokens": 2453,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2557
+      },
+      "seconds": 1.477123000000006,
+      "result": {
+        "ok": true,
+        "doc_id": "D0503",
+        "text": "Fairview is a census-designated place (CDP) in Alameda County, California, United States. It borders on the city of Hayward and the census-designated place of Castro Valley. The population was 10,003 at the 2010 census.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0121\"}",
+      "usage": {
+        "prompt_tokens": 2568,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2667
+      },
+      "seconds": 1.1992978330000028,
+      "result": {
+        "ok": true,
+        "doc_id": "D0121",
+        "text": "Tallahassee / ˌtæləˈhæsi / is the capital of the U.S. state of Florida. It is the county seat and only incorporated municipality in Leon County. Tallahassee became the capital of Florida, then the Florida Territory, in 1824. In 2016, the population was 190,894, making it the 7th - largest city in the U.S state of Florida, and the 126th - largest city in the United States. The population of the Tallahassee metropolitan area was 379,627 as of 2016. Tallahassee is the largest city in the Florida Panhandle region, and the main center for trade and agriculture in the Florida Big Bend and Southwest Georgia regions.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0404\"}",
+      "usage": {
+        "prompt_tokens": 2781,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2890
+      },
+      "seconds": 1.4195960000000127,
+      "result": {
+        "ok": true,
+        "doc_id": "D0404",
+        "text": "Pulaski High School is a public high school in Pulaski, Wisconsin, in Brown County, Wisconsin (school district also serves parts of Shawano, Outagamie and Oconto counties), that serves students in grades 9 through 12. Its mascot is the Red Raider.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0065\"}",
+      "usage": {
+        "prompt_tokens": 2901,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3008
+      },
+      "seconds": 1.2779552080000087,
+      "result": {
+        "ok": true,
+        "doc_id": "D0065",
+        "text": "Pete Rose holds the Major League record for most career hits, with 4,256. Rose and Ty Cobb are the only players with 4,000 career hits. George Davis was the first switch hitter to collect 2,000 hits, doing so during the 1902 season. Ichiro Suzuki is the current active leader.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Cobb County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 3029,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3134
+      },
+      "seconds": 1.3905099999999777,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0163",
+    "D0285",
+    "D0503",
+    "D0121",
+    "D0404",
+    "D0065"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 28372,
+    "experiment_input_tokens": 30390,
+    "completion_tokens": 207,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 17.498910749999993,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Cobb County",
+  "compliant": true,
+  "identity": "dac580d7d2358bbbac0cc07a1f1ec5b5679bb1f48a87475e70c7fbe683728a5d",
+  "complete": true,
+  "qid": "4hop1__71715_59747_211319_557671",
+  "parent": "9d67a3f1628e7d0b61444f14b29fa1cf4fad5dafaec87232eada1521688cf5e3",
+  "sha256": "c64943d4ddcf5b9ba96008a852423f5c73ff60f23bddf0a863c2e1d6dcd01d6b"
+}

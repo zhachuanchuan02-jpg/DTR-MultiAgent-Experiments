@@ -1,0 +1,435 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"championship series MVP award league team wins hits\"}",
+      "usage": {
+        "prompt_tokens": 263,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 306
+      },
+      "seconds": 1.58166937499999,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0253",
+            "score": 19.384991312032433
+          },
+          {
+            "doc_id": "D0542",
+            "score": 19.15197921840177
+          },
+          {
+            "doc_id": "D0247",
+            "score": 18.886139458368163
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.810256953028492
+          },
+          {
+            "doc_id": "D0067",
+            "score": 16.59483156671729
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"championship series MVP award league team wins hits\"}",
+      "usage": {
+        "prompt_tokens": 411,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 430
+      },
+      "seconds": 1.2186320840000064,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0253",
+            "score": 19.384991312032433
+          },
+          {
+            "doc_id": "D0542",
+            "score": 19.15197921840177
+          },
+          {
+            "doc_id": "D0247",
+            "score": 18.886139458368163
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.810256953028492
+          },
+          {
+            "doc_id": "D0067",
+            "score": 16.59483156671729
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0253\"}",
+      "usage": {
+        "prompt_tokens": 560,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 554
+      },
+      "seconds": 1.0439942079999867,
+      "result": {
+        "ok": true,
+        "doc_id": "D0253",
+        "text": "The Dodgers as a franchise have won six World Series titles and 22 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 18 Rookie of the Year Award winners, twice as many as the next closest team, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series championship series MVP award\"}",
+      "usage": {
+        "prompt_tokens": 727,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 736
+      },
+      "seconds": 1.1507337080000184,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 24.915900937850054
+          },
+          {
+            "doc_id": "D0067",
+            "score": 21.441503477655996
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.504274058107935
+          },
+          {
+            "doc_id": "D0253",
+            "score": 17.92502092689452
+          },
+          {
+            "doc_id": "D0542",
+            "score": 16.766205254528522
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0247\"}",
+      "usage": {
+        "prompt_tokens": 872,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 857
+      },
+      "seconds": 1.4991295000000093,
+      "result": {
+        "ok": true,
+        "doc_id": "D0247",
+        "text": "Willie Mays World Series MVP Award George Springer, 2017 World Series MVP Given for Annual Most Valuable Player of the World Series Country United States Presented by Major League Baseball History First award 1955 Most recent George Springer, 2017 Houston Astros",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series MVP Houston Astros hits\"}",
+      "usage": {
+        "prompt_tokens": 985,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 980
+      },
+      "seconds": 1.340484124999989,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 27.034481110685714
+          },
+          {
+            "doc_id": "D0042",
+            "score": 11.06308135252159
+          },
+          {
+            "doc_id": "D0328",
+            "score": 11.06308135252159
+          },
+          {
+            "doc_id": "D0110",
+            "score": 10.213279653909208
+          },
+          {
+            "doc_id": "D0206",
+            "score": 9.93810162899814
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"George Springer 2017 World Series hits total\"}",
+      "usage": {
+        "prompt_tokens": 1131,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1099
+      },
+      "seconds": 2.028197208000023,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 31.13933146478147
+          },
+          {
+            "doc_id": "D0065",
+            "score": 12.941296829972837
+          },
+          {
+            "doc_id": "D0489",
+            "score": 10.515193608579144
+          },
+          {
+            "doc_id": "D0110",
+            "score": 9.31307937682146
+          },
+          {
+            "doc_id": "D0253",
+            "score": 8.99134783599196
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0065\"}",
+      "usage": {
+        "prompt_tokens": 1279,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1220
+      },
+      "seconds": 1.310376749999989,
+      "result": {
+        "ok": true,
+        "doc_id": "D0065",
+        "text": "Pete Rose holds the Major League record for most career hits, with 4,256. Rose and Ty Cobb are the only players with 4,000 career hits. George Davis was the first switch hitter to collect 2,000 hits, doing so during the 1902 season. Ichiro Suzuki is the current active leader.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Astros franchise wins World Series titles\"}",
+      "usage": {
+        "prompt_tokens": 1407,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1346
+      },
+      "seconds": 1.2093458749999968,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 15.508779391906987
+          },
+          {
+            "doc_id": "D0110",
+            "score": 13.410119207165124
+          },
+          {
+            "doc_id": "D0253",
+            "score": 12.877647001354806
+          },
+          {
+            "doc_id": "D0165",
+            "score": 9.020551230961004
+          },
+          {
+            "doc_id": "D0067",
+            "score": 7.649118499244114
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0110\"}",
+      "usage": {
+        "prompt_tokens": 1553,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1467
+      },
+      "seconds": 1.4125009999999918,
+      "result": {
+        "ok": true,
+        "doc_id": "D0110",
+        "text": "The Dodgers as a franchise have won six World Series titles and 21 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 17 Rookie of the Year Award winners, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0542\"}",
+      "usage": {
+        "prompt_tokens": 1711,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1637
+      },
+      "seconds": 1.3525667910000152,
+      "result": {
+        "ok": true,
+        "doc_id": "D0542",
+        "text": "Lin Chih-chieh (; born 11 June 1982 in Hualien County, Taiwan) is a Taiwanese professional basketball player of Amis descent. During his career with the Taiwan Beer club of the Super Basketball League (SBL), Lin has won one Regular Season most valuable player (MVP) award, two back-to-back Championship Series MVP awards, and two scoring champion titles. Dubbed \"The Beast\" (野獸) by local media, Lin is renowned for his ability to boost his team's morale by making sensational plays and is among the most beloved basketball players in Taiwan.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0067\"}",
+      "usage": {
+        "prompt_tokens": 1892,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1840
+      },
+      "seconds": 1.3857726669999977,
+      "result": {
+        "ok": true,
+        "doc_id": "D0067",
+        "text": "Robinson had an exceptional 10 - year MLB career. He was the recipient of the inaugural MLB Rookie of the Year Award in 1947, was an All - Star for six consecutive seasons from 1949 through 1954, and won the National League Most Valuable Player Award in 1949 -- the first black player so honored. Robinson played in six World Series and contributed to the Dodgers' 1955 World Series championship.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Lin Chih-chieh\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2042,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2000
+      },
+      "seconds": 1.0236460410000063,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0253",
+    "D0247",
+    "D0065",
+    "D0110",
+    "D0542",
+    "D0067"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 14833,
+    "experiment_input_tokens": 14472,
+    "completion_tokens": 212,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 17.57705924999999,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Lin Chih-chieh",
+  "compliant": true,
+  "identity": "b3662d5d9a38dea89750d75921d4379ef44dd8f2729bb519c73dc0715dbb7bfa",
+  "complete": true,
+  "qid": "4hop1__88342_49853_128008_80286",
+  "parent": null,
+  "sha256": "3a1332f78661720a70d00af4474d60cb5c8186365502425ea66386a826a5042d"
+}

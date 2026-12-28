@@ -1,0 +1,42 @@
+{
+  "evidence": [
+    {
+      "doc_id": "D0325",
+      "quote": "Change of Heart is a 1978 album by Eric Carmen. It was his third solo LP, and reached #137 on the \"Billboard\" album chart."
+    },
+    {
+      "doc_id": "D0345",
+      "quote": "The Definitive Collection is a 1997 greatest hits compilation album of all the singles released by Cleveland, Ohio singer-songwriter Eric Carmen. It features five hits by the Raspberries, a power pop group which he led in the early 1970s. It also contains his versions of two major hits which he wrote for Shaun Cassidy, two popular songs from the movie \"Dirty Dancing\", and his greatest hit, \"All By Myself\"."
+    },
+    {
+      "doc_id": "D0329",
+      "quote": "Cleveland is a town in the Cleveland Township of Rowan County, North Carolina, United States. The population was 871 at the 2010 census."
+    },
+    {
+      "doc_id": "D0208",
+      "quote": "Beach City is a village in Stark County, Ohio, United States. The population was 1,033 at the 2010 census. It is part of the Canton-Massillon, OH Metropolitan Statistical Area."
+    },
+    {
+      "doc_id": "D0533",
+      "quote": "Born in Green Bay, Wisconsin, Quinn was a realtor and served on the Green Bay Common Council, the Brown County, Wisconsin Board of Supervisors, the local Board of Education, and the Wisconsin State Assembly from 1955 until 1973. He was a Republican."
+    },
+    {
+      "doc_id": "D0183",
+      "quote": "Hubbard is a city in Trumbull County, Ohio, United States. It is formed from part of Hubbard Township, which was formed from the Connecticut Western Reserve. The population was 7,874 at the 2010 census. It is part of the Youngstown-Warren-Boardman, OH-PA Metropolitan Statistical Area."
+    }
+  ],
+  "guess": {
+    "candidate_answer": "Geauga County",
+    "direction": "relation"
+  },
+  "zero_evidence": false,
+  "verification": {
+    "ok": true,
+    "valid": 6,
+    "total": 6,
+    "errors": []
+  },
+  "parent": "10f78a728c869c836417e93efd11242a8ab5ccb5a4a91a73b2078405bf526e81",
+  "stop": null,
+  "sha256": "9aecd955189c982b68bc4c667a4587d270d0580ae511e09c771ab03f7b910be8"
+}

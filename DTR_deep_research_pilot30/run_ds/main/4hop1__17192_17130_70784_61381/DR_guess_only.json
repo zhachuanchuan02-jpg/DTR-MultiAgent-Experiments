@@ -1,0 +1,495 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"country secured southern Lebanon\"}",
+      "usage": {
+        "prompt_tokens": 274,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 326
+      },
+      "seconds": 1.372077541000067,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0210",
+            "score": 11.969055480561057
+          },
+          {
+            "doc_id": "D0143",
+            "score": 6.65583050387697
+          },
+          {
+            "doc_id": "D0154",
+            "score": 6.1263547087930235
+          },
+          {
+            "doc_id": "D0232",
+            "score": 5.985033698885059
+          },
+          {
+            "doc_id": "D0265",
+            "score": 5.760587361076825
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"southern Lebanon secured country\"}",
+      "usage": {
+        "prompt_tokens": 417,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 444
+      },
+      "seconds": 1.1312482079999882,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0210",
+            "score": 11.969055480561057
+          },
+          {
+            "doc_id": "D0143",
+            "score": 6.65583050387697
+          },
+          {
+            "doc_id": "D0154",
+            "score": 6.1263547087930235
+          },
+          {
+            "doc_id": "D0232",
+            "score": 5.985033698885059
+          },
+          {
+            "doc_id": "D0265",
+            "score": 5.760587361076825
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0210\"}",
+      "usage": {
+        "prompt_tokens": 562,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 562
+      },
+      "seconds": 1.379018459000008,
+      "result": {
+        "ok": true,
+        "doc_id": "D0210",
+        "text": "On 11 March 1978, a PLO guerilla raid from Lebanon led to the Coastal Road Massacre. Israel responded by launching an invasion of southern Lebanon to destroy the PLO bases south of the Litani River. Most PLO fighters withdrew, but Israel was able to secure southern Lebanon until a UN force and the Lebanese army could take over. The PLO soon resumed its policy of attacks against Israel. In the next few years, the PLO infiltrated the south and kept up a sporadic shelling across the border. Israel carried out numerous retaliatory attacks by air and on the ground.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Persian Gulf established region north\"}",
+      "usage": {
+        "prompt_tokens": 744,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 771
+      },
+      "seconds": 1.1088997079999672,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 13.681247815803962
+          },
+          {
+            "doc_id": "D0103",
+            "score": 11.366579686671031
+          },
+          {
+            "doc_id": "D0334",
+            "score": 10.492294058671026
+          },
+          {
+            "doc_id": "D0004",
+            "score": 9.75908854775852
+          },
+          {
+            "doc_id": "D0382",
+            "score": 9.49865715574052
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Persian Gulf region established history\"}",
+      "usage": {
+        "prompt_tokens": 889,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 890
+      },
+      "seconds": 1.198163208999972,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 11.840691905094134
+          },
+          {
+            "doc_id": "D0551",
+            "score": 11.22331781265871
+          },
+          {
+            "doc_id": "D0004",
+            "score": 9.75908854775852
+          },
+          {
+            "doc_id": "D0424",
+            "score": 9.379282485689757
+          },
+          {
+            "doc_id": "D0103",
+            "score": 8.665045076938522
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0355\"}",
+      "usage": {
+        "prompt_tokens": 1034,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1010
+      },
+      "seconds": 0.9696909169999799,
+      "result": {
+        "ok": true,
+        "doc_id": "D0355",
+        "text": "The Arabian Sea is a region of the northern Indian Ocean bounded on the northeast and east by the Indian Peninsula on the west by Somalia and the Arabian Peninsula, on the north by Pakistan and Iran and on the South by the Maldives. Historically the sea has been known by other names including the Erythraean Sea and the Persian Sea. Its total area is 3,862,000 km (1,491,000 sq mi) and its maximum depth is 4,652 metres (15,262 ft). The Gulf of Aden is in the southwest, connecting the Arabian Sea to the Red Sea through the strait of Bab - el - Mandeb, and the Gulf of Oman is in the northwest, connecting it to the Persian Gulf.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Persian Gulf established date\"}\n\n{\"action\":\"search\",\"query\":\"Persian Gulf established date\"}",
+      "usage": {
+        "prompt_tokens": 1244,
+        "completion_tokens": 28,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1238
+      },
+      "seconds": 1.5463746670000091,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Arabian Sea established\"}",
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 12,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1328
+      },
+      "seconds": 1.718251165999959,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 14.802913987967177
+          },
+          {
+            "doc_id": "D0334",
+            "score": 7.03273758524683
+          },
+          {
+            "doc_id": "D0136",
+            "score": 5.186972198430602
+          },
+          {
+            "doc_id": "D0299",
+            "score": 4.465950666476862
+          },
+          {
+            "doc_id": "D0449",
+            "score": 4.126460677929425
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0334\"}",
+      "usage": {
+        "prompt_tokens": 1471,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1442
+      },
+      "seconds": 1.3562250830000266,
+      "result": {
+        "ok": true,
+        "doc_id": "D0334",
+        "text": "The Kingdom of Saudi Arabia is a country situated in Southwest Asia, the largest country of Arabia, bordering the Persian Gulf and the Red Sea, north of Yemen. Its extensive coastlines on the Persian Gulf and Red Sea provide great leverage on shipping (especially crude oil) through the Persian Gulf and Suez Canal. The kingdom occupies 80% of the Arabian Peninsula. Most of the country's boundaries with the United Arab Emirates (UAE), Oman, and the Republic of Yemen (formerly two separate countries: the Yemen Arab Republic or North Yemen; and the People's Democratic Republic of Yemen or South Yemen) are undefined, so the exact size of the country remains unknown. The Saudi government estimate is at 2,217,949 square kilometres, while other reputable estimates vary between 2,149,690 and 2,240,000 sq. kilometres. Less than 1% of the total area is suitable for cultivation, and in the early 1990s, population distribution varied greatly among the towns of the eastern and western coastal areas, the densely populated interior oases, and the vast, almost empty deserts.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Arabian Sea region established date history\"}",
+      "usage": {
+        "prompt_tokens": 1756,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1797
+      },
+      "seconds": 2.167376666999985,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 17.35655348424956
+          },
+          {
+            "doc_id": "D0161",
+            "score": 7.439436631440699
+          },
+          {
+            "doc_id": "D0039",
+            "score": 7.06027730466502
+          },
+          {
+            "doc_id": "D0215",
+            "score": 7.06027730466502
+          },
+          {
+            "doc_id": "D0334",
+            "score": 7.03273758524683
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0161\"}",
+      "usage": {
+        "prompt_tokens": 1901,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1916
+      },
+      "seconds": 1.7300819999999248,
+      "result": {
+        "ok": true,
+        "doc_id": "D0161",
+        "text": "The National Car Test (the NCT) was introduced in 2000, since when all cars four years and older must undergo an NCT. The NCT due date is calculated by reference to the date of first registration of the car, with tests due every two years for cars younger than 10 years. Annual Testing was introduced in June 2011 and is now a legal requirement for vehicles that present for their 10th anniversary test and each subsequent test. Vehicles can be inspected up to 90 days in advance of the anniversary of the registration date. The waiting lists have proven to be long, with the 'priority list' taking in excess of a month.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0103\"}",
+      "usage": {
+        "prompt_tokens": 2093,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2141
+      },
+      "seconds": 1.3143258750000086,
+      "result": {
+        "ok": true,
+        "doc_id": "D0103",
+        "text": "Jidda Islands () are a group of 3 small uninhabited islets in Bahrain. It lies to the west of Bahrain Island and just north of Umm an Nasan in Persian Gulf. They lie west of the capital, Manama, on Bahrain Island.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0004\"}",
+      "usage": {
+        "prompt_tokens": 2208,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2249
+      },
+      "seconds": 1.3603859589999274,
+      "result": {
+        "ok": true,
+        "doc_id": "D0004",
+        "text": "Alghanim Industries is one of the largest privately owned companies in the Persian Gulf region, predominantly in Kuwait. A multinational company in outlook with operations in 40 countries, Alghanim Industries is a multibillion-dollar conglomerate with more than 30 businesses. They also fund projects and provide loans for non-UAE/Middle East countries. Alghanim Industries claimed that it collected revenues of $2.5 billion in 2009, although has not disclosed its financial standing since.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The Arabian Sea is a region of the northern Indian Ocean; it has been known historically by other names including the Erythraean Sea and the Persian Sea.\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2366,
+        "completion_tokens": 45,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2437
+      },
+      "seconds": 2.350292459000002,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The region immediately north of the Persian Gulf is the Arabian Sea (also historically known as the Erythraean Sea or Persian Sea); the question's premise about its establishment is not supported by the evidence, which describes it as a region of the northern Indian Ocean rather than giving an establishment date.\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2466,
+        "completion_tokens": 72,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2550
+      },
+      "seconds": 1.7067095419999987,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The region immediately north of the Persian Gulf is the Arabian Sea (historically also called the Erythraean Sea or Persian Sea); the evidence describes it as a region of the northern Indian Ocean and gives no establishment date.\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2593,
+        "completion_tokens": 58,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2708
+      },
+      "seconds": 1.376081083000031,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0210",
+    "D0355",
+    "D0334",
+    "D0161",
+    "D0103",
+    "D0004"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 23347,
+    "experiment_input_tokens": 23809,
+    "completion_tokens": 377,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 23.81948787500005,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "ab72dd4e4aee06c1b3928351af1b737fc2c0f9577cc493cd5a9d1f97b76d62d5",
+  "complete": true,
+  "qid": "4hop1__17192_17130_70784_61381",
+  "parent": "662fb90e2a8f38d73167d26b177efeaf02f5bfbe5c23df9a86aaaeecf00f5857",
+  "sha256": "c4d1b47aad65b6ee007e617d47a8bd7584b00fa56b62c778fb02971d7baf229a"
+}

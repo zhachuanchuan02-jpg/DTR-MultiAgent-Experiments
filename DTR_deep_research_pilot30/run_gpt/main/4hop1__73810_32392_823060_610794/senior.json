@@ -1,0 +1,371 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Basketball Tournament\"}",
+      "usage": {
+        "prompt_tokens": 15257,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 307
+      },
+      "seconds": 10.292239499999596,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0164",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0512",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0051",
+            "score": 17.522032490393322
+          },
+          {
+            "doc_id": "D0402",
+            "score": 17.44131875949667
+          },
+          {
+            "doc_id": "D0485",
+            "score": 16.860077136810403
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0164\"}",
+      "usage": {
+        "prompt_tokens": 15398,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 424
+      },
+      "seconds": 9.272235999999793,
+      "result": {
+        "ok": true,
+        "doc_id": "D0164",
+        "text": "The 2017 -- 18 NCAA Division I men's basketball season began on November 10, 2017. The first tournament was the 2K Sports Classic and the season ended with the Final Four in San Antonio on April 2, 2018. Practices officially began on September 29, 2017.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Division I men's basketball tournament champion\"}",
+      "usage": {
+        "prompt_tokens": 15514,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 544
+      },
+      "seconds": 11.57474854200018,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0402",
+            "score": 29.223300074601084
+          },
+          {
+            "doc_id": "D0164",
+            "score": 28.404071152217554
+          },
+          {
+            "doc_id": "D0512",
+            "score": 28.404071152217554
+          },
+          {
+            "doc_id": "D0485",
+            "score": 25.720526349789733
+          },
+          {
+            "doc_id": "D0386",
+            "score": 25.132411040299957
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0402\"}",
+      "usage": {
+        "prompt_tokens": 15658,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 671
+      },
+      "seconds": 10.37338920800039,
+      "result": {
+        "ok": true,
+        "doc_id": "D0402",
+        "text": "NCAA Division I Women's Basketball Tournament Current season, competition or edition: 2018 NCAA Division I Women's Basketball Tournament Sport Women's Basketball Founded 1982 No. of teams 64 Country NCAA Division I (USA) Most recent champion (s) South Carolina (1st) Most titles Connecticut (11) TV partner (s) ESPN, ESPN2, ESPNU, WatchESPN Official website NCAA.com",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Carolina capital city shares border county\"}",
+      "usage": {
+        "prompt_tokens": 15791,
+        "completion_tokens": 45,
+        "reasoning_tokens": 24,
+        "experiment_input_tokens": 823
+      },
+      "seconds": 10.34067770799993,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 17.80197255212287
+          },
+          {
+            "doc_id": "D0025",
+            "score": 12.324120546244423
+          },
+          {
+            "doc_id": "D0204",
+            "score": 11.107693251319189
+          },
+          {
+            "doc_id": "D0186",
+            "score": 9.697608412781218
+          },
+          {
+            "doc_id": "D0121",
+            "score": 9.511960862008792
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0365\"}",
+      "usage": {
+        "prompt_tokens": 15935,
+        "completion_tokens": 29,
+        "reasoning_tokens": 10,
+        "experiment_input_tokens": 944
+      },
+      "seconds": 9.86794058300029,
+      "result": {
+        "ok": true,
+        "doc_id": "D0365",
+        "text": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms part of its southern border, and the River Danube its eastern border. It shares borders with the Hungarian counties Somogy, Tolna, and Bács-Kiskun. The capital of Baranya county is Pécs.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"South Carolina Columbia Raleigh North Carolina city bordered county\"}",
+      "usage": {
+        "prompt_tokens": 16049,
+        "completion_tokens": 99,
+        "reasoning_tokens": 76,
+        "experiment_input_tokens": 1070
+      },
+      "seconds": 12.377754415999789,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0025",
+            "score": 28.10860104265213
+          },
+          {
+            "doc_id": "D0227",
+            "score": 21.52948765075041
+          },
+          {
+            "doc_id": "D0329",
+            "score": 17.939259761128433
+          },
+          {
+            "doc_id": "D0204",
+            "score": 17.66287857326946
+          },
+          {
+            "doc_id": "D0398",
+            "score": 16.221024460297006
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0025\"}",
+      "usage": {
+        "prompt_tokens": 16191,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1198
+      },
+      "seconds": 9.38649229199973,
+      "result": {
+        "ok": true,
+        "doc_id": "D0025",
+        "text": "Forest Acres is a city in Richland County, South Carolina, United States. The population was 10,361 at the 2010 census. It is part of the Columbia, South Carolina, Metropolitan Statistical Area.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Forest Acres shares border Columbia Richland County\"}",
+      "usage": {
+        "prompt_tokens": 16290,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1300
+      },
+      "seconds": 9.13268379100009,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0025",
+            "score": 31.441315131862144
+          },
+          {
+            "doc_id": "D0227",
+            "score": 18.74109047090024
+          },
+          {
+            "doc_id": "D0365",
+            "score": 14.45426839117178
+          },
+          {
+            "doc_id": "D0186",
+            "score": 9.697608412781218
+          },
+          {
+            "doc_id": "D0392",
+            "score": 8.989924874670368
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0227\"}",
+      "usage": {
+        "prompt_tokens": 16429,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1424
+      },
+      "seconds": 9.930569125000147,
+      "result": {
+        "ok": true,
+        "doc_id": "D0227",
+        "text": "WWNQ is a radio station licensed to Forest Acres, South Carolina, serving the Columbia, South Carolina market. Owned by Midlands Media Group LLC, the station broadcasts a country music format branded as 94.3 The Dude.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Richland County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16526,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1533
+      },
+      "seconds": 9.72616008299974,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 0,
+          "rounds": 5
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0164",
+    "D0402",
+    "D0365",
+    "D0025",
+    "D0227"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 5,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 175038,
+    "experiment_input_tokens": 10238,
+    "completion_tokens": 318,
+    "reasoning_tokens": 110
+  },
+  "elapsed": 112.28198274999977,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Richland County",
+  "compliant": true,
+  "identity": "bc91e4012f07ee34aaba20e186743b79787572c177c37518a408d0070cfcb071",
+  "complete": true,
+  "qid": "4hop1__73810_32392_823060_610794",
+  "parent": null,
+  "sha256": "976d43dee2813a31b1171319a77c67f31048f4b688076368f6a9970472efcc77"
+}

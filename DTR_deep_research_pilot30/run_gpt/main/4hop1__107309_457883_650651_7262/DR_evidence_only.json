@@ -1,0 +1,221 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Biggest Loser Brunei creator\"}",
+      "usage": {
+        "prompt_tokens": 15876,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1087
+      },
+      "seconds": 12.609376708000127,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0147",
+            "score": 23.417028902028832
+          },
+          {
+            "doc_id": "D0376",
+            "score": 14.43239489334752
+          },
+          {
+            "doc_id": "D0260",
+            "score": 13.748616355115765
+          },
+          {
+            "doc_id": "D0196",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0484",
+            "score": 10.338086103240212
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Bruneian radio division prominent figure Radio Television Brunei\"}",
+      "usage": {
+        "prompt_tokens": 16015,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1205
+      },
+      "seconds": 12.55765891700048,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0147",
+            "score": 17.92544697869429
+          },
+          {
+            "doc_id": "D0217",
+            "score": 16.20280369715108
+          },
+          {
+            "doc_id": "D0243",
+            "score": 14.82272921948775
+          },
+          {
+            "doc_id": "D0173",
+            "score": 13.515777032448241
+          },
+          {
+            "doc_id": "D0323",
+            "score": 13.433279250509536
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"NBC radio division prominent figure\"}",
+      "usage": {
+        "prompt_tokens": 16157,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1333
+      },
+      "seconds": 11.201327374999892,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0019",
+            "score": 10.665610098592257
+          },
+          {
+            "doc_id": "D0323",
+            "score": 9.147887016181144
+          },
+          {
+            "doc_id": "D0170",
+            "score": 6.3359158593437455
+          },
+          {
+            "doc_id": "D0217",
+            "score": 6.1315962495084255
+          },
+          {
+            "doc_id": "D0125",
+            "score": 6.100033986513527
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0243\"}",
+      "usage": {
+        "prompt_tokens": 16295,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1452
+      },
+      "seconds": 12.90019250000023,
+      "result": {
+        "ok": true,
+        "doc_id": "D0243",
+        "text": "\"American Bandstand\" premiered locally in late March 1950 as Bandstand on Philadelphia television station WFIL-TV Channel 6 (now WPVI-TV), as a replacement for a weekday movie that had shown predominantly British films. Hosted by Bob Horn as a television adjunct to his radio show of the same name on WFIL radio, \"Bandstand\" mainly featured short musical films produced by Snader Telescriptions and Official Films, with occasional studio guests. This incarnation was an early predecessor of sorts of the music video shows that became popular in the 1980s, featuring films that are themselves the ancestors of music videos.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0376\"}",
+      "usage": {
+        "prompt_tokens": 16476,
+        "completion_tokens": 78,
+        "reasoning_tokens": 59,
+        "experiment_input_tokens": 1679
+      },
+      "seconds": 14.666323125000417,
+      "result": {
+        "ok": true,
+        "doc_id": "D0376",
+        "text": "Alison \"Ali\" Vincent is the winner of the of the fitness reality television show \"The Biggest Loser\", which aired in early 2008. Vincent's in-competition weight loss of 112 pounds earned her a $250,000 prize, and the first win by a female of a United States \"The Biggest Loser\" season. Vincent is to be featured as a spokeswoman in print and television advertisements for fitness center chain 24 Hour Fitness, Biggest Loser ProteinG manufactured by Designer Whey and Infinity Insurance.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Walter Sabo\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16633,
+        "completion_tokens": 35,
+        "reasoning_tokens": 14,
+        "experiment_input_tokens": 1867
+      },
+      "seconds": 13.105243209000037,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0243",
+    "D0376"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 97452,
+    "experiment_input_tokens": 8623,
+    "completion_tokens": 189,
+    "reasoning_tokens": 73
+  },
+  "elapsed": 77.04346374999932,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Walter Sabo",
+  "compliant": true,
+  "identity": "369e6d2f804debf550852222fe7b01eceb69ac0c56017ae03826dfb2b6febdbc",
+  "complete": true,
+  "qid": "4hop1__107309_457883_650651_7262",
+  "parent": "89d000c4409a3d7f48f15d118e7f3520be0cbe1d7cdb3f6381a0d1ffdf990482",
+  "sha256": "a3a047ceb31d46f8f5f1f61555a238b3128aaacced499db5c87cdb4266fd92b0"
+}

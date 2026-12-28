@@ -1,0 +1,435 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Williamsburg Main Street Station share a track\"}",
+      "usage": {
+        "prompt_tokens": 262,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 306
+      },
+      "seconds": 1.309774583000035,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0050",
+            "score": 20.950955433716796
+          },
+          {
+            "doc_id": "D0448",
+            "score": 14.827663239907025
+          },
+          {
+            "doc_id": "D0515",
+            "score": 14.481385440519572
+          },
+          {
+            "doc_id": "D0364",
+            "score": 13.447035392473225
+          },
+          {
+            "doc_id": "D0077",
+            "score": 10.738965751769545
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Williamsburg Main Street Station share a track\"}",
+      "usage": {
+        "prompt_tokens": 408,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 428
+      },
+      "seconds": 1.1584805830000278,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0050",
+            "score": 20.950955433716796
+          },
+          {
+            "doc_id": "D0448",
+            "score": 14.827663239907025
+          },
+          {
+            "doc_id": "D0515",
+            "score": 14.481385440519572
+          },
+          {
+            "doc_id": "D0364",
+            "score": 13.447035392473225
+          },
+          {
+            "doc_id": "D0077",
+            "score": 10.738965751769545
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0050\"}",
+      "usage": {
+        "prompt_tokens": 555,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 552
+      },
+      "seconds": 1.2321506250000311,
+      "result": {
+        "ok": true,
+        "doc_id": "D0050",
+        "text": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular service from north of Richmond including Washington, D.C., Philadelphia, and New York. The suburban Staples Mill Road Station is located on a major north-south freight line and receives all service to and from all points south including, Raleigh, Durham, Savannah, Newport News, Williamsburg and Florida. Richmond's only railway station located within the city limits, the historic Main Street Station, was renovated in 2004. As of 2010, the station only receives trains headed to and from Newport News and Williamsburg due to track layout. As a result, the Staples Mill Road station receives more trains and serves more passengers overall.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Richmond Virginia hurricane season Atlantic ocean\"}",
+      "usage": {
+        "prompt_tokens": 760,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 810
+      },
+      "seconds": 1.5559026250000443,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0132",
+            "score": 22.51871214724359
+          },
+          {
+            "doc_id": "D0396",
+            "score": 20.42579857325483
+          },
+          {
+            "doc_id": "D0398",
+            "score": 12.770675887335274
+          },
+          {
+            "doc_id": "D0139",
+            "score": 9.61667818106136
+          },
+          {
+            "doc_id": "D0356",
+            "score": 9.499887918641093
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0132\"}",
+      "usage": {
+        "prompt_tokens": 906,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 932
+      },
+      "seconds": 2.125580375000027,
+      "result": {
+        "ok": true,
+        "doc_id": "D0132",
+        "text": "An Atlantic hurricane or tropical storm is a tropical cyclone that forms in the Atlantic Ocean, usually in the summer or fall. A hurricane differs from a cyclone or typhoon only on the basis of location. A hurricane is a storm that occurs in the Atlantic Ocean and northeastern Pacific Ocean, a typhoon occurs in the northwestern Pacific Ocean, and a cyclone occurs in the south Pacific or Indian Ocean.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic hurricane season summer fall months\"}",
+      "usage": {
+        "prompt_tokens": 1044,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1095
+      },
+      "seconds": 1.3673006669998813,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0132",
+            "score": 25.09874443492857
+          },
+          {
+            "doc_id": "D0396",
+            "score": 13.938039004134339
+          },
+          {
+            "doc_id": "D0174",
+            "score": 9.677232006541402
+          },
+          {
+            "doc_id": "D0400",
+            "score": 9.178036249867585
+          },
+          {
+            "doc_id": "D0209",
+            "score": 6.2690723724792345
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0396\"}",
+      "usage": {
+        "prompt_tokens": 1190,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1217
+      },
+      "seconds": 1.4821444579999934,
+      "result": {
+        "ok": true,
+        "doc_id": "D0396",
+        "text": "A typhoon differs from a cyclone or hurricane only on the basis of location. A hurricane is a storm that occurs in the Atlantic Ocean and northeastern Pacific Ocean, a typhoon occurs in the northwestern Pacific Ocean, and a cyclone occurs in the south Pacific or Indian Ocean.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic hurricane season June November peak September\"}",
+      "usage": {
+        "prompt_tokens": 1304,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1343
+      },
+      "seconds": 1.2316515830000299,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0132",
+            "score": 16.05319812688147
+          },
+          {
+            "doc_id": "D0396",
+            "score": 13.938039004134339
+          },
+          {
+            "doc_id": "D0164",
+            "score": 12.531070924114113
+          },
+          {
+            "doc_id": "D0512",
+            "score": 12.531070924114113
+          },
+          {
+            "doc_id": "D0294",
+            "score": 8.557639341301972
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0164\"}",
+      "usage": {
+        "prompt_tokens": 1450,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1468
+      },
+      "seconds": 1.1378774580000481,
+      "result": {
+        "ok": true,
+        "doc_id": "D0164",
+        "text": "The 2017 -- 18 NCAA Division I men's basketball season began on November 10, 2017. The first tournament was the 2K Sports Classic and the season ended with the Final Four in San Antonio on April 2, 2018. Practices officially began on September 29, 2017.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic hurricane season official June 1 November 30 peak mid-September\"}",
+      "usage": {
+        "prompt_tokens": 1576,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1587
+      },
+      "seconds": 1.8003713749999406,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0132",
+            "score": 16.05319812688147
+          },
+          {
+            "doc_id": "D0396",
+            "score": 13.938039004134339
+          },
+          {
+            "doc_id": "D0274",
+            "score": 13.531428670331408
+          },
+          {
+            "doc_id": "D0164",
+            "score": 12.531070924114113
+          },
+          {
+            "doc_id": "D0512",
+            "score": 12.531070924114113
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0274\"}",
+      "usage": {
+        "prompt_tokens": 1729,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1717
+      },
+      "seconds": 1.571523083999864,
+      "result": {
+        "ok": true,
+        "doc_id": "D0274",
+        "text": "Major League Baseball had most of its teams open the 2011 season on a Thursday (March 31) or Friday (April 1) rather than the traditional Monday, in order to prevent the World Series from extending into November. Similarly, most teams opened the 2012 season on Thursday (April 5) or Friday (April 6). However, subsequent seasons through 2017 returned to Monday openers for most teams. For the 2018 season, all 30 teams were scheduled to open the season on Thursday, March 29 (the earliest domestic start for a regular season in MLB history, and the first time since 1968 that all major league teams were scheduled to start the season on the same day, although two games were subsequently rained out and postponed to Friday, March 30).",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0512\"}",
+      "usage": {
+        "prompt_tokens": 1954,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1974
+      },
+      "seconds": 1.570459208000102,
+      "result": {
+        "ok": true,
+        "doc_id": "D0512",
+        "text": "The 2017 -- 18 NCAA Division I men's basketball season will begin on November 10, 2017 The first tournament will be the 2K Sports Classic and the season will end with the Final Four in San Antonio on April 2, 2018. Practices officially began on September 29, 2017.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Summer or fall (Atlantic hurricane season, June–November, peaking in September)\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2082,
+        "completion_tokens": 30,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2097
+      },
+      "seconds": 1.7964912500001446,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0050",
+    "D0132",
+    "D0396",
+    "D0164",
+    "D0274",
+    "D0512"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 15220,
+    "experiment_input_tokens": 15526,
+    "completion_tokens": 224,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 19.36314979200006,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Summer or fall (Atlantic hurricane season, June–November, peaking in September)",
+  "compliant": true,
+  "identity": "e5a309a7a398e12641bb2e4d2aba61e0e6e17925af76500ba307466e5007cf66",
+  "complete": true,
+  "qid": "4hop1__39871_314549_131976_56103",
+  "parent": "108deaa729bdc954dd0711d62d7431ce2accbb5cf5b2febd0fccd0ede0ee624a",
+  "sha256": "3d32d9d9f554a2a5d502327705527132f93b33d9100bb1339cc11f8667624677"
+}

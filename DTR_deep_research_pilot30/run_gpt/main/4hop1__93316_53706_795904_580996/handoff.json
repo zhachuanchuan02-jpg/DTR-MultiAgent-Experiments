@@ -1,0 +1,42 @@
+{
+  "evidence": [
+    {
+      "doc_id": "D0452",
+      "quote": "In 2016 while total world energy came from 80% fossil fuels, 10% biofuels, 5% nuclear and 5% renewable (hydro, wind, solar, geothermal), only 18% of that total world energy was in the form of electricity. Most of the other 82% was used for heat and transportation."
+    },
+    {
+      "doc_id": "D0022",
+      "quote": "Based on REN21's 2014 report, renewables contributed 19 percent to our energy consumption and 22 percent to our electricity generation in 2012 and 2013, respectively. This energy consumption is divided as 9% coming from traditional biomass, 4.2% as heat energy (non-biomass), 3.8% hydro electricity and 2% electricity from wind, solar, geothermal, and biomass. Worldwide investments in renewable technologies amounted to more than US $214 billion in 2013, with countries like China and the United States heavily investing in wind, hydro, solar and biofuels. Renewable energy resources exist over wide geographical areas, in contrast to other energy sources, which are concentrated in a limited number of countries. Rapid deployment of renewable energy and energy efficiency is resulting in significant energy security, climate change mitigation, and economic benefits. In international public opinion surveys there is strong support for promoting renewable sources such as solar power and wind power. At the national level, at least 30 nations around the world already have renewable energy contributing more than 20 percent of energy supply. National renewable energy markets are projected to continue to grow strongly in the coming decade and beyond."
+    },
+    {
+      "doc_id": "D0135",
+      "quote": "The Klondike Gold Rush was a migration by an estimated 100,000 prospectors to the Klondike region of the Yukon in north - western Canada between 1896 and 1899. Gold was discovered there by local miners on August 16, 1896, and, when news reached Seattle and San Francisco the following year, it triggered a stampede of prospectors. Some became wealthy, but the majority went in vain. It has been immortalized in photographs, books, films, and artifacts."
+    },
+    {
+      "doc_id": "D0548",
+      "quote": "Atlantic City is a census-designated place (CDP) in Fremont County, Wyoming, United States. The population was 37 at the 2010 census. The community is a small mining settlement in a gulch near South Pass in southwestern Wyoming. It was founded as a mining camp following the 1867 gold rush in the region. The town declined following the end of the placer gold rush in the early 1870s, but continued to exist as advances in mining technology allowed further extraction of gold. From the 1960s until 1983, it was the location of US Steel iron ore mine. The town is accessible by gravel roads from nearby Wyoming Highway 28."
+    },
+    {
+      "doc_id": "D0270",
+      "quote": "Stockton and Kearny went on to recover Los Angeles and force the capitulation of Alta California with the \"Treaty of Cahuenga\" on January 13, 1847. As a result of the Mexican–American War of 1846–48, the territory of Alta California, including San Diego, was ceded to the United States by Mexico, under the terms of the Treaty of Guadalupe Hidalgo in 1848. The Mexican negotiators of that treaty tried to retain San Diego as part of Mexico, but the Americans insisted that San Diego was \"for every commercial purpose of nearly equal importance to us with that of San Francisco,\" and the Mexican-American border was eventually established to be one league south of the southernmost point of San Diego Bay, so as to include the entire bay within the United States."
+    },
+    {
+      "doc_id": "D0505",
+      "quote": "Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper publisher and merchant Samuel Brannan. Brannan hurriedly set up a store to sell gold prospecting supplies, and walked through the streets of San Francisco, holding aloft a vial of gold, shouting ``Gold! Gold! Gold from the American River! ''"
+    }
+  ],
+  "guess": {
+    "candidate_answer": "Daly City",
+    "direction": "relation"
+  },
+  "zero_evidence": false,
+  "verification": {
+    "ok": true,
+    "valid": 6,
+    "total": 6,
+    "errors": []
+  },
+  "parent": "211b193c5ab6a02a92d04942881275b7a018f5529d858cf5cacc7d9d8bc65265",
+  "stop": null,
+  "sha256": "080205f7682f1a266905a3f734ff5bf389700ed0ae56f3bea67dcd9ce05d2f07"
+}

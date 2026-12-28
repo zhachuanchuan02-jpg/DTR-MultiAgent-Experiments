@@ -1,0 +1,495 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Koerner Ray Glover Minneapolis Mississippi River Delta\"}",
+      "usage": {
+        "prompt_tokens": 919,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1148
+      },
+      "seconds": 1.3801867500000071,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0034",
+            "score": 30.825492760779518
+          },
+          {
+            "doc_id": "D0405",
+            "score": 23.397931796429354
+          },
+          {
+            "doc_id": "D0420",
+            "score": 16.57216473943208
+          },
+          {
+            "doc_id": "D0107",
+            "score": 16.05875657550218
+          },
+          {
+            "doc_id": "D0324",
+            "score": 13.389372269993405
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0107\"}",
+      "usage": {
+        "prompt_tokens": 1066,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1272
+      },
+      "seconds": 1.0186349159999963,
+      "result": {
+        "ok": true,
+        "doc_id": "D0107",
+        "text": "The Mississippi River is the chief river of the second - largest drainage system on the North American continent, second only to the Hudson Bay drainage system. Flowing entirely in the United States (although its drainage basin reaches into Canada), it rises in northern Minnesota and meanders slowly southwards for 2,320 miles (3,730 km) to the Mississippi River Delta at the Gulf of Mexico. With its many tributaries, the Mississippi's watershed drains all or parts of 31 U.S. states and 2 Canadian provinces between the Rocky and Appalachian Mountains. The Mississippi ranks as the fourth - longest and fifteenth - largest river in the world by discharge. The river either borders or passes through the states of Minnesota, Wisconsin, Iowa, Illinois, Missouri, Kentucky, Tennessee, Arkansas, Mississippi, and Louisiana.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Mississippi River Delta\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1288,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1555
+      },
+      "seconds": 1.048111208000023,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Minneapolis Mississippi River Gulf of Mexico delta\"}",
+      "usage": {
+        "prompt_tokens": 1360,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1631
+      },
+      "seconds": 1.2387153329999592,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 20.92401293105201
+          },
+          {
+            "doc_id": "D0420",
+            "score": 16.57216473943208
+          },
+          {
+            "doc_id": "D0139",
+            "score": 13.509368122507553
+          },
+          {
+            "doc_id": "D0324",
+            "score": 13.389372269993405
+          },
+          {
+            "doc_id": "D0149",
+            "score": 9.104556845878534
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta Gulf of Mexico outlet\"}\n\n{\"action\":\"search\",\"query\":\"Mississippi River Delta Gulf of Mexico outlet\"}",
+      "usage": {
+        "prompt_tokens": 1507,
+        "completion_tokens": 34,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1754
+      },
+      "seconds": 1.070449915999916,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta outlet passes New Orleans\"}\n\n{\"action\":\"search\",\"query\":\"Mississippi River Delta outlet passes New Orleans\"}",
+      "usage": {
+        "prompt_tokens": 1598,
+        "completion_tokens": 33,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1853
+      },
+      "seconds": 1.3719699170000013,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta distributaries Gulf of Mexico\"}",
+      "usage": {
+        "prompt_tokens": 1689,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1955
+      },
+      "seconds": 1.2737384580000253,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 20.924012931052008
+          },
+          {
+            "doc_id": "D0139",
+            "score": 13.509368122507553
+          },
+          {
+            "doc_id": "D0420",
+            "score": 9.278393315833839
+          },
+          {
+            "doc_id": "D0149",
+            "score": 9.104556845878534
+          },
+          {
+            "doc_id": "D0526",
+            "score": 9.053251309447624
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta distributary Southwest Pass Gulf of Mexico\"}",
+      "usage": {
+        "prompt_tokens": 1838,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2078
+      },
+      "seconds": 1.1471824590000779,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 20.924012931052008
+          },
+          {
+            "doc_id": "D0139",
+            "score": 17.36061461264259
+          },
+          {
+            "doc_id": "D0526",
+            "score": 15.178968283402007
+          },
+          {
+            "doc_id": "D0519",
+            "score": 14.026096731264118
+          },
+          {
+            "doc_id": "D0356",
+            "score": 10.982188760309771
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0139\"}",
+      "usage": {
+        "prompt_tokens": 1989,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2207
+      },
+      "seconds": 1.2915684160000183,
+      "result": {
+        "ok": true,
+        "doc_id": "D0139",
+        "text": "The Gulf of Mexico (Spanish: Golfo de México) is an ocean basin and a marginal sea of the Atlantic Ocean,  largely surrounded by the North American continent. It is bounded on the northeast, north and northwest by the Gulf Coast of the United States, on the southwest and south by Mexico, and on the southeast by Cuba. The U.S. states of Texas, Louisiana, Mississippi, Alabama, and Florida border the Gulf on the north, which are often referred to as the \"Third Coast\", in comparison with the U.S. Atlantic and Pacific coasts.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta distributary passes Gulf of Mexico Southwest Pass\"}",
+      "usage": {
+        "prompt_tokens": 2163,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2405
+      },
+      "seconds": 1.6635508750000554,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 25.38044844594587
+          },
+          {
+            "doc_id": "D0139",
+            "score": 17.36061461264259
+          },
+          {
+            "doc_id": "D0526",
+            "score": 15.178968283402007
+          },
+          {
+            "doc_id": "D0519",
+            "score": 14.026096731264118
+          },
+          {
+            "doc_id": "D0356",
+            "score": 10.982188760309771
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0526\"}",
+      "usage": {
+        "prompt_tokens": 2315,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2535
+      },
+      "seconds": 1.1307954999999765,
+      "result": {
+        "ok": true,
+        "doc_id": "D0526",
+        "text": "The river then follows a roughly southwest and then west - northwest course until Cincinnati, before bending to a west - southwest course for most of its length. The course forms the northern borders of West Virginia and Kentucky; and the southern borders of Ohio, Indiana and Illinois, until it joins the Mississippi River at the city of Cairo, Illinois.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta birdfoot distributaries Gulf outlet\"}",
+      "usage": {
+        "prompt_tokens": 2442,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2684
+      },
+      "seconds": 1.3346128750000616,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 18.350216190078832
+          },
+          {
+            "doc_id": "D0261",
+            "score": 14.077287543477414
+          },
+          {
+            "doc_id": "D0420",
+            "score": 9.278393315833839
+          },
+          {
+            "doc_id": "D0526",
+            "score": 9.053251309447624
+          },
+          {
+            "doc_id": "D0139",
+            "score": 8.937355614993272
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0261\"}",
+      "usage": {
+        "prompt_tokens": 2592,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2810
+      },
+      "seconds": 1.3188502919999792,
+      "result": {
+        "ok": true,
+        "doc_id": "D0261",
+        "text": "Powwow Pond is a water body in Rockingham County in southeastern New Hampshire, United States. The outlet of the pond is located in the town of East Kingston, but most of the lake lies in the town of Kingston. The Powwow River, the outlet of the pond, flows to the Merrimack River in Amesbury, Massachusetts.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0420\"}",
+      "usage": {
+        "prompt_tokens": 2723,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2945
+      },
+      "seconds": 1.4254109169999083,
+      "result": {
+        "ok": true,
+        "doc_id": "D0420",
+        "text": "Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence with the Minnesota River, and adjoins Saint Paul, the state's capital. The city is abundantly rich in water, with 13 lakes, wetlands, the Mississippi River, creeks and waterfalls; many connected by parkways in the Chain of Lakes and the Grand Rounds National Scenic Byway. It was once the world's flour milling capital and a hub for timber. The city and surrounding region is the primary business center between Chicago and Seattle. As of 2018, Minneapolis was home to 6 Fortune 500 companies, and the Twin Cities were the fifth-largest hub of major corporate headquarters in the United States. As an integral link to the global economy, Minneapolis is categorized as a global city.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Mississippi River Delta\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2945,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3214
+      },
+      "seconds": 1.4431212499999901,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0405\"}",
+      "usage": {
+        "prompt_tokens": 3017,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3290
+      },
+      "seconds": 1.103674500000011,
+      "result": {
+        "ok": true,
+        "doc_id": "D0405",
+        "text": "Lots More Blues, Rags and Hollers is an album by the blues trio Koerner, Ray & Glover, released in 1964.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0107",
+    "D0139",
+    "D0526",
+    "D0261",
+    "D0420",
+    "D0405"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 31451,
+    "experiment_input_tokens": 35336,
+    "completion_tokens": 308,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 20.285011374999954,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "03858718dc31abf04da53efe3e039fa3c6a9fc92c11d9c5a766dab007de967a2",
+  "complete": true,
+  "qid": "4hop1__525129_315334_131926_89261",
+  "parent": "f1b578fca51c768a5c2b1495b87833001cb16591e0c68fe29c59685bfd03f287",
+  "sha256": "f77e9c19e7ad0b188462c71bbb1ead7deda374a7abce7f785b3bc52e950fcfda"
+}

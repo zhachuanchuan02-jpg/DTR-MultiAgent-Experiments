@@ -1,0 +1,389 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Williamsburg Main Street station Virginia\"}",
+      "usage": {
+        "prompt_tokens": 1118,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1428
+      },
+      "seconds": 1.223690834000081,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0050",
+            "score": 17.38665342315477
+          },
+          {
+            "doc_id": "D0515",
+            "score": 14.481385440519572
+          },
+          {
+            "doc_id": "D0364",
+            "score": 13.447035392473225
+          },
+          {
+            "doc_id": "D0448",
+            "score": 11.357827881702065
+          },
+          {
+            "doc_id": "D0077",
+            "score": 10.738965751769545
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic Ocean opened rifting Pangea Jurassic\"}",
+      "usage": {
+        "prompt_tokens": 1262,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1550
+      },
+      "seconds": 1.0278935420000153,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0523",
+            "score": 22.46747405854777
+          },
+          {
+            "doc_id": "D0132",
+            "score": 12.667339569108698
+          },
+          {
+            "doc_id": "D0396",
+            "score": 11.025730122269316
+          },
+          {
+            "doc_id": "D0139",
+            "score": 9.61667818106136
+          },
+          {
+            "doc_id": "D0356",
+            "score": 9.499887918641093
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0050\"}",
+      "usage": {
+        "prompt_tokens": 1410,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1671
+      },
+      "seconds": 1.3295968339999718,
+      "result": {
+        "ok": true,
+        "doc_id": "D0050",
+        "text": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular service from north of Richmond including Washington, D.C., Philadelphia, and New York. The suburban Staples Mill Road Station is located on a major north-south freight line and receives all service to and from all points south including, Raleigh, Durham, Savannah, Newport News, Williamsburg and Florida. Richmond's only railway station located within the city limits, the historic Main Street Station, was renovated in 2004. As of 2010, the station only receives trains headed to and from Newport News and Williamsburg due to track layout. As a result, the Staples Mill Road station receives more trains and serves more passengers overall.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Virginia Atlantic Ocean coast geological formation\"}\n\n{\"action\":\"search\",\"query\":\"Atlantic Ocean opened Jurassic North America Africa\"}\n\n{\"action\":\"read_doc\",\"doc_id\":\"D0398\"}\n\n{\"action\":\"read_doc\",\"doc_id\":\"D0523\"}\n\n{\"action\":\"submit\",\"answer\":\"The Atlantic Ocean began to open in the Early–Middle Jurassic, around 200 million years ago, when North America and Africa rifted apart.\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 1615,
+        "completion_tokens": 103,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1930
+      },
+      "seconds": 1.7902621669999235,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The Atlantic Ocean began to open in the Early–Middle Jurassic, around 200 million years ago, when North America and Africa rifted apart.\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 1795,
+        "completion_tokens": 42,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2118
+      },
+      "seconds": 1.0598816250000027,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Pangea rift Early Middle Jurassic North America Africa Atlantic\"}",
+      "usage": {
+        "prompt_tokens": 1892,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2225
+      },
+      "seconds": 1.3403531249999787,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0523",
+            "score": 37.292456671754124
+          },
+          {
+            "doc_id": "D0047",
+            "score": 9.260942476298279
+          },
+          {
+            "doc_id": "D0139",
+            "score": 8.351981342421649
+          },
+          {
+            "doc_id": "D0413",
+            "score": 8.055315603672035
+          },
+          {
+            "doc_id": "D0266",
+            "score": 7.978746883092452
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0523\"}",
+      "usage": {
+        "prompt_tokens": 2042,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2352
+      },
+      "seconds": 1.2154392500000313,
+      "result": {
+        "ok": true,
+        "doc_id": "D0523",
+        "text": "Rocks from the North Atlantic Igneous Province have been found in Greenland, the Irminger Basin, Faroe Islands, Vøring Plateau (off Norway), Faroe - Shetland Basin, Hebrides, Outer Moray Firth and Denmark. The supercontinent known as Pangea existed during the late Paleozoic and early Mesozoic eras and began to rift around 200 million years ago. Pangea had three major phases of breakup. The first major phase began in the Early - Middle Jurassic, taking place between North America and Africa. The second major phase of breakup began in the Early Cretaceous. The South Atlantic Ocean opened around 140 million years ago as Africa separated from South America, and about the same time, India separated from Antarctica and Australia, forming the central Indian Ocean. The final major phase of breakup occurred in the early Cenozoic, as Laurentia separated from Eurasia. As the two plates broke free from each other, the Atlantic Ocean continued to expand.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Virginia Atlantic Ocean coast geological formation\"}",
+      "usage": {
+        "prompt_tokens": 2303,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2672
+      },
+      "seconds": 1.1385647079999899,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0139",
+            "score": 14.249751610506909
+          },
+          {
+            "doc_id": "D0398",
+            "score": 12.770675887335274
+          },
+          {
+            "doc_id": "D0132",
+            "score": 12.667339569108698
+          },
+          {
+            "doc_id": "D0413",
+            "score": 11.620227315793446
+          },
+          {
+            "doc_id": "D0396",
+            "score": 11.025730122269316
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Virginia Atlantic Ocean Jurassic rifting coast\"}",
+      "usage": {
+        "prompt_tokens": 2448,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2796
+      },
+      "seconds": 2.0094480000000203,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0139",
+            "score": 14.249751610506909
+          },
+          {
+            "doc_id": "D0523",
+            "score": 13.31768227210267
+          },
+          {
+            "doc_id": "D0398",
+            "score": 12.770675887335274
+          },
+          {
+            "doc_id": "D0132",
+            "score": 12.667339569108698
+          },
+          {
+            "doc_id": "D0413",
+            "score": 11.620227315793446
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0398\"}",
+      "usage": {
+        "prompt_tokens": 2594,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2919
+      },
+      "seconds": 1.4404053749999548,
+      "result": {
+        "ok": true,
+        "doc_id": "D0398",
+        "text": "Virginia has a total area of , including of water, making it the 35th-largest state by area. Virginia is bordered by Maryland and Washington, D.C. to the north and east; by the Atlantic Ocean to the east; by North Carolina to the south; by Tennessee to the southwest; by Kentucky to the west; and by West Virginia to the north and west. Virginia's boundary with Maryland and Washington, D.C. extends to the low-water mark of the south shore of the Potomac River. The southern border is defined as the 36° 30′ parallel north, though surveyor error led to deviations of as much as three arcminutes. The border with Tennessee was not settled until 1893, when their dispute was brought to the U.S. Supreme Court.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0139\"}",
+      "usage": {
+        "prompt_tokens": 2813,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3168
+      },
+      "seconds": 1.6576236249998146,
+      "result": {
+        "ok": true,
+        "doc_id": "D0139",
+        "text": "The Gulf of Mexico (Spanish: Golfo de México) is an ocean basin and a marginal sea of the Atlantic Ocean,  largely surrounded by the North American continent. It is bounded on the northeast, north and northwest by the Gulf Coast of the United States, on the southwest and south by Mexico, and on the southeast by Cuba. The U.S. states of Texas, Louisiana, Mississippi, Alabama, and Florida border the Gulf on the north, which are often referred to as the \"Third Coast\", in comparison with the U.S. Atlantic and Pacific coasts.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The Atlantic Ocean began to open in the Early–Middle Jurassic, around 200 million years ago, when North America and Africa rifted apart.\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2987,
+        "completion_tokens": 42,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3367
+      },
+      "seconds": 1.2568765419998726,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 0,
+          "rounds": 4
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0050",
+    "D0523",
+    "D0398",
+    "D0139"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 4,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 24279,
+    "experiment_input_tokens": 28196,
+    "completion_tokens": 331,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 16.5057670839999,
+  "status": "submitted",
+  "violations": 2,
+  "soft_limit_hits": 0,
+  "answer": "The Atlantic Ocean began to open in the Early–Middle Jurassic, around 200 million years ago, when North America and Africa rifted apart.",
+  "compliant": false,
+  "identity": "b2abe268df4fc895d11be68198c3f1317d0de30d12cc8944d69884560ec3fe96",
+  "complete": true,
+  "qid": "4hop1__39871_314549_131976_44892",
+  "parent": "a5df94cd9c2261e5b302cc2ed7a2c411c841703daea10dd4ee7db48c2cdad7f3",
+  "sha256": "7afbe42a838a1e581ba7484f1a06fb0f4e039999951aeabfff2284d9586c8f5c"
+}

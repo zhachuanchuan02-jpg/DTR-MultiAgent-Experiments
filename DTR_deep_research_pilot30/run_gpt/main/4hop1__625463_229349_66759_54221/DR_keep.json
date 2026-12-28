@@ -1,0 +1,199 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Maine alcohol sold hours 5am New Year's Day\"}",
+      "usage": {
+        "prompt_tokens": 16197,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1262
+      },
+      "seconds": 11.1801767500001,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0430",
+            "score": 49.07081964967163
+          },
+          {
+            "doc_id": "D0174",
+            "score": 10.570577863994362
+          },
+          {
+            "doc_id": "D0436",
+            "score": 8.421713984979872
+          },
+          {
+            "doc_id": "D0530",
+            "score": 7.599639023420253
+          },
+          {
+            "doc_id": "D0212",
+            "score": 7.106400086754643
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Maine alcohol sold each day week\"}",
+      "usage": {
+        "prompt_tokens": 16342,
+        "completion_tokens": 36,
+        "reasoning_tokens": 15,
+        "experiment_input_tokens": 1382
+      },
+      "seconds": 14.551213707999977,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0430",
+            "score": 32.067653580647814
+          },
+          {
+            "doc_id": "D0391",
+            "score": 13.898688359719262
+          },
+          {
+            "doc_id": "D0436",
+            "score": 8.421713984979872
+          },
+          {
+            "doc_id": "D0504",
+            "score": 5.738012495150272
+          },
+          {
+            "doc_id": "D0530",
+            "score": 5.357796255077791
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Maine alcohol 1am\"}",
+      "usage": {
+        "prompt_tokens": 16484,
+        "completion_tokens": 41,
+        "reasoning_tokens": 21,
+        "experiment_input_tokens": 1501
+      },
+      "seconds": 10.067639166999925,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0430",
+            "score": 17.99884428090996
+          },
+          {
+            "doc_id": "D0436",
+            "score": 8.421713984979872
+          },
+          {
+            "doc_id": "D0530",
+            "score": 5.357796255077791
+          },
+          {
+            "doc_id": "D0062",
+            "score": 4.742579816779541
+          },
+          {
+            "doc_id": "D0083",
+            "score": 4.742579816779541
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0430\"}",
+      "usage": {
+        "prompt_tokens": 16621,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1614
+      },
+      "seconds": 16.803612833999978,
+      "result": {
+        "ok": true,
+        "doc_id": "D0430",
+        "text": "Alcohol may be sold between the hours of 5am and 1am each day of the week. On New Year's Day, alcohol may be sold until 2 a.m.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5 a.m.\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16712,
+        "completion_tokens": 32,
+        "reasoning_tokens": 11,
+        "experiment_input_tokens": 1698
+      },
+      "seconds": 12.835044500000095,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 11
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0430"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 1,
+    "followups": 3,
+    "new_read": false,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 82356,
+    "experiment_input_tokens": 7457,
+    "completion_tokens": 149,
+    "reasoning_tokens": 47
+  },
+  "elapsed": 65.44063962500013,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "5 a.m.",
+  "compliant": true,
+  "identity": "26cfb1fc5f51ab5c909d624499abb6370fee5ccac1f567ff629c1b4b2e10c327",
+  "complete": true,
+  "qid": "4hop1__625463_229349_66759_54221",
+  "parent": "22c0a652d409c1f29bdbf3ba65b7d503c336927786544132d526b164a4cf75ef",
+  "sha256": "92f112d00a5c9a6c6268dadcd49909ca6897a7d013dff695ce3049930fbf50b2"
+}

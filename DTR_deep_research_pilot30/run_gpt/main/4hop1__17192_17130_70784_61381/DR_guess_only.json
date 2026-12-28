@@ -1,0 +1,435 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"secured southern Lebanon\\\"\"}",
+      "usage": {
+        "prompt_tokens": 15273,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 326
+      },
+      "seconds": 15.011161834000177,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0210",
+            "score": 11.969055480561057
+          },
+          {
+            "doc_id": "D0443",
+            "score": 4.754367285007433
+          },
+          {
+            "doc_id": "D0365",
+            "score": 4.531081383899689
+          },
+          {
+            "doc_id": "D0309",
+            "score": 4.411178773239964
+          },
+          {
+            "doc_id": "D0134",
+            "score": 4.384015277106572
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0210\"}",
+      "usage": {
+        "prompt_tokens": 15410,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 444
+      },
+      "seconds": 11.468951500000003,
+      "result": {
+        "ok": true,
+        "doc_id": "D0210",
+        "text": "On 11 March 1978, a PLO guerilla raid from Lebanon led to the Coastal Road Massacre. Israel responded by launching an invasion of southern Lebanon to destroy the PLO bases south of the Litani River. Most PLO fighters withdrew, but Israel was able to secure southern Lebanon until a UN force and the Lebanese army could take over. The PLO soon resumed its policy of attacks against Israel. In the next few years, the PLO infiltrated the south and kept up a sporadic shelling across the border. Israel carried out numerous retaliatory attacks by air and on the ground.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Israel located region Middle East Persian Gulf\"}",
+      "usage": {
+        "prompt_tokens": 15586,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 653
+      },
+      "seconds": 11.202671958999872,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0004",
+            "score": 16.436912019777907
+          },
+          {
+            "doc_id": "D0265",
+            "score": 14.302803978661158
+          },
+          {
+            "doc_id": "D0355",
+            "score": 14.104521013484359
+          },
+          {
+            "doc_id": "D0072",
+            "score": 12.110569593556818
+          },
+          {
+            "doc_id": "D0552",
+            "score": 10.670853430446753
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0004\"}",
+      "usage": {
+        "prompt_tokens": 15728,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 776
+      },
+      "seconds": 10.402651792000142,
+      "result": {
+        "ok": true,
+        "doc_id": "D0004",
+        "text": "Alghanim Industries is one of the largest privately owned companies in the Persian Gulf region, predominantly in Kuwait. A multinational company in outlook with operations in 40 countries, Alghanim Industries is a multibillion-dollar conglomerate with more than 30 businesses. They also fund projects and provide loans for non-UAE/Middle East countries. Alghanim Industries claimed that it collected revenues of $2.5 billion in 2009, although has not disclosed its financial standing since.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Persian Gulf\\\" Middle East Kuwait established\"}",
+      "usage": {
+        "prompt_tokens": 15879,
+        "completion_tokens": 63,
+        "reasoning_tokens": 35,
+        "experiment_input_tokens": 964
+      },
+      "seconds": 13.036624500000016,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0004",
+            "score": 19.280579878012734
+          },
+          {
+            "doc_id": "D0033",
+            "score": 14.036401034116157
+          },
+          {
+            "doc_id": "D0072",
+            "score": 13.47561641595301
+          },
+          {
+            "doc_id": "D0355",
+            "score": 13.391437427911804
+          },
+          {
+            "doc_id": "D0382",
+            "score": 12.567678575466733
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0033\"}",
+      "usage": {
+        "prompt_tokens": 16026,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1096
+      },
+      "seconds": 12.768778083000143,
+      "result": {
+        "ok": true,
+        "doc_id": "D0033",
+        "text": "The Persian Gulf War was a conflict between Iraq and a coalition force of 34 nations led by the United States. The lead up to the war began with the Iraqi invasion of Kuwait in August 1990 which was met with immediate economic sanctions by the United Nations against Iraq. The coalition commenced hostilities in January 1991, resulting in a decisive victory for the U.S. led coalition forces, which drove Iraqi forces out of Kuwait with minimal coalition deaths. Despite the low death toll, over 180,000 US veterans would later be classified as \"permanently disabled\" according to the US Department of Veterans Affairs (see Gulf War Syndrome). The main battles were aerial and ground combat within Iraq, Kuwait and bordering areas of Saudi Arabia. Land combat did not expand outside of the immediate Iraq/Kuwait/Saudi border region, although the coalition bombed cities and strategic targets across Iraq, and Iraq fired missiles on Israeli and Saudi cities.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0072\"}",
+      "usage": {
+        "prompt_tokens": 16269,
+        "completion_tokens": 55,
+        "reasoning_tokens": 36,
+        "experiment_input_tokens": 1418
+      },
+      "seconds": 11.678245083000093,
+      "result": {
+        "ok": true,
+        "doc_id": "D0072",
+        "text": "Iran (/aɪˈræn/ or i/ɪˈrɑːn/; Persian: Irān – ایران‎‎ [ʔiːˈɾɒːn] ( listen)), also known as Persia (/ˈpɜːrʒə/ or /ˈpɜːrʃə/), officially the Islamic Republic of Iran (جمهوری اسلامی ایران – Jomhuri ye Eslāmi ye Irān [d͡ʒomhuːˌɾije eslɒːˌmije ʔiːˈɾɒːn]), is a sovereign state in Western Asia. It is bordered to the northwest by Armenia, the de facto Nagorno-Karabakh Republic, and Azerbaijan; to the north by Kazakhstan and Russia across the Caspian Sea; to the northeast by Turkmenistan; to the east by Afghanistan and Pakistan; to the south by the Persian Gulf and the Gulf of Oman; and to the west by Turkey and Iraq. Comprising a land area of 1,648,195 km2 (636,372 sq mi), it is the second-largest country in the Middle East and the 18th-largest in the world. With 78.4 million inhabitants, Iran is the world's 17th-most-populous country. It is the only country that has both a Caspian Sea and an Indian Ocean coastline. Iran has long been of geostrategic importance because of its central location in Eurasia and Western Asia, and its proximity to the Strait of Hormuz.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Persian Gulf\\\" Western Asia Soviet Union established\"}",
+      "usage": {
+        "prompt_tokens": 16666,
+        "completion_tokens": 67,
+        "reasoning_tokens": 38,
+        "experiment_input_tokens": 1770
+      },
+      "seconds": 12.42200287500009,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0072",
+            "score": 15.482112037728879
+          },
+          {
+            "doc_id": "D0334",
+            "score": 15.042333923451539
+          },
+          {
+            "doc_id": "D0532",
+            "score": 13.044102397530057
+          },
+          {
+            "doc_id": "D0551",
+            "score": 12.15772955785039
+          },
+          {
+            "doc_id": "D0103",
+            "score": 11.366579686671031
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0334\"}",
+      "usage": {
+        "prompt_tokens": 16814,
+        "completion_tokens": 57,
+        "reasoning_tokens": 38,
+        "experiment_input_tokens": 1904
+      },
+      "seconds": 11.299093207999704,
+      "result": {
+        "ok": true,
+        "doc_id": "D0334",
+        "text": "The Kingdom of Saudi Arabia is a country situated in Southwest Asia, the largest country of Arabia, bordering the Persian Gulf and the Red Sea, north of Yemen. Its extensive coastlines on the Persian Gulf and Red Sea provide great leverage on shipping (especially crude oil) through the Persian Gulf and Suez Canal. The kingdom occupies 80% of the Arabian Peninsula. Most of the country's boundaries with the United Arab Emirates (UAE), Oman, and the Republic of Yemen (formerly two separate countries: the Yemen Arab Republic or North Yemen; and the People's Democratic Republic of Yemen or South Yemen) are undefined, so the exact size of the country remains unknown. The Saudi government estimate is at 2,217,949 square kilometres, while other reputable estimates vary between 2,149,690 and 2,240,000 sq. kilometres. Less than 1% of the total area is suitable for cultivation, and in the early 1990s, population distribution varied greatly among the towns of the eastern and western coastal areas, the densely populated interior oases, and the vast, almost empty deserts.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Persian Gulf\\\" Eurasia established\"}",
+      "usage": {
+        "prompt_tokens": 17096,
+        "completion_tokens": 62,
+        "reasoning_tokens": 35,
+        "experiment_input_tokens": 2258
+      },
+      "seconds": 12.172421708999991,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0072",
+            "score": 11.719906480024816
+          },
+          {
+            "doc_id": "D0103",
+            "score": 11.366579686671031
+          },
+          {
+            "doc_id": "D0355",
+            "score": 11.127608319521581
+          },
+          {
+            "doc_id": "D0334",
+            "score": 10.492294058671026
+          },
+          {
+            "doc_id": "D0382",
+            "score": 9.49865715574052
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Arabian Peninsula\\\" \\\"Persian Gulf\\\" established\"}",
+      "usage": {
+        "prompt_tokens": 17244,
+        "completion_tokens": 120,
+        "reasoning_tokens": 90,
+        "experiment_input_tokens": 2386
+      },
+      "seconds": 14.303028749999612,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 25.59359212276112
+          },
+          {
+            "doc_id": "D0334",
+            "score": 17.07015656516733
+          },
+          {
+            "doc_id": "D0198",
+            "score": 13.24685860128361
+          },
+          {
+            "doc_id": "D0215",
+            "score": 12.64204778847926
+          },
+          {
+            "doc_id": "D0103",
+            "score": 11.366579686671031
+          }
+        ],
+        "followups": 5,
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0355\"}",
+      "usage": {
+        "prompt_tokens": 17399,
+        "completion_tokens": 92,
+        "reasoning_tokens": 73,
+        "experiment_input_tokens": 2519
+      },
+      "seconds": 12.08037804200012,
+      "result": {
+        "ok": true,
+        "doc_id": "D0355",
+        "text": "The Arabian Sea is a region of the northern Indian Ocean bounded on the northeast and east by the Indian Peninsula on the west by Somalia and the Arabian Peninsula, on the north by Pakistan and Iran and on the South by the Maldives. Historically the sea has been known by other names including the Erythraean Sea and the Persian Sea. Its total area is 3,862,000 km (1,491,000 sq mi) and its maximum depth is 4,652 metres (15,262 ft). The Gulf of Aden is in the southwest, connecting the Arabian Sea to the Red Sea through the strait of Bab - el - Mandeb, and the Gulf of Oman is in the northwest, connecting it to the Persian Gulf.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1922\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 17598,
+        "completion_tokens": 48,
+        "reasoning_tokens": 28,
+        "experiment_input_tokens": 2746
+      },
+      "seconds": 12.944178792000002,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0210",
+    "D0004",
+    "D0033",
+    "D0072",
+    "D0334",
+    "D0355"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 5,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 212988,
+    "experiment_input_tokens": 19260,
+    "completion_tokens": 651,
+    "reasoning_tokens": 373
+  },
+  "elapsed": 160.79750354099997,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "1922",
+  "compliant": true,
+  "identity": "b397b5ae9879b81487f3bfb9e92e756b0f9a11679f79550d623fc29161f56826",
+  "complete": true,
+  "qid": "4hop1__17192_17130_70784_61381",
+  "parent": "380ec69449885a09694e9d1a35dd724c3a0c0a254bef9a30f4a76f59e20da255",
+  "sha256": "a27dd3984a416bc2cbc60edce0213ecc2b380dc6a4448942e3e9dc2a222eba7f"
+}

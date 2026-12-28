@@ -1,0 +1,371 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Timor Leste Commission of Truth and Friendship president\"}",
+      "usage": {
+        "prompt_tokens": 272,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 325
+      },
+      "seconds": 1.113338874999954,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 38.51634328748581
+          },
+          {
+            "doc_id": "D0415",
+            "score": 15.531535414284516
+          },
+          {
+            "doc_id": "D0108",
+            "score": 11.36152253677437
+          },
+          {
+            "doc_id": "D0259",
+            "score": 9.465780615418414
+          },
+          {
+            "doc_id": "D0040",
+            "score": 6.151108310992084
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0024\"}",
+      "usage": {
+        "prompt_tokens": 420,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 450
+      },
+      "seconds": 1.4506492499999695,
+      "result": {
+        "ok": true,
+        "doc_id": "D0024",
+        "text": "The Indonesia–Timor Leste Commission on Truth and Friendship was a truth commission established jointly by the governments of Indonesia and East Timor in August 2005. The commission was officially created to investigate acts of violence that occurred around the independence referendum held in East Timor in 1999 and sought to find the \"conclusive truth\" behind the events. After holding private hearings and document reviews, the commission handed in the final report on July 15, 2008 to the presidents of both nations, and was fully endorsed by Indonesian President Susilo Bambang Yudhoyono, providing the first acknowledgement by the government of Indonesia of the human rights violations committed by state institutions in Timor. The commission is notable for being the first modern truth commission to be bilateral.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"newly declared independent country president airport Lion Air\"}",
+      "usage": {
+        "prompt_tokens": 633,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 732
+      },
+      "seconds": 1.2347815410000749,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0172",
+            "score": 14.012109628072949
+          },
+          {
+            "doc_id": "D0297",
+            "score": 12.818695062495285
+          },
+          {
+            "doc_id": "D0449",
+            "score": 12.19923345611398
+          },
+          {
+            "doc_id": "D0049",
+            "score": 11.896812349904168
+          },
+          {
+            "doc_id": "D0339",
+            "score": 11.679286497575703
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0172\"}",
+      "usage": {
+        "prompt_tokens": 781,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 860
+      },
+      "seconds": 2.006425750000062,
+      "result": {
+        "ok": true,
+        "doc_id": "D0172",
+        "text": "BULLET::::- On 4 March 2006, Lion Air Flight 8987, a McDonnell Douglas MD-82, crashed after landing at Juanda International Airport. Reverse thrust was used during landing, although the left thrust reverser was stated to be out of service. This caused the aircraft to veer to the right and skid off the runway, coming to rest about from the approach end of the runway. There were no fatalities, but the aircraft was badly damaged and later written off.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Juanda International Airport country president\"}",
+      "usage": {
+        "prompt_tokens": 944,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1036
+      },
+      "seconds": 1.102211749999924,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0390",
+            "score": 15.45283795324098
+          },
+          {
+            "doc_id": "D0449",
+            "score": 13.699586129479691
+          },
+          {
+            "doc_id": "D0172",
+            "score": 13.685509921025178
+          },
+          {
+            "doc_id": "D0469",
+            "score": 12.880247495108666
+          },
+          {
+            "doc_id": "D0297",
+            "score": 12.154112504095341
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0449\"}",
+      "usage": {
+        "prompt_tokens": 1089,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1159
+      },
+      "seconds": 1.466508083000008,
+      "result": {
+        "ok": true,
+        "doc_id": "D0449",
+        "text": "Israel is served by two international airports, Ben Gurion International Airport, the country's main hub for international air travel near Tel Aviv-Yafo, Ovda Airport in the south, as well as several small domestic airports. Ben Gurion, Israel's largest airport, handled over 12.1 million passengers in 2010. On the Mediterranean coast, Haifa Port is the country's oldest and largest port, while Ashdod Port is one of the few deep water ports in the world built on the open sea. In addition to these, the smaller Port of Eilat is situated on the Red Sea, and is used mainly for trading with Far East countries.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Juanda International Airport Indonesia president\"}",
+      "usage": {
+        "prompt_tokens": 1285,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1381
+      },
+      "seconds": 1.6131767080000827,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0390",
+            "score": 20.008589027113853
+          },
+          {
+            "doc_id": "D0172",
+            "score": 13.685509921025178
+          },
+          {
+            "doc_id": "D0469",
+            "score": 12.880247495108666
+          },
+          {
+            "doc_id": "D0361",
+            "score": 12.094317898718085
+          },
+          {
+            "doc_id": "D0449",
+            "score": 11.096267286737564
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0390\"}",
+      "usage": {
+        "prompt_tokens": 1430,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1504
+      },
+      "seconds": 1.536800084000106,
+      "result": {
+        "ok": true,
+        "doc_id": "D0390",
+        "text": "Cathay Pacific Flight 780 was a flight from Surabaya Juanda International Airport in Indonesia to Hong Kong International Airport on 13 April 2010. There were 309 passengers and a crew of 13 on board. As Flight 780 neared Hong Kong the crew were unable to change the thrust output of the engines. The aircraft, an Airbus A330-342, landed at almost twice the speed of a normal landing, suffering minor damage. The 57 passengers who sustained injuries were hurt in the ensuing slide evacuation; one of them received serious injuries.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Indonesia president 2008 Susilo Bambang Yudhoyono\"}",
+      "usage": {
+        "prompt_tokens": 1605,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1704
+      },
+      "seconds": 1.4180774579999706,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 28.780641770969407
+          },
+          {
+            "doc_id": "D0090",
+            "score": 8.673346247755548
+          },
+          {
+            "doc_id": "D0094",
+            "score": 6.125716973954382
+          },
+          {
+            "doc_id": "D0134",
+            "score": 5.56401765829276
+          },
+          {
+            "doc_id": "D0273",
+            "score": 5.231196261959548
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0090\"}",
+      "usage": {
+        "prompt_tokens": 1758,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1826
+      },
+      "seconds": 1.3618657089998578,
+      "result": {
+        "ok": true,
+        "doc_id": "D0090",
+        "text": "Geothermal power capacity grew from around 1 GW in 1975 to almost 10 GW in 2008. The United States is the world leader in terms of installed capacity, representing 3.1 GW. Other countries with significant installed capacity include the Philippines (1.9 GW), Indonesia (1.2 GW), Mexico (1.0 GW), Italy (0.8 GW), Iceland (0.6 GW), Japan (0.5 GW), and New Zealand (0.5 GW). In some countries, geothermal power accounts for a significant share of the total electricity supply, such as in the Philippines, where geothermal represented 17 percent of the total power mix at the end of 2008.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Susilo Bambang Yudhoyono\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1963,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2040
+      },
+      "seconds": 1.375415582999949,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 0,
+          "rounds": 5
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0024",
+    "D0172",
+    "D0449",
+    "D0390",
+    "D0090"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 5,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 12180,
+    "experiment_input_tokens": 13017,
+    "completion_tokens": 187,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 15.694027792000043,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Susilo Bambang Yudhoyono",
+  "compliant": true,
+  "identity": "cd3906f86799f81d6d677a7b9fba322f21773d7572cbd0ec6233887783af9469",
+  "complete": true,
+  "qid": "4hop1__93963_170667_443779_52195",
+  "parent": null,
+  "sha256": "9e122a22109f233261df0922078ba1068d1bf24d04412d9bb9607b642030c8e8"
+}

@@ -1,0 +1,265 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Change of Heart performer\"}",
+      "usage": {
+        "prompt_tokens": 15250,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 296
+      },
+      "seconds": 15.036339124999813,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0325",
+            "score": 14.311754355291809
+          },
+          {
+            "doc_id": "D0387",
+            "score": 8.067328205748092
+          },
+          {
+            "doc_id": "D0539",
+            "score": 5.545286279562797
+          },
+          {
+            "doc_id": "D0283",
+            "score": 5.050775760926976
+          },
+          {
+            "doc_id": "D0390",
+            "score": 4.016132879335403
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0325\"}",
+      "usage": {
+        "prompt_tokens": 15390,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 411
+      },
+      "seconds": 9.96036258299955,
+      "result": {
+        "ok": true,
+        "doc_id": "D0325",
+        "text": "Change of Heart is a 1978 album by Eric Carmen. It was his third solo LP, and reached #137 on the \"Billboard\" album chart.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eric Carmen birthplace county\"}",
+      "usage": {
+        "prompt_tokens": 15472,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 494
+      },
+      "seconds": 15.98066879199996,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0345",
+            "score": 11.316536878402772
+          },
+          {
+            "doc_id": "D0461",
+            "score": 6.652200290814318
+          },
+          {
+            "doc_id": "D0166",
+            "score": 5.741329639929991
+          },
+          {
+            "doc_id": "D0516",
+            "score": 5.132046176912318
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0345\"}",
+      "usage": {
+        "prompt_tokens": 15611,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 612
+      },
+      "seconds": 13.403340207999463,
+      "result": {
+        "ok": true,
+        "doc_id": "D0345",
+        "text": "The Definitive Collection is a 1997 greatest hits compilation album of all the singles released by Cleveland, Ohio singer-songwriter Eric Carmen. It features five hits by the Raspberries, a power pop group which he led in the early 1970s. It also contains his versions of two major hits which he wrote for Shaun Cassidy, two popular songs from the movie \"Dirty Dancing\", and his greatest hit, \"All By Myself\".",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cleveland Ohio Cuyahoga County adjacent counties\"}",
+      "usage": {
+        "prompt_tokens": 15755,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 778
+      },
+      "seconds": 10.216280833000383,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0329",
+            "score": 13.02310942248791
+          },
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0345",
+            "score": 9.921964380961045
+          },
+          {
+            "doc_id": "D0365",
+            "score": 9.505477492146165
+          },
+          {
+            "doc_id": "D0404",
+            "score": 8.817933352842278
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0329\"}",
+      "usage": {
+        "prompt_tokens": 15898,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 900
+      },
+      "seconds": 15.068950875000155,
+      "result": {
+        "ok": true,
+        "doc_id": "D0329",
+        "text": "Cleveland is a town in the Cleveland Township of Rowan County, North Carolina, United States. The population was 871 at the 2010 census.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0285\"}",
+      "usage": {
+        "prompt_tokens": 15976,
+        "completion_tokens": 66,
+        "reasoning_tokens": 47,
+        "experiment_input_tokens": 987
+      },
+      "seconds": 16.9029116669999,
+      "result": {
+        "ok": true,
+        "doc_id": "D0285",
+        "text": "Kaunas County () is one of ten counties of Lithuania. It is in the centre of the country, and its capital is Kaunas. On 1 July 2010, the county administration was abolished .",
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Lake County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16076,
+        "completion_tokens": 54,
+        "reasoning_tokens": 34,
+        "experiment_input_tokens": 1084
+      },
+      "seconds": 13.049090999999862,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 0,
+          "rounds": 8
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0325",
+    "D0345",
+    "D0329",
+    "D0285"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 4,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 125428,
+    "experiment_input_tokens": 5562,
+    "completion_tokens": 225,
+    "reasoning_tokens": 81
+  },
+  "elapsed": 109.62140191700018,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Lake County",
+  "compliant": true,
+  "identity": "ea0b44db879a61ef30a23b7a23d0b1cb90f18038bbaf6be307c52bedf6b5b0f7",
+  "complete": true,
+  "qid": "4hop1__767417_624859_355213_203322",
+  "parent": "c0128695f4bf9a4d53b33cc018f075aae6f5eee1c5c7c5d0f941742d8213d26e",
+  "sha256": "5fbeff9d2ab6f945c269bab80899d2e25493c07e8e348197ea900158982e5b30"
+}

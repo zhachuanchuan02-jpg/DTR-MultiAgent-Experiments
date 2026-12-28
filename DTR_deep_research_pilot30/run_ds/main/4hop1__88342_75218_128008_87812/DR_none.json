@@ -1,0 +1,435 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"MLB MVP award series games team most games opening day league\"}",
+      "usage": {
+        "prompt_tokens": 266,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 307
+      },
+      "seconds": 1.0450725000000602,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0159",
+            "score": 20.970156868719013
+          },
+          {
+            "doc_id": "D0253",
+            "score": 19.384991312032433
+          },
+          {
+            "doc_id": "D0247",
+            "score": 18.886139458368163
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.810256953028492
+          },
+          {
+            "doc_id": "D0281",
+            "score": 17.540676992783872
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"MLB MVP award series games team most games opening day league\"}",
+      "usage": {
+        "prompt_tokens": 416,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 434
+      },
+      "seconds": 1.0949323329998606,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0159",
+            "score": 20.970156868719013
+          },
+          {
+            "doc_id": "D0253",
+            "score": 19.384991312032433
+          },
+          {
+            "doc_id": "D0247",
+            "score": 18.886139458368163
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.810256953028492
+          },
+          {
+            "doc_id": "D0281",
+            "score": 17.540676992783872
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0159\"}",
+      "usage": {
+        "prompt_tokens": 567,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 561
+      },
+      "seconds": 1.2741289580001194,
+      "result": {
+        "ok": true,
+        "doc_id": "D0159",
+        "text": "Wayne Gretzky won the award a record nine times during his career, eight consecutively. He has been named MVP more times than any other player in the history of the other three North American major professional leagues (Major League Baseball (MLB), National Basketball Association, and National Football League). Barry Bonds is second, having won the MVP award seven times in the MLB. Gretzky and his Edmonton Oilers teammate Mark Messier are the only players to win the Hart Trophy with more than one team.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Hart Trophy NHL MVP award voting\"}",
+      "usage": {
+        "prompt_tokens": 730,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 754
+      },
+      "seconds": 1.294188874999918,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0159",
+            "score": 20.824717883138035
+          },
+          {
+            "doc_id": "D0054",
+            "score": 15.945062651994824
+          },
+          {
+            "doc_id": "D0206",
+            "score": 11.155328244241373
+          },
+          {
+            "doc_id": "D0247",
+            "score": 11.008773320627913
+          },
+          {
+            "doc_id": "D0110",
+            "score": 10.677021194142647
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Hart Trophy winner league opening day\"}",
+      "usage": {
+        "prompt_tokens": 875,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 873
+      },
+      "seconds": 1.048178999999891,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0391",
+            "score": 16.49057741106066
+          },
+          {
+            "doc_id": "D0159",
+            "score": 14.512003641716674
+          },
+          {
+            "doc_id": "D0070",
+            "score": 13.011321562817702
+          },
+          {
+            "doc_id": "D0125",
+            "score": 11.232364335102652
+          },
+          {
+            "doc_id": "D0335",
+            "score": 8.31349001866278
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0391\"}",
+      "usage": {
+        "prompt_tokens": 1020,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 993
+      },
+      "seconds": 1.045080457999802,
+      "result": {
+        "ok": true,
+        "doc_id": "D0391",
+        "text": "Opening Day is the day on which professional baseball leagues begin their regular season. For Major League Baseball and most of the minor leagues, this day typically falls during the first week of April.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Hart Trophy most games series after which awarded\"}",
+      "usage": {
+        "prompt_tokens": 1117,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1098
+      },
+      "seconds": 1.168795750000072,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0159",
+            "score": 10.91006961390018
+          },
+          {
+            "doc_id": "D0054",
+            "score": 10.692164117462049
+          },
+          {
+            "doc_id": "D0281",
+            "score": 8.737543969489266
+          },
+          {
+            "doc_id": "D0335",
+            "score": 8.368115803372891
+          },
+          {
+            "doc_id": "D0021",
+            "score": 7.688369738989687
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0054\"}",
+      "usage": {
+        "prompt_tokens": 1264,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1221
+      },
+      "seconds": 1.4521804999999404,
+      "result": {
+        "ok": true,
+        "doc_id": "D0054",
+        "text": "The Super Bowl MVP has been awarded annually since the game's inception in 1967. Through 1989, the award was presented by SPORT magazine. Bart Starr was the MVP of the first two Super Bowls. Since 1990, the award has been presented by the NFL. At Super Bowl XXV, the league first awarded the Pete Rozelle Trophy, named after former NFL commissioner Pete Rozelle, to the Super Bowl MVP. Ottis Anderson was the first to win the trophy. Most award winners have received cars from various sponsors. The most recent Super Bowl MVP, from Super Bowl LII held on February 4, 2018, is Philadelphia Eagles quarterback Nick Foles, who passed for 373 yards and three touchdowns and scored a fourth touchdown as a receiver, becoming the first player to both throw and catch a touchdown pass in a Super Bowl.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Super Bowl MVP series games team most games opening day league\"}",
+      "usage": {
+        "prompt_tokens": 1500,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1495
+      },
+      "seconds": 1.2057740000000194,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0054",
+            "score": 24.961915887091408
+          },
+          {
+            "doc_id": "D0465",
+            "score": 24.706342510860765
+          },
+          {
+            "doc_id": "D0048",
+            "score": 20.517808772888742
+          },
+          {
+            "doc_id": "D0281",
+            "score": 17.540676992783872
+          },
+          {
+            "doc_id": "D0542",
+            "score": 16.519459336966754
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0465\"}",
+      "usage": {
+        "prompt_tokens": 1650,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1622
+      },
+      "seconds": 1.1205129999998462,
+      "result": {
+        "ok": true,
+        "doc_id": "D0465",
+        "text": "Brady has been honored with four Super Bowl MVP awards (Super Bowl XXXVI, XXXVIII, XLIX, and LI), the most ever by a single player, has won two league MVP awards (2007 and 2010), has been selected to 12 Pro Bowls, and has led his team to more division titles (14) than any other quarterback in NFL history. As of the end of the 2016 season, Brady is fourth all - time in career passing yards, fourth in career touchdown passes, and third in career passer rating. His career postseason record is 25 -- 9, winning more playoff games than any other quarterback, and he has appeared in more playoff games than any player at any position. Brady has never had a losing season as a starting quarterback in the NFL. His combined regular - season and postseason wins are also the most of any quarterback in NFL history. Because of his accomplishments and accolades, many analysts and sportswriters consider Brady to be among the greatest quarterbacks of all time. Due to his late draft selection, Brady is considered to be the biggest ``steal ''in the history of the NFL Draft.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0048\"}",
+      "usage": {
+        "prompt_tokens": 1944,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1975
+      },
+      "seconds": 1.3382640419999916,
+      "result": {
+        "ok": true,
+        "doc_id": "D0048",
+        "text": "Super Bowl XIV was an American football game between the National Football Conference (NFC) champion Los Angeles Rams and the American Football Conference (AFC) champion Pittsburgh Steelers to decide the National Football League (NFL) champion for the 1979 season. The Steelers defeated the Rams by the score of 31–19, becoming the first team to win four Super Bowls. The game was played on January 20, 1980, at the Rose Bowl in Pasadena, California, and was attended by a Super Bowl record 103,985 spectators. This also became the first Super Bowl where the game was coincidentally played in the home market of one of the participants, as Pasadena is about northeast of Downtown Los Angeles. It was the last time the Rams made the Super Bowl while based in Los Angeles until LIII in 2018.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0281\"}",
+      "usage": {
+        "prompt_tokens": 2178,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2248
+      },
+      "seconds": 1.0774156669999684,
+      "result": {
+        "ok": true,
+        "doc_id": "D0281",
+        "text": "Lacrosse was a demonstration sport at the 1932 Summer Olympics in Los Angeles. Teams from Canada and the United States played three games, with the team from the United States winning the series 2 games to 1. Games were played in the new Los Angeles Memorial Coliseum in front of large crowds.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"first week of April\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2302,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2379
+      },
+      "seconds": 1.1535905419998471,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0159",
+    "D0391",
+    "D0054",
+    "D0465",
+    "D0048",
+    "D0281"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 15829,
+    "experiment_input_tokens": 15960,
+    "completion_tokens": 216,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 15.34091074999992,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "first week of April",
+  "compliant": true,
+  "identity": "01bfcd9d99486dbf46f20caf60cd32ebf39df0adc2d2d6c353da0516f55562cd",
+  "complete": true,
+  "qid": "4hop1__88342_75218_128008_87812",
+  "parent": "bb35709038e9458a823bbc4505863afe923358713cef1c87794312aa6bca0ee3",
+  "sha256": "7f416208451d89eb481b0a696fe15b4e86aed3da283335e362867a5d87a996ca"
+}

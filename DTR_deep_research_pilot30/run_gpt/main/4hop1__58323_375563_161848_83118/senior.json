@@ -1,0 +1,351 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Book Thief author\"}",
+      "usage": {
+        "prompt_tokens": 15254,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 300
+      },
+      "seconds": 16.028059333000783,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0491",
+            "score": 14.595115648019693
+          },
+          {
+            "doc_id": "D0036",
+            "score": 11.499959000992344
+          },
+          {
+            "doc_id": "D0547",
+            "score": 9.804496433732723
+          },
+          {
+            "doc_id": "D0478",
+            "score": 7.344937631269084
+          },
+          {
+            "doc_id": "D0372",
+            "score": 7.248063217149991
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0491\"}",
+      "usage": {
+        "prompt_tokens": 15391,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 414
+      },
+      "seconds": 13.849451166999643,
+      "result": {
+        "ok": true,
+        "doc_id": "D0491",
+        "text": "Demon Thief is a book in Darren Shan's \"Demonata\" series. Though it is the second book in the series, it is a prequel to \"Lord Loss\", the first book in the series. The protagonist is also different from that of the first book. The narrator here is a new character called Kernel Fleck, as opposed to Grubbs Grady, the protagonist of the first book. Demon Thief takes place about thirty years before \"Lord Loss\" so most of the characters from the first book did not appear, though a few did. It was also actually the sixth book of the Demonata to be written, although it was the second released.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Book Thief written Markus Zusak\"}",
+      "usage": {
+        "prompt_tokens": 15582,
+        "completion_tokens": 33,
+        "reasoning_tokens": 11,
+        "experiment_input_tokens": 633
+      },
+      "seconds": 11.011330332999933,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0372",
+            "score": 22.377872671079082
+          },
+          {
+            "doc_id": "D0036",
+            "score": 20.910808569556625
+          },
+          {
+            "doc_id": "D0491",
+            "score": 18.251363446821625
+          },
+          {
+            "doc_id": "D0547",
+            "score": 17.41123960244363
+          },
+          {
+            "doc_id": "D0045",
+            "score": 10.789680896757705
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0372\"}",
+      "usage": {
+        "prompt_tokens": 15721,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 753
+      },
+      "seconds": 11.766700375000255,
+      "result": {
+        "ok": true,
+        "doc_id": "D0372",
+        "text": "The Messenger is a 2002 Novel by Markus Zusak, and winner of the 2003 Children's Book Council of Australia Book of the Year Award.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"daylight savings ends Australia New Zealand\"}",
+      "usage": {
+        "prompt_tokens": 15807,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 838
+      },
+      "seconds": 13.086132750000615,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0348",
+            "score": 16.150144293071442
+          },
+          {
+            "doc_id": "D0366",
+            "score": 15.528957764524655
+          },
+          {
+            "doc_id": "D0174",
+            "score": 14.492475173176405
+          },
+          {
+            "doc_id": "D0525",
+            "score": 13.69960328730054
+          },
+          {
+            "doc_id": "D0527",
+            "score": 11.618219545818945
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0348\"}",
+      "usage": {
+        "prompt_tokens": 15947,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 960
+      },
+      "seconds": 12.930582125,
+      "result": {
+        "ok": true,
+        "doc_id": "D0348",
+        "text": "As explained by Richard Meade in the English Journal of the (American) National Council of Teachers of English, the form daylight savings time (with an \"s\") was already in 1978 much more common than the older form daylight saving time in American English (\"the change has been virtually accomplished\"). Nevertheless, even dictionaries such as Merriam-Webster's, American Heritage, and Oxford, which describe actual usage instead of prescribing outdated usage (and therefore also list the newer form), still list the older form first. This is because the older form is still very common in print and preferred by many editors. (\"Although daylight saving time is considered correct, daylight savings time (with an \"s\") is commonly used.\") The first two words are sometimes hyphenated (daylight-saving[s] time). Merriam-Webster's also lists the forms daylight saving (without \"time\"), daylight savings (without \"time\"), and daylight time.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0366\"}",
+      "usage": {
+        "prompt_tokens": 16195,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1278
+      },
+      "seconds": 15.205455916999199,
+      "result": {
+        "ok": true,
+        "doc_id": "D0366",
+        "text": "The choice of whether to use daylight saving time (DST) in Australia is a matter for the individual states and territories. However, during World War I and World War II all states and territories had daylight saving. In 1968 Tasmania became the first state since the war to practise daylight saving. In 1971, New South Wales, Victoria, Queensland, South Australia, and the Australian Capital Territory followed Tasmania by observing daylight saving. Western Australia and the Northern Territory did not. Queensland abandoned daylight saving time in 1972. Queensland and Western Australia have observed daylight saving over the past 40 years from time to time on trial bases.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Zealand DST first Sunday April\"}",
+      "usage": {
+        "prompt_tokens": 16380,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1518
+      },
+      "seconds": 12.266430583000329,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0525",
+            "score": 21.36336009362477
+          },
+          {
+            "doc_id": "D0174",
+            "score": 19.348137987864003
+          },
+          {
+            "doc_id": "D0109",
+            "score": 19.055000774977675
+          },
+          {
+            "doc_id": "D0496",
+            "score": 15.193332195732399
+          },
+          {
+            "doc_id": "D0520",
+            "score": 13.687861726973093
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0525\"}",
+      "usage": {
+        "prompt_tokens": 16515,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1637
+      },
+      "seconds": 16.211552415999904,
+      "result": {
+        "ok": true,
+        "doc_id": "D0525",
+        "text": "Australia Oceania Austral / South First Sunday October First Sunday April Main article: Daylight saving time in Australia DST used only in Australian Capital Territory, Jervis Bay Territory, New South Wales, Victoria, Tasmania, South Australia and Lord Howe Island.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0174\"}",
+      "usage": {
+        "prompt_tokens": 16619,
+        "completion_tokens": 39,
+        "reasoning_tokens": 20,
+        "experiment_input_tokens": 1760
+      },
+      "seconds": 14.513936833000116,
+      "result": {
+        "ok": true,
+        "doc_id": "D0174",
+        "text": "During summer months -- from the last Sunday in September until the first Sunday in April -- daylight saving time is observed and clocks are advanced one hour. New Zealand Daylight Time (NZDT) is 13 hours ahead of UTC, and Chatham Daylight Time (CHADT) 13 hours 45 minutes ahead.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The first Sunday in April\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 16738,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1887
+      },
+      "seconds": 13.830752167000355,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 2,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 5
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0491",
+    "D0372",
+    "D0348",
+    "D0366",
+    "D0525",
+    "D0174"
+  ],
+  "counts": {
+    "search": 4,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 176149,
+    "experiment_input_tokens": 11978,
+    "completion_tokens": 232,
+    "reasoning_tokens": 31
+  },
+  "elapsed": 150.7074573330001,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "The first Sunday in April",
+  "compliant": true,
+  "identity": "0833f3dd3ea503d4e05c73a254760c2fddf90fc38046066362fd5e0305b16be6",
+  "complete": true,
+  "qid": "4hop1__58323_375563_161848_83118",
+  "parent": null,
+  "sha256": "2e8282e996aca73f6deca8819771d2c43b7ce6d81841fcc56e8c4047a5f0ea8f"
+}

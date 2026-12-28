@@ -1,0 +1,265 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Lost Trident Sessions\"}",
+      "usage": {
+        "prompt_tokens": 15264,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 315
+      },
+      "seconds": 18.578634249999823,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0294",
+            "score": 14.50459680292805
+          },
+          {
+            "doc_id": "D0414",
+            "score": 8.2561361206882
+          },
+          {
+            "doc_id": "D0013",
+            "score": 5.525258350973827
+          },
+          {
+            "doc_id": "D0188",
+            "score": 5.342953088923092
+          },
+          {
+            "doc_id": "D0301",
+            "score": 5.204976561614581
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0294\"}",
+      "usage": {
+        "prompt_tokens": 15403,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 430
+      },
+      "seconds": 38.61206229200002,
+      "result": {
+        "ok": true,
+        "doc_id": "D0294",
+        "text": "The Lost Trident Sessions is a studio album by jazz fusion group the Mahavishnu Orchestra, released on 21 September 1999 through Sony Music Entertainment. It was originally recorded in June 1973 at Trident Studios but was not released until 26 years later. According to the album's detailed liner notes, in November 1998 Columbia Records producer Bob Belden stumbled upon two quarter-inch tapes in Columbia's Los Angeles vault whilst gathering material for a remastered reissue of the Mahavishnu Orchestra's 1973 album \"Birds of Fire\". The tapes were otherwise unlabelled besides the recording location, but upon further inspection, they were revealed to be the two-track mixes for what would have been the Mahavishnu Orchestra's third studio album at the time.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sony Music Entertainment largest record music group\"}",
+      "usage": {
+        "prompt_tokens": 15619,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 696
+      },
+      "seconds": 44.700046208,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0223",
+            "score": 30.222413914496148
+          },
+          {
+            "doc_id": "D0507",
+            "score": 24.333045347984303
+          },
+          {
+            "doc_id": "D0453",
+            "score": 23.78220442025159
+          },
+          {
+            "doc_id": "D0332",
+            "score": 20.4884690063438
+          },
+          {
+            "doc_id": "D0101",
+            "score": 19.544080605329082
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0223\"}",
+      "usage": {
+        "prompt_tokens": 15753,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 819
+      },
+      "seconds": 32.845528750000085,
+      "result": {
+        "ok": true,
+        "doc_id": "D0223",
+        "text": "Sony Music Entertainment Inc. (sometimes known as Sony Music or by the initials, SME) is an American music corporation managed and operated by Sony Corporation of America (SCA), a subsidiary of Japanese conglomerate Sony Corporation. In 1929, the enterprise was first founded as American Record Corporation (ARC) and, in 1938, was renamed Columbia Recording Corporation, following ARC's acquisition by CBS. In 1966, the company was reorganized to become CBS Records. In 1987, Sony Corporation of Japan bought the company, and in 1991, renamed it SME. It is the world's second largest recorded music company, after Universal Music Group.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Universal Music Group headquarters city\"}",
+      "usage": {
+        "prompt_tokens": 15942,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1049
+      },
+      "seconds": 12.751586583000062,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0507",
+            "score": 17.783682411554743
+          },
+          {
+            "doc_id": "D0332",
+            "score": 17.313243865222578
+          },
+          {
+            "doc_id": "D0421",
+            "score": 16.061111688024383
+          },
+          {
+            "doc_id": "D0100",
+            "score": 15.027863751729985
+          },
+          {
+            "doc_id": "D0101",
+            "score": 14.148580277560303
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0507\"}",
+      "usage": {
+        "prompt_tokens": 16082,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1170
+      },
+      "seconds": 13.617477000000008,
+      "result": {
+        "ok": true,
+        "doc_id": "D0507",
+        "text": "MCA Records was an American record label owned by MCA Inc., which later gave way to the larger MCA Music Entertainment Group (now Universal Music Group), which the label was part of until its dissolution in 2003. The label's country division MCA Nashville is a still active imprint of Universal Music Group Nashville.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Universal Music Group American Santa Monica BFC award\"}",
+      "usage": {
+        "prompt_tokens": 16195,
+        "completion_tokens": 52,
+        "reasoning_tokens": 29,
+        "experiment_input_tokens": 1308
+      },
+      "seconds": 12.942080334000138,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0100",
+            "score": 29.146303791351578
+          },
+          {
+            "doc_id": "D0102",
+            "score": 22.51173163016887
+          },
+          {
+            "doc_id": "D0507",
+            "score": 20.16916689297313
+          },
+          {
+            "doc_id": "D0360",
+            "score": 17.149076438595987
+          },
+          {
+            "doc_id": "D0421",
+            "score": 16.061111688024383
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0294",
+    "D0223",
+    "D0507"
+  ],
+  "counts": {
+    "search": 4,
+    "read_doc": 3,
+    "followups": 3,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 110258,
+    "experiment_input_tokens": 7219,
+    "completion_tokens": 156,
+    "reasoning_tokens": 29
+  },
+  "elapsed": 180.02116220800008,
+  "status": "timeout",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "a40c897dfa2cf62ab16080d1725eb902ac46a103ce9e44b52697cc1050bf91b9",
+  "complete": true,
+  "qid": "4hop1__151903_5274_458768_33677",
+  "parent": "bb3efec4eec2bc13c29c75d4591a1893e6c4174390ca5f2d25eff00a626f32e2",
+  "sha256": "95722bcfd62724f881c0fafbd6532c037c751aeda54c3492f53de6593c3e52e1"
+}

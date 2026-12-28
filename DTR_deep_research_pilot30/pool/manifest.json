@@ -1,0 +1,53 @@
+{
+  "seed": 42,
+  "raw_count": 2417,
+  "documents": 554,
+  "hops": {
+    "4hop": 35
+  },
+  "unique_answers": 35,
+  "unique_final_docs": 35,
+  "rejected_by_round": [
+    11,
+    7,
+    3,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+  ],
+  "leaks": 0,
+  "leak_counts": {
+    "question": 0,
+    "earlier_support": 0,
+    "top5": 0
+  },
+  "sha256": {
+    "raw/musique_ans_v1.0_dev.jsonl": "15fa63794d18a94ce12411aca6e2327e65b6e83b0b1490efab3f1962e48abf3b",
+    "bm25.py": "9015a2879cfd61018fb7981e29ba9c26d0d7d5590c81d14b71465db46eac8527",
+    "dr_common.py": "25afe22745ac5ec927f7d01a913a1160236fe5466b1759149fe255cd95e88b67",
+    "build_pool.py": "4621c63365596ea5ff3f498ddb050645cfe15addbc60788b5d0eed86fd6bff33",
+    "env_dr.py": "1df975da1861807830bd6b47b280c5512f832f80f491f23bbd01158482af7aa0",
+    "handoff.py": "3db92112ba467dd4d776187fd506c3b3f8959c3f288caf8c9fad206d3b4dd90f",
+    "transport_dr.py": "17c987887c76b867f513bb7bfc3d7c0b370885f32cff25ad4bf77d062d813926",
+    "run_dr.py": "f2c38ee1d971487ef93bbbc8c03b6012e6290281f7e18d1cec4c8232f70ab58e",
+    "eval_dr.py": "3cfb9b3127cb9492108df7a5b4c6c6f401e8e1739ab0a7607d0e6eb8e3d2cfd9",
+    "report_dr.py": "188e845fd1b716705340efe8c5ed3832518390b2c563f2f29bd2f48ee9233121",
+    "test_dr_offline.py": "af51e7fc0da764ad210ae2d190411f255e27d6faad9e4b0b8f84d66c83686c13",
+    "pool/corpus.json": "d1443bf5aa692d75fc571db58d70af305ce8bdbefb0ec50907fd07e761f5d1d8",
+    "pool/pool_smoke5.json": "3749261e344a1f68bc8cb48d738ec05f5093017c084954d3e7dea0d131095545",
+    "gold/gold_smoke5.json": "a9c3b0fe1137429cf4c0458d5ca4d587fb813ae2d42cf28314c9e431744150c7",
+    "pool/pool_main30.json": "cba29a08407478db04a8db12bf87c50ee8215748ce31e68df340a0b49c63fa25",
+    "gold/gold_main30.json": "cf32af66ef57dc74432e110ede67e6580df046d6a3d6080d0be7f3d3ca854638"
+  }
+}

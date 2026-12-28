@@ -1,0 +1,243 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlanta county\"}",
+      "usage": {
+        "prompt_tokens": 16231,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1487
+      },
+      "seconds": 19.131028749999928,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0163",
+            "score": 7.898516496455524
+          },
+          {
+            "doc_id": "D0168",
+            "score": 7.694109159768088
+          },
+          {
+            "doc_id": "D0209",
+            "score": 6.493292938448563
+          },
+          {
+            "doc_id": "D0008",
+            "score": 6.356481411442308
+          },
+          {
+            "doc_id": "D0006",
+            "score": 4.346148578537046
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0168\"}",
+      "usage": {
+        "prompt_tokens": 16371,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1599
+      },
+      "seconds": 16.768819334,
+      "result": {
+        "ok": true,
+        "doc_id": "D0168",
+        "text": "Sno*Drift is a rally racing event held in Montmorency County, Michigan, annually, with headquarters in Atlanta, Michigan. The event is currently the first Rally America National Rally Championship event of the season. Currently the event is organized into three distinct rallies: the national championship event covering both days of rallying, and two regional rally events each covering one of the two days. Competitors may be entered in any or all of these events simultaneously.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Georgia Atlanta Fulton County\"}",
+      "usage": {
+        "prompt_tokens": 16514,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1784
+      },
+      "seconds": 16.50229758399996,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0163",
+            "score": 12.674890880882476
+          },
+          {
+            "doc_id": "D0008",
+            "score": 12.038585402331197
+          },
+          {
+            "doc_id": "D0168",
+            "score": 7.694109159768088
+          },
+          {
+            "doc_id": "D0121",
+            "score": 7.258468879032179
+          },
+          {
+            "doc_id": "D0209",
+            "score": 6.493292938448563
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cobb County borders Fulton County Georgia\"}",
+      "usage": {
+        "prompt_tokens": 16649,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1902
+      },
+      "seconds": 19.5290701670001,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 12.052308238024066
+          },
+          {
+            "doc_id": "D0503",
+            "score": 10.914732830825079
+          },
+          {
+            "doc_id": "D0121",
+            "score": 10.428472124177949
+          },
+          {
+            "doc_id": "D0163",
+            "score": 9.886895818456951
+          },
+          {
+            "doc_id": "D0006",
+            "score": 8.692297157074092
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0365\"}",
+      "usage": {
+        "prompt_tokens": 16791,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2023
+      },
+      "seconds": 26.161644916,
+      "result": {
+        "ok": true,
+        "doc_id": "D0365",
+        "text": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms part of its southern border, and the River Danube its eastern border. It shares borders with the Hungarian counties Somogy, Tolna, and Bács-Kiskun. The capital of Baranya county is Pécs.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0121\"}",
+      "usage": {
+        "prompt_tokens": 16907,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2148
+      },
+      "seconds": 17.203172709,
+      "result": {
+        "ok": true,
+        "doc_id": "D0121",
+        "text": "Tallahassee / ˌtæləˈhæsi / is the capital of the U.S. state of Florida. It is the county seat and only incorporated municipality in Leon County. Tallahassee became the capital of Florida, then the Florida Territory, in 1824. In 2016, the population was 190,894, making it the 7th - largest city in the U.S state of Florida, and the 126th - largest city in the United States. The population of the Tallahassee metropolitan area was 379,627 as of 2016. Tallahassee is the largest city in the Florida Panhandle region, and the main center for trade and agriculture in the Florida Big Bend and Southwest Georgia regions.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Cobb County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 17115,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2372
+      },
+      "seconds": 16.032539499999984,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 0,
+          "rounds": 9
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0168",
+    "D0365",
+    "D0121"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 3,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 116578,
+    "experiment_input_tokens": 13315,
+    "completion_tokens": 119,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 131.33260229200005,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Cobb County",
+  "compliant": true,
+  "identity": "525fcb367cb3d13838a724746f4e53771e74f9cab5481b9a64a44600a3bf31dc",
+  "complete": true,
+  "qid": "4hop1__71715_59747_211319_557671",
+  "parent": "990576e1aaece9c3d2955a157b0995c45bd6a4732a3414e3fafd53a79963e9fa",
+  "sha256": "4591021026d3d9cb30147eb58a1981e5c6d26233a7f1d86992c895b0859667d8"
+}

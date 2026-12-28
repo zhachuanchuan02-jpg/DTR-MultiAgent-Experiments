@@ -1,0 +1,307 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tito final resting place\"}",
+      "usage": {
+        "prompt_tokens": 15276,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 330
+      },
+      "seconds": 12.25425058299993,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0166",
+            "score": 21.127789545293957
+          },
+          {
+            "doc_id": "D0213",
+            "score": 9.498917932865062
+          },
+          {
+            "doc_id": "D0156",
+            "score": 8.959304519424775
+          },
+          {
+            "doc_id": "D0439",
+            "score": 7.139542953544033
+          },
+          {
+            "doc_id": "D0074",
+            "score": 6.223525786618338
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0166\"}",
+      "usage": {
+        "prompt_tokens": 15411,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 446
+      },
+      "seconds": 16.585968458000025,
+      "result": {
+        "ok": true,
+        "doc_id": "D0166",
+        "text": "Every year a \"Brotherhood and Unity\" relay race is organized in Montenegro, Macedonia and Serbia which ends at the \"House of Flowers\" in Belgrade on May 25 – the final resting place of Tito. At the same time, runners in Slovenia, Croatia and Bosnia and Herzegovina set off for Kumrovec, Tito's birthplace in northern Croatia. The relay is a left-over from Yugoslav times, when young people made a similar yearly trek on foot through Yugoslavia that ended in Belgrade with a massive celebration.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Belgrade film language\"}",
+      "usage": {
+        "prompt_tokens": 15570,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 636
+      },
+      "seconds": 14.915809625000065,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0173",
+            "score": 15.160178689617688
+          },
+          {
+            "doc_id": "D0351",
+            "score": 10.454935562640944
+          },
+          {
+            "doc_id": "D0013",
+            "score": 10.168428483356596
+          },
+          {
+            "doc_id": "D0439",
+            "score": 10.078723163991729
+          },
+          {
+            "doc_id": "D0166",
+            "score": 7.180964676342435
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0173\"}",
+      "usage": {
+        "prompt_tokens": 15709,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 752
+      },
+      "seconds": 20.216543458999922,
+      "result": {
+        "ok": true,
+        "doc_id": "D0173",
+        "text": "Belgrade (also known as Belgrade with Boris Malagurski) is a 2013 Serbian documentary film directed by Boris Malagurski about Belgrade, the capital of Serbia. The documentary film had its world premiere on 19 October 2013 at Sava Centar in Belgrade and was aired on Radio Television Serbia on 20 October 2014.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Serbian co-official language Olympics\"}",
+      "usage": {
+        "prompt_tokens": 15840,
+        "completion_tokens": 38,
+        "reasoning_tokens": 17,
+        "experiment_input_tokens": 888
+      },
+      "seconds": 15.799323250000043,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0167",
+            "score": 20.628021237760112
+          },
+          {
+            "doc_id": "D0351",
+            "score": 20.297048257219902
+          },
+          {
+            "doc_id": "D0367",
+            "score": 16.259629558757474
+          },
+          {
+            "doc_id": "D0352",
+            "score": 13.674671178562289
+          },
+          {
+            "doc_id": "D0190",
+            "score": 11.427751640177974
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0167\"}",
+      "usage": {
+        "prompt_tokens": 15980,
+        "completion_tokens": 37,
+        "reasoning_tokens": 18,
+        "experiment_input_tokens": 1008
+      },
+      "seconds": 13.783473542000138,
+      "result": {
+        "ok": true,
+        "doc_id": "D0167",
+        "text": "Serbian (српски / srpski, pronounced [sr̩̂pskiː]) is the standardized variety of the Serbo-Croatian language mainly used by Serbs. It is the official language of Serbia, co-official in the territory of Kosovo, and one of the three official languages of Bosnia and Herzegovina. In addition, it is a recognized minority language in Montenegro, where it is spoken by the relative majority of the population, as well as in Croatia, North Macedonia, Romania, Hungary, Slovakia, and the Czech Republic.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Kosovo first participation Olympic Games\"}",
+      "usage": {
+        "prompt_tokens": 16145,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1198
+      },
+      "seconds": 13.766040209000039,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0522",
+            "score": 21.000329712733706
+          },
+          {
+            "doc_id": "D0417",
+            "score": 14.95901802859683
+          },
+          {
+            "doc_id": "D0269",
+            "score": 14.587382035217413
+          },
+          {
+            "doc_id": "D0456",
+            "score": 13.519638506897449
+          },
+          {
+            "doc_id": "D0300",
+            "score": 12.103071985156102
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0522\"}",
+      "usage": {
+        "prompt_tokens": 16286,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1318
+      },
+      "seconds": 13.862622957999974,
+      "result": {
+        "ok": true,
+        "doc_id": "D0522",
+        "text": "Zimbabwe participated for the first time at the Olympic Games under its current name in 1980, and has sent athletes to compete in every Summer Olympic Games since then. Previously, it competed at the Games under the name Rhodesia in 1928, 1960 and 1964. The 2014 Winter Olympics in Sochi marked Zimbabwe's first participation at the Winter Olympic Games, with Oskar Hauser, the Austrian born Zimbabwean, participating in the biathlon.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2016 Summer Olympics\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 16437,
+        "completion_tokens": 50,
+        "reasoning_tokens": 28,
+        "experiment_input_tokens": 1490
+      },
+      "seconds": 15.134957500000155,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 0,
+          "rounds": 7
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0166",
+    "D0173",
+    "D0167",
+    "D0522"
+  ],
+  "counts": {
+    "search": 4,
+    "read_doc": 4,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 142654,
+    "experiment_input_tokens": 8066,
+    "completion_tokens": 227,
+    "reasoning_tokens": 63
+  },
+  "elapsed": 136.32422595799994,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "2016 Summer Olympics",
+  "compliant": true,
+  "identity": "dcd5a66d8fe24746c7243866458c478dc0b04d0c394d525d045c08898ff3ac8d",
+  "complete": true,
+  "qid": "4hop1__9007_698949_157828_162309",
+  "parent": "60174e063ba7ae5e206d9c2efbea11c339fc5f59c7407e0ae2fb58e606db9b07",
+  "sha256": "e25ff2a2b434f435a2fae5e849bd8ec60f6ed6955b545fd68f9920053903718b"
+}

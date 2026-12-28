@@ -1,0 +1,221 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Daraga Church\"}",
+      "usage": {
+        "prompt_tokens": 15875,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1121
+      },
+      "seconds": 18.605422250000174,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0408",
+            "score": 14.958800834752644
+          },
+          {
+            "doc_id": "D0429",
+            "score": 5.903228394074572
+          },
+          {
+            "doc_id": "D0455",
+            "score": 5.861527040078056
+          },
+          {
+            "doc_id": "D0497",
+            "score": 5.696543891754856
+          },
+          {
+            "doc_id": "D0057",
+            "score": 5.674462245330669
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Martin Luther Marian Wittenberg\"}",
+      "usage": {
+        "prompt_tokens": 16016,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1233
+      },
+      "seconds": 15.05641337499992,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0155",
+            "score": 17.497074517661847
+          },
+          {
+            "doc_id": "D0180",
+            "score": 13.252697602917328
+          },
+          {
+            "doc_id": "D0176",
+            "score": 12.848317717781068
+          },
+          {
+            "doc_id": "D0239",
+            "score": 10.437019342138242
+          },
+          {
+            "doc_id": "D0124",
+            "score": 6.9730852301668484
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Wittenberg Saxony-Anhalt district\"}",
+      "usage": {
+        "prompt_tokens": 16154,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1352
+      },
+      "seconds": 17.433408625000084,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0128",
+            "score": 31.27097096463361
+          },
+          {
+            "doc_id": "D0343",
+            "score": 5.6200729095568205
+          },
+          {
+            "doc_id": "D0403",
+            "score": 5.421353753072569
+          },
+          {
+            "doc_id": "D0187",
+            "score": 5.420325621267645
+          },
+          {
+            "doc_id": "D0131",
+            "score": 5.279639680029122
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0155\"}",
+      "usage": {
+        "prompt_tokens": 16294,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1470
+      },
+      "seconds": 20.008090917000118,
+      "result": {
+        "ok": true,
+        "doc_id": "D0155",
+        "text": "Despite Martin Luther's harsh polemics against his Roman Catholic opponents over issues concerning Mary and the saints, theologians appear to agree that Luther adhered to the Marian decrees of the ecumenical councils and dogmas of the church. He held fast to the belief that Mary was a perpetual virgin and the Theotokos or Mother of God. Special attention is given to the assertion that Luther, some three-hundred years before the dogmatization of the Immaculate Conception by Pope Pius IX in 1854, was a firm adherent of that view. Others maintain that Luther in later years changed his position on the Immaculate Conception, which, at that time was undefined in the Church, maintaining however the sinlessness of Mary throughout her life. For Luther, early in his life, the Assumption of Mary was an understood fact, although he later stated that the Bible did not say anything about it and stopped celebrating its feast. Important to him was the belief that Mary and the saints do live on after death. \"Throughout his career as a priest-professor-reformer, Luther preached, taught, and argued about the veneration of Mary with a verbosity that ranged from childlike piety to sophisticated polemics. His views are intimately linked to his Christocentric theology and its consequences for liturgy and piety.\" Luther, while revering Mary, came to criticize the \"Papists\" for blurring the line, between high admiration of the grace of God wherever it is seen in a human being, and religious service given to another creature. He considered the Roman Catholic practice of celebrating saints' days and making intercessory requests addressed especially to Mary and other departed saints to be idolatry. His final thoughts on Marian devotion and veneration are preserved in a sermon preached at Wittenberg only a month before his death:",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0128\"}",
+      "usage": {
+        "prompt_tokens": 16722,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2042
+      },
+      "seconds": 13.071338124999784,
+      "result": {
+        "ok": true,
+        "doc_id": "D0128",
+        "text": "Wittenberg is a district () in the east of Saxony-Anhalt, Germany. Neighboring districts are (from west clockwise) Anhalt-Bitterfeld, the district-free city of Dessau-Roßlau, the districts of Potsdam-Mittelmark, Teltow-Fläming and Elbe-Elster in Brandenburg, and the district of Nordsachsen in the Free State of Saxony.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Saxony-Anhalt\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16858,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2181
+      },
+      "seconds": 17.085848707999958,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0155",
+    "D0128"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 97919,
+    "experiment_input_tokens": 9399,
+    "completion_tokens": 108,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 101.26464183300004,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Saxony-Anhalt",
+  "compliant": true,
+  "identity": "1e689e8f4a9c12575e4aea7a94ed993ecc02a500ab509a6d74dade5791527b62",
+  "complete": true,
+  "qid": "4hop1__341156_49925_13759_736921",
+  "parent": "e83fa12287df6ac07ead2a915d381e303774a6abb437b6421729dcef4f16ce09",
+  "sha256": "419ffcf26ba1e2383f14b1b640f048dcff3e6af3f2a950cdcb0c2e0655867b85"
+}

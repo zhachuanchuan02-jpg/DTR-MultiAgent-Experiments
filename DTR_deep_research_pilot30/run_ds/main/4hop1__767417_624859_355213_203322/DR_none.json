@@ -1,0 +1,435 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Change of Heart performer born county\"}",
+      "usage": {
+        "prompt_tokens": 256,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 296
+      },
+      "seconds": 1.308486749999929,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0325",
+            "score": 14.311754355291809
+          },
+          {
+            "doc_id": "D0387",
+            "score": 8.067328205748092
+          },
+          {
+            "doc_id": "D0533",
+            "score": 6.669533401974061
+          },
+          {
+            "doc_id": "D0539",
+            "score": 5.545286279562797
+          },
+          {
+            "doc_id": "D0283",
+            "score": 5.050775760926976
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0325\"}",
+      "usage": {
+        "prompt_tokens": 400,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 415
+      },
+      "seconds": 1.9630589170000121,
+      "result": {
+        "ok": true,
+        "doc_id": "D0325",
+        "text": "Change of Heart is a 1978 album by Eric Carmen. It was his third solo LP, and reached #137 on the \"Billboard\" album chart.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eric Carmen born county\"}",
+      "usage": {
+        "prompt_tokens": 493,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 498
+      },
+      "seconds": 1.1863090420000617,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0345",
+            "score": 11.316536878402772
+          },
+          {
+            "doc_id": "D0533",
+            "score": 6.669533401974061
+          },
+          {
+            "doc_id": "D0461",
+            "score": 6.652200290814318
+          },
+          {
+            "doc_id": "D0542",
+            "score": 4.798954428104848
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0345\"}",
+      "usage": {
+        "prompt_tokens": 636,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 614
+      },
+      "seconds": 1.2330447079999658,
+      "result": {
+        "ok": true,
+        "doc_id": "D0345",
+        "text": "The Definitive Collection is a 1997 greatest hits compilation album of all the singles released by Cleveland, Ohio singer-songwriter Eric Carmen. It features five hits by the Raspberries, a power pop group which he led in the early 1970s. It also contains his versions of two major hits which he wrote for Shaun Cassidy, two popular songs from the movie \"Dirty Dancing\", and his greatest hit, \"All By Myself\".",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eric Carmen birthplace Ohio county\"}",
+      "usage": {
+        "prompt_tokens": 788,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 779
+      },
+      "seconds": 1.1608627499999784,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0345",
+            "score": 15.5149827834293
+          },
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0208",
+            "score": 8.482075519996181
+          },
+          {
+            "doc_id": "D0183",
+            "score": 7.702498346887786
+          },
+          {
+            "doc_id": "D0254",
+            "score": 6.743643614526066
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eric Carmen born Cleveland Ohio county\"}",
+      "usage": {
+        "prompt_tokens": 932,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 898
+      },
+      "seconds": 1.5762627499999553,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0345",
+            "score": 21.238501259363815
+          },
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0329",
+            "score": 13.02310942248791
+          },
+          {
+            "doc_id": "D0208",
+            "score": 8.482075519996181
+          },
+          {
+            "doc_id": "D0183",
+            "score": 7.702498346887786
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0329\"}",
+      "usage": {
+        "prompt_tokens": 1077,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1018
+      },
+      "seconds": 1.043314291999991,
+      "result": {
+        "ok": true,
+        "doc_id": "D0329",
+        "text": "Cleveland is a town in the Cleveland Township of Rowan County, North Carolina, United States. The population was 871 at the 2010 census.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cleveland Ohio Cuyahoga County Eric Carmen\"}",
+      "usage": {
+        "prompt_tokens": 1169,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1104
+      },
+      "seconds": 1.093264999999974,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0345",
+            "score": 21.238501259363815
+          },
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0329",
+            "score": 13.02310942248791
+          },
+          {
+            "doc_id": "D0208",
+            "score": 8.482075519996181
+          },
+          {
+            "doc_id": "D0183",
+            "score": 7.702498346887786
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cuyahoga County border counties Ohio\"}",
+      "usage": {
+        "prompt_tokens": 1319,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1224
+      },
+      "seconds": 1.4135945830000765,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 15.17702879850168
+          },
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0404",
+            "score": 8.817933352842278
+          },
+          {
+            "doc_id": "D0208",
+            "score": 8.482075519996181
+          },
+          {
+            "doc_id": "D0183",
+            "score": 7.702498346887786
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0365\"}",
+      "usage": {
+        "prompt_tokens": 1466,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1343
+      },
+      "seconds": 1.3499100840000438,
+      "result": {
+        "ok": true,
+        "doc_id": "D0365",
+        "text": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms part of its southern border, and the River Danube its eastern border. It shares borders with the Hungarian counties Somogy, Tolna, and Bács-Kiskun. The capital of Baranya county is Pécs.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0208\"}",
+      "usage": {
+        "prompt_tokens": 1590,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1469
+      },
+      "seconds": 1.3683207919999631,
+      "result": {
+        "ok": true,
+        "doc_id": "D0208",
+        "text": "Beach City is a village in Stark County, Ohio, United States. The population was 1,033 at the 2010 census. It is part of the Canton-Massillon, OH Metropolitan Statistical Area.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0285\"}",
+      "usage": {
+        "prompt_tokens": 1694,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1566
+      },
+      "seconds": 1.1712943329999916,
+      "result": {
+        "ok": true,
+        "doc_id": "D0285",
+        "text": "Kaunas County () is one of ten counties of Lithuania. It is in the centre of the country, and its capital is Kaunas. On 1 July 2010, the county administration was abolished .",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Geauga County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1796,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1664
+      },
+      "seconds": 1.3449109170001066,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0325",
+    "D0345",
+    "D0329",
+    "D0365",
+    "D0208",
+    "D0285"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 13616,
+    "experiment_input_tokens": 12888,
+    "completion_tokens": 201,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 17.235964665999973,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Geauga County",
+  "compliant": true,
+  "identity": "d22abac0402f5176407e44b60acd4b13c7134ff2bf161e749a1d08850c1f90d7",
+  "complete": true,
+  "qid": "4hop1__767417_624859_355213_203322",
+  "parent": "10f78a728c869c836417e93efd11242a8ab5ccb5a4a91a73b2078405bf526e81",
+  "sha256": "0b00079ea6c069ec55b122336a98220a9c6567c22ff94afcf0e897aa5d3b356f"
+}

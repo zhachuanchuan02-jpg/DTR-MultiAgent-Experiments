@@ -1,0 +1,435 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"BFC award city\"}",
+      "usage": {
+        "prompt_tokens": 270,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 315
+      },
+      "seconds": 1.0684571660000302,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0041",
+            "score": 6.119210746686711
+          },
+          {
+            "doc_id": "D0199",
+            "score": 5.747476720578229
+          },
+          {
+            "doc_id": "D0110",
+            "score": 5.525776665771275
+          },
+          {
+            "doc_id": "D0253",
+            "score": 5.403619609050367
+          },
+          {
+            "doc_id": "D0247",
+            "score": 5.28906629804843
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"BFC award city\"}",
+      "usage": {
+        "prompt_tokens": 412,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 427
+      },
+      "seconds": 1.038790457999994,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0041",
+            "score": 6.119210746686711
+          },
+          {
+            "doc_id": "D0199",
+            "score": 5.747476720578229
+          },
+          {
+            "doc_id": "D0110",
+            "score": 5.525776665771275
+          },
+          {
+            "doc_id": "D0253",
+            "score": 5.403619609050367
+          },
+          {
+            "doc_id": "D0247",
+            "score": 5.28906629804843
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0041\"}",
+      "usage": {
+        "prompt_tokens": 555,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 539
+      },
+      "seconds": 1.1923149589999866,
+      "result": {
+        "ok": true,
+        "doc_id": "D0041",
+        "text": "Since its inception, the award has been given to 21 different players. Dikembe Mutombo and Ben Wallace have each won the award a record four times. Dwight Howard is the only player to ever win the award in three consecutive seasons. Sidney Moncrief, Mark Eaton, Dennis Rodman, Hakeem Olajuwon, Alonzo Mourning, and Kawhi Leonard have each won it twice. The most recent award recipient is Draymond Green of the Golden State Warriors.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Lost Trident Sessions recording label\"}",
+      "usage": {
+        "prompt_tokens": 717,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 710
+      },
+      "seconds": 1.2490866670000287,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0294",
+            "score": 18.310667853251733
+          },
+          {
+            "doc_id": "D0414",
+            "score": 12.609264210101372
+          },
+          {
+            "doc_id": "D0289",
+            "score": 10.486855827086686
+          },
+          {
+            "doc_id": "D0301",
+            "score": 8.623115974527945
+          },
+          {
+            "doc_id": "D0063",
+            "score": 7.639258607806899
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0294\"}",
+      "usage": {
+        "prompt_tokens": 863,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 832
+      },
+      "seconds": 1.4414978340000175,
+      "result": {
+        "ok": true,
+        "doc_id": "D0294",
+        "text": "The Lost Trident Sessions is a studio album by jazz fusion group the Mahavishnu Orchestra, released on 21 September 1999 through Sony Music Entertainment. It was originally recorded in June 1973 at Trident Studios but was not released until 26 years later. According to the album's detailed liner notes, in November 1998 Columbia Records producer Bob Belden stumbled upon two quarter-inch tapes in Columbia's Los Angeles vault whilst gathering material for a remastered reissue of the Mahavishnu Orchestra's 1973 album \"Birds of Fire\". The tapes were otherwise unlabelled besides the recording location, but upon further inspection, they were revealed to be the two-track mixes for what would have been the Mahavishnu Orchestra's third studio album at the time.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mahavishnu Orchestra record label Columbia Records larger group\"}",
+      "usage": {
+        "prompt_tokens": 1085,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1097
+      },
+      "seconds": 1.4546409169999492,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0294",
+            "score": 27.46335942846618
+          },
+          {
+            "doc_id": "D0507",
+            "score": 23.74516000258447
+          },
+          {
+            "doc_id": "D0063",
+            "score": 21.6677308329481
+          },
+          {
+            "doc_id": "D0553",
+            "score": 19.92281320708848
+          },
+          {
+            "doc_id": "D0035",
+            "score": 19.614225615897716
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0507\"}",
+      "usage": {
+        "prompt_tokens": 1235,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1224
+      },
+      "seconds": 1.4526199169999927,
+      "result": {
+        "ok": true,
+        "doc_id": "D0507",
+        "text": "MCA Records was an American record label owned by MCA Inc., which later gave way to the larger MCA Music Entertainment Group (now Universal Music Group), which the label was part of until its dissolution in 2003. The label's country division MCA Nashville is a still active imprint of Universal Music Group Nashville.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mahavishnu Orchestra band members count larger than Columbia Records\"}",
+      "usage": {
+        "prompt_tokens": 1359,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1362
+      },
+      "seconds": 1.1489867909999703,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0294",
+            "score": 24.889562687493004
+          },
+          {
+            "doc_id": "D0301",
+            "score": 16.43736963376522
+          },
+          {
+            "doc_id": "D0063",
+            "score": 12.533426071290378
+          },
+          {
+            "doc_id": "D0539",
+            "score": 11.106125127308939
+          },
+          {
+            "doc_id": "D0553",
+            "score": 10.724476913734563
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0301\"}",
+      "usage": {
+        "prompt_tokens": 1510,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1490
+      },
+      "seconds": 1.5078561249999893,
+      "result": {
+        "ok": true,
+        "doc_id": "D0301",
+        "text": "Genius + Soul = Jazz is a 1961 album by Ray Charles featuring big band arrangements by Quincy Jones and Ralph Burns. Charles is accompanied by two groups drawn from members of The Count Basie Band and from the ranks of top New York session players. It was recorded at the Rudy Van Gelder Studio in two sessions on December 26 and 27, 1960 and originally released on the Impulse! label as Impulse! A–2.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Draymond Green Golden State Warriors city BFC award\"}",
+      "usage": {
+        "prompt_tokens": 1664,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1652
+      },
+      "seconds": 1.2839558750000037,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0041",
+            "score": 31.91270323585895
+          },
+          {
+            "doc_id": "D0533",
+            "score": 11.161037270470475
+          },
+          {
+            "doc_id": "D0489",
+            "score": 7.8274364184935346
+          },
+          {
+            "doc_id": "D0120",
+            "score": 7.375636145275015
+          },
+          {
+            "doc_id": "D0500",
+            "score": 6.772824959218211
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0533\"}",
+      "usage": {
+        "prompt_tokens": 1815,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1776
+      },
+      "seconds": 1.301750166999966,
+      "result": {
+        "ok": true,
+        "doc_id": "D0533",
+        "text": "Born in Green Bay, Wisconsin, Quinn was a realtor and served on the Green Bay Common Council, the Brown County, Wisconsin Board of Supervisors, the local Board of Education, and the Wisconsin State Assembly from 1955 until 1973. He was a Republican.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0063\"}",
+      "usage": {
+        "prompt_tokens": 1931,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1894
+      },
+      "seconds": 1.5640760410000212,
+      "result": {
+        "ok": true,
+        "doc_id": "D0063",
+        "text": "ARC was acquired in 1938 by the Columbia Broadcasting System (CBS, which, in turn, had been formed by the Columbia Phonograph Company, but then sold off). ARC was renamed Columbia Recording Corporation. The Columbia Phonograph Company had international subsidiaries and affiliates such as the Columbia Graphophone Company in the United Kingdom, but they were sold off prior to CBS acquiring American Columbia. RCA Victor Records executive Ted Wallerstein convinced CBS head William S. Paley to buy ARC and Paley made Wallerstein head of the newly acquired record company. The renamed company made Columbia its flagship label with Okeh its subsidiary label while deemphasizing ARC's other labels. This allowed ARC's leased labels Brunswick Records and Vocalion Records to revert to former owner Warner Bros. which sold the labels to Decca Records. Columbia kept the Brunswick catalogue recorded from December 1931 onward which was reissued on the Columbia label as well as the Vocalion label material from the same time period which was reissued on the Okeh label. Wallerstein, who was promoted at the end of 1947 from president to chairman of the record company, restored Columbia's status as a leading record company and spearheaded the successful introduction of the long playing (LP) record before he retired as Columbia's chairman in 1951. James Conkling then became head of Columbia Records. Also in 1951, Columbia severed its ties with the EMI-owned record label of the same name and began a UK distribution deal with Philips Records, whereas Okeh Records continued to be distributed by EMI on the Columbia label.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2015\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2311,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2404
+      },
+      "seconds": 1.4024024999999938,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0041",
+    "D0294",
+    "D0507",
+    "D0301",
+    "D0533",
+    "D0063"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 15727,
+    "experiment_input_tokens": 15722,
+    "completion_tokens": 208,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 17.125612792000027,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "2015",
+  "compliant": true,
+  "identity": "f9b11c711f49f37b875f4d4497228c0b22b397a47234eb9a542953ce174a869b",
+  "complete": true,
+  "qid": "4hop1__151903_5274_458768_33677",
+  "parent": "eb89606d7ed7197783c17146083948928d56e1cd892940f84755b623a8c04918",
+  "sha256": "336dcadb71d6833d1c2bb0772747d5ff81cb4635d07095cda1e908a77813df0b"
+}

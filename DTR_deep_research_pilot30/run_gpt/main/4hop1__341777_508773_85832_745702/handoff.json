@@ -1,0 +1,34 @@
+{
+  "evidence": [
+    {
+      "doc_id": "D0264",
+      "quote": "Eduardo Cuervo (born August 2, 1977 in Guadalajara, Jalisco) is a Mexican actor. Best known for his participation in various telenovelas produced by Televisa, such as Abrázame muy fuerte, Amigas y Rivales, and Mujer de Madera."
+    },
+    {
+      "doc_id": "D0084",
+      "quote": "Paula Santiago (born 1969 in Guadalajara) is a Mexican mixed media artist whose works have been displayed at the Monterrey Museum of Modern Art and several galleries in Europe and North America. Most of her work stands out by being made with her own blood and hair."
+    },
+    {
+      "doc_id": "D0318",
+      "quote": "John Cabot (Italian: Giovanni Caboto; c. 1450 -- c. 1500) was a Venetian navigator and explorer whose 1497 discovery of the coast of North America under the commission of Henry VII of England was the first European exploration of coastal North America since the Norse visits to Vinland in the eleventh century. To mark the celebration of the 500th anniversary of Cabot's expedition, both the Canadian and British governments elected Cape Bonavista, Newfoundland, as representing Cabot's first landing site. However, alternative locations have also been proposed."
+    },
+    {
+      "doc_id": "D0160",
+      "quote": "Sebastian Cabot (Italian and , ; , \"Gaboto\" or \"Cabot\"; 1474 – December 1557) was an Italian explorer, likely born in the Venetian Republic. He was the son of Italian explorer John Cabot (Giovanni Caboto) and his Venetian wife Mattea."
+    }
+  ],
+  "guess": {
+    "candidate_answer": "Sebastian Cabot",
+    "direction": "relation"
+  },
+  "zero_evidence": false,
+  "verification": {
+    "ok": true,
+    "valid": 4,
+    "total": 4,
+    "errors": []
+  },
+  "parent": "868a683e0c48c3ac6c8652879db73be93de5fa58ae6b76ed05bfa902114f2994",
+  "stop": null,
+  "sha256": "ba79e98043e5abcaff93013be5adb0f9a6ffe4d6a00aaf1d35d0dba9cdca8b71"
+}

@@ -1,0 +1,221 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lots More Blues Rags and Hollers\"}",
+      "usage": {
+        "prompt_tokens": 15812,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1010
+      },
+      "seconds": 9.99244520900038,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0405",
+            "score": 36.68076223601312
+          },
+          {
+            "doc_id": "D0034",
+            "score": 7.936611414273247
+          },
+          {
+            "doc_id": "D0476",
+            "score": 4.98975825731859
+          },
+          {
+            "doc_id": "D0276",
+            "score": 2.5254035545037996
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Minneapolis Mississippi River\"}",
+      "usage": {
+        "prompt_tokens": 15951,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1124
+      },
+      "seconds": 10.610043749999932,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0420",
+            "score": 16.57216473943208
+          },
+          {
+            "doc_id": "D0324",
+            "score": 13.389372269993405
+          },
+          {
+            "doc_id": "D0107",
+            "score": 11.602321060608318
+          },
+          {
+            "doc_id": "D0526",
+            "score": 9.053251309447624
+          },
+          {
+            "doc_id": "D0152",
+            "score": 7.983897502904039
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cairo Illinois Ohio Mississippi confluence\"}",
+      "usage": {
+        "prompt_tokens": 16088,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1241
+      },
+      "seconds": 11.202343832999759,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0526",
+            "score": 24.563871188165074
+          },
+          {
+            "doc_id": "D0107",
+            "score": 11.410751777929121
+          },
+          {
+            "doc_id": "D0420",
+            "score": 9.439511021113823
+          },
+          {
+            "doc_id": "D0324",
+            "score": 8.298904024490149
+          },
+          {
+            "doc_id": "D0438",
+            "score": 7.656132587236269
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0420\"}",
+      "usage": {
+        "prompt_tokens": 16224,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1362
+      },
+      "seconds": 11.957003584000176,
+      "result": {
+        "ok": true,
+        "doc_id": "D0420",
+        "text": "Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence with the Minnesota River, and adjoins Saint Paul, the state's capital. The city is abundantly rich in water, with 13 lakes, wetlands, the Mississippi River, creeks and waterfalls; many connected by parkways in the Chain of Lakes and the Grand Rounds National Scenic Byway. It was once the world's flour milling capital and a hub for timber. The city and surrounding region is the primary business center between Chicago and Seattle. As of 2018, Minneapolis was home to 6 Fortune 500 companies, and the Twin Cities were the fifth-largest hub of major corporate headquarters in the United States. As an integral link to the global economy, Minneapolis is categorized as a global city.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0526\"}",
+      "usage": {
+        "prompt_tokens": 16439,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1632
+      },
+      "seconds": 10.787370334000116,
+      "result": {
+        "ok": true,
+        "doc_id": "D0526",
+        "text": "The river then follows a roughly southwest and then west - northwest course until Cincinnati, before bending to a west - southwest course for most of its length. The course forms the northern borders of West Virginia and Kentucky; and the southern borders of Ohio, Indiana and Illinois, until it joins the Mississippi River at the city of Cairo, Illinois.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Cairo, Illinois\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16559,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1781
+      },
+      "seconds": 10.726745209,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0420",
+    "D0526"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 97073,
+    "experiment_input_tokens": 8150,
+    "completion_tokens": 109,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 65.27885754200042,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Cairo, Illinois",
+  "compliant": true,
+  "identity": "36cabad01abb620de73120444e73f80c11ed92028f6b14301b14c547a9fbef8c",
+  "complete": true,
+  "qid": "4hop1__525129_315334_131926_90707",
+  "parent": "4a43530b4f0a3929db1e91f96a9471c3c701e9b578de9dec8c03e88c7cacf9b0",
+  "sha256": "84eb676f0f9d6a4924da58af0879e45e2d71dc7d9d94b0d245164fba285c89e6"
+}

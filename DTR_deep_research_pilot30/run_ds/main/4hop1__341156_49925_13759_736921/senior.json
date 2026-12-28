@@ -1,0 +1,413 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Daraga Church religion reform Marian devotion sermon\"}",
+      "usage": {
+        "prompt_tokens": 267,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 312
+      },
+      "seconds": 1.2225694580000095,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0408",
+            "score": 14.958800834752644
+          },
+          {
+            "doc_id": "D0349",
+            "score": 12.827981047931656
+          },
+          {
+            "doc_id": "D0155",
+            "score": 12.23078823940236
+          },
+          {
+            "doc_id": "D0304",
+            "score": 11.508961581474729
+          },
+          {
+            "doc_id": "D0234",
+            "score": 10.622979850908838
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Daraga Church Marian devotion sermon reformer\"}",
+      "usage": {
+        "prompt_tokens": 413,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 436
+      },
+      "seconds": 1.9064170000000331,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0408",
+            "score": 14.958800834752644
+          },
+          {
+            "doc_id": "D0155",
+            "score": 14.95645463671909
+          },
+          {
+            "doc_id": "D0349",
+            "score": 9.846231154365888
+          },
+          {
+            "doc_id": "D0304",
+            "score": 8.879723394492771
+          },
+          {
+            "doc_id": "D0226",
+            "score": 8.493555242949643
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0408\"}",
+      "usage": {
+        "prompt_tokens": 560,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 558
+      },
+      "seconds": 1.309099749999973,
+      "result": {
+        "ok": true,
+        "doc_id": "D0408",
+        "text": "Nuestra Señora de la Porteria Parish Church (also \"Our Lady of the Gate Parish Church\"), commonly known as Daraga Church, is a Roman Catholic Church in the municipality of Daraga, Albay, Philippines under the jurisdiction of the Roman Catholic Diocese of Legazpi. The church was built by the Franciscans in 1772 under the patronage of the Our Lady of the Gate. Certain church sections were declared as a National Cultural Treasure of the Philippines in 2007.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Franciscan reform Marian devotion sermon Germany\"}",
+      "usage": {
+        "prompt_tokens": 719,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 737
+      },
+      "seconds": 1.4540862089999678,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0349",
+            "score": 10.994216035575356
+          },
+          {
+            "doc_id": "D0226",
+            "score": 10.122782426836546
+          },
+          {
+            "doc_id": "D0155",
+            "score": 9.718082815738473
+          },
+          {
+            "doc_id": "D0304",
+            "score": 8.875296058475884
+          },
+          {
+            "doc_id": "D0124",
+            "score": 6.9730852301668484
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0349\"}",
+      "usage": {
+        "prompt_tokens": 868,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 860
+      },
+      "seconds": 1.1544071670000449,
+      "result": {
+        "ok": true,
+        "doc_id": "D0349",
+        "text": "From the 16th to the early 20th century, the structure of the rosary remained essentially unchanged. There were 15 mysteries, one for each of the 15 decades. In the 20th century the addition of the Fatima Prayer to the end of each decade became popular. After Vatican Council II, Msgr. Annibale Bugnini, architect of the liturgical reform, proposed further changes to the structure of the Rosary, but Pope Paul VI refused to implement the proposal on the grounds that changing such a well - established and popular devotion would unsettle the piety of the faithful and show a lack of reverence for an ancient practice. There were thus no other changes until 2002 when John Paul II instituted five new Luminous Mysteries. In the 17th century, the Rosary began to appear as an element in key pieces of Roman Catholic Marian art. Key examples include Murrillo's Madonna with the Rosary at the Museo del Prado in Spain, and the statue of Madonna with Rosary at the church of San Nazaro Maggiore in Milan. Several Roman Catholic Marian churches around the world have also been named after the rosary, e.g. Our Lady of the Rosary Basilica, in Rosario Argentina, the Rosary Basilica in Lourdes and Nossa Senhora do Rosário in Porto Alegre, Brazil.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Franciscans reform Marian devotion Germany sermon\"}",
+      "usage": {
+        "prompt_tokens": 1208,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1262
+      },
+      "seconds": 1.1354558329999804,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0349",
+            "score": 10.994216035575356
+          },
+          {
+            "doc_id": "D0155",
+            "score": 9.718082815738473
+          },
+          {
+            "doc_id": "D0304",
+            "score": 8.875296058475884
+          },
+          {
+            "doc_id": "D0124",
+            "score": 6.9730852301668484
+          },
+          {
+            "doc_id": "D0111",
+            "score": 6.881682873203701
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0155\"}",
+      "usage": {
+        "prompt_tokens": 1357,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1385
+      },
+      "seconds": 1.373274958999957,
+      "result": {
+        "ok": true,
+        "doc_id": "D0155",
+        "text": "Despite Martin Luther's harsh polemics against his Roman Catholic opponents over issues concerning Mary and the saints, theologians appear to agree that Luther adhered to the Marian decrees of the ecumenical councils and dogmas of the church. He held fast to the belief that Mary was a perpetual virgin and the Theotokos or Mother of God. Special attention is given to the assertion that Luther, some three-hundred years before the dogmatization of the Immaculate Conception by Pope Pius IX in 1854, was a firm adherent of that view. Others maintain that Luther in later years changed his position on the Immaculate Conception, which, at that time was undefined in the Church, maintaining however the sinlessness of Mary throughout her life. For Luther, early in his life, the Assumption of Mary was an understood fact, although he later stated that the Bible did not say anything about it and stopped celebrating its feast. Important to him was the belief that Mary and the saints do live on after death. \"Throughout his career as a priest-professor-reformer, Luther preached, taught, and argued about the veneration of Mary with a verbosity that ranged from childlike piety to sophisticated polemics. His views are intimately linked to his Christocentric theology and its consequences for liturgy and piety.\" Luther, while revering Mary, came to criticize the \"Papists\" for blurring the line, between high admiration of the grace of God wherever it is seen in a human being, and religious service given to another creature. He considered the Roman Catholic practice of celebrating saints' days and making intercessory requests addressed especially to Mary and other departed saints to be idolatry. His final thoughts on Marian devotion and veneration are preserved in a sermon preached at Wittenberg only a month before his death:",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Luther Wittenberg sermon Marian devotion\"}",
+      "usage": {
+        "prompt_tokens": 1783,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1957
+      },
+      "seconds": 1.133081500000003,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0155",
+            "score": 20.53897571309297
+          },
+          {
+            "doc_id": "D0180",
+            "score": 8.22133139246824
+          },
+          {
+            "doc_id": "D0349",
+            "score": 8.012466142009586
+          },
+          {
+            "doc_id": "D0124",
+            "score": 6.9730852301668484
+          },
+          {
+            "doc_id": "D0239",
+            "score": 6.800532610379005
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0180\"}",
+      "usage": {
+        "prompt_tokens": 1931,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2077
+      },
+      "seconds": 1.1207952500000147,
+      "result": {
+        "ok": true,
+        "doc_id": "D0180",
+        "text": "Katharina von Bora (; 29 January 1499 – 20 December 1552), after her wedding Katharina Luther, also referred to as \"die Lutherin\" (\"the Lutheress\"), was the wife of Martin Luther, German reformer and a seminal figure of the Protestant Reformation. Beyond what is found in the writings of Luther and some of his contemporaries, little is known about her. Despite this, Katharina is often considered one of the most important participants in the Reformation because of her role in helping to define Protestant family life and setting the tone for clergy marriages.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Luther Wittenberg Saxony-Anhalt district\"}",
+      "usage": {
+        "prompt_tokens": 2112,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2286
+      },
+      "seconds": 1.3937815829999636,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0128",
+            "score": 31.27097096463361
+          },
+          {
+            "doc_id": "D0155",
+            "score": 10.820892897354497
+          },
+          {
+            "doc_id": "D0180",
+            "score": 8.22133139246824
+          },
+          {
+            "doc_id": "D0239",
+            "score": 6.800532610379005
+          },
+          {
+            "doc_id": "D0176",
+            "score": 6.424158858890534
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0128\"}",
+      "usage": {
+        "prompt_tokens": 2261,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2406
+      },
+      "seconds": 1.2283968749999872,
+      "result": {
+        "ok": true,
+        "doc_id": "D0128",
+        "text": "Wittenberg is a district () in the east of Saxony-Anhalt, Germany. Neighboring districts are (from west clockwise) Anhalt-Bitterfeld, the district-free city of Dessau-Roßlau, the districts of Potsdam-Mittelmark, Teltow-Fläming and Elbe-Elster in Brandenburg, and the district of Nordsachsen in the Free State of Saxony.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Saxony-Anhalt\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2407,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2544
+      },
+      "seconds": 1.2642679169999838,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 0,
+          "rounds": 4
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0408",
+    "D0349",
+    "D0155",
+    "D0180",
+    "D0128"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 5,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 15886,
+    "experiment_input_tokens": 16820,
+    "completion_tokens": 199,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 15.713319333000015,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Saxony-Anhalt",
+  "compliant": true,
+  "identity": "1dc8dfec736f96f992115dd50f26b6d5e1ef4197efabba8becb6a3bfd4dbfc5e",
+  "complete": true,
+  "qid": "4hop1__341156_49925_13759_736921",
+  "parent": null,
+  "sha256": "bc0a98ae9ffc07b51035b044f9024e291212ab2765d545d1c68d80bde0fed80d"
+}

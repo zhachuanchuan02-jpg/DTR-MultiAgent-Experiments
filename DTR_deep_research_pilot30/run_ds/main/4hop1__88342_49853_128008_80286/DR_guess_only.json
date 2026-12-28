@@ -1,0 +1,435 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"league championship series MVP award most wins\"}",
+      "usage": {
+        "prompt_tokens": 281,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 326
+      },
+      "seconds": 1.2712532909999936,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 18.886139458368163
+          },
+          {
+            "doc_id": "D0067",
+            "score": 16.594831566717286
+          },
+          {
+            "doc_id": "D0542",
+            "score": 16.566656696102644
+          },
+          {
+            "doc_id": "D0110",
+            "score": 15.989755810809378
+          },
+          {
+            "doc_id": "D0253",
+            "score": 15.510346018570456
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"championship series MVP award league team wins hits\"}",
+      "usage": {
+        "prompt_tokens": 426,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 448
+      },
+      "seconds": 1.460555415999977,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0253",
+            "score": 19.384991312032433
+          },
+          {
+            "doc_id": "D0542",
+            "score": 19.15197921840177
+          },
+          {
+            "doc_id": "D0247",
+            "score": 18.886139458368163
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.810256953028492
+          },
+          {
+            "doc_id": "D0067",
+            "score": 16.59483156671729
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0253\"}",
+      "usage": {
+        "prompt_tokens": 575,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 572
+      },
+      "seconds": 1.0590372909999815,
+      "result": {
+        "ok": true,
+        "doc_id": "D0253",
+        "text": "The Dodgers as a franchise have won six World Series titles and 22 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 18 Rookie of the Year Award winners, twice as many as the next closest team, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dodgers franchise World Series titles pennants MVP award winners\"}",
+      "usage": {
+        "prompt_tokens": 742,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 754
+      },
+      "seconds": 1.3225899170000162,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0110",
+            "score": 44.973324617846615
+          },
+          {
+            "doc_id": "D0253",
+            "score": 43.6121276319179
+          },
+          {
+            "doc_id": "D0247",
+            "score": 20.002780505168005
+          },
+          {
+            "doc_id": "D0067",
+            "score": 17.5039471012461
+          },
+          {
+            "doc_id": "D0542",
+            "score": 14.432280690432691
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0110\"}",
+      "usage": {
+        "prompt_tokens": 893,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 882
+      },
+      "seconds": 1.0457935830000338,
+      "result": {
+        "ok": true,
+        "doc_id": "D0110",
+        "text": "The Dodgers as a franchise have won six World Series titles and 21 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 17 Rookie of the Year Award winners, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dodgers franchise World Series titles pennants Rookie of the Year Award winners\"}",
+      "usage": {
+        "prompt_tokens": 1051,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1052
+      },
+      "seconds": 1.3165489579999985,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0110",
+            "score": 47.396370519476065
+          },
+          {
+            "doc_id": "D0253",
+            "score": 45.88072443055632
+          },
+          {
+            "doc_id": "D0067",
+            "score": 26.983925982806923
+          },
+          {
+            "doc_id": "D0247",
+            "score": 14.283073482588522
+          },
+          {
+            "doc_id": "D0489",
+            "score": 14.13901774289178
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dodgers franchise World Series titles pennants Cy Young Award winners\"}",
+      "usage": {
+        "prompt_tokens": 1206,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1184
+      },
+      "seconds": 1.3486790420000148,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0110",
+            "score": 54.49933985836822
+          },
+          {
+            "doc_id": "D0253",
+            "score": 52.867592974519404
+          },
+          {
+            "doc_id": "D0067",
+            "score": 17.5039471012461
+          },
+          {
+            "doc_id": "D0247",
+            "score": 14.283073482588522
+          },
+          {
+            "doc_id": "D0218",
+            "score": 10.694321516759086
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dodgers franchise World Series titles pennants Rookie of the Year Award winners Cy Young\"}",
+      "usage": {
+        "prompt_tokens": 1358,
+        "completion_tokens": 27,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1312
+      },
+      "seconds": 1.1836441670000113,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0110",
+            "score": 62.07363028836904
+          },
+          {
+            "doc_id": "D0253",
+            "score": 60.14113297341627
+          },
+          {
+            "doc_id": "D0067",
+            "score": 26.983925982806923
+          },
+          {
+            "doc_id": "D0247",
+            "score": 14.283073482588522
+          },
+          {
+            "doc_id": "D0489",
+            "score": 14.13901774289178
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0067\"}",
+      "usage": {
+        "prompt_tokens": 1515,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1446
+      },
+      "seconds": 1.5634486249999782,
+      "result": {
+        "ok": true,
+        "doc_id": "D0067",
+        "text": "Robinson had an exceptional 10 - year MLB career. He was the recipient of the inaugural MLB Rookie of the Year Award in 1947, was an All - Star for six consecutive seasons from 1949 through 1954, and won the National League Most Valuable Player Award in 1949 -- the first black player so honored. Robinson played in six World Series and contributed to the Dodgers' 1955 World Series championship.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0247\"}",
+      "usage": {
+        "prompt_tokens": 1665,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1607
+      },
+      "seconds": 1.7180380409999998,
+      "result": {
+        "ok": true,
+        "doc_id": "D0247",
+        "text": "Willie Mays World Series MVP Award George Springer, 2017 World Series MVP Given for Annual Most Valuable Player of the World Series Country United States Presented by Major League Baseball History First award 1955 Most recent George Springer, 2017 Houston Astros",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0542\"}",
+      "usage": {
+        "prompt_tokens": 1778,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1729
+      },
+      "seconds": 1.3294690840000385,
+      "result": {
+        "ok": true,
+        "doc_id": "D0542",
+        "text": "Lin Chih-chieh (; born 11 June 1982 in Hualien County, Taiwan) is a Taiwanese professional basketball player of Amis descent. During his career with the Taiwan Beer club of the Super Basketball League (SBL), Lin has won one Regular Season most valuable player (MVP) award, two back-to-back Championship Series MVP awards, and two scoring champion titles. Dubbed \"The Beast\" (野獸) by local media, Lin is renowned for his ability to boost his team's morale by making sensational plays and is among the most beloved basketball players in Taiwan.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0489\"}",
+      "usage": {
+        "prompt_tokens": 1959,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1932
+      },
+      "seconds": 1.3301834590000112,
+      "result": {
+        "ok": true,
+        "doc_id": "D0489",
+        "text": "Buster Posey Posey in September 2013 at Petco Park San Francisco Giants -- No. 28 Catcher / First baseman Born: (1987 - 03 - 27) March 27, 1987 (age 30) Leesburg, Georgia Bats: Right Throws: Right MLB debut September 11, 2009, for the San Francisco Giants MLB statistics (through September 29, 2017) Batting average. 308 Hits 1,160 Home runs 128 Runs batted in 594 Teams San Francisco Giants (2009 -- present) Career highlights and awards 5 × All - Star (2012, 2013, 2015 -- 2017) 3 × World Series champion (2010, 2012, 2014) NL MVP (2012) NL Rookie of the Year (2010) 3 × Silver Slugger Award (2012, 2014, 2015) Gold Glove Award (2016) NL Hank Aaron Award (2012) NL Comeback Player of the Year (2012) NL batting champion (2012) Golden Spikes Award (2008) Dick Howser Trophy (2008) Medals (hide) Men's baseball Representing United States World Baseball Classic 2017 Los Angeles Team",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Lin Chih-chieh\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2292,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2231
+      },
+      "seconds": 1.3864828750000129,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0253",
+    "D0110",
+    "D0067",
+    "D0247",
+    "D0542",
+    "D0489"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 15741,
+    "experiment_input_tokens": 15475,
+    "completion_tokens": 239,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 17.35671504200002,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Lin Chih-chieh",
+  "compliant": true,
+  "identity": "cfe35a37357aa47bc5f6d9731baeba172bcd86aebaa6b2020351a76b3a59284e",
+  "complete": true,
+  "qid": "4hop1__88342_49853_128008_80286",
+  "parent": "3a1332f78661720a70d00af4474d60cb5c8186365502425ea66386a826a5042d",
+  "sha256": "0234c848bdc570b703d6f870b970fbfe0a4ff89934c86fd0ffd08c8e16075b3d"
+}

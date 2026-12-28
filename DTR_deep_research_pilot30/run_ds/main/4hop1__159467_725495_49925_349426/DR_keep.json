@@ -1,0 +1,329 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Martin Luther Katharina von Bora wedding\"}",
+      "usage": {
+        "prompt_tokens": 2452,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2653
+      },
+      "seconds": 1.2618972919999578,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0180",
+            "score": 41.888002873218895
+          },
+          {
+            "doc_id": "D0176",
+            "score": 12.848317717781068
+          },
+          {
+            "doc_id": "D0155",
+            "score": 10.504658099240103
+          },
+          {
+            "doc_id": "D0239",
+            "score": 10.437019342138242
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Katharina von Bora\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2594,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2770
+      },
+      "seconds": 1.4095892499999536,
+      "result": {
+        "ok": false,
+        "error": "Read or recheck a document in this stage.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0176\"}",
+      "usage": {
+        "prompt_tokens": 2662,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2836
+      },
+      "seconds": 1.060851416000105,
+      "result": {
+        "ok": true,
+        "doc_id": "D0176",
+        "text": "Peter Agricola (June 29, 1525 – July 5 or 7, 1585) was a German Renaissance humanist, educator, classical scholar and theologian, diplomat and statesman, disciple of Martin Luther, friend and collaborator of Philipp Melanchthon.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0180\"}",
+      "usage": {
+        "prompt_tokens": 2779,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2948
+      },
+      "seconds": 1.562719917000095,
+      "result": {
+        "ok": true,
+        "doc_id": "D0180",
+        "text": "Katharina von Bora (; 29 January 1499 – 20 December 1552), after her wedding Katharina Luther, also referred to as \"die Lutherin\" (\"the Lutheress\"), was the wife of Martin Luther, German reformer and a seminal figure of the Protestant Reformation. Beyond what is found in the writings of Luther and some of his contemporaries, little is known about her. Despite this, Katharina is often considered one of the most important participants in the Reformation because of her role in helping to define Protestant family life and setting the tone for clergy marriages.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Roman Catholicism reformer Martin Luther Protestant Reformation\"}",
+      "usage": {
+        "prompt_tokens": 2960,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3158
+      },
+      "seconds": 1.0539432920002128,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0180",
+            "score": 30.48102488831153
+          },
+          {
+            "doc_id": "D0239",
+            "score": 20.863648099234148
+          },
+          {
+            "doc_id": "D0155",
+            "score": 16.241961635259912
+          },
+          {
+            "doc_id": "D0497",
+            "score": 15.099466198908939
+          },
+          {
+            "doc_id": "D0176",
+            "score": 12.848317717781068
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0239\"}",
+      "usage": {
+        "prompt_tokens": 3107,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3286
+      },
+      "seconds": 1.0958389999998417,
+      "result": {
+        "ok": true,
+        "doc_id": "D0239",
+        "text": "Although there had been significant earlier attempts to reform the Catholic Church before Luther -- such as those of Jan Hus, Peter Waldo, and John Wycliffe -- Martin Luther is widely acknowledged to have started the Reformation with the Ninety - five Theses. Luther began by criticising the sale of indulgences, insisting that the Pope had no authority over purgatory and that the Catholic doctrine of the merits of the saints had no foundation in the Bible. The Protestant Reformation, however, would come to incorporate doctrinal changes such as a complete reliance on Scripture as a source of proper belief (sola scriptura) and the belief that faith in Jesus, and not good works, is the only way to obtain God's pardon for sin (sola fide). The core motivation behind these changes was theological, though many other factors played a part, including the rise of nationalism, the Western Schism that eroded loyalty to the Papacy, the perceived corruption of the Roman Curia, the impact of humanism, and the new learning of the Renaissance that questioned much traditional thought.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Katharina Luther wife Martin Luther Protestant Reformation\"}",
+      "usage": {
+        "prompt_tokens": 3381,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3642
+      },
+      "seconds": 1.35038270799987,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0180",
+            "score": 48.53693317162466
+          },
+          {
+            "doc_id": "D0239",
+            "score": 25.095397765710388
+          },
+          {
+            "doc_id": "D0176",
+            "score": 19.2724765766716
+          },
+          {
+            "doc_id": "D0155",
+            "score": 18.41885934611612
+          },
+          {
+            "doc_id": "D0444",
+            "score": 11.73369624727878
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0155\"}",
+      "usage": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3767
+      },
+      "seconds": 1.1845272909999949,
+      "result": {
+        "ok": true,
+        "doc_id": "D0155",
+        "text": "Despite Martin Luther's harsh polemics against his Roman Catholic opponents over issues concerning Mary and the saints, theologians appear to agree that Luther adhered to the Marian decrees of the ecumenical councils and dogmas of the church. He held fast to the belief that Mary was a perpetual virgin and the Theotokos or Mother of God. Special attention is given to the assertion that Luther, some three-hundred years before the dogmatization of the Immaculate Conception by Pope Pius IX in 1854, was a firm adherent of that view. Others maintain that Luther in later years changed his position on the Immaculate Conception, which, at that time was undefined in the Church, maintaining however the sinlessness of Mary throughout her life. For Luther, early in his life, the Assumption of Mary was an understood fact, although he later stated that the Bible did not say anything about it and stopped celebrating its feast. Important to him was the belief that Mary and the saints do live on after death. \"Throughout his career as a priest-professor-reformer, Luther preached, taught, and argued about the veneration of Mary with a verbosity that ranged from childlike piety to sophisticated polemics. His views are intimately linked to his Christocentric theology and its consequences for liturgy and piety.\" Luther, while revering Mary, came to criticize the \"Papists\" for blurring the line, between high admiration of the grace of God wherever it is seen in a human being, and religious service given to another creature. He considered the Roman Catholic practice of celebrating saints' days and making intercessory requests addressed especially to Mary and other departed saints to be idolatry. His final thoughts on Marian devotion and veneration are preserved in a sermon preached at Wittenberg only a month before his death:",
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0180\"}",
+      "usage": {
+        "prompt_tokens": 3954,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4339
+      },
+      "seconds": 1.583918290999918,
+      "result": {
+        "ok": true,
+        "doc_id": "D0180",
+        "text": "Katharina von Bora (; 29 January 1499 – 20 December 1552), after her wedding Katharina Luther, also referred to as \"die Lutherin\" (\"the Lutheress\"), was the wife of Martin Luther, German reformer and a seminal figure of the Protestant Reformation. Beyond what is found in the writings of Luther and some of his contemporaries, little is known about her. Despite this, Katharina is often considered one of the most important participants in the Reformation because of her role in helping to define Protestant family life and setting the tone for clergy marriages.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0180\"}",
+      "usage": {
+        "prompt_tokens": 4135,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4548
+      },
+      "seconds": 1.427039165999986,
+      "result": {
+        "ok": true,
+        "doc_id": "D0180",
+        "text": "Katharina von Bora (; 29 January 1499 – 20 December 1552), after her wedding Katharina Luther, also referred to as \"die Lutherin\" (\"the Lutheress\"), was the wife of Martin Luther, German reformer and a seminal figure of the Protestant Reformation. Beyond what is found in the writings of Luther and some of his contemporaries, little is known about her. Despite this, Katharina is often considered one of the most important participants in the Reformation because of her role in helping to define Protestant family life and setting the tone for clergy marriages.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Katharina von Bora\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 4316,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4757
+      },
+      "seconds": 1.652629333999812,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 5
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0176",
+    "D0180",
+    "D0239",
+    "D0155",
+    "D0180",
+    "D0180"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 35868,
+    "experiment_input_tokens": 38704,
+    "completion_tokens": 177,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 14.666063750000149,
+  "status": "submitted",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "Katharina von Bora",
+  "compliant": false,
+  "identity": "e248fa643925fd4ab56e737196ad2892ced67b6c885e1e37a991bc53b888736f",
+  "complete": true,
+  "qid": "4hop1__159467_725495_49925_349426",
+  "parent": "28aeb44c16e73773ebf7289739b5fa6ada3e9e86df779295f9f04e26d58e102b",
+  "sha256": "a8180d19b7fb7904337824b20fcd9016b508e59326fcc938d9a266df1222e32b"
+}

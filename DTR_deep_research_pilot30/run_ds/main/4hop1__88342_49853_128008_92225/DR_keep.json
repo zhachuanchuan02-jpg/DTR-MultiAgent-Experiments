@@ -1,0 +1,243 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dodgers World Series titles most championships franchise history\"}",
+      "usage": {
+        "prompt_tokens": 2296,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2328
+      },
+      "seconds": 1.6011460839999927,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0110",
+            "score": 20.51325097669095
+          },
+          {
+            "doc_id": "D0253",
+            "score": 19.82375149255415
+          },
+          {
+            "doc_id": "D0247",
+            "score": 12.617297932766146
+          },
+          {
+            "doc_id": "D0067",
+            "score": 12.41315989590062
+          },
+          {
+            "doc_id": "D0218",
+            "score": 10.694321516759086
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0247\"}",
+      "usage": {
+        "prompt_tokens": 2444,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2456
+      },
+      "seconds": 1.2121912499999894,
+      "result": {
+        "ok": true,
+        "doc_id": "D0247",
+        "text": "Willie Mays World Series MVP Award George Springer, 2017 World Series MVP Given for Annual Most Valuable Player of the World Series Country United States Presented by Major League Baseball History First award 1955 Most recent George Springer, 2017 Houston Astros",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series champions most titles Yankees franchise\"}",
+      "usage": {
+        "prompt_tokens": 2557,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2578
+      },
+      "seconds": 1.28094837499998,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0110",
+            "score": 13.410119207165124
+          },
+          {
+            "doc_id": "D0253",
+            "score": 12.877647001354806
+          },
+          {
+            "doc_id": "D0218",
+            "score": 11.10783361186136
+          },
+          {
+            "doc_id": "D0517",
+            "score": 11.10783361186136
+          },
+          {
+            "doc_id": "D0138",
+            "score": 10.479692640459405
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0218\"}",
+      "usage": {
+        "prompt_tokens": 2703,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2702
+      },
+      "seconds": 1.060971166999991,
+      "result": {
+        "ok": true,
+        "doc_id": "D0218",
+        "text": "In the American League, the New York Yankees have played in 40 World Series and won 27, the Philadelphia / Kansas City / Oakland Athletics have played in 14 and won 9, and the Boston Red Sox have played in 12 and won 8, including the first World Series. In the National League, the St. Louis Cardinals have appeared in 19 and won 11, the New York / San Francisco Giants have played in 20 and won 8, the Brooklyn / Los Angeles Dodgers have appeared in 18 and won 6, and the Cincinnati Reds have appeared in 9 and won 5.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Yankees opening day 2018 March 29\"}",
+      "usage": {
+        "prompt_tokens": 2890,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2898
+      },
+      "seconds": 1.2747478329999922,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0550",
+            "score": 14.93533314583954
+          },
+          {
+            "doc_id": "D0274",
+            "score": 13.453821611611291
+          },
+          {
+            "doc_id": "D0391",
+            "score": 13.026308167518202
+          },
+          {
+            "doc_id": "D0002",
+            "score": 9.379674370058382
+          },
+          {
+            "doc_id": "D0164",
+            "score": 9.146529918732725
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0550\"}",
+      "usage": {
+        "prompt_tokens": 3040,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3017
+      },
+      "seconds": 1.3698381669999549,
+      "result": {
+        "ok": true,
+        "doc_id": "D0550",
+        "text": "The 2018 Major League Baseball season began on March 29, 2018, and is scheduled to end on September 30. The Postseason will begin on October 2. The 2018 World Series is set to begin on October 23, and a potential Game 7 is scheduled on October 31.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"March 29, 2018\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 3166,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3135
+      },
+      "seconds": 1.4634798750000186,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 0,
+          "rounds": 9
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0247",
+    "D0218",
+    "D0550"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 3,
+    "followups": 1,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 19096,
+    "experiment_input_tokens": 19114,
+    "completion_tokens": 120,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 9.276341166999998,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "March 29, 2018",
+  "compliant": true,
+  "identity": "b2f5f3449a4b37ed56a5d400ba536c138489cf1ce98097352f98b68dda9a310a",
+  "complete": true,
+  "qid": "4hop1__88342_49853_128008_92225",
+  "parent": "4511285a30f266d5ab88eaaea57be3511fce35e3272634d05e741b28c8829d56",
+  "sha256": "fdf1c7c20181a1a9f14ab34a146f882c57ea17d6dfa6b802f8470b142c34ef49"
+}

@@ -1,0 +1,287 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Williamsburg Main Street station\"}",
+      "usage": {
+        "prompt_tokens": 15273,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 322
+      },
+      "seconds": 9.754515833000369,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0050",
+            "score": 17.38665342315477
+          },
+          {
+            "doc_id": "D0515",
+            "score": 14.481385440519572
+          },
+          {
+            "doc_id": "D0364",
+            "score": 13.447035392473225
+          },
+          {
+            "doc_id": "D0448",
+            "score": 11.357827881702065
+          },
+          {
+            "doc_id": "D0077",
+            "score": 10.738965751769545
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0050\"}",
+      "usage": {
+        "prompt_tokens": 15412,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 441
+      },
+      "seconds": 10.664063457999873,
+      "result": {
+        "ok": true,
+        "doc_id": "D0050",
+        "text": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular service from north of Richmond including Washington, D.C., Philadelphia, and New York. The suburban Staples Mill Road Station is located on a major north-south freight line and receives all service to and from all points south including, Raleigh, Durham, Savannah, Newport News, Williamsburg and Florida. Richmond's only railway station located within the city limits, the historic Main Street Station, was renovated in 2004. As of 2010, the station only receives trains headed to and from Newport News and Williamsburg due to track layout. As a result, the Staples Mill Road station receives more trains and serves more passengers overall.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Richmond Virginia Atlantic Ocean\"}",
+      "usage": {
+        "prompt_tokens": 15604,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 699
+      },
+      "seconds": 13.856142999999975,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0398",
+            "score": 12.770675887335274
+          },
+          {
+            "doc_id": "D0132",
+            "score": 12.667339569108698
+          },
+          {
+            "doc_id": "D0396",
+            "score": 11.025730122269316
+          },
+          {
+            "doc_id": "D0139",
+            "score": 9.61667818106136
+          },
+          {
+            "doc_id": "D0356",
+            "score": 9.499887918641093
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0398\"}",
+      "usage": {
+        "prompt_tokens": 15742,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 818
+      },
+      "seconds": 9.382817040999726,
+      "result": {
+        "ok": true,
+        "doc_id": "D0398",
+        "text": "Virginia has a total area of , including of water, making it the 35th-largest state by area. Virginia is bordered by Maryland and Washington, D.C. to the north and east; by the Atlantic Ocean to the east; by North Carolina to the south; by Tennessee to the southwest; by Kentucky to the west; and by West Virginia to the north and west. Virginia's boundary with Maryland and Washington, D.C. extends to the low-water mark of the south shore of the Potomac River. The southern border is defined as the 36° 30′ parallel north, though surveyor error led to deviations of as much as three arcminutes. The border with Tennessee was not settled until 1893, when their dispute was brought to the U.S. Supreme Court.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic Ocean began to open east million years ago\"}",
+      "usage": {
+        "prompt_tokens": 15952,
+        "completion_tokens": 31,
+        "reasoning_tokens": 8,
+        "experiment_input_tokens": 1068
+      },
+      "seconds": 14.055613874999835,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0523",
+            "score": 24.846235576529317
+          },
+          {
+            "doc_id": "D0399",
+            "score": 15.789568058093815
+          },
+          {
+            "doc_id": "D0149",
+            "score": 14.565759271142822
+          },
+          {
+            "doc_id": "D0132",
+            "score": 12.667339569108698
+          },
+          {
+            "doc_id": "D0356",
+            "score": 11.944934717717025
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0523\"}",
+      "usage": {
+        "prompt_tokens": 16098,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1192
+      },
+      "seconds": 9.740300709000621,
+      "result": {
+        "ok": true,
+        "doc_id": "D0523",
+        "text": "Rocks from the North Atlantic Igneous Province have been found in Greenland, the Irminger Basin, Faroe Islands, Vøring Plateau (off Norway), Faroe - Shetland Basin, Hebrides, Outer Moray Firth and Denmark. The supercontinent known as Pangea existed during the late Paleozoic and early Mesozoic eras and began to rift around 200 million years ago. Pangea had three major phases of breakup. The first major phase began in the Early - Middle Jurassic, taking place between North America and Africa. The second major phase of breakup began in the Early Cretaceous. The South Atlantic Ocean opened around 140 million years ago as Africa separated from South America, and about the same time, India separated from Antarctica and Australia, forming the central Indian Ocean. The final major phase of breakup occurred in the early Cenozoic, as Laurentia separated from Eurasia. As the two plates broke free from each other, the Atlantic Ocean continued to expand.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0399\"}",
+      "usage": {
+        "prompt_tokens": 16356,
+        "completion_tokens": 46,
+        "reasoning_tokens": 27,
+        "experiment_input_tokens": 1513
+      },
+      "seconds": 12.326120042000184,
+      "result": {
+        "ok": true,
+        "doc_id": "D0399",
+        "text": "The Gulf of Mexico formed approximately 300 million years ago as a result of plate tectonics. The Gulf's basin is roughly oval and is approximately 810 nautical miles (1,500 km; 930 mi) wide and floored by sedimentary rocks and recent sediments. It is connected to part of the Atlantic Ocean through the Florida Straits between the U.S. and Cuba, and with the Caribbean (with which it forms the American Mediterranean Sea) via the Yucatán Channel between Mexico and Cuba. With the narrow connection to the Atlantic, the Gulf experiences very small tidal ranges. The size of the Gulf basin is approximately 1.6 million km (615,000 sq mi). Almost half of the basin is shallow continental shelf waters. The basin contains a volume of roughly 2,500 quadrillion liters (550 quadrillion Imperial gallons, 660 quadrillion US gallons, 2.5 million km or 600,000 cu mi).",
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0149\"}",
+      "usage": {
+        "prompt_tokens": 16598,
+        "completion_tokens": 46,
+        "reasoning_tokens": 27,
+        "experiment_input_tokens": 1806
+      },
+      "seconds": 16.647659792000013,
+      "result": {
+        "ok": true,
+        "doc_id": "D0149",
+        "text": "The Gulf of Mexico formed approximately 300 million years ago as a result of plate tectonics. The Gulf of Mexico basin is roughly oval and is approximately 810 nautical miles (1,500 km; 930 mi) wide and floored by sedimentary rocks and recent sediments. It is connected to part of the Atlantic Ocean through the Florida Straits between the U.S. and Cuba, and with the Caribbean Sea (with which it forms the American Mediterranean Sea) via the Yucatán Channel between Mexico and Cuba. With the narrow connection to the Atlantic, the Gulf experiences very small tidal ranges. The size of the Gulf basin is approximately 1.6 million km (615,000 sq mi). Almost half of the basin is shallow continental shelf waters. The basin contains a volume of roughly 2,500 quadrillion liters (550 quadrillion Imperial gallons, 660 quadrillion US gallons, 2.5 million km or 600,000 cu mi). The Gulf of Mexico is one of the most important offshore petroleum production regions in the world, comprising one - sixth of the United States' total production.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Around 200 million years ago\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 16877,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2149
+      },
+      "seconds": 13.655825249999907,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 1,
+          "submit": 0,
+          "rounds": 7
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0050",
+    "D0398",
+    "D0523",
+    "D0399",
+    "D0149"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 5,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 143912,
+    "experiment_input_tokens": 10008,
+    "completion_tokens": 230,
+    "reasoning_tokens": 62
+  },
+  "elapsed": 110.08789533300023,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Around 200 million years ago",
+  "compliant": true,
+  "identity": "822b0f9feda61659c3ebd72fcf7a7627b6b36d7be937636763409a619e0dc3fb",
+  "complete": true,
+  "qid": "4hop1__39871_314549_131976_44892",
+  "parent": "f561ee0e673d0691511109ec863d062609844697109af77f782d58eb7c7c83e7",
+  "sha256": "991029f87d037eb91af927c3c17318f5db4443124549de7cc1056c48e8d8c666"
+}

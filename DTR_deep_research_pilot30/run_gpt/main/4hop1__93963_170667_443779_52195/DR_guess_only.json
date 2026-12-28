@@ -1,0 +1,265 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Timor Leste Commission of Truth and Friendship\"}",
+      "usage": {
+        "prompt_tokens": 195512,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 346
+      },
+      "seconds": 24.846418792000804,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 35.302882365034
+          },
+          {
+            "doc_id": "D0415",
+            "score": 15.531535414284516
+          },
+          {
+            "doc_id": "D0108",
+            "score": 9.91038091355435
+          },
+          {
+            "doc_id": "D0259",
+            "score": 9.465780615418414
+          },
+          {
+            "doc_id": "D0341",
+            "score": 5.357796255077791
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0024\"}",
+      "usage": {
+        "prompt_tokens": 15423,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 467
+      },
+      "seconds": 13.383882209000149,
+      "result": {
+        "ok": true,
+        "doc_id": "D0024",
+        "text": "The Indonesia–Timor Leste Commission on Truth and Friendship was a truth commission established jointly by the governments of Indonesia and East Timor in August 2005. The commission was officially created to investigate acts of violence that occurred around the independence referendum held in East Timor in 1999 and sought to find the \"conclusive truth\" behind the events. After holding private hearings and document reviews, the commission handed in the final report on July 15, 2008 to the presidents of both nations, and was fully endorsed by Indonesian President Susilo Bambang Yudhoyono, providing the first acknowledgement by the government of Indonesia of the human rights violations committed by state institutions in Timor. The commission is notable for being the first modern truth commission to be bilateral.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"East Timor president newly independent country\"}",
+      "usage": {
+        "prompt_tokens": 15635,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 750
+      },
+      "seconds": 17.310422958000345,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 14.9450639254877
+          },
+          {
+            "doc_id": "D0415",
+            "score": 14.115785426690916
+          },
+          {
+            "doc_id": "D0238",
+            "score": 10.610984105624013
+          },
+          {
+            "doc_id": "D0094",
+            "score": 8.5783735457216
+          },
+          {
+            "doc_id": "D0108",
+            "score": 7.79114628876558
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0415\"}",
+      "usage": {
+        "prompt_tokens": 15775,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 871
+      },
+      "seconds": 15.266133499999341,
+      "result": {
+        "ok": true,
+        "doc_id": "D0415",
+        "text": "United Nations Security Council resolution 1264, adopted unanimously on 15 September 1999, after recalling previous resolutions on East Timor (Timor-Leste), the Council authorised the establishment of the multinational International Force for East Timor (INTERFET) to restore peace and security in the territory, facilitate humanitarian assistance and protect the United Nations Mission in East Timor (UNAMET).",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Indonesia East Timor first president independence declaration\"}",
+      "usage": {
+        "prompt_tokens": 15902,
+        "completion_tokens": 45,
+        "reasoning_tokens": 23,
+        "experiment_input_tokens": 1036
+      },
+      "seconds": 18.017812916000366,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 27.33000302471979
+          },
+          {
+            "doc_id": "D0540",
+            "score": 16.13978870698825
+          },
+          {
+            "doc_id": "D0094",
+            "score": 14.198468134404571
+          },
+          {
+            "doc_id": "D0415",
+            "score": 14.115785426690916
+          },
+          {
+            "doc_id": "D0108",
+            "score": 12.054857096127797
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0094\"}",
+      "usage": {
+        "prompt_tokens": 16043,
+        "completion_tokens": 39,
+        "reasoning_tokens": 20,
+        "experiment_input_tokens": 1162
+      },
+      "seconds": 12.322239167000589,
+      "result": {
+        "ok": true,
+        "doc_id": "D0094",
+        "text": "Johan Henri Eliza Ferrier (12 May 1910 – 4 January 2010) was a Surinamese politician who served as the 1st President of Suriname from 25 November 1975 to 13 August 1980. He was that country's last governor before independence, from 1968 to 1975, and first president after it gained independence from the Netherlands.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0540\"}",
+      "usage": {
+        "prompt_tokens": 16182,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1300
+      },
+      "seconds": 13.737554207999892,
+      "result": {
+        "ok": true,
+        "doc_id": "D0540",
+        "text": "He left his country on a French steamer in 1911 and traveled extensively around the world participating actively in the Communist International before returning to Vietnam in 1941. He then organized and led the Viet Minh to fight for Vietnamese Independence. He became more popular for his declaration of Vietnam independence from France, which paraphrased a part of the U.S declaration of independence that says ``All men are created equal... ''Since 1945, he became a prime minister and president of the Democratic Republic of Vietnam (North Vietnam). In the late 1950s, Ho Chi Minh organized another communist guerrilla movement widely known as Viet Cong in South Vietnam.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0108\"}",
+      "usage": {
+        "prompt_tokens": 16369,
+        "completion_tokens": 109,
+        "reasoning_tokens": 90,
+        "experiment_input_tokens": 1540
+      },
+      "seconds": 17.71345350000047,
+      "result": {
+        "ok": false,
+        "error": "raw_input_limit",
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0024",
+    "D0415",
+    "D0094",
+    "D0540"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 4,
+    "followups": 2,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 306841,
+    "experiment_input_tokens": 7472,
+    "completion_tokens": 284,
+    "reasoning_tokens": 133
+  },
+  "elapsed": 132.60213808299977,
+  "status": "raw_input_limit",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "9aafa0e957bcef59cd7552e2a4d85b8e2c3a472f2b833a42d60beec058795ab7",
+  "complete": true,
+  "qid": "4hop1__93963_170667_443779_52195",
+  "parent": "0776bd48d68b022e06abe5fccd4c9b3b7b4f9cdfe4210d2c4211c60690963016",
+  "sha256": "02aca6f11083518751a22ea75aa32c6afef3593cb57deabfe0c95d2d49a5a8fd"
+}

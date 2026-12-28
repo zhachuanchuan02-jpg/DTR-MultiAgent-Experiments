@@ -1,0 +1,221 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Zealand 12.6% Christians Lesotho\"}",
+      "usage": {
+        "prompt_tokens": 15267,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 311
+      },
+      "seconds": 12.597553916999914,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0410",
+            "score": 12.565393625569481
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0218",
+            "score": 8.404367675685233
+          },
+          {
+            "doc_id": "D0517",
+            "score": 8.404367675685233
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0410\"}",
+      "usage": {
+        "prompt_tokens": 15411,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 430
+      },
+      "seconds": 14.155526749999808,
+      "result": {
+        "ok": true,
+        "doc_id": "D0410",
+        "text": "Christianity is the predominant religion in New Zealand, although its society is among the most secular in the world. In the 2013 census, 55.0% of the population identified with one or more religions, including 49.0% identifying as Christians. Another 41.9% indicated that they had no religion. The main Christian denominations are, by number of adherents, Roman Catholicism (12.6%), Anglicanism (11.8%), Presbyterianism (8.5%) and \"Christian not further defined\" (i.e. people identifying as Christian but not stating the denomination, 5.5%). The Māori-based Ringatū and Rātana religions (1.4%) are also Christian in origin. Immigration and demographic change in recent decades has contributed to the growth of minority religions, such as Hinduism (2.1%), Buddhism (1.5%), Islam (1.2%) and Sikhism (0.5%). The Auckland Region exhibited the greatest religious diversity.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Roman Catholicism Lesotho\"}",
+      "usage": {
+        "prompt_tokens": 15665,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 726
+      },
+      "seconds": 15.443104582999922,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0410",
+            "score": 6.898665285995941
+          },
+          {
+            "doc_id": "D0408",
+            "score": 5.228125137331338
+          },
+          {
+            "doc_id": "D0298",
+            "score": 5.221486044216536
+          },
+          {
+            "doc_id": "D0124",
+            "score": 5.139945454789876
+          },
+          {
+            "doc_id": "D0252",
+            "score": 4.787674382424274
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"challenged Roman Catholic Church movement Christian denominations\"}",
+      "usage": {
+        "prompt_tokens": 15807,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 842
+      },
+      "seconds": 11.504155958999945,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0455",
+            "score": 23.315817648706865
+          },
+          {
+            "doc_id": "D0197",
+            "score": 19.709094432518356
+          },
+          {
+            "doc_id": "D0252",
+            "score": 19.441010573561115
+          },
+          {
+            "doc_id": "D0490",
+            "score": 19.02397461576162
+          },
+          {
+            "doc_id": "D0411",
+            "score": 18.064989434796274
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0455\"}",
+      "usage": {
+        "prompt_tokens": 15944,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 970
+      },
+      "seconds": 15.51714283299998,
+      "result": {
+        "ok": true,
+        "doc_id": "D0455",
+        "text": "While the Armenian Apostolic Church remains the most prominent church in the Armenian community throughout the world, Armenians (especially in the diaspora) subscribe to any number of other Christian denominations. These include the Armenian Catholic Church (which follows its own liturgy but recognizes the Roman Catholic Pope), the Armenian Evangelical Church, which started as a reformation in the Mother church but later broke away, and the Armenian Brotherhood Church, which was born in the Armenian Evangelical Church, but later broke apart from it. There are other numerous Armenian churches belonging to Protestant denominations of all kinds.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The Protestant Reformation\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16113,
+        "completion_tokens": 37,
+        "reasoning_tokens": 15,
+        "experiment_input_tokens": 1204
+      },
+      "seconds": 11.542298084000095,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0410",
+    "D0455"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 94207,
+    "experiment_input_tokens": 4483,
+    "completion_tokens": 130,
+    "reasoning_tokens": 15
+  },
+  "elapsed": 80.76350875000003,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "The Protestant Reformation",
+  "compliant": true,
+  "identity": "2c7b7ad3621243a596a9254425f42849ae2dc6a85243171100669e30555fbd91",
+  "complete": true,
+  "qid": "4hop1__159467_725495_49925_267352",
+  "parent": "eec161fc4f4b5ca127c6b390d7fa90cb77ecf92046ab4794d309515b2ee5a9b7",
+  "sha256": "544ec80e56b6e03c05fc5dd6dd6f8c3aac4f94ceaaf0cbcb3488cc98cf8a9b71"
+}

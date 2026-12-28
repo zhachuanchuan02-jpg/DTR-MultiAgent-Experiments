@@ -1,0 +1,435 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Change of Heart performer born county\"}",
+      "usage": {
+        "prompt_tokens": 256,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 296
+      },
+      "seconds": 1.0414690829999245,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0325",
+            "score": 14.311754355291809
+          },
+          {
+            "doc_id": "D0387",
+            "score": 8.067328205748092
+          },
+          {
+            "doc_id": "D0533",
+            "score": 6.669533401974061
+          },
+          {
+            "doc_id": "D0539",
+            "score": 5.545286279562797
+          },
+          {
+            "doc_id": "D0283",
+            "score": 5.050775760926976
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"Change of Heart\\\" performer\"}",
+      "usage": {
+        "prompt_tokens": 400,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 415
+      },
+      "seconds": 1.1690176660000589,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0325",
+            "score": 14.311754355291809
+          },
+          {
+            "doc_id": "D0387",
+            "score": 8.067328205748092
+          },
+          {
+            "doc_id": "D0539",
+            "score": 5.545286279562797
+          },
+          {
+            "doc_id": "D0283",
+            "score": 5.050775760926976
+          },
+          {
+            "doc_id": "D0390",
+            "score": 4.016132879335403
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0325\"}",
+      "usage": {
+        "prompt_tokens": 547,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 533
+      },
+      "seconds": 1.611317166000049,
+      "result": {
+        "ok": true,
+        "doc_id": "D0325",
+        "text": "Change of Heart is a 1978 album by Eric Carmen. It was his third solo LP, and reached #137 on the \"Billboard\" album chart.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eric Carmen born county\"}",
+      "usage": {
+        "prompt_tokens": 640,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 616
+      },
+      "seconds": 1.8619442079999544,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0345",
+            "score": 11.316536878402772
+          },
+          {
+            "doc_id": "D0533",
+            "score": 6.669533401974061
+          },
+          {
+            "doc_id": "D0461",
+            "score": 6.652200290814318
+          },
+          {
+            "doc_id": "D0542",
+            "score": 4.798954428104848
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0345\"}",
+      "usage": {
+        "prompt_tokens": 783,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 732
+      },
+      "seconds": 1.3145737499999086,
+      "result": {
+        "ok": true,
+        "doc_id": "D0345",
+        "text": "The Definitive Collection is a 1997 greatest hits compilation album of all the singles released by Cleveland, Ohio singer-songwriter Eric Carmen. It features five hits by the Raspberries, a power pop group which he led in the early 1970s. It also contains his versions of two major hits which he wrote for Shaun Cassidy, two popular songs from the movie \"Dirty Dancing\", and his greatest hit, \"All By Myself\".",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eric Carmen birthplace Ohio county\"}",
+      "usage": {
+        "prompt_tokens": 935,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 898
+      },
+      "seconds": 1.411333582999987,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0345",
+            "score": 15.5149827834293
+          },
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0208",
+            "score": 8.482075519996181
+          },
+          {
+            "doc_id": "D0183",
+            "score": 7.702498346887786
+          },
+          {
+            "doc_id": "D0254",
+            "score": 6.743643614526066
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eric Carmen born Cleveland Ohio county\"}",
+      "usage": {
+        "prompt_tokens": 1079,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1016
+      },
+      "seconds": 1.1281965419999551,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0345",
+            "score": 21.238501259363815
+          },
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0329",
+            "score": 13.02310942248791
+          },
+          {
+            "doc_id": "D0208",
+            "score": 8.482075519996181
+          },
+          {
+            "doc_id": "D0183",
+            "score": 7.702498346887786
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0329\"}",
+      "usage": {
+        "prompt_tokens": 1224,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1135
+      },
+      "seconds": 1.3710910839999997,
+      "result": {
+        "ok": true,
+        "doc_id": "D0329",
+        "text": "Cleveland is a town in the Cleveland Township of Rowan County, North Carolina, United States. The population was 871 at the 2010 census.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cuyahoga County Eric Carmen born\"}",
+      "usage": {
+        "prompt_tokens": 1316,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1222
+      },
+      "seconds": 1.5482159160000037,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0345",
+            "score": 11.316536878402772
+          },
+          {
+            "doc_id": "D0533",
+            "score": 6.669533401974061
+          },
+          {
+            "doc_id": "D0461",
+            "score": 6.652200290814318
+          },
+          {
+            "doc_id": "D0542",
+            "score": 4.798954428104848
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0208\"}",
+      "usage": {
+        "prompt_tokens": 1463,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1340
+      },
+      "seconds": 1.5539553340000793,
+      "result": {
+        "ok": true,
+        "doc_id": "D0208",
+        "text": "Beach City is a village in Stark County, Ohio, United States. The population was 1,033 at the 2010 census. It is part of the Canton-Massillon, OH Metropolitan Statistical Area.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0533\"}",
+      "usage": {
+        "prompt_tokens": 1567,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1437
+      },
+      "seconds": 1.42090929099993,
+      "result": {
+        "ok": true,
+        "doc_id": "D0533",
+        "text": "Born in Green Bay, Wisconsin, Quinn was a realtor and served on the Green Bay Common Council, the Brown County, Wisconsin Board of Supervisors, the local Board of Education, and the Wisconsin State Assembly from 1955 until 1973. He was a Republican.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0183\"}",
+      "usage": {
+        "prompt_tokens": 1683,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1556
+      },
+      "seconds": 1.8682932079999546,
+      "result": {
+        "ok": true,
+        "doc_id": "D0183",
+        "text": "Hubbard is a city in Trumbull County, Ohio, United States. It is formed from part of Hubbard Township, which was formed from the Connecticut Western Reserve. The population was 7,874 at the 2010 census. It is part of the Youngstown-Warren-Boardman, OH-PA Metropolitan Statistical Area.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Geauga County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1812,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1685
+      },
+      "seconds": 1.4275056249999807,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0325",
+    "D0345",
+    "D0329",
+    "D0208",
+    "D0533",
+    "D0183"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 13705,
+    "experiment_input_tokens": 12881,
+    "completion_tokens": 196,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 18.748278166999967,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Geauga County",
+  "compliant": true,
+  "identity": "79556261336731fca0169db1bc69c155a574e45cb62f2900751d05dc8a6b9754",
+  "complete": true,
+  "qid": "4hop1__767417_624859_355213_203322",
+  "parent": null,
+  "sha256": "10f78a728c869c836417e93efd11242a8ab5ccb5a4a91a73b2078405bf526e81"
+}

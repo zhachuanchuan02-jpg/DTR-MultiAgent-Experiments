@@ -1,0 +1,371 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"The Biggest Loser\\\" \\\"Bandar Seri Begawan\\\"\"}",
+      "usage": {
+        "prompt_tokens": 15273,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 325
+      },
+      "seconds": 16.87669841600018,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0278",
+            "score": 26.716463673085585
+          },
+          {
+            "doc_id": "D0320",
+            "score": 18.819937828535906
+          },
+          {
+            "doc_id": "D0147",
+            "score": 14.88286546693211
+          },
+          {
+            "doc_id": "D0376",
+            "score": 14.43239489334752
+          },
+          {
+            "doc_id": "D0260",
+            "score": 13.748616355115765
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0278\"}",
+      "usage": {
+        "prompt_tokens": 15426,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 450
+      },
+      "seconds": 11.882170874999247,
+      "result": {
+        "ok": true,
+        "doc_id": "D0278",
+        "text": "The Embassy of the Philippines in Bandar Seri Begawan is the diplomatic mission of the Republic of the Philippines to the Sultanate of Brunei. Opened in 1984 after Brunei gained independence from the United Kingdom, it is currently located in the Diplomatic Enclave of Bandar Seri Begawan, behind the offices of the country's Ministry of Culture, Youth and Sports.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"The Biggest Loser\\\" \\\"Brunei\\\" radio\"}",
+      "usage": {
+        "prompt_tokens": 15555,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 601
+      },
+      "seconds": 10.92218045899972,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0147",
+            "score": 23.417028902028832
+          },
+          {
+            "doc_id": "D0376",
+            "score": 14.43239489334752
+          },
+          {
+            "doc_id": "D0260",
+            "score": 13.748616355115765
+          },
+          {
+            "doc_id": "D0196",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0484",
+            "score": 10.338086103240212
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0147\"}",
+      "usage": {
+        "prompt_tokens": 15703,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 724
+      },
+      "seconds": 14.382059624999783,
+      "result": {
+        "ok": true,
+        "doc_id": "D0147",
+        "text": "The Biggest Loser Brunei (season 3): Lose It All is the third season of The Biggest Loser Brunei, which is the Bruneian version of the NBC reality television series The Biggest Loser. This season called Lose It All because this is the biggest show of this Brunei's series and to prove to people for keep losing weight weather on the ranch or outside the ranch. This season premiered March 13, 2012. This season introduce the new trainer, Cristine Phoebe for replacing Juliana Mikael which not return for her third season.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"prominent figure\\\" \\\"radio division\\\" \\\"NBC\\\" Brunei\"}",
+      "usage": {
+        "prompt_tokens": 15872,
+        "completion_tokens": 48,
+        "reasoning_tokens": 20,
+        "experiment_input_tokens": 920
+      },
+      "seconds": 15.506832374999249,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0147",
+            "score": 13.238161597650889
+          },
+          {
+            "doc_id": "D0019",
+            "score": 10.665610098592257
+          },
+          {
+            "doc_id": "D0323",
+            "score": 9.147887016181144
+          },
+          {
+            "doc_id": "D0278",
+            "score": 8.350864837105014
+          },
+          {
+            "doc_id": "D0170",
+            "score": 6.3359158593437455
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0019\"}",
+      "usage": {
+        "prompt_tokens": 16026,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1049
+      },
+      "seconds": 20.25473216700084,
+      "result": {
+        "ok": true,
+        "doc_id": "D0019",
+        "text": "Soft rock reached its commercial peak in the mid-to-late 1970s with acts such as Toto, England Dan & John Ford Coley, Air Supply, Seals and Crofts, America and the reformed Fleetwood Mac, whose Rumours (1977) was the best-selling album of the decade. By 1977, some radio stations, like New York's WTFM and NBC-owned WYNY, had switched to an all-soft rock format. By the 1980s, tastes had changed and radio formats reflected this change, including musical artists such as Journey. Walter Sabo and his team at NBC brought in major personalities from the AM Band to the FM Band taking the format from a background to a foreground listening experience. The addition of major radio stars such as Dan Daniel, Steve O'Brien, Dick Summers, Don Bleu and Tom Parker made it possible to fully monetize the format and provide the foundation for financial success enjoyed to this day",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0323\"}",
+      "usage": {
+        "prompt_tokens": 16270,
+        "completion_tokens": 33,
+        "reasoning_tokens": 14,
+        "experiment_input_tokens": 1345
+      },
+      "seconds": 16.96537508399979,
+      "result": {
+        "ok": true,
+        "doc_id": "D0323",
+        "text": "Johnny Dare (born John William Caprefoli) is an American radio personality. He is host of \"The Johnny Dare Morning Show\" the morning show for 98.9 The Rock in Kansas City, Missouri. He is one of the station's more prominent figures, and hosts the station's annual concert festival, Rockfest, which has grown to become the biggest one-day concert event in the country.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"Radio Television Brunei\\\" \\\"prominent figure\\\"\"}",
+      "usage": {
+        "prompt_tokens": 16408,
+        "completion_tokens": 46,
+        "reasoning_tokens": 21,
+        "experiment_input_tokens": 1498
+      },
+      "seconds": 13.753278249999312,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0147",
+            "score": 11.89688589077074
+          },
+          {
+            "doc_id": "D0217",
+            "score": 10.071207447642653
+          },
+          {
+            "doc_id": "D0243",
+            "score": 9.657267848787939
+          },
+          {
+            "doc_id": "D0323",
+            "score": 9.147887016181144
+          },
+          {
+            "doc_id": "D0173",
+            "score": 8.805765595126996
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0217\"}",
+      "usage": {
+        "prompt_tokens": 16550,
+        "completion_tokens": 53,
+        "reasoning_tokens": 34,
+        "experiment_input_tokens": 1622
+      },
+      "seconds": 26.816827166999246,
+      "result": {
+        "ok": true,
+        "doc_id": "D0217",
+        "text": "Ivan Levaï (born 18 March 1937 in Budapest) is a journalist in France. He has occupied many positions in radio, television and press journalism. For several years he presented the review of the press in the morning news show on France Inter radio. As of 2011 he presents a press review on France Inter on Saturday and Sunday mornings.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"NBC Radio\\\" prominent personalities division\"}",
+      "usage": {
+        "prompt_tokens": 16680,
+        "completion_tokens": 56,
+        "reasoning_tokens": 35,
+        "experiment_input_tokens": 1765
+      },
+      "seconds": 12.380246916999567,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0019",
+            "score": 15.105076849504997
+          },
+          {
+            "doc_id": "D0323",
+            "score": 9.147887016181144
+          },
+          {
+            "doc_id": "D0170",
+            "score": 6.3359158593437455
+          },
+          {
+            "doc_id": "D0217",
+            "score": 6.1315962495084255
+          },
+          {
+            "doc_id": "D0125",
+            "score": 6.100033986513527
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Walter Sabo\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16822,
+        "completion_tokens": 51,
+        "reasoning_tokens": 30,
+        "experiment_input_tokens": 1888
+      },
+      "seconds": 11.033589708999898,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 0,
+          "rounds": 5
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0278",
+    "D0147",
+    "D0019",
+    "D0323",
+    "D0217"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 5,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 176585,
+    "experiment_input_tokens": 12187,
+    "completion_tokens": 386,
+    "reasoning_tokens": 154
+  },
+  "elapsed": 170.78139954200014,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Walter Sabo",
+  "compliant": true,
+  "identity": "2526527ec873bc56520a4fbe6c8673b40658d75596310d9f559b9ecaa17a6532",
+  "complete": true,
+  "qid": "4hop1__107309_457883_650651_7262",
+  "parent": null,
+  "sha256": "89d000c4409a3d7f48f15d118e7f3520be0cbe1d7cdb3f6381a0d1ffdf990482"
+}

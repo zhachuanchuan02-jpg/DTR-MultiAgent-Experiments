@@ -1,0 +1,179 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Major League Baseball World Series most titles Yankees\"}",
+      "usage": {
+        "prompt_tokens": 16171,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1242
+      },
+      "seconds": 14.498224333000053,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 18.637835423696586
+          },
+          {
+            "doc_id": "D0138",
+            "score": 18.445726877126482
+          },
+          {
+            "doc_id": "D0550",
+            "score": 16.31907379751925
+          },
+          {
+            "doc_id": "D0165",
+            "score": 15.960788328438912
+          },
+          {
+            "doc_id": "D0218",
+            "score": 14.492127090365006
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0247\"}",
+      "usage": {
+        "prompt_tokens": 16311,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1367
+      },
+      "seconds": 14.238365292000026,
+      "result": {
+        "ok": true,
+        "doc_id": "D0247",
+        "text": "Willie Mays World Series MVP Award George Springer, 2017 World Series MVP Given for Annual Most Valuable Player of the World Series Country United States Presented by Major League Baseball History First award 1955 Most recent George Springer, 2017 Houston Astros",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 Major League Baseball season Opening Day\"}",
+      "usage": {
+        "prompt_tokens": 16416,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1490
+      },
+      "seconds": 16.656119750000016,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0391",
+            "score": 29.161223108921963
+          },
+          {
+            "doc_id": "D0070",
+            "score": 24.778999550527562
+          },
+          {
+            "doc_id": "D0274",
+            "score": 19.380817091826483
+          },
+          {
+            "doc_id": "D0008",
+            "score": 18.24209206303714
+          },
+          {
+            "doc_id": "D0165",
+            "score": 15.824554054616087
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0070\"}",
+      "usage": {
+        "prompt_tokens": 16561,
+        "completion_tokens": 41,
+        "reasoning_tokens": 22,
+        "experiment_input_tokens": 1612
+      },
+      "seconds": 15.397444624999935,
+      "result": {
+        "ok": true,
+        "doc_id": "D0070",
+        "text": "Baltimore Orioles center fielder Brady Anderson is featured on the cover. \"Bottom of the 9th '99\" does not have a Major League Baseball license, but it is endorsed by the Major League Baseball Players Association. This game has the 1998 opening day rosters with over 700 players. This game has six playing modes: exhibition, season, training, trade, statistics, and scenario mode.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The first week of April\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16697,
+        "completion_tokens": 49,
+        "reasoning_tokens": 26,
+        "experiment_input_tokens": 1769
+      },
+      "seconds": 19.74197679200006,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 11
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0247",
+    "D0070"
+  ],
+  "counts": {
+    "search": 2,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 82156,
+    "experiment_input_tokens": 7480,
+    "completion_tokens": 147,
+    "reasoning_tokens": 48
+  },
+  "elapsed": 80.53550066700018,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "The first week of April",
+  "compliant": true,
+  "identity": "5208e93b050c2703880b31c8287ee940999ecf9fd33885b7a2145afbb4ddd6b8",
+  "complete": true,
+  "qid": "4hop1__88342_49853_128008_92225",
+  "parent": "422f86a396cd05472324d548fc0783517f3cd7d3157256c964ec065a35eca384",
+  "sha256": "4297077bd5db83594b721060001f30f98ccafdeab16d3c3bc4bbe99e2c1601b7"
+}

@@ -1,0 +1,349 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"geothermal energy California\"}",
+      "usage": {
+        "prompt_tokens": 16144,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1449
+      },
+      "seconds": 16.387856499999998,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0452",
+            "score": 12.083878782820214
+          },
+          {
+            "doc_id": "D0018",
+            "score": 11.11660807596439
+          },
+          {
+            "doc_id": "D0330",
+            "score": 10.237874878278104
+          },
+          {
+            "doc_id": "D0022",
+            "score": 10.142494711653406
+          },
+          {
+            "doc_id": "D0092",
+            "score": 9.05926506918945
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"went to work\\\" \\\"gold rush\\\" San Francisco\"}",
+      "usage": {
+        "prompt_tokens": 16284,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1566
+      },
+      "seconds": 16.430620541000053,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0135",
+            "score": 23.560647408511848
+          },
+          {
+            "doc_id": "D0505",
+            "score": 19.506600692114834
+          },
+          {
+            "doc_id": "D0270",
+            "score": 12.596443794550606
+          },
+          {
+            "doc_id": "D0548",
+            "score": 11.968898882013864
+          },
+          {
+            "doc_id": "D0489",
+            "score": 11.117517821524167
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"California gold rush mining went to work\"}",
+      "usage": {
+        "prompt_tokens": 16430,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1691
+      },
+      "seconds": 13.334967207999966,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0548",
+            "score": 20.56890673312434
+          },
+          {
+            "doc_id": "D0135",
+            "score": 15.794014095540597
+          },
+          {
+            "doc_id": "D0488",
+            "score": 9.878511466977592
+          },
+          {
+            "doc_id": "D0505",
+            "score": 8.22102843767481
+          },
+          {
+            "doc_id": "D0270",
+            "score": 8.167205942600013
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0488\"}",
+      "usage": {
+        "prompt_tokens": 16568,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1811
+      },
+      "seconds": 16.06112091700004,
+      "result": {
+        "ok": true,
+        "doc_id": "D0488",
+        "text": "The term kangaroo court is often erroneously believed to have its origin from Australia's courts while it was a penal colony. However, the first published instance of the term is from an American source in the year 1853. Some sources suggest that it may have been popularized during the California Gold Rush of 1849, along with mustang court, as a description of the hastily carried - out proceedings used to deal with the issue of claim jumping miners. Ostensibly the term comes from the notion of justice proceeding ``by leaps '', like a kangaroo -- in other words,`` jumping over'' (intentionally ignoring) evidence that would be in favour of the defendant. Another possibility is that the phrase could refer to the pouch of a kangaroo, meaning the court is in someone's pocket. The phrase is popular in the UK, US, Australia and New Zealand and is still in common use.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"San Francisco shares border Daly City bay\"}",
+      "usage": {
+        "prompt_tokens": 16805,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2108
+      },
+      "seconds": 15.182930624999926,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0270",
+            "score": 15.705863805117364
+          },
+          {
+            "doc_id": "D0505",
+            "score": 11.285572254440023
+          },
+          {
+            "doc_id": "D0365",
+            "score": 10.582415348136468
+          },
+          {
+            "doc_id": "D0256",
+            "score": 10.492857378924455
+          },
+          {
+            "doc_id": "D0291",
+            "score": 9.920081156831163
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0365\"}",
+      "usage": {
+        "prompt_tokens": 16945,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2229
+      },
+      "seconds": 16.217807207999954,
+      "result": {
+        "ok": true,
+        "doc_id": "D0365",
+        "text": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms part of its southern border, and the River Danube its eastern border. It shares borders with the Hungarian counties Somogy, Tolna, and Bács-Kiskun. The capital of Baranya county is Pécs.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"went to work\\\" gold miners prospectors\"}",
+      "usage": {
+        "prompt_tokens": 17065,
+        "completion_tokens": 51,
+        "reasoning_tokens": 28,
+        "experiment_input_tokens": 2355
+      },
+      "seconds": 36.52540912500001,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0135",
+            "score": 26.170066618201464
+          },
+          {
+            "doc_id": "D0505",
+            "score": 8.22102843767481
+          },
+          {
+            "doc_id": "D0488",
+            "score": 7.914572428887092
+          },
+          {
+            "doc_id": "D0099",
+            "score": 6.498506455247682
+          },
+          {
+            "doc_id": "D0461",
+            "score": 6.411362787314681
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0256\"}",
+      "usage": {
+        "prompt_tokens": 17209,
+        "completion_tokens": 77,
+        "reasoning_tokens": 58,
+        "experiment_input_tokens": 2476
+      },
+      "seconds": 15.965034334000052,
+      "result": {
+        "ok": true,
+        "doc_id": "D0256",
+        "text": "San Juan is located along the north - eastern coast of Puerto Rico. It lies south of the Atlantic Ocean; north of Caguas and Trujillo Alto; east of and Guaynabo; and west of Carolina. The city occupies an area of 76.93 square miles (199.2 km), of which, 29.11 square miles (75.4 km) (37.83%) is water. San Juan's main water bodies are San Juan Bay and two natural lagoons, the Condado and San José.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"California gold rush 1848 Brannan work Sacramento San Francisco border\"}",
+      "usage": {
+        "prompt_tokens": 17367,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2637
+      },
+      "seconds": 16.752389125000036,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0505",
+            "score": 34.40550983253077
+          },
+          {
+            "doc_id": "D0340",
+            "score": 27.646146296925856
+          },
+          {
+            "doc_id": "D0270",
+            "score": 20.0565836625829
+          },
+          {
+            "doc_id": "D0135",
+            "score": 18.581374583617624
+          },
+          {
+            "doc_id": "D0548",
+            "score": 11.968898882013864
+          }
+        ],
+        "followups": 5,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0488",
+    "D0365",
+    "D0256"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 3,
+    "followups": 5,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 150817,
+    "experiment_input_tokens": 21088,
+    "completion_tokens": 264,
+    "reasoning_tokens": 86
+  },
+  "elapsed": 180.01650833300005,
+  "status": "timeout",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "6111b44b612ab3d75c167df275a8adadeffe57a9c980ee5bd2d30d6ce8ee64e6",
+  "complete": true,
+  "qid": "4hop1__93316_53706_795904_580996",
+  "parent": "211b193c5ab6a02a92d04942881275b7a018f5529d858cf5cacc7d9d8bc65265",
+  "sha256": "4a97898ecb018e803b7822587590381e5c067c1274b9bd885e5e9e7b0c777902"
+}

@@ -1,0 +1,435 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nova Scotia liquor store Sunday opening hours\"}",
+      "usage": {
+        "prompt_tokens": 2096,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2089
+      },
+      "seconds": 1.207128042000022,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0174",
+            "score": 14.697509448790269
+          },
+          {
+            "doc_id": "D0430",
+            "score": 7.475825346177196
+          },
+          {
+            "doc_id": "D0531",
+            "score": 7.389395557626013
+          },
+          {
+            "doc_id": "D0505",
+            "score": 7.130746906816422
+          },
+          {
+            "doc_id": "D0520",
+            "score": 6.653706646510305
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0531\"}",
+      "usage": {
+        "prompt_tokens": 2242,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2211
+      },
+      "seconds": 1.5350365000000465,
+      "result": {
+        "ok": true,
+        "doc_id": "D0531",
+        "text": "BST begins at 01: 00 GMT on the last Sunday of March and ends at 01: 00 GMT (02: 00 BST) on the last Sunday of October. Since 22 October 1995, the starting and finishing times of daylight saving time across the European Union have been aligned -- for instance Central European Summer Time begins and ends on the same Sundays at exactly the same time (that is, 02: 00 CET, which is 01: 00 GMT). Between 1972 and 1995, BST began and ended at 02: 00 GMT on the third Sunday in March (or second Sunday when Easter fell on the third) and fourth Sunday in October.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0520\"}",
+      "usage": {
+        "prompt_tokens": 2446,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2418
+      },
+      "seconds": 1.2389911250000978,
+      "result": {
+        "ok": true,
+        "doc_id": "D0520",
+        "text": "The 2017 NCAA Women's Division I Basketball Tournament was played from Friday, March 17 to Sunday, April 2, 2017, with the Final Four played at the American Airlines Center in Dallas, Texas on March 31 and April 2. This was the first time that the women's Final Four was played in Dallas and the first time since 2002 that the Final Four games were played on Friday and Sunday, rather than Sunday and Tuesday. South Carolina defeated Mississippi State to win the championship.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nova Scotia liquor sales Sunday 12 noon\"}",
+      "usage": {
+        "prompt_tokens": 2610,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2602
+      },
+      "seconds": 2.0834424160000253,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0531",
+            "score": 7.389395557626013
+          },
+          {
+            "doc_id": "D0520",
+            "score": 6.653706646510305
+          },
+          {
+            "doc_id": "D0525",
+            "score": 6.497239215807467
+          },
+          {
+            "doc_id": "D0174",
+            "score": 6.45506280821666
+          },
+          {
+            "doc_id": "D0109",
+            "score": 6.409239552057382
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0223\"}",
+      "usage": {
+        "prompt_tokens": 2758,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2721
+      },
+      "seconds": 1.4737977920000276,
+      "result": {
+        "ok": true,
+        "doc_id": "D0223",
+        "text": "Sony Music Entertainment Inc. (sometimes known as Sony Music or by the initials, SME) is an American music corporation managed and operated by Sony Corporation of America (SCA), a subsidiary of Japanese conglomerate Sony Corporation. In 1929, the enterprise was first founded as American Record Corporation (ARC) and, in 1938, was renamed Columbia Recording Corporation, following ARC's acquisition by CBS. In 1966, the company was reorganized to become CBS Records. In 1987, Sony Corporation of Japan bought the company, and in 1991, renamed it SME. It is the world's second largest recorded music company, after Universal Music Group.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nova Scotia Liquor Corporation Sunday opening hours 12 noon\"}",
+      "usage": {
+        "prompt_tokens": 2954,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2950
+      },
+      "seconds": 1.3960412910000741,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0174",
+            "score": 14.697509448790269
+          },
+          {
+            "doc_id": "D0223",
+            "score": 10.508819759768254
+          },
+          {
+            "doc_id": "D0430",
+            "score": 7.475825346177196
+          },
+          {
+            "doc_id": "D0531",
+            "score": 7.389395557626013
+          },
+          {
+            "doc_id": "D0520",
+            "score": 6.653706646510305
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nova Scotia Liquor Corporation Sunday opening 12 noon\"}",
+      "usage": {
+        "prompt_tokens": 3105,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3076
+      },
+      "seconds": 1.5119897079999873,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0223",
+            "score": 10.508819759768254
+          },
+          {
+            "doc_id": "D0531",
+            "score": 7.389395557626013
+          },
+          {
+            "doc_id": "D0520",
+            "score": 6.653706646510305
+          },
+          {
+            "doc_id": "D0525",
+            "score": 6.497239215807467
+          },
+          {
+            "doc_id": "D0174",
+            "score": 6.45506280821666
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0525\"}",
+      "usage": {
+        "prompt_tokens": 3255,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3200
+      },
+      "seconds": 1.5784484999999222,
+      "result": {
+        "ok": true,
+        "doc_id": "D0525",
+        "text": "Australia Oceania Austral / South First Sunday October First Sunday April Main article: Daylight saving time in Australia DST used only in Australian Capital Territory, Jervis Bay Territory, New South Wales, Victoria, Tasmania, South Australia and Lord Howe Island.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nova Scotia alcohol sales start Sunday 12 noon\"}",
+      "usage": {
+        "prompt_tokens": 3365,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3323
+      },
+      "seconds": 1.18496308400006,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0430",
+            "score": 10.02651166692588
+          },
+          {
+            "doc_id": "D0436",
+            "score": 8.421713984979872
+          },
+          {
+            "doc_id": "D0531",
+            "score": 7.389395557626013
+          },
+          {
+            "doc_id": "D0520",
+            "score": 6.653706646510305
+          },
+          {
+            "doc_id": "D0525",
+            "score": 6.497239215807467
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0430\"}",
+      "usage": {
+        "prompt_tokens": 3514,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3444
+      },
+      "seconds": 1.5238469999999325,
+      "result": {
+        "ok": true,
+        "doc_id": "D0430",
+        "text": "Alcohol may be sold between the hours of 5am and 1am each day of the week. On New Year's Day, alcohol may be sold until 2 a.m.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nova Scotia alcohol sales 5am 1am\"}",
+      "usage": {
+        "prompt_tokens": 3611,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3528
+      },
+      "seconds": 1.318211916999985,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0430",
+            "score": 26.724964599129876
+          },
+          {
+            "doc_id": "D0436",
+            "score": 8.421713984979872
+          },
+          {
+            "doc_id": "D0314",
+            "score": 5.412158137016318
+          },
+          {
+            "doc_id": "D0536",
+            "score": 4.342111644014903
+          },
+          {
+            "doc_id": "D0518",
+            "score": 3.5812803175892887
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0436\"}",
+      "usage": {
+        "prompt_tokens": 3762,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3646
+      },
+      "seconds": 1.2969090420000384,
+      "result": {
+        "ok": true,
+        "doc_id": "D0436",
+        "text": "Kathmandu has a larger proportion of tea drinkers than coffee drinkers. Tea is widely served but is extremely weak by western standards. It is richer and contains tea leaves boiled with milk, sugar and spices. Alcohol is widely drunk, and there are numerous local variants of alcoholic beverages. Drinking and driving is illegal, and authorities have a zero tolerance policy. Ailaa and thwon (alcohol made from rice) are the alcoholic beverages of Kathmandu, found in all the local bhattis (alcohol serving eateries). Chhyaang, tongba (fermented millet or barley) and rakshi are alcoholic beverages from other parts of Nepal which are found in Kathmandu. However, shops and bars in Kathmandu widely sell western and Nepali beers.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5am\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 3982,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3902
+      },
+      "seconds": 1.6523393749999968,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0531",
+    "D0520",
+    "D0223",
+    "D0525",
+    "D0430",
+    "D0436"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": false,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 39700,
+    "experiment_input_tokens": 39110,
+    "completion_tokens": 220,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 19.028528458999972,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "5am",
+  "compliant": true,
+  "identity": "bc00507816474a11e1733d71ed608a1ea56f04814cd9ee6ba0d14ac52c34ccba",
+  "complete": true,
+  "qid": "4hop1__625463_229349_66759_54221",
+  "parent": "3932ac23089a0049c3c6e7169422a746b5c055cb136062711e63ecab83f0cdb0",
+  "sha256": "c3376bda1b6d469bdcf92d1a7f4b210ffa9e7b40874d83dbf5f8f5972b0bcecd"
+}

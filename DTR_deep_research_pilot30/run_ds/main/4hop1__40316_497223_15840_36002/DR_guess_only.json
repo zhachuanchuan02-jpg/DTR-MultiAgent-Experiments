@@ -1,0 +1,285 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Genesis advantages over 3 letter game system football league game\"}",
+      "usage": {
+        "prompt_tokens": 284,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 337
+      },
+      "seconds": 2.610380583000051,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0377",
+            "score": 20.67855661183732
+          },
+          {
+            "doc_id": "D0048",
+            "score": 17.533307077606143
+          },
+          {
+            "doc_id": "D0125",
+            "score": 15.460717156607865
+          },
+          {
+            "doc_id": "D0070",
+            "score": 13.926517864492299
+          },
+          {
+            "doc_id": "D0378",
+            "score": 12.809420615238272
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0377\"}",
+      "usage": {
+        "prompt_tokens": 433,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 465
+      },
+      "seconds": 1.3339533749999646,
+      "result": {
+        "ok": true,
+        "doc_id": "D0377",
+        "text": "NFL is a 1989 football video game, developed by Atlus and published by LJN exclusively for the Nintendo Entertainment System.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sega Genesis advantages over NES hardware graphics sound\"}",
+      "usage": {
+        "prompt_tokens": 520,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 549
+      },
+      "seconds": 1.319200459000058,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0023",
+            "score": 28.890905233604684
+          },
+          {
+            "doc_id": "D0116",
+            "score": 7.0927138229873545
+          },
+          {
+            "doc_id": "D0450",
+            "score": 5.211047414145847
+          },
+          {
+            "doc_id": "D0198",
+            "score": 4.98804821829786
+          },
+          {
+            "doc_id": "D0044",
+            "score": 4.945387318991996
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0023\"}",
+      "usage": {
+        "prompt_tokens": 670,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 674
+      },
+      "seconds": 1.1986038330001065,
+      "result": {
+        "ok": true,
+        "doc_id": "D0023",
+        "text": "To compete with the popular Family Computer in Japan, NEC Home Electronics launched the PC Engine in 1987, and Sega Enterprises followed suit with the Mega Drive in 1988. The two platforms were later launched in North America in 1989 as the TurboGrafx-16 and the Genesis respectively. Both systems were built on 16-bit architectures and offered improved graphics and sound over the 8-bit NES. However, it took several years for Sega's system to become successful. Nintendo executives were in no rush to design a new system, but they reconsidered when they began to see their dominance in the market slipping.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Genesis 16-bit improved graphics sound NES comparison\"}",
+      "usage": {
+        "prompt_tokens": 859,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 895
+      },
+      "seconds": 1.455152875000067,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0023",
+            "score": 38.487406644480224
+          },
+          {
+            "doc_id": "D0450",
+            "score": 10.422094828291694
+          },
+          {
+            "doc_id": "D0194",
+            "score": 7.365235195114073
+          },
+          {
+            "doc_id": "D0116",
+            "score": 7.0927138229873545
+          },
+          {
+            "doc_id": "D0139",
+            "score": 5.5988921997360155
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Genesis 16-bit architecture improved graphics sound over 8-bit NES\"}",
+      "usage": {
+        "prompt_tokens": 1010,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1020
+      },
+      "seconds": 1.6859962089999954,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0023",
+            "score": 48.81480538869039
+          },
+          {
+            "doc_id": "D0450",
+            "score": 18.567073836382676
+          },
+          {
+            "doc_id": "D0116",
+            "score": 7.0927138229873545
+          },
+          {
+            "doc_id": "D0198",
+            "score": 4.98804821829786
+          },
+          {
+            "doc_id": "D0044",
+            "score": 4.945387318991996
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0450\"}",
+      "usage": {
+        "prompt_tokens": 1164,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1148
+      },
+      "seconds": 1.4800170420000995,
+      "result": {
+        "ok": true,
+        "doc_id": "D0450",
+        "text": "The Nintendo Entertainment System (also abbreviated as NES) is an 8-bit home video game console that was developed and manufactured by Nintendo. It was initially released in Japan as the Family Computer (Japanese: ファミリーコンピュータ, Hepburn: Famirī Konpyūta?) (also known by the portmanteau abbreviation Famicom (ファミコン, Famikon?) and abbreviated as FC) on July 15, 1983, and was later released in North America during 1985, in Europe during 1986, and Australia in 1987. In South Korea, it was known as the Hyundai Comboy (현대 컴보이 Hyeondae Keomboi) and was distributed by SK Hynix which then was known as Hyundai Electronics. It was succeeded by the Super Nintendo Entertainment System.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The Genesis had a 16-bit architecture and offered improved graphics and sound over the 8-bit NES.\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1398,
+        "completion_tokens": 35,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1388
+      },
+      "seconds": 3.6668752909999967,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 0,
+          "rounds": 8
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0377",
+    "D0023",
+    "D0450"
+  ],
+  "counts": {
+    "search": 4,
+    "read_doc": 3,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 6338,
+    "experiment_input_tokens": 6476,
+    "completion_tokens": 161,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 14.781083708000097,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "The Genesis had a 16-bit architecture and offered improved graphics and sound over the 8-bit NES.",
+  "compliant": true,
+  "identity": "e8b810db9f1871329fd16a2c4729f356c5890b0a5e649802c32c2957c23740d9",
+  "complete": true,
+  "qid": "4hop1__40316_497223_15840_36002",
+  "parent": "afdc4ef3db57751c742ec8afb673f41fb629c1fa0b6f9a123fbf7115a6a3d549",
+  "sha256": "d122de82b0424f7d1ba73940caf1c3bed05803022167303a8cf668d3eadf0cdb"
+}

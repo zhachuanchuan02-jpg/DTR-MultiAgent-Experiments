@@ -1,0 +1,393 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Change of Heart performer\"}",
+      "usage": {
+        "prompt_tokens": 15248,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 296
+      },
+      "seconds": 9.736759207999967,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0325",
+            "score": 14.311754355291809
+          },
+          {
+            "doc_id": "D0387",
+            "score": 8.067328205748092
+          },
+          {
+            "doc_id": "D0539",
+            "score": 5.545286279562797
+          },
+          {
+            "doc_id": "D0283",
+            "score": 5.050775760926976
+          },
+          {
+            "doc_id": "D0390",
+            "score": 4.016132879335403
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0325\"}",
+      "usage": {
+        "prompt_tokens": 15388,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 411
+      },
+      "seconds": 9.873975167000026,
+      "result": {
+        "ok": true,
+        "doc_id": "D0325",
+        "text": "Change of Heart is a 1978 album by Eric Carmen. It was his third solo LP, and reached #137 on the \"Billboard\" album chart.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eric Carmen birthplace county\"}",
+      "usage": {
+        "prompt_tokens": 15474,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 494
+      },
+      "seconds": 11.614588625000124,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0345",
+            "score": 11.316536878402772
+          },
+          {
+            "doc_id": "D0461",
+            "score": 6.652200290814318
+          },
+          {
+            "doc_id": "D0166",
+            "score": 5.741329639929991
+          },
+          {
+            "doc_id": "D0516",
+            "score": 5.132046176912318
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0345\"}",
+      "usage": {
+        "prompt_tokens": 15611,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 612
+      },
+      "seconds": 11.324561542000083,
+      "result": {
+        "ok": true,
+        "doc_id": "D0345",
+        "text": "The Definitive Collection is a 1997 greatest hits compilation album of all the singles released by Cleveland, Ohio singer-songwriter Eric Carmen. It features five hits by the Raspberries, a power pop group which he led in the early 1970s. It also contains his versions of two major hits which he wrote for Shaun Cassidy, two popular songs from the movie \"Dirty Dancing\", and his greatest hit, \"All By Myself\".",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cleveland Ohio Cuyahoga County bordering counties\"}",
+      "usage": {
+        "prompt_tokens": 15753,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 778
+      },
+      "seconds": 10.966717375000371,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0329",
+            "score": 13.02310942248791
+          },
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0345",
+            "score": 9.921964380961045
+          },
+          {
+            "doc_id": "D0365",
+            "score": 9.505477492146165
+          },
+          {
+            "doc_id": "D0404",
+            "score": 8.817933352842278
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0329\"}",
+      "usage": {
+        "prompt_tokens": 15894,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 900
+      },
+      "seconds": 10.104400708999947,
+      "result": {
+        "ok": true,
+        "doc_id": "D0329",
+        "text": "Cleveland is a town in the Cleveland Township of Rowan County, North Carolina, United States. The population was 871 at the 2010 census.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0285\"}",
+      "usage": {
+        "prompt_tokens": 15978,
+        "completion_tokens": 54,
+        "reasoning_tokens": 35,
+        "experiment_input_tokens": 987
+      },
+      "seconds": 12.425015375000385,
+      "result": {
+        "ok": true,
+        "doc_id": "D0285",
+        "text": "Kaunas County () is one of ten counties of Lithuania. It is in the centre of the country, and its capital is Kaunas. On 1 July 2010, the county administration was abolished .",
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"Eric Carmen\\\" Raspberries born birthplace\"}",
+      "usage": {
+        "prompt_tokens": 16076,
+        "completion_tokens": 94,
+        "reasoning_tokens": 71,
+        "experiment_input_tokens": 1084
+      },
+      "seconds": 14.822103707999759,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0345",
+            "score": 17.997285632130474
+          },
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0461",
+            "score": 6.652200290814318
+          },
+          {
+            "doc_id": "D0166",
+            "score": 5.741329639929991
+          },
+          {
+            "doc_id": "D0516",
+            "score": 5.132046176912318
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cuyahoga Lorain Medina Summit Geauga Lake County Ohio songwriter\"}",
+      "usage": {
+        "prompt_tokens": 16222,
+        "completion_tokens": 89,
+        "reasoning_tokens": 61,
+        "experiment_input_tokens": 1206
+      },
+      "seconds": 11.745862958000089,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0345",
+            "score": 10.302092111229868
+          },
+          {
+            "doc_id": "D0530",
+            "score": 10.078153461243502
+          },
+          {
+            "doc_id": "D0130",
+            "score": 9.18929185774894
+          },
+          {
+            "doc_id": "D0487",
+            "score": 9.045744214312768
+          },
+          {
+            "doc_id": "D0208",
+            "score": 8.482075519996181
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0530\"}",
+      "usage": {
+        "prompt_tokens": 16367,
+        "completion_tokens": 45,
+        "reasoning_tokens": 26,
+        "experiment_input_tokens": 1333
+      },
+      "seconds": 10.638931333000073,
+      "result": {
+        "ok": true,
+        "doc_id": "D0530",
+        "text": "Silver Lake is a water body located in Carroll County in eastern New Hampshire, United States, in the town of Madison. The village of Silver Lake within Madison lies at the north end of the lake. Water from Silver Lake flows via the West Branch, through the Ossipee Pine Barrens to Ossipee Lake and ultimately to the Saco River in Maine.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0387\"}",
+      "usage": {
+        "prompt_tokens": 16493,
+        "completion_tokens": 34,
+        "reasoning_tokens": 15,
+        "experiment_input_tokens": 1477
+      },
+      "seconds": 12.459382166000069,
+      "result": {
+        "ok": true,
+        "doc_id": "D0387",
+        "text": "Galashiels Baptist Church is located in the town of Galashiels, in the heart of the Scottish Borders. It was founded in 1804 and is affiliated to the Baptist Union of Scotland.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Lorain County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16590,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1574
+      },
+      "seconds": 9.588268292000066,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 4
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0325",
+    "D0345",
+    "D0329",
+    "D0285",
+    "D0530",
+    "D0387"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 6,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 191094,
+    "experiment_input_tokens": 11152,
+    "completion_tokens": 440,
+    "reasoning_tokens": 208
+  },
+  "elapsed": 135.30712175000008,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Lorain County",
+  "compliant": true,
+  "identity": "92cae8f0e4ea50ca3f9021a1de82cbef06c4e97ac91c744f723c6d6fc792ad20",
+  "complete": true,
+  "qid": "4hop1__767417_624859_355213_203322",
+  "parent": null,
+  "sha256": "c0128695f4bf9a4d53b33cc018f075aae6f5eee1c5c7c5d0f941742d8213d26e"
+}

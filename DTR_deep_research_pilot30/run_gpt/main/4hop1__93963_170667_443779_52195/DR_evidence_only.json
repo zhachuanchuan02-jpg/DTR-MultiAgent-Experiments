@@ -1,0 +1,221 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Juanda International Airport Lion Air\"}",
+      "usage": {
+        "prompt_tokens": 16391,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1641
+      },
+      "seconds": 18.558081709000362,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0172",
+            "score": 23.26213182342333
+          },
+          {
+            "doc_id": "D0469",
+            "score": 16.184920120569515
+          },
+          {
+            "doc_id": "D0390",
+            "score": 15.45283795324098
+          },
+          {
+            "doc_id": "D0449",
+            "score": 14.377654973748253
+          },
+          {
+            "doc_id": "D0297",
+            "score": 13.097351694900299
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"East Timor newly declared independent president 1975\"}",
+      "usage": {
+        "prompt_tokens": 16537,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1761
+      },
+      "seconds": 14.431190999999671,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 14.9450639254877
+          },
+          {
+            "doc_id": "D0415",
+            "score": 14.115785426690916
+          },
+          {
+            "doc_id": "D0094",
+            "score": 13.220310424664046
+          },
+          {
+            "doc_id": "D0108",
+            "score": 11.152470326399973
+          },
+          {
+            "doc_id": "D0049",
+            "score": 9.714026839865
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Timor independence restored 2002 Dili president\"}",
+      "usage": {
+        "prompt_tokens": 16675,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1884
+      },
+      "seconds": 16.267571667000084,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0108",
+            "score": 15.00432374932458
+          },
+          {
+            "doc_id": "D0024",
+            "score": 14.964774533035595
+          },
+          {
+            "doc_id": "D0094",
+            "score": 12.133644767939646
+          },
+          {
+            "doc_id": "D0415",
+            "score": 9.755948591893189
+          },
+          {
+            "doc_id": "D0540",
+            "score": 9.278142048473914
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0094\"}",
+      "usage": {
+        "prompt_tokens": 16816,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2007
+      },
+      "seconds": 13.215260124999986,
+      "result": {
+        "ok": true,
+        "doc_id": "D0094",
+        "text": "Johan Henri Eliza Ferrier (12 May 1910 – 4 January 2010) was a Surinamese politician who served as the 1st President of Suriname from 25 November 1975 to 13 August 1980. He was that country's last governor before independence, from 1968 to 1975, and first president after it gained independence from the Netherlands.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0108\"}",
+      "usage": {
+        "prompt_tokens": 16955,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2145
+      },
+      "seconds": 14.614617082999757,
+      "result": {
+        "ok": true,
+        "doc_id": "D0108",
+        "text": "Democratic Republic of Timor - Leste Repúblika Demokrátika Timór Lorosa'e (Tetum) República Democrática de Timor - Leste (Portuguese) Flag Coat of arms Motto: Unidade, Acção, Progresso (Portuguese) Unidade, Asaun, Progresu (Tetum) (English: ``Unity, Action, Progress '') Anthem: Pátria (Portuguese) (English:`` Fatherland'') Capital and largest city Dili 8 ° 20 ′ S 125 ° 20 ′ E ﻿ / ﻿ 8.34 ° S 125.34 ° E ﻿ / - 8.34; 125.34 Coordinates: 8 ° 20 ′ S 125 ° 20 ′ E ﻿ / ﻿ 8.34 ° S 125.34 ° E ﻿ / - 8.34; 125.34 Official languages Tetum Portuguese National languages 15 languages (show) Atauru Baikeno Bekais Bunak Fataluku Galoli Habun Idalaka Kawaimina Kemak Makalero Makasae Makuva Mambai Tokodede Religion (2010) 96.9% Roman Catholic 3.1% other religions Demonym East Timorese Timorese Maubere (informal) Government Unitary semi-presidential constitutional republic President Francisco Guterres Prime Minister Mari Alkatiri Legislature National Parliament Formation Portuguese Timor 16th century Independence declared 28 November 1975 Annexation by Indonesia 17 July 1976 Administered by UNTAET 25 October 1999 Independence restored 20 May 2002 Area Total 15,410 km (5,950 sq mi) (154th) Water (%) negligible Population 2015 census 1,167,242 Density 78 / km (202.0 / sq mi) GDP (PPP) 2017 estimate Total $4.567 billion Per capita $5,479 (148th) GDP (nominal) 2014 estimate Total $2.498 billion Per capita $3,330 HDI (2015) 0.605 medium 133rd Currency United States Dollar (USD) Time zone (UTC + 9) Drives on the left Calling code + 670 ISO 3166 code TL Internet TLD. tl Website timor-leste.gov.tl Fifteen further ``national languages ''are recognised by the Constitution. Centavo coins also used.. tp has been phased out.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Francisco Guterres\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 17522,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2684
+      },
+      "seconds": 24.060424958999647,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0094",
+    "D0108"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 100896,
+    "experiment_input_tokens": 12122,
+    "completion_tokens": 117,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 101.1503736249997,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Francisco Guterres",
+  "compliant": true,
+  "identity": "7a46975fc6eec762dd3aca37cbf028710f177a6bc4793f2eb00e7605ee59cf70",
+  "complete": true,
+  "qid": "4hop1__93963_170667_443779_52195",
+  "parent": "0776bd48d68b022e06abe5fccd4c9b3b7b4f9cdfe4210d2c4211c60690963016",
+  "sha256": "5e5945e95260fa8aea4eaaad227e1a6ee77c0f0854eb6a1762e53d4094e8282f"
+}

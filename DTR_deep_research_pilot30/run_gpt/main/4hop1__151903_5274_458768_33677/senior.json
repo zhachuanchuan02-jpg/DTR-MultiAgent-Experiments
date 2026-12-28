@@ -1,0 +1,393 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lost Trident Sessions\"}",
+      "usage": {
+        "prompt_tokens": 15266,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 315
+      },
+      "seconds": 13.57144579199985,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0294",
+            "score": 14.50459680292805
+          },
+          {
+            "doc_id": "D0414",
+            "score": 8.2561361206882
+          },
+          {
+            "doc_id": "D0013",
+            "score": 5.525258350973827
+          },
+          {
+            "doc_id": "D0188",
+            "score": 5.342953088923092
+          },
+          {
+            "doc_id": "D0301",
+            "score": 5.204976561614581
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0294\"}",
+      "usage": {
+        "prompt_tokens": 15402,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 429
+      },
+      "seconds": 13.264657542000123,
+      "result": {
+        "ok": true,
+        "doc_id": "D0294",
+        "text": "The Lost Trident Sessions is a studio album by jazz fusion group the Mahavishnu Orchestra, released on 21 September 1999 through Sony Music Entertainment. It was originally recorded in June 1973 at Trident Studios but was not released until 26 years later. According to the album's detailed liner notes, in November 1998 Columbia Records producer Bob Belden stumbled upon two quarter-inch tapes in Columbia's Los Angeles vault whilst gathering material for a remastered reissue of the Mahavishnu Orchestra's 1973 album \"Birds of Fire\". The tapes were otherwise unlabelled besides the recording location, but upon further inspection, they were revealed to be the two-track mixes for what would have been the Mahavishnu Orchestra's third studio album at the time.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sony Music Entertainment largest record music group\"}",
+      "usage": {
+        "prompt_tokens": 15616,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 694
+      },
+      "seconds": 14.307868667000093,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0223",
+            "score": 30.222413914496148
+          },
+          {
+            "doc_id": "D0507",
+            "score": 24.333045347984303
+          },
+          {
+            "doc_id": "D0453",
+            "score": 23.78220442025159
+          },
+          {
+            "doc_id": "D0332",
+            "score": 20.4884690063438
+          },
+          {
+            "doc_id": "D0101",
+            "score": 19.544080605329082
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0223\"}",
+      "usage": {
+        "prompt_tokens": 15752,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 818
+      },
+      "seconds": 10.488920500000177,
+      "result": {
+        "ok": true,
+        "doc_id": "D0223",
+        "text": "Sony Music Entertainment Inc. (sometimes known as Sony Music or by the initials, SME) is an American music corporation managed and operated by Sony Corporation of America (SCA), a subsidiary of Japanese conglomerate Sony Corporation. In 1929, the enterprise was first founded as American Record Corporation (ARC) and, in 1938, was renamed Columbia Recording Corporation, following ARC's acquisition by CBS. In 1966, the company was reorganized to become CBS Records. In 1987, Sony Corporation of Japan bought the company, and in 1991, renamed it SME. It is the world's second largest recorded music company, after Universal Music Group.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Universal Music Group headquarters city\"}",
+      "usage": {
+        "prompt_tokens": 15943,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1048
+      },
+      "seconds": 15.750099915999954,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0507",
+            "score": 17.783682411554743
+          },
+          {
+            "doc_id": "D0332",
+            "score": 17.313243865222578
+          },
+          {
+            "doc_id": "D0421",
+            "score": 16.061111688024383
+          },
+          {
+            "doc_id": "D0100",
+            "score": 15.027863751729985
+          },
+          {
+            "doc_id": "D0101",
+            "score": 14.148580277560303
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0507\"}",
+      "usage": {
+        "prompt_tokens": 16081,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1169
+      },
+      "seconds": 16.796075959000063,
+      "result": {
+        "ok": true,
+        "doc_id": "D0507",
+        "text": "MCA Records was an American record label owned by MCA Inc., which later gave way to the larger MCA Music Entertainment Group (now Universal Music Group), which the label was part of until its dissolution in 2003. The label's country division MCA Nashville is a still active imprint of Universal Music Group Nashville.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0332\"}",
+      "usage": {
+        "prompt_tokens": 16196,
+        "completion_tokens": 31,
+        "reasoning_tokens": 12,
+        "experiment_input_tokens": 1307
+      },
+      "seconds": 16.730882874999907,
+      "result": {
+        "ok": true,
+        "doc_id": "D0332",
+        "text": "Miami is a major television production center, and the most important city in the U.S. for Spanish language media. Univisión, Telemundo and UniMÁS have their headquarters in Miami, along with their production studios. The Telemundo Television Studios produces much of the original programming for Telemundo, such as their telenovelas and talk shows. In 2011, 85% of Telemundo's original programming was filmed in Miami. Miami is also a major music recording center, with the Sony Music Latin and Universal Music Latin Entertainment headquarters in the city, along with many other smaller record labels. The city also attracts many artists for music video and film shootings.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"BFC award Santa Monica American bicycle friendly community\"}",
+      "usage": {
+        "prompt_tokens": 16385,
+        "completion_tokens": 39,
+        "reasoning_tokens": 16,
+        "experiment_input_tokens": 1547
+      },
+      "seconds": 12.589448959000038,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0102",
+            "score": 42.303811924173495
+          },
+          {
+            "doc_id": "D0360",
+            "score": 14.469451549377956
+          },
+          {
+            "doc_id": "D0100",
+            "score": 14.118440039621593
+          },
+          {
+            "doc_id": "D0005",
+            "score": 6.9788181867453565
+          },
+          {
+            "doc_id": "D0312",
+            "score": 6.906063949146511
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0102\"}",
+      "usage": {
+        "prompt_tokens": 16528,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1673
+      },
+      "seconds": 18.900872917000015,
+      "result": {
+        "ok": true,
+        "doc_id": "D0102",
+        "text": "Santa Monica has a bike action plan and recently launched a Bicycle sharing system in November 2015. The city is traversed by the Marvin Braude Bike Trail. Santa Monica has received the Bicycle Friendly Community Award (Bronze in 2009, Silver in 2013) by the League of American Bicyclists. Local bicycle advocacy organizations include Santa Monica Spoke, a local chapter of the Los Angeles County Bicycle Coalition. Santa Monica is thought to be one of the leaders for bicycle infrastructure and programming in Los Angeles County.[citation needed]",
+        "remaining": {
+          "search": 2,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Universal Music Group Santa Monica subsidiary\"}",
+      "usage": {
+        "prompt_tokens": 16694,
+        "completion_tokens": 49,
+        "reasoning_tokens": 29,
+        "experiment_input_tokens": 1876
+      },
+      "seconds": 18.965033624999933,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0100",
+            "score": 29.146303791351578
+          },
+          {
+            "doc_id": "D0507",
+            "score": 17.783682411554743
+          },
+          {
+            "doc_id": "D0102",
+            "score": 17.373387819701797
+          },
+          {
+            "doc_id": "D0360",
+            "score": 17.149076438595987
+          },
+          {
+            "doc_id": "D0223",
+            "score": 16.764848072741096
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0100\"}",
+      "usage": {
+        "prompt_tokens": 16835,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1999
+      },
+      "seconds": 11.664214041999912,
+      "result": {
+        "ok": true,
+        "doc_id": "D0100",
+        "text": "The Right Stuff Records is a reissue record label that was part of EMI, which is now owned by Universal Music Group and is based out of Santa Monica, California.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2013\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16920,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2092
+      },
+      "seconds": 9.721202917000028,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 4
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0294",
+    "D0223",
+    "D0507",
+    "D0332",
+    "D0102",
+    "D0100"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 6,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 193618,
+    "experiment_input_tokens": 14967,
+    "completion_tokens": 274,
+    "reasoning_tokens": 57
+  },
+  "elapsed": 172.75857562500005,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "2013",
+  "compliant": true,
+  "identity": "2f3c78a126b33255cc4774343dff93ecfe6a3a25512e5eb5f111632f40b8cf34",
+  "complete": true,
+  "qid": "4hop1__151903_5274_458768_33677",
+  "parent": null,
+  "sha256": "bb3efec4eec2bc13c29c75d4591a1893e6c4174390ca5f2d25eff00a626f32e2"
+}

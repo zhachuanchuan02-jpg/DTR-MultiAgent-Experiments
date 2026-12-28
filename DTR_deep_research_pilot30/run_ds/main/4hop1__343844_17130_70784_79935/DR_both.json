@@ -1,0 +1,435 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Urim country\"}",
+      "usage": {
+        "prompt_tokens": 1152,
+        "completion_tokens": 12,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1356
+      },
+      "seconds": 1.2295991659999572,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 9.82933083264274
+          },
+          {
+            "doc_id": "D0363",
+            "score": 3.5546625310585838
+          },
+          {
+            "doc_id": "D0476",
+            "score": 3.3907421810257845
+          },
+          {
+            "doc_id": "D0336",
+            "score": 3.3453659238706726
+          },
+          {
+            "doc_id": "D0143",
+            "score": 3.3099503022709493
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dhi Qar Governorate\"}",
+      "usage": {
+        "prompt_tokens": 1297,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1468
+      },
+      "seconds": 1.4227346249999755,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 16.811604300404042
+          },
+          {
+            "doc_id": "D0085",
+            "score": 10.393169357293655
+          },
+          {
+            "doc_id": "D0392",
+            "score": 8.693935599802176
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0002",
+            "score": 0.0
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Zarqa Governorate created\"}",
+      "usage": {
+        "prompt_tokens": 1434,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1575
+      },
+      "seconds": 1.4844150409999202,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0085",
+            "score": 20.292556402321196
+          },
+          {
+            "doc_id": "D0392",
+            "score": 15.75204024242561
+          },
+          {
+            "doc_id": "D0062",
+            "score": 5.212379491866411
+          },
+          {
+            "doc_id": "D0083",
+            "score": 5.212379491866411
+          },
+          {
+            "doc_id": "D0009",
+            "score": 5.041731581844431
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0009\"}",
+      "usage": {
+        "prompt_tokens": 1579,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1691
+      },
+      "seconds": 1.603521125000043,
+      "result": {
+        "ok": true,
+        "doc_id": "D0009",
+        "text": "Ur (Sumerian: Urim; Sumerian Cuneiform: 𒋀𒀕𒆠 URIM or 𒋀𒀊𒆠 URIM; Akkadian: Uru; Arabic: أور ‎ ‎) was an important Sumerian city - state in ancient Mesopotamia, located at the site of modern Tell el - Muqayyar (Arabic: تل المقير ‎ ‎) in south Iraq's Dhi Qar Governorate. Although Ur was once a coastal city near the mouth of the Euphrates on the Persian Gulf, the coastline has shifted and the city is now well inland, on the south bank of the Euphrates, 16 kilometres (9.9 mi) from Nasiriyah in modern - day Iraq.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Zarqa Governorate established date\"}",
+      "usage": {
+        "prompt_tokens": 1808,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1884
+      },
+      "seconds": 1.2420754580000448,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0085",
+            "score": 20.292556402321196
+          },
+          {
+            "doc_id": "D0392",
+            "score": 15.75204024242561
+          },
+          {
+            "doc_id": "D0161",
+            "score": 7.439436631440699
+          },
+          {
+            "doc_id": "D0358",
+            "score": 5.308607496420737
+          },
+          {
+            "doc_id": "D0028",
+            "score": 5.2603137038019
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Zarqa Governorate history established 1950s\"}",
+      "usage": {
+        "prompt_tokens": 1954,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2002
+      },
+      "seconds": 1.5152199160000919,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0085",
+            "score": 20.292556402321196
+          },
+          {
+            "doc_id": "D0392",
+            "score": 15.75204024242561
+          },
+          {
+            "doc_id": "D0192",
+            "score": 6.670451404694619
+          },
+          {
+            "doc_id": "D0001",
+            "score": 6.085850506721005
+          },
+          {
+            "doc_id": "D0315",
+            "score": 5.594096421146181
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0085\"}",
+      "usage": {
+        "prompt_tokens": 2104,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2124
+      },
+      "seconds": 1.3981054170000107,
+      "result": {
+        "ok": true,
+        "doc_id": "D0085",
+        "text": "Zarqa Governorate (Arabic \"محافظة الزرقاء\" \"Muħāfazat az-Zarqāʔ\", local dialects \"ez-Zergā\" or \"ez-Zer'a\") is the third largest governorate in Jordan by population. The capital of Zarqa governorate is Zarqa City, which is the largest city in the governorate. It is located east of the Jordanian capital Amman. The second largest city in the governorate is Russeifa.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Zarqa Governorate established 1950 administrative division Jordan\"}",
+      "usage": {
+        "prompt_tokens": 2266,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2277
+      },
+      "seconds": 1.5308732500000133,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0085",
+            "score": 26.043215428899376
+          },
+          {
+            "doc_id": "D0392",
+            "score": 22.042255282323943
+          },
+          {
+            "doc_id": "D0079",
+            "score": 9.559574175794829
+          },
+          {
+            "doc_id": "D0403",
+            "score": 8.872241378777613
+          },
+          {
+            "doc_id": "D0125",
+            "score": 6.100033986513527
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0392\"}",
+      "usage": {
+        "prompt_tokens": 2417,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2405
+      },
+      "seconds": 1.361097917000052,
+      "result": {
+        "ok": true,
+        "doc_id": "D0392",
+        "text": "The Amman Governorate has the largest population of the 12 governorates of Jordan. It borders Zarqa Governorate to the north and north east, the governorates of Balqa and Madaba to the west, Karak and Ma'an governorates to the south. It also shares an international border with Saudi Arabia from the east.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0476\"}",
+      "usage": {
+        "prompt_tokens": 2545,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2539
+      },
+      "seconds": 1.3017754999999624,
+      "result": {
+        "ok": true,
+        "doc_id": "D0476",
+        "text": "Where Dead Voices Gather is a book by Nick Tosches. It is, in part, a biography of Emmett Miller, one of the last minstrel singers. Just as importantly, it depicts Tosches' search for information about Miller, about whom he initially wrote in his book \"Country: The Twisted Roots of Rock and Roll\". It is also a study of minstrelsy and its connection to American folk music, country music, the blues and ultimately, rock and roll. In that way, it is a companion volume to his other books of music journalism, \"Country\" and \"Unsung Heroes of Rock N' Roll\".",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0161\"}",
+      "usage": {
+        "prompt_tokens": 2737,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2747
+      },
+      "seconds": 1.1434199159999707,
+      "result": {
+        "ok": true,
+        "doc_id": "D0161",
+        "text": "The National Car Test (the NCT) was introduced in 2000, since when all cars four years and older must undergo an NCT. The NCT due date is calculated by reference to the date of first registration of the car, with tests due every two years for cars younger than 10 years. Annual Testing was introduced in June 2011 and is now a legal requirement for vehicles that present for their 10th anniversary test and each subsequent test. Vehicles can be inspected up to 90 days in advance of the anniversary of the registration date. The waiting lists have proven to be long, with the 'priority list' taking in excess of a month.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0033\"}",
+      "usage": {
+        "prompt_tokens": 2929,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2972
+      },
+      "seconds": 1.2187970420000056,
+      "result": {
+        "ok": true,
+        "doc_id": "D0033",
+        "text": "The Persian Gulf War was a conflict between Iraq and a coalition force of 34 nations led by the United States. The lead up to the war began with the Iraqi invasion of Kuwait in August 1990 which was met with immediate economic sanctions by the United Nations against Iraq. The coalition commenced hostilities in January 1991, resulting in a decisive victory for the U.S. led coalition forces, which drove Iraqi forces out of Kuwait with minimal coalition deaths. Despite the low death toll, over 180,000 US veterans would later be classified as \"permanently disabled\" according to the US Department of Veterans Affairs (see Gulf War Syndrome). The main battles were aerial and ground combat within Iraq, Kuwait and bordering areas of Saudi Arabia. Land combat did not expand outside of the immediate Iraq/Kuwait/Saudi border region, although the coalition bombed cities and strategic targets across Iraq, and Iraq fired missiles on Israeli and Saudi cities.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1950\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 3176,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3293
+      },
+      "seconds": 1.757979832999922,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0009",
+    "D0085",
+    "D0392",
+    "D0476",
+    "D0161",
+    "D0033"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 27398,
+    "experiment_input_tokens": 28333,
+    "completion_tokens": 204,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 18.234475083000007,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "1950",
+  "compliant": true,
+  "identity": "1294eab6c58adb4e1ab2156953c827221a567eb886969b977eef0b932a78c5cf",
+  "complete": true,
+  "qid": "4hop1__343844_17130_70784_79935",
+  "parent": "1e3afa3c09cb8109b9124aa9dd541ee38255d7e98725b8e746195260fe990083",
+  "sha256": "e343cee1d155bb327797957a997ce31243eb1277e2272e5c3e25640481cc6ec3"
+}

@@ -1,0 +1,495 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Zealand Christians church active Lesotho 12.6%\"}",
+      "usage": {
+        "prompt_tokens": 285,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 326
+      },
+      "seconds": 1.0849559580000232,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0410",
+            "score": 12.565393625569481
+          },
+          {
+            "doc_id": "D0497",
+            "score": 11.714138815419643
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0040",
+            "score": 9.28132388956262
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lesotho church New Zealand Christians percentage\"}",
+      "usage": {
+        "prompt_tokens": 435,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 449
+      },
+      "seconds": 1.2303019159999735,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0497",
+            "score": 11.714138815419643
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0411",
+            "score": 8.62998368875828
+          },
+          {
+            "doc_id": "D0286",
+            "score": 8.314752456305504
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0497\"}",
+      "usage": {
+        "prompt_tokens": 581,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 572
+      },
+      "seconds": 1.2374467910000249,
+      "result": {
+        "ok": true,
+        "doc_id": "D0497",
+        "text": "During the Protestant Reformation, the Church of England (Anglicans) separated from the Roman Catholic Church. There were some Christians who were not content with the achievements of the mainstream Protestant Reformation. There also were Christians who were disappointed that the Church of England had not made corrections of what some considered to be errors and abuses. Of those most critical of the Church's direction, some chose to stay and try to make constructive changes from within the Anglican Church. They became known as \"Puritans\" and are described by Gourley as cousins of the English Separatists. Others decided they must leave the Church because of their dissatisfaction and became known as the Separatists.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lesotho church active New Zealand Anglican\"}",
+      "usage": {
+        "prompt_tokens": 774,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 827
+      },
+      "seconds": 1.326498958000002,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0497",
+            "score": 11.159895057661299
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0040",
+            "score": 9.281323889562618
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0286",
+            "score": 8.314752456305504
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0059\"}",
+      "usage": {
+        "prompt_tokens": 920,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 948
+      },
+      "seconds": 1.292224874999988,
+      "result": {
+        "ok": true,
+        "doc_id": "D0059",
+        "text": "The history of New Zealand dates back at least 700 years to when it was discovered and settled by Polynesians, who developed a distinct Māori culture centred on kinship links and land. The first European explorer to sight New Zealand was Dutch navigator Abel Tasman on 13 December 1642. The Dutch were also the first non-natives to explore and chart New Zealand's coastline. Captain James Cook, who reached New Zealand in October 1769 on the first of his three voyages, was the first European explorer to circumnavigate and map New Zealand. From the late 18th century, the country was regularly visited by explorers and other sailors, missionaries, traders and adventurers. In 1840 the Treaty of Waitangi was signed between the British Crown and various Māori chiefs, bringing New Zealand into the British Empire and giving Māori the same rights as British subjects. There was extensive British settlement throughout the rest of the century and into the early part of the next century. War and the imposition of a European economic and legal system led to most of New Zealand's land passing from Māori to Pākehā (European) ownership, and most Māori subsequently became impoverished.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lesotho Anglican Church New Zealand percentage Christians\"}",
+      "usage": {
+        "prompt_tokens": 1216,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1333
+      },
+      "seconds": 1.2170617500000276,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0497",
+            "score": 17.177489981326087
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0411",
+            "score": 8.62998368875828
+          },
+          {
+            "doc_id": "D0286",
+            "score": 8.314752456305504
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lesotho Anglican Church New Zealand percentage Christians\"}",
+      "usage": {
+        "prompt_tokens": 1363,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1458
+      },
+      "seconds": 1.0061254169999643,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0497",
+            "score": 17.177489981326087
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0411",
+            "score": 8.62998368875828
+          },
+          {
+            "doc_id": "D0286",
+            "score": 8.314752456305504
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0288\"}",
+      "usage": {
+        "prompt_tokens": 1510,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1583
+      },
+      "seconds": 0.9809886670000196,
+      "result": {
+        "ok": true,
+        "doc_id": "D0288",
+        "text": "There was also a strong sentimental link between the former British colony and the United Kingdom, with many seeing Britain as the ``mother country ''or`` Home''. The New Zealand Prime Minister of the time Michael Joseph Savage summed this up at the outbreak of war with a broadcast on 5 September (largely written by the Solicitor - General Henry Cornish) that became a popular cry in New Zealand during the war:",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0411\"}",
+      "usage": {
+        "prompt_tokens": 1654,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1748
+      },
+      "seconds": 1.1240918330000227,
+      "result": {
+        "ok": true,
+        "doc_id": "D0411",
+        "text": "Pentecostalism eventually spawned hundreds of new denominations, including large groups such as the Assemblies of God and the Church of God in Christ, both in the United States and elsewhere. There are over 279 million Pentecostals worldwide, and the movement is growing in many parts of the world, especially the global South. Since the 1960s, Pentecostalism has increasingly gained acceptance from other Christian traditions, and Pentecostal beliefs concerning Spirit baptism and spiritual gifts have been embraced by non-Pentecostal Christians in Protestant and Catholic churches through the Charismatic Movement. Together, Pentecostal and Charismatic Christianity numbers over 500 million adherents.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lesotho church Anglican New Zealand 12.6% Christians\"}",
+      "usage": {
+        "prompt_tokens": 1842,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1997
+      },
+      "seconds": 1.449568083000031,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0497",
+            "score": 17.177489981326087
+          },
+          {
+            "doc_id": "D0410",
+            "score": 12.565393625569481
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0411",
+            "score": 8.62998368875828
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0410\"}",
+      "usage": {
+        "prompt_tokens": 1993,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2120
+      },
+      "seconds": 1.0269980830000236,
+      "result": {
+        "ok": true,
+        "doc_id": "D0410",
+        "text": "Christianity is the predominant religion in New Zealand, although its society is among the most secular in the world. In the 2013 census, 55.0% of the population identified with one or more religions, including 49.0% identifying as Christians. Another 41.9% indicated that they had no religion. The main Christian denominations are, by number of adherents, Roman Catholicism (12.6%), Anglicanism (11.8%), Presbyterianism (8.5%) and \"Christian not further defined\" (i.e. people identifying as Christian but not stating the denomination, 5.5%). The Māori-based Ringatū and Rātana religions (1.4%) are also Christian in origin. Immigration and demographic change in recent decades has contributed to the growth of minority religions, such as Hinduism (2.1%), Buddhism (1.5%), Islam (1.2%) and Sikhism (0.5%). The Auckland Region exhibited the greatest religious diversity.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0040\"}",
+      "usage": {
+        "prompt_tokens": 2254,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2417
+      },
+      "seconds": 1.133201582999959,
+      "result": {
+        "ok": true,
+        "doc_id": "D0040",
+        "text": "In 1937, Popper finally managed to get a position that allowed him to emigrate to New Zealand, where he became lecturer in philosophy at Canterbury University College of the University of New Zealand in Christchurch. It was here that he wrote his influential work The Open Society and its Enemies. In Dunedin he met the Professor of Physiology John Carew Eccles and formed a lifelong friendship with him. In 1946, after the Second World War, he moved to the United Kingdom to become reader in logic and scientific method at the London School of Economics. Three years later, in 1949, he was appointed professor of logic and scientific method at the University of London. Popper was president of the Aristotelian Society from 1958 to 1959. He retired from academic life in 1969, though he remained intellectually active for the rest of his life. In 1985, he returned to Austria so that his wife could have her relatives around her during the last months of her life; she died in November that year. After the Ludwig Boltzmann Gesellschaft failed to establish him as the director of a newly founded branch researching the philosophy of science, he went back again to the United Kingdom in 1986, settling in Kenley, Surrey.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The Puritan movement (Puritans)\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2569,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2813
+      },
+      "seconds": 1.2378045419999921,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The Puritan movement\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2644,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2891
+      },
+      "seconds": 1.5617598339999859,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The Puritan movement\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2715,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2966
+      },
+      "seconds": 1.3576085839999905,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The Puritan movement\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2786,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3040
+      },
+      "seconds": 1.123580000000004,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0497",
+    "D0059",
+    "D0288",
+    "D0411",
+    "D0410",
+    "D0040"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 25541,
+    "experiment_input_tokens": 27488,
+    "completion_tokens": 265,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 19.418080417,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "5bdb321d8d5540f96e91fb23bb091da54f5749197c731aa663570c03f1bf0da9",
+  "complete": true,
+  "qid": "4hop1__159467_725495_49925_267352",
+  "parent": "987424e07a30792fb87bd42acb8fdc35c76ea0346c27a05099fbb4b648f00b5b",
+  "sha256": "06410ba621eb286f769478ac6f10041fa2f6d5342851c0f90691bd1b3a44a99f"
+}

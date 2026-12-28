@@ -1,0 +1,243 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Zealand Christians 12.6%\"}",
+      "usage": {
+        "prompt_tokens": 15258,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 306
+      },
+      "seconds": 16.71085104099984,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0410",
+            "score": 12.565393625569481
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0218",
+            "score": 8.404367675685233
+          },
+          {
+            "doc_id": "D0517",
+            "score": 8.404367675685233
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0410\"}",
+      "usage": {
+        "prompt_tokens": 15398,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 423
+      },
+      "seconds": 13.048523999999816,
+      "result": {
+        "ok": true,
+        "doc_id": "D0410",
+        "text": "Christianity is the predominant religion in New Zealand, although its society is among the most secular in the world. In the 2013 census, 55.0% of the population identified with one or more religions, including 49.0% identifying as Christians. Another 41.9% indicated that they had no religion. The main Christian denominations are, by number of adherents, Roman Catholicism (12.6%), Anglicanism (11.8%), Presbyterianism (8.5%) and \"Christian not further defined\" (i.e. people identifying as Christian but not stating the denomination, 5.5%). The Māori-based Ringatū and Rātana religions (1.4%) are also Christian in origin. Immigration and demographic change in recent decades has contributed to the growth of minority religions, such as Hinduism (2.1%), Buddhism (1.5%), Islam (1.2%) and Sikhism (0.5%). The Auckland Region exhibited the greatest religious diversity.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"wanted to reform the Roman Catholic Church\"}",
+      "usage": {
+        "prompt_tokens": 15656,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 720
+      },
+      "seconds": 10.914689917000032,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0408",
+            "score": 16.410572938614546
+          },
+          {
+            "doc_id": "D0455",
+            "score": 14.27864600723094
+          },
+          {
+            "doc_id": "D0252",
+            "score": 13.64808156014379
+          },
+          {
+            "doc_id": "D0497",
+            "score": 12.63152562839807
+          },
+          {
+            "doc_id": "D0239",
+            "score": 12.206983623203499
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0408\"}",
+      "usage": {
+        "prompt_tokens": 15796,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 841
+      },
+      "seconds": 11.989996915999654,
+      "result": {
+        "ok": true,
+        "doc_id": "D0408",
+        "text": "Nuestra Señora de la Porteria Parish Church (also \"Our Lady of the Gate Parish Church\"), commonly known as Daraga Church, is a Roman Catholic Church in the municipality of Daraga, Albay, Philippines under the jurisdiction of the Roman Catholic Diocese of Legazpi. The church was built by the Franciscans in 1772 under the patronage of the Our Lady of the Gate. Certain church sections were declared as a National Cultural Treasure of the Philippines in 2007.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Catholicism reform Martin Luther married\"}",
+      "usage": {
+        "prompt_tokens": 15945,
+        "completion_tokens": 37,
+        "reasoning_tokens": 16,
+        "experiment_input_tokens": 1020
+      },
+      "seconds": 10.136571625000215,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0239",
+            "score": 13.921947842486528
+          },
+          {
+            "doc_id": "D0180",
+            "score": 13.252697602917328
+          },
+          {
+            "doc_id": "D0176",
+            "score": 12.848317717781068
+          },
+          {
+            "doc_id": "D0155",
+            "score": 10.504658099240103
+          },
+          {
+            "doc_id": "D0111",
+            "score": 6.881682873203701
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0239\"}",
+      "usage": {
+        "prompt_tokens": 16091,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1141
+      },
+      "seconds": 11.13599483300004,
+      "result": {
+        "ok": true,
+        "doc_id": "D0239",
+        "text": "Although there had been significant earlier attempts to reform the Catholic Church before Luther -- such as those of Jan Hus, Peter Waldo, and John Wycliffe -- Martin Luther is widely acknowledged to have started the Reformation with the Ninety - five Theses. Luther began by criticising the sale of indulgences, insisting that the Pope had no authority over purgatory and that the Catholic doctrine of the merits of the saints had no foundation in the Bible. The Protestant Reformation, however, would come to incorporate doctrinal changes such as a complete reliance on Scripture as a source of proper belief (sola scriptura) and the belief that faith in Jesus, and not good works, is the only way to obtain God's pardon for sin (sola fide). The core motivation behind these changes was theological, though many other factors played a part, including the rise of nationalism, the Western Schism that eroded loyalty to the Papacy, the perceived corruption of the Roman Curia, the impact of humanism, and the new learning of the Renaissance that questioned much traditional thought.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Katharina von Bora\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16361,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1498
+      },
+      "seconds": 18.864665457999763,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 0,
+          "rounds": 9
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0410",
+    "D0408",
+    "D0239"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 3,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 110505,
+    "experiment_input_tokens": 5949,
+    "completion_tokens": 147,
+    "reasoning_tokens": 16
+  },
+  "elapsed": 92.80493262500022,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Katharina von Bora",
+  "compliant": true,
+  "identity": "ac731b00ae7e1f3e65a4ed6b6cb6111251392e2ed37ffe6603294866dd36cf12",
+  "complete": true,
+  "qid": "4hop1__159467_725495_49925_349426",
+  "parent": null,
+  "sha256": "0da36c27d703b71c99146d74ea19e107ae5d1056e4d2cab47cf6e4fb4f65263b"
+}

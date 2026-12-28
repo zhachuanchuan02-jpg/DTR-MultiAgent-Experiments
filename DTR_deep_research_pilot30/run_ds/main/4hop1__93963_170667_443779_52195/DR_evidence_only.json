@@ -1,0 +1,435 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Timor Leste Commission Truth Friendship president\"}",
+      "usage": {
+        "prompt_tokens": 986,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1241
+      },
+      "seconds": 1.498384207999834,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 38.51634328748581
+          },
+          {
+            "doc_id": "D0415",
+            "score": 15.531535414284516
+          },
+          {
+            "doc_id": "D0108",
+            "score": 11.36152253677437
+          },
+          {
+            "doc_id": "D0259",
+            "score": 9.465780615418414
+          },
+          {
+            "doc_id": "D0040",
+            "score": 6.151108310992084
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Juanda International Airport Surabaya Indonesia\"}",
+      "usage": {
+        "prompt_tokens": 1132,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1364
+      },
+      "seconds": 1.1080403329999626,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0390",
+            "score": 25.847159260590146
+          },
+          {
+            "doc_id": "D0172",
+            "score": 13.685509921025178
+          },
+          {
+            "doc_id": "D0469",
+            "score": 12.880247495108666
+          },
+          {
+            "doc_id": "D0361",
+            "score": 12.094317898718085
+          },
+          {
+            "doc_id": "D0449",
+            "score": 11.096267286737564
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0024\"}",
+      "usage": {
+        "prompt_tokens": 1279,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1487
+      },
+      "seconds": 1.1216627090000202,
+      "result": {
+        "ok": true,
+        "doc_id": "D0024",
+        "text": "The Indonesia–Timor Leste Commission on Truth and Friendship was a truth commission established jointly by the governments of Indonesia and East Timor in August 2005. The commission was officially created to investigate acts of violence that occurred around the independence referendum held in East Timor in 1999 and sought to find the \"conclusive truth\" behind the events. After holding private hearings and document reviews, the commission handed in the final report on July 15, 2008 to the presidents of both nations, and was fully endorsed by Indonesian President Susilo Bambang Yudhoyono, providing the first acknowledgement by the government of Indonesia of the human rights violations committed by state institutions in Timor. The commission is notable for being the first modern truth commission to be bilateral.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"East Timor president 2005 independence\"}",
+      "usage": {
+        "prompt_tokens": 1492,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1770
+      },
+      "seconds": 1.2039486669998496,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 21.44884337334384
+          },
+          {
+            "doc_id": "D0415",
+            "score": 14.115785426690916
+          },
+          {
+            "doc_id": "D0094",
+            "score": 12.133644767939646
+          },
+          {
+            "doc_id": "D0108",
+            "score": 10.253085011207679
+          },
+          {
+            "doc_id": "D0540",
+            "score": 9.278142048473914
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"East Timor president 2005 Xanana Gusmao\"}",
+      "usage": {
+        "prompt_tokens": 1638,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1890
+      },
+      "seconds": 1.3538175830001364,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 18.297172920240804
+          },
+          {
+            "doc_id": "D0415",
+            "score": 14.115785426690916
+          },
+          {
+            "doc_id": "D0108",
+            "score": 7.79114628876558
+          },
+          {
+            "doc_id": "D0094",
+            "score": 6.125716973954382
+          },
+          {
+            "doc_id": "D0273",
+            "score": 5.231196261959548
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0415\"}",
+      "usage": {
+        "prompt_tokens": 1789,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2010
+      },
+      "seconds": 1.6116166670001348,
+      "result": {
+        "ok": true,
+        "doc_id": "D0415",
+        "text": "United Nations Security Council resolution 1264, adopted unanimously on 15 September 1999, after recalling previous resolutions on East Timor (Timor-Leste), the Council authorised the establishment of the multinational International Force for East Timor (INTERFET) to restore peace and security in the territory, facilitate humanitarian assistance and protect the United Nations Mission in East Timor (UNAMET).",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Timor Leste president 2005 Xanana Gusmao\"}",
+      "usage": {
+        "prompt_tokens": 1924,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2175
+      },
+      "seconds": 1.2308471670000927,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 19.545953800516283
+          },
+          {
+            "doc_id": "D0415",
+            "score": 15.531535414284516
+          },
+          {
+            "doc_id": "D0108",
+            "score": 11.36152253677437
+          },
+          {
+            "doc_id": "D0094",
+            "score": 6.125716973954382
+          },
+          {
+            "doc_id": "D0273",
+            "score": 5.231196261959548
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Xanana Gusmao president East Timor 2002\"}",
+      "usage": {
+        "prompt_tokens": 2077,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2295
+      },
+      "seconds": 1.3457883329999731,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 14.945063925487698
+          },
+          {
+            "doc_id": "D0415",
+            "score": 14.115785426690916
+          },
+          {
+            "doc_id": "D0108",
+            "score": 9.304898907902771
+          },
+          {
+            "doc_id": "D0094",
+            "score": 6.125716973954382
+          },
+          {
+            "doc_id": "D0372",
+            "score": 5.788606714427269
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0108\"}",
+      "usage": {
+        "prompt_tokens": 2228,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2415
+      },
+      "seconds": 1.445209583000178,
+      "result": {
+        "ok": true,
+        "doc_id": "D0108",
+        "text": "Democratic Republic of Timor - Leste Repúblika Demokrátika Timór Lorosa'e (Tetum) República Democrática de Timor - Leste (Portuguese) Flag Coat of arms Motto: Unidade, Acção, Progresso (Portuguese) Unidade, Asaun, Progresu (Tetum) (English: ``Unity, Action, Progress '') Anthem: Pátria (Portuguese) (English:`` Fatherland'') Capital and largest city Dili 8 ° 20 ′ S 125 ° 20 ′ E ﻿ / ﻿ 8.34 ° S 125.34 ° E ﻿ / - 8.34; 125.34 Coordinates: 8 ° 20 ′ S 125 ° 20 ′ E ﻿ / ﻿ 8.34 ° S 125.34 ° E ﻿ / - 8.34; 125.34 Official languages Tetum Portuguese National languages 15 languages (show) Atauru Baikeno Bekais Bunak Fataluku Galoli Habun Idalaka Kawaimina Kemak Makalero Makasae Makuva Mambai Tokodede Religion (2010) 96.9% Roman Catholic 3.1% other religions Demonym East Timorese Timorese Maubere (informal) Government Unitary semi-presidential constitutional republic President Francisco Guterres Prime Minister Mari Alkatiri Legislature National Parliament Formation Portuguese Timor 16th century Independence declared 28 November 1975 Annexation by Indonesia 17 July 1976 Administered by UNTAET 25 October 1999 Independence restored 20 May 2002 Area Total 15,410 km (5,950 sq mi) (154th) Water (%) negligible Population 2015 census 1,167,242 Density 78 / km (202.0 / sq mi) GDP (PPP) 2017 estimate Total $4.567 billion Per capita $5,479 (148th) GDP (nominal) 2014 estimate Total $2.498 billion Per capita $3,330 HDI (2015) 0.605 medium 133rd Currency United States Dollar (USD) Time zone (UTC + 9) Drives on the left Calling code + 670 ISO 3166 code TL Internet TLD. tl Website timor-leste.gov.tl Fifteen further ``national languages ''are recognised by the Constitution. Centavo coins also used.. tp has been phased out.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0094\"}",
+      "usage": {
+        "prompt_tokens": 2806,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2954
+      },
+      "seconds": 1.5684933750001164,
+      "result": {
+        "ok": true,
+        "doc_id": "D0094",
+        "text": "Johan Henri Eliza Ferrier (12 May 1910 – 4 January 2010) was a Surinamese politician who served as the 1st President of Suriname from 25 November 1975 to 13 August 1980. He was that country's last governor before independence, from 1968 to 1975, and first president after it gained independence from the Netherlands.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0172\"}",
+      "usage": {
+        "prompt_tokens": 2947,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3091
+      },
+      "seconds": 1.2381440419999308,
+      "result": {
+        "ok": true,
+        "doc_id": "D0172",
+        "text": "BULLET::::- On 4 March 2006, Lion Air Flight 8987, a McDonnell Douglas MD-82, crashed after landing at Juanda International Airport. Reverse thrust was used during landing, although the left thrust reverser was stated to be out of service. This caused the aircraft to veer to the right and skid off the runway, coming to rest about from the approach end of the runway. There were no fatalities, but the aircraft was badly damaged and later written off.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0372\"}",
+      "usage": {
+        "prompt_tokens": 3110,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3268
+      },
+      "seconds": 2.225382874999923,
+      "result": {
+        "ok": true,
+        "doc_id": "D0372",
+        "text": "The Messenger is a 2002 Novel by Markus Zusak, and winner of the 2003 Children's Book Council of Australia Book of the Year Award.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Xanana Gusmão\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 3203,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3352
+      },
+      "seconds": 1.5039939590001268,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0024",
+    "D0415",
+    "D0108",
+    "D0094",
+    "D0172",
+    "D0372"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 26611,
+    "experiment_input_tokens": 29312,
+    "completion_tokens": 223,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 18.475797875000126,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Xanana Gusmão",
+  "compliant": true,
+  "identity": "fb1443713de51f582f30cc56482bc0fb87d68a7ef96d499b5493cfb33ab057db",
+  "complete": true,
+  "qid": "4hop1__93963_170667_443779_52195",
+  "parent": "9e122a22109f233261df0922078ba1068d1bf24d04412d9bb9607b642030c8e8",
+  "sha256": "5829d690e1faa9ef40954125a9c990b8a360f151c0f4d2cb6bd9286b64e2b67e"
+}

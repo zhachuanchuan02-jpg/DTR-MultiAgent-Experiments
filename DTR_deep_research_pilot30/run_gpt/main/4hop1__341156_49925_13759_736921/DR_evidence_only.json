@@ -1,0 +1,221 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Daraga Church Roman Catholic\"}",
+      "usage": {
+        "prompt_tokens": 15863,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1101
+      },
+      "seconds": 13.844900542000005,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0408",
+            "score": 25.500469890832306
+          },
+          {
+            "doc_id": "D0455",
+            "score": 14.278646007230938
+          },
+          {
+            "doc_id": "D0252",
+            "score": 13.64808156014379
+          },
+          {
+            "doc_id": "D0497",
+            "score": 12.63152562839807
+          },
+          {
+            "doc_id": "D0263",
+            "score": 11.075939638370999
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Martin Luther reform Roman Catholic Church\"}",
+      "usage": {
+        "prompt_tokens": 16000,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1218
+      },
+      "seconds": 16.588444874999823,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0239",
+            "score": 22.64400296534174
+          },
+          {
+            "doc_id": "D0155",
+            "score": 19.089842891561933
+          },
+          {
+            "doc_id": "D0408",
+            "score": 16.410572938614546
+          },
+          {
+            "doc_id": "D0455",
+            "score": 14.27864600723094
+          },
+          {
+            "doc_id": "D0252",
+            "score": 13.64808156014379
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Wittenberg district Saxony-Anhalt\"}",
+      "usage": {
+        "prompt_tokens": 16139,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1340
+      },
+      "seconds": 17.540800167000043,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0128",
+            "score": 31.270970964633605
+          },
+          {
+            "doc_id": "D0343",
+            "score": 5.6200729095568205
+          },
+          {
+            "doc_id": "D0403",
+            "score": 5.421353753072569
+          },
+          {
+            "doc_id": "D0187",
+            "score": 5.420325621267645
+          },
+          {
+            "doc_id": "D0131",
+            "score": 5.279639680029122
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0239\"}",
+      "usage": {
+        "prompt_tokens": 16279,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1458
+      },
+      "seconds": 13.894064249999929,
+      "result": {
+        "ok": true,
+        "doc_id": "D0239",
+        "text": "Although there had been significant earlier attempts to reform the Catholic Church before Luther -- such as those of Jan Hus, Peter Waldo, and John Wycliffe -- Martin Luther is widely acknowledged to have started the Reformation with the Ninety - five Theses. Luther began by criticising the sale of indulgences, insisting that the Pope had no authority over purgatory and that the Catholic doctrine of the merits of the saints had no foundation in the Bible. The Protestant Reformation, however, would come to incorporate doctrinal changes such as a complete reliance on Scripture as a source of proper belief (sola scriptura) and the belief that faith in Jesus, and not good works, is the only way to obtain God's pardon for sin (sola fide). The core motivation behind these changes was theological, though many other factors played a part, including the rise of nationalism, the Western Schism that eroded loyalty to the Papacy, the perceived corruption of the Roman Curia, the impact of humanism, and the new learning of the Renaissance that questioned much traditional thought.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0128\"}",
+      "usage": {
+        "prompt_tokens": 16549,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1815
+      },
+      "seconds": 17.286833125000157,
+      "result": {
+        "ok": true,
+        "doc_id": "D0128",
+        "text": "Wittenberg is a district () in the east of Saxony-Anhalt, Germany. Neighboring districts are (from west clockwise) Anhalt-Bitterfeld, the district-free city of Dessau-Roßlau, the districts of Potsdam-Mittelmark, Teltow-Fläming and Elbe-Elster in Brandenburg, and the district of Nordsachsen in the Free State of Saxony.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Saxony-Anhalt\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16683,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1954
+      },
+      "seconds": 19.41793154199968,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0239",
+    "D0128"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 97513,
+    "experiment_input_tokens": 8886,
+    "completion_tokens": 110,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 98.57550112500007,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Saxony-Anhalt",
+  "compliant": true,
+  "identity": "2024e0d32acfaca1278109b72ad5f088f8f3b68bdd5c4c2f261e703567e97d26",
+  "complete": true,
+  "qid": "4hop1__341156_49925_13759_736921",
+  "parent": "e83fa12287df6ac07ead2a915d381e303774a6abb437b6421729dcef4f16ce09",
+  "sha256": "3a533070bdb7c9e14847c4771853a9cf3ac020295cd4f733e268ee71148af9e8"
+}

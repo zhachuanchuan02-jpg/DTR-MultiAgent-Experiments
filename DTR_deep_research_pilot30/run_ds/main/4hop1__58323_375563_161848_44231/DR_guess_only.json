@@ -1,0 +1,393 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Book Thief writer citizenship\"}",
+      "usage": {
+        "prompt_tokens": 278,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 320
+      },
+      "seconds": 1.2732518750000281,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0491",
+            "score": 14.595115648019693
+          },
+          {
+            "doc_id": "D0036",
+            "score": 11.499959000992344
+          },
+          {
+            "doc_id": "D0547",
+            "score": 9.804496433732723
+          },
+          {
+            "doc_id": "D0144",
+            "score": 9.398632897603528
+          },
+          {
+            "doc_id": "D0478",
+            "score": 7.344937631269084
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Markus Zusak citizenship\"}",
+      "usage": {
+        "prompt_tokens": 422,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 438
+      },
+      "seconds": 1.0543976669999893,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0372",
+            "score": 15.129809453929091
+          },
+          {
+            "doc_id": "D0036",
+            "score": 9.41084956856428
+          },
+          {
+            "doc_id": "D0144",
+            "score": 9.398632897603528
+          },
+          {
+            "doc_id": "D0547",
+            "score": 7.606743168710905
+          },
+          {
+            "doc_id": "D0106",
+            "score": 6.815932217170094
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0372\"}",
+      "usage": {
+        "prompt_tokens": 567,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 553
+      },
+      "seconds": 1.3047413750000487,
+      "result": {
+        "ok": true,
+        "doc_id": "D0372",
+        "text": "The Messenger is a 2002 Novel by Markus Zusak, and winner of the 2003 Children's Book Council of Australia Book of the Year Award.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Markus Zusak Australian author\"}",
+      "usage": {
+        "prompt_tokens": 660,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 638
+      },
+      "seconds": 1.1466485409999905,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0372",
+            "score": 15.129809453929091
+          },
+          {
+            "doc_id": "D0036",
+            "score": 9.41084956856428
+          },
+          {
+            "doc_id": "D0156",
+            "score": 7.63162429235718
+          },
+          {
+            "doc_id": "D0547",
+            "score": 7.606743168710905
+          },
+          {
+            "doc_id": "D0015",
+            "score": 5.759571707416476
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0036\"}",
+      "usage": {
+        "prompt_tokens": 806,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 755
+      },
+      "seconds": 1.4112103330000991,
+      "result": {
+        "ok": true,
+        "doc_id": "D0036",
+        "text": "The Book Thief is a 2013 World War II war drama film directed by Brian Percival and starring Geoffrey Rush, Emily Watson, and Sophie Nélisse. The film is based on the 2005 novel The Book Thief by Markus Zusak and adapted by Michael Petroni. The film is about a young girl living with her adoptive German family during the Nazi era. Taught to read by her kind - hearted foster father, the girl begins ``borrowing ''books and sharing them with the Jewish refugee being sheltered by her foster parents in their home. The film features a musical score by Oscar - winning composer John Williams.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Australia prime minister World War II\"}",
+      "usage": {
+        "prompt_tokens": 996,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 971
+      },
+      "seconds": 1.3660101250000025,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0366",
+            "score": 17.987749807145843
+          },
+          {
+            "doc_id": "D0288",
+            "score": 15.509480980315123
+          },
+          {
+            "doc_id": "D0524",
+            "score": 12.534325522685945
+          },
+          {
+            "doc_id": "D0036",
+            "score": 10.591319217795213
+          },
+          {
+            "doc_id": "D0311",
+            "score": 10.487551591469513
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0366\"}",
+      "usage": {
+        "prompt_tokens": 1141,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1092
+      },
+      "seconds": 1.0447310419999667,
+      "result": {
+        "ok": true,
+        "doc_id": "D0366",
+        "text": "The choice of whether to use daylight saving time (DST) in Australia is a matter for the individual states and territories. However, during World War I and World War II all states and territories had daylight saving. In 1968 Tasmania became the first state since the war to practise daylight saving. In 1971, New South Wales, Victoria, Queensland, South Australia, and the Australian Capital Territory followed Tasmania by observing daylight saving. Western Australia and the Northern Territory did not. Queensland abandoned daylight saving time in 1972. Queensland and Western Australia have observed daylight saving over the past 40 years from time to time on trial bases.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"John Curtin prime minister Australia 1941\"}",
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1332
+      },
+      "seconds": 1.3999910830000317,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0540",
+            "score": 13.278874377065627
+          },
+          {
+            "doc_id": "D0524",
+            "score": 12.534325522685945
+          },
+          {
+            "doc_id": "D0288",
+            "score": 10.232827355487
+          },
+          {
+            "doc_id": "D0049",
+            "score": 9.732340911858161
+          },
+          {
+            "doc_id": "D0527",
+            "score": 8.058713145936059
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0540\"}",
+      "usage": {
+        "prompt_tokens": 1476,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1452
+      },
+      "seconds": 2.0607587079999803,
+      "result": {
+        "ok": true,
+        "doc_id": "D0540",
+        "text": "He left his country on a French steamer in 1911 and traveled extensively around the world participating actively in the Communist International before returning to Vietnam in 1941. He then organized and led the Viet Minh to fight for Vietnamese Independence. He became more popular for his declaration of Vietnam independence from France, which paraphrased a part of the U.S declaration of independence that says ``All men are created equal... ''Since 1945, he became a prime minister and president of the Democratic Republic of Vietnam (North Vietnam). In the late 1950s, Ho Chi Minh organized another communist guerrilla movement widely known as Viet Cong in South Vietnam.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0524\"}",
+      "usage": {
+        "prompt_tokens": 1666,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1692
+      },
+      "seconds": 1.4055406249999578,
+      "result": {
+        "ok": true,
+        "doc_id": "D0524",
+        "text": "The 120th and current Governor is the Canadian Mark Carney, appointed in 2013. He is the first non-Briton to be appointed to the post, but made a commitment to the Prime Minister to take up British citizenship.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0288\"}",
+      "usage": {
+        "prompt_tokens": 1775,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1799
+      },
+      "seconds": 1.4374915839999858,
+      "result": {
+        "ok": true,
+        "doc_id": "D0288",
+        "text": "There was also a strong sentimental link between the former British colony and the United Kingdom, with many seeing Britain as the ``mother country ''or`` Home''. The New Zealand Prime Minister of the time Michael Joseph Savage summed this up at the outbreak of war with a broadcast on 5 September (largely written by the Solicitor - General Henry Cornish) that became a popular cry in New Zealand during the war:",
+        "remaining": {
+          "search": 1,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"John Curtin\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1919,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1965
+      },
+      "seconds": 1.5485272500000065,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 4
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0372",
+    "D0036",
+    "D0366",
+    "D0540",
+    "D0524",
+    "D0288"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 13035,
+    "experiment_input_tokens": 13007,
+    "completion_tokens": 185,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 16.469298624999965,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "John Curtin",
+  "compliant": true,
+  "identity": "1b04ab53416e7bfb30d97150c3e67c0b6b0e0b61c094f0bab84db2c952d36655",
+  "complete": true,
+  "qid": "4hop1__58323_375563_161848_44231",
+  "parent": "84f22efce19e9cf2e733d66f5df64c7b909e4f785bb86686762ba73a2e40c2d4",
+  "sha256": "75913cb8021482def6a17c9dc84f27b6512f6082a7f4ad6c5d1c07068b3ec0e6"
+}

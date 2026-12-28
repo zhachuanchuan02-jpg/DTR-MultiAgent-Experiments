@@ -1,0 +1,435 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"expelled French Jews relocated\"}",
+      "usage": {
+        "prompt_tokens": 1308,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1681
+      },
+      "seconds": 1.298452750000024,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0389",
+            "score": 15.015782586902267
+          },
+          {
+            "doc_id": "D0076",
+            "score": 13.309188819315489
+          },
+          {
+            "doc_id": "D0240",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0479",
+            "score": 10.773899495301734
+          },
+          {
+            "doc_id": "D0357",
+            "score": 10.66510545078659
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Marie Antoinette mother citizenship Austria\"}",
+      "usage": {
+        "prompt_tokens": 1451,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1799
+      },
+      "seconds": 1.3519252909998158,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0474",
+            "score": 19.187469890064058
+          },
+          {
+            "doc_id": "D0093",
+            "score": 17.765354279533483
+          },
+          {
+            "doc_id": "D0089",
+            "score": 14.451450731120199
+          },
+          {
+            "doc_id": "D0055",
+            "score": 12.31645527978884
+          },
+          {
+            "doc_id": "D0181",
+            "score": 11.962583325758008
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0240\"}",
+      "usage": {
+        "prompt_tokens": 1597,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1921
+      },
+      "seconds": 1.432807333000028,
+      "result": {
+        "ok": true,
+        "doc_id": "D0240",
+        "text": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some were allowed back into France, most were not, and many Jews emigrated eastwards, settling in Poland and Hungary. The Jews were expelled from Spain in 1492, and dispersed to Turkey, France, Italy, and Holland. The rise of banking in Italy during the 13th century continued throughout the 14th century, fuelled partly by the increasing warfare of the period and the needs of the papacy to move money between kingdoms. Many banking firms loaned money to royalty, at great risk, as some were bankrupted when kings defaulted on their loans.[AE]",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Poland Lithuania between\"}",
+      "usage": {
+        "prompt_tokens": 1795,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2149
+      },
+      "seconds": 1.5697163750000982,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0230",
+            "score": 12.343160618336809
+          },
+          {
+            "doc_id": "D0053",
+            "score": 9.691181715105861
+          },
+          {
+            "doc_id": "D0231",
+            "score": 9.59702235030532
+          },
+          {
+            "doc_id": "D0363",
+            "score": 7.544546877933299
+          },
+          {
+            "doc_id": "D0494",
+            "score": 6.357964406557652
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"expelled Jews settled Poland Hungary Lithuania\"}",
+      "usage": {
+        "prompt_tokens": 1938,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2264
+      },
+      "seconds": 2.2105965410000863,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0240",
+            "score": 19.813741219056116
+          },
+          {
+            "doc_id": "D0354",
+            "score": 17.120568660200266
+          },
+          {
+            "doc_id": "D0479",
+            "score": 16.60795957199816
+          },
+          {
+            "doc_id": "D0230",
+            "score": 12.343160618336809
+          },
+          {
+            "doc_id": "D0389",
+            "score": 10.879086665257898
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0389\"}",
+      "usage": {
+        "prompt_tokens": 2084,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2387
+      },
+      "seconds": 1.2750245420002102,
+      "result": {
+        "ok": true,
+        "doc_id": "D0389",
+        "text": "By the Middle Ages, large numbers of Jews lived in the Holy Roman Empire and had assimilated into German culture, including many Jews who had previously assimilated into French culture and had spoken a mixed Judeo-French language. Upon assimilating into German culture, the Jewish German peoples incorporated major parts of the German language and elements of other European languages into a mixed language known as Yiddish. However tolerance and assimilation of Jews in German society suddenly ended during the Crusades with many Jews being forcefully expelled from Germany and Western Yiddish disappeared as a language in Germany over the centuries, with German Jewish people fully adopting the German language.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Poland Hungary Lithuania between expelled Jews\"}",
+      "usage": {
+        "prompt_tokens": 2269,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2639
+      },
+      "seconds": 1.4282796669999698,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0240",
+            "score": 19.813741219056112
+          },
+          {
+            "doc_id": "D0354",
+            "score": 17.120568660200266
+          },
+          {
+            "doc_id": "D0230",
+            "score": 12.343160618336809
+          },
+          {
+            "doc_id": "D0389",
+            "score": 10.879086665257898
+          },
+          {
+            "doc_id": "D0479",
+            "score": 10.773899495301734
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0354\"}",
+      "usage": {
+        "prompt_tokens": 2415,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2761
+      },
+      "seconds": 1.1928780000000643,
+      "result": {
+        "ok": true,
+        "doc_id": "D0354",
+        "text": "A 2006 study found Ashkenazi Jews to be a clear, homogeneous genetic subgroup. Strikingly, regardless of the place of origin, Ashkenazi Jews can be grouped in the same genetic cohort – that is, regardless of whether an Ashkenazi Jew's ancestors came from Poland, Russia, Hungary, Lithuania, or any other place with a historical Jewish population, they belong to the same ethnic group. The research demonstrates the endogamy of the Jewish population in Europe and lends further credence to the idea of Ashkenazi Jews as an ethnic group. Moreover, though intermarriage among Jews of Ashkenazi descent has become increasingly common, many Haredi Jews, particularly members of Hasidic or Hareidi sects, continue to marry exclusively fellow Ashkenazi Jews. This trend keeps Ashkenazi genes prevalent and also helps researchers further study the genes of Ashkenazi Jews with relative ease. It is noteworthy that these Haredi Jews often have extremely large families.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Maria Theresa Austria Archduchess citizenship\"}",
+      "usage": {
+        "prompt_tokens": 2675,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3083
+      },
+      "seconds": 1.4048333329999423,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0093",
+            "score": 18.262196022591613
+          },
+          {
+            "doc_id": "D0331",
+            "score": 15.448157960161277
+          },
+          {
+            "doc_id": "D0144",
+            "score": 9.398632897603528
+          },
+          {
+            "doc_id": "D0106",
+            "score": 6.815932217170094
+          },
+          {
+            "doc_id": "D0524",
+            "score": 6.785378425240478
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0230\"}",
+      "usage": {
+        "prompt_tokens": 2821,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3205
+      },
+      "seconds": 2.737557582999898,
+      "result": {
+        "ok": true,
+        "doc_id": "D0230",
+        "text": "Szelment is a settlement in the administrative district of Gmina Szypliszki, within Suwałki County, Podlaskie Voivodeship, in north-eastern Poland, close to the border with Lithuania. Szelment is located 15 km north of Suwałki. It is also home to a 1000m cable car line, the second-longest in Poland. It is located 6.0 km from the nearest city in Lithuania, Salaperaugis.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0093\"}",
+      "usage": {
+        "prompt_tokens": 2985,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3358
+      },
+      "seconds": 1.5639308330000858,
+      "result": {
+        "ok": true,
+        "doc_id": "D0093",
+        "text": "He was born in Liège, Belgium, to Antoine, comte de Mercy-Argenteau, and entered the diplomatic service of Austria in Paris in the train of Reichsfürst Kaunitz. He became Austrian minister in Turin at the court of King Charles Emmanuel III of Sardinia, in St. Petersburg at the court of Catherine the Great, and then Paris at the court of King Louis XV of France in 1766. In Paris, his first work was to strengthen the alliance between France and Austria, which was cemented in 1770 by the marriage of the dauphin, afterwards Louis XVI, with Archduchess Maria Antonia of Austria, youngest daughter of Empress Maria Theresa, afterwards known as Queen Marie Antoinette. When Louis and Marie Antoinette ascended the throne of France in 1774, Mercy-Argenteau became one of the most powerful personages at the French court due to his influence over Marie-Antoinette, which made her unpopular with the French nobility and French people. He was in Paris during the turbulent years that led up to the French Revolution, and gave powerful aid to the finance ministers Loménie de Brienne and Necker. In 1792, he became governor-general of the Austrian Netherlands, which had just been reduced to obedience by Austria. There, his ability and experience made him a very successful ruler. Although at first in favor of moderate courses, Mercy-Argenteau supported the action of Austria in making war upon its former ally after the outbreak of the French Revolution, and in July 1794, he was appointed Austrian ambassador to Britain, but he died a few days after his arrival in London.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0479\"}",
+      "usage": {
+        "prompt_tokens": 3384,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3854
+      },
+      "seconds": 2.469919208000192,
+      "result": {
+        "ok": true,
+        "doc_id": "D0479",
+        "text": "Since the existence of the earliest Jewish diaspora, many Jews have aspired to return to \"Zion\" and the \"Land of Israel\", though the amount of effort that should be spent towards such an aim was a matter of dispute. The hopes and yearnings of Jews living in exile are an important theme of the Jewish belief system. After the Jews were expelled from Spain in 1492, some communities settled in Palestine. During the 16th century, Jewish communities struck roots in the Four Holy Cities—Jerusalem, Tiberias, Hebron, and Safed—and in 1697, Rabbi Yehuda Hachasid led a group of 1,500 Jews to Jerusalem. In the second half of the 18th century, Eastern European opponents of Hasidism, known as the Perushim, settled in Palestine.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Poland\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 3614,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4109
+      },
+      "seconds": 2.530063833999975,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0240",
+    "D0389",
+    "D0354",
+    "D0230",
+    "D0093",
+    "D0479"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 30336,
+    "experiment_input_tokens": 35210,
+    "completion_tokens": 196,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 22.489054208000198,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Poland",
+  "compliant": true,
+  "identity": "5933b16fc3fe8c4279657c2b53c18e1b41589513ad86cf151ccf231dae008d5d",
+  "complete": true,
+  "qid": "4hop1__370129_621192_10659_59955",
+  "parent": "e1d66a32a17522f49e5a12c3c60179d04a97363107912215875d3308c8dddd9b",
+  "sha256": "5ee6a0f7caa7f5cd3b6bfa6baa48de769328cdba2188adbe59ac59a31b7ecc59"
+}

@@ -1,0 +1,327 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"MVP awards competition league titles\"}",
+      "usage": {
+        "prompt_tokens": 1019,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1248
+      },
+      "seconds": 1.4909903749999671,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0110",
+            "score": 17.58747746630528
+          },
+          {
+            "doc_id": "D0253",
+            "score": 17.01021073217236
+          },
+          {
+            "doc_id": "D0542",
+            "score": 14.747890285391213
+          },
+          {
+            "doc_id": "D0465",
+            "score": 13.022443538665057
+          },
+          {
+            "doc_id": "D0402",
+            "score": 9.82461169527281
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series titles most championships MLB team\"}",
+      "usage": {
+        "prompt_tokens": 1162,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1367
+      },
+      "seconds": 1.012281167000026,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0253",
+            "score": 12.894398198281987
+          },
+          {
+            "doc_id": "D0067",
+            "score": 12.60061793518257
+          },
+          {
+            "doc_id": "D0110",
+            "score": 12.213207873509772
+          },
+          {
+            "doc_id": "D0125",
+            "score": 11.79298640908613
+          },
+          {
+            "doc_id": "D0428",
+            "score": 11.150088397106273
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dodgers World Series titles most championships franchise\"}",
+      "usage": {
+        "prompt_tokens": 1308,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1490
+      },
+      "seconds": 1.57082862499999,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0110",
+            "score": 20.51325097669095
+          },
+          {
+            "doc_id": "D0253",
+            "score": 19.82375149255415
+          },
+          {
+            "doc_id": "D0067",
+            "score": 12.41315989590062
+          },
+          {
+            "doc_id": "D0218",
+            "score": 10.694321516759086
+          },
+          {
+            "doc_id": "D0517",
+            "score": 10.694321516759086
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0253\"}",
+      "usage": {
+        "prompt_tokens": 1456,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1615
+      },
+      "seconds": 0.8397773330000291,
+      "result": {
+        "ok": true,
+        "doc_id": "D0253",
+        "text": "The Dodgers as a franchise have won six World Series titles and 22 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 18 Rookie of the Year Award winners, twice as many as the next closest team, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Opening Day Major League Baseball season start date\"}",
+      "usage": {
+        "prompt_tokens": 1623,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1797
+      },
+      "seconds": 1.3694938330000355,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0391",
+            "score": 29.161223108921966
+          },
+          {
+            "doc_id": "D0070",
+            "score": 24.77899955052756
+          },
+          {
+            "doc_id": "D0274",
+            "score": 22.73215283614005
+          },
+          {
+            "doc_id": "D0165",
+            "score": 15.824554054616087
+          },
+          {
+            "doc_id": "D0008",
+            "score": 13.950326555214488
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dodgers Opening Day 2025 date\"}",
+      "usage": {
+        "prompt_tokens": 1770,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1921
+      },
+      "seconds": 1.1236743750000073,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0391",
+            "score": 13.026308167518202
+          },
+          {
+            "doc_id": "D0358",
+            "score": 9.221646283677657
+          },
+          {
+            "doc_id": "D0070",
+            "score": 9.11311801352811
+          },
+          {
+            "doc_id": "D0161",
+            "score": 7.439436631440699
+          },
+          {
+            "doc_id": "D0110",
+            "score": 7.1031317695258265
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0391\"}",
+      "usage": {
+        "prompt_tokens": 1919,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2038
+      },
+      "seconds": 1.2093930409999984,
+      "result": {
+        "ok": true,
+        "doc_id": "D0391",
+        "text": "Opening Day is the day on which professional baseball leagues begin their regular season. For Major League Baseball and most of the minor leagues, this day typically falls during the first week of April.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0274\"}",
+      "usage": {
+        "prompt_tokens": 2016,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2143
+      },
+      "seconds": 1.2947738750000326,
+      "result": {
+        "ok": true,
+        "doc_id": "D0274",
+        "text": "Major League Baseball had most of its teams open the 2011 season on a Thursday (March 31) or Friday (April 1) rather than the traditional Monday, in order to prevent the World Series from extending into November. Similarly, most teams opened the 2012 season on Thursday (April 5) or Friday (April 6). However, subsequent seasons through 2017 returned to Monday openers for most teams. For the 2018 season, all 30 teams were scheduled to open the season on Thursday, March 29 (the earliest domestic start for a regular season in MLB history, and the first time since 1968 that all major league teams were scheduled to start the season on the same day, although two games were subsequently rained out and postponed to Friday, March 30).",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The first week of April\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2241,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2400
+      },
+      "seconds": 1.2973774999999819,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 0,
+          "rounds": 7
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0253",
+    "D0391",
+    "D0274"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 3,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 14514,
+    "experiment_input_tokens": 16019,
+    "completion_tokens": 146,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 11.22055170799996,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "The first week of April",
+  "compliant": true,
+  "identity": "fbe27d434ea3b32e44399d0c29f3bfc095834f82c348ecaa20b58b947f86040f",
+  "complete": true,
+  "qid": "4hop1__88342_49853_128008_92225",
+  "parent": "4511285a30f266d5ab88eaaea57be3511fce35e3272634d05e741b28c8829d56",
+  "sha256": "7e332646fa67b7ccd329232bedbf274b900f90dca5527ceaea9e5068cafafe75"
+}

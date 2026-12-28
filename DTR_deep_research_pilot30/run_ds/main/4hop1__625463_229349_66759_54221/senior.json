@@ -1,0 +1,495 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century filmed state\"}",
+      "usage": {
+        "prompt_tokens": 273,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 316
+      },
+      "seconds": 1.5656791669999848,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0097",
+            "score": 7.471478986300316
+          },
+          {
+            "doc_id": "D0132",
+            "score": 7.410876406447912
+          },
+          {
+            "doc_id": "D0419",
+            "score": 6.353589497860915
+          },
+          {
+            "doc_id": "D0396",
+            "score": 6.156418529617991
+          },
+          {
+            "doc_id": "D0451",
+            "score": 5.845246859663392
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century filmed in state\"}",
+      "usage": {
+        "prompt_tokens": 417,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 433
+      },
+      "seconds": 1.1959718329999305,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0097",
+            "score": 7.471478986300316
+          },
+          {
+            "doc_id": "D0132",
+            "score": 7.410876406447912
+          },
+          {
+            "doc_id": "D0419",
+            "score": 6.353589497860915
+          },
+          {
+            "doc_id": "D0396",
+            "score": 6.156418529617991
+          },
+          {
+            "doc_id": "D0451",
+            "score": 5.845246859663392
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0097\"}",
+      "usage": {
+        "prompt_tokens": 563,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 552
+      },
+      "seconds": 1.2305301669999835,
+      "result": {
+        "ok": true,
+        "doc_id": "D0097",
+        "text": "A very powerful blizzard hits the fictional small town of Little Tall Island (also the setting of King's novel Dolores Claiborne) off the coast of Maine. The storm is so powerful that all access off the island is blocked, and no one is able to leave the island until the storm is over. While trying to deal with the storm, tragedy strikes when one of the town's residents is brutally murdered by André Linoge (Colm Feore), a menacing stranger who appears to know the town members' darkest secrets, and who gives no hint of his motives other than the cryptic statement ``Give me what I want, and I'll go away. ''",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century filming location Nova Scotia\"}",
+      "usage": {
+        "prompt_tokens": 758,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 774
+      },
+      "seconds": 1.5481596669999362,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0132",
+            "score": 11.43474188732138
+          },
+          {
+            "doc_id": "D0396",
+            "score": 10.694389082766815
+          },
+          {
+            "doc_id": "D0097",
+            "score": 7.471478986300316
+          },
+          {
+            "doc_id": "D0014",
+            "score": 6.284174989978831
+          },
+          {
+            "doc_id": "D0451",
+            "score": 5.845246859663392
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0132\"}",
+      "usage": {
+        "prompt_tokens": 905,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 897
+      },
+      "seconds": 1.7860287910000352,
+      "result": {
+        "ok": true,
+        "doc_id": "D0132",
+        "text": "An Atlantic hurricane or tropical storm is a tropical cyclone that forms in the Atlantic Ocean, usually in the summer or fall. A hurricane differs from a cyclone or typhoon only on the basis of location. A hurricane is a storm that occurs in the Atlantic Ocean and northeastern Pacific Ocean, a typhoon occurs in the northwestern Pacific Ocean, and a cyclone occurs in the south Pacific or Indian Ocean.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century miniseries filming location\"}",
+      "usage": {
+        "prompt_tokens": 1043,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1060
+      },
+      "seconds": 1.7878461249999873,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0132",
+            "score": 11.43474188732138
+          },
+          {
+            "doc_id": "D0396",
+            "score": 10.694389082766815
+          },
+          {
+            "doc_id": "D0097",
+            "score": 7.471478986300316
+          },
+          {
+            "doc_id": "D0014",
+            "score": 6.284174989978831
+          },
+          {
+            "doc_id": "D0451",
+            "score": 5.845246859663392
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nova Scotia alcohol sales start time\"}",
+      "usage": {
+        "prompt_tokens": 1191,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1183
+      },
+      "seconds": 1.0479054590000487,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0430",
+            "score": 10.02651166692588
+          },
+          {
+            "doc_id": "D0436",
+            "score": 8.421713984979872
+          },
+          {
+            "doc_id": "D0274",
+            "score": 8.04316968826762
+          },
+          {
+            "doc_id": "D0541",
+            "score": 5.8274752214559875
+          },
+          {
+            "doc_id": "D0314",
+            "score": 5.412158137016318
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0430\"}",
+      "usage": {
+        "prompt_tokens": 1338,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1301
+      },
+      "seconds": 1.1750679579999996,
+      "result": {
+        "ok": true,
+        "doc_id": "D0430",
+        "text": "Alcohol may be sold between the hours of 5am and 1am each day of the week. On New Year's Day, alcohol may be sold until 2 a.m.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0436\"}",
+      "usage": {
+        "prompt_tokens": 1435,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1384
+      },
+      "seconds": 1.5462528749999365,
+      "result": {
+        "ok": true,
+        "doc_id": "D0436",
+        "text": "Kathmandu has a larger proportion of tea drinkers than coffee drinkers. Tea is widely served but is extremely weak by western standards. It is richer and contains tea leaves boiled with milk, sugar and spices. Alcohol is widely drunk, and there are numerous local variants of alcoholic beverages. Drinking and driving is illegal, and authorities have a zero tolerance policy. Ailaa and thwon (alcohol made from rice) are the alcoholic beverages of Kathmandu, found in all the local bhattis (alcohol serving eateries). Chhyaang, tongba (fermented millet or barley) and rakshi are alcoholic beverages from other parts of Nepal which are found in Kathmandu. However, shops and bars in Kathmandu widely sell western and Nepali beers.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0396\"}",
+      "usage": {
+        "prompt_tokens": 1655,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1640
+      },
+      "seconds": 1.9375629580000577,
+      "result": {
+        "ok": true,
+        "doc_id": "D0396",
+        "text": "A typhoon differs from a cyclone or hurricane only on the basis of location. A hurricane is a storm that occurs in the Atlantic Ocean and northeastern Pacific Ocean, a typhoon occurs in the northwestern Pacific Ocean, and a cyclone occurs in the south Pacific or Indian Ocean.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nova Scotia Liquor Corporation opening hours Sunday\"}",
+      "usage": {
+        "prompt_tokens": 1769,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1766
+      },
+      "seconds": 1.166832582999973,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0174",
+            "score": 14.697509448790269
+          },
+          {
+            "doc_id": "D0223",
+            "score": 10.508819759768254
+          },
+          {
+            "doc_id": "D0430",
+            "score": 7.475825346177196
+          },
+          {
+            "doc_id": "D0531",
+            "score": 7.389395557626013
+          },
+          {
+            "doc_id": "D0520",
+            "score": 6.653706646510305
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0174\"}",
+      "usage": {
+        "prompt_tokens": 1917,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1890
+      },
+      "seconds": 1.2866916250000031,
+      "result": {
+        "ok": true,
+        "doc_id": "D0174",
+        "text": "During summer months -- from the last Sunday in September until the first Sunday in April -- daylight saving time is observed and clocks are advanced one hour. New Zealand Daylight Time (NZDT) is 13 hours ahead of UTC, and Chatham Daylight Time (CHADT) 13 hours 45 minutes ahead.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5am\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2040,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2017
+      },
+      "seconds": 1.145018291999918,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5am\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2110,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2086
+      },
+      "seconds": 1.1356263750000153,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5am\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2180,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2155
+      },
+      "seconds": 1.4163418750000574,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5am\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2250,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2224
+      },
+      "seconds": 1.038268750000043,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0097",
+    "D0132",
+    "D0430",
+    "D0436",
+    "D0396",
+    "D0174"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 21844,
+    "experiment_input_tokens": 21678,
+    "completion_tokens": 250,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 22.035704541999962,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "f19c0b1bb0c7180c6f9c32ce29259657668c0d3411dbf1b2149313b6c76d88bd",
+  "complete": true,
+  "qid": "4hop1__625463_229349_66759_54221",
+  "parent": null,
+  "sha256": "3932ac23089a0049c3c6e7169422a746b5c055cb136062711e63ecab83f0cdb0"
+}

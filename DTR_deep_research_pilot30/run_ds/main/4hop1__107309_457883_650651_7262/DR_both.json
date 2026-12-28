@@ -1,0 +1,435 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"palitaw Philippines\"}",
+      "usage": {
+        "prompt_tokens": 931,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1137
+      },
+      "seconds": 1.464886333000095,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0012",
+            "score": 11.001045096425775
+          },
+          {
+            "doc_id": "D0278",
+            "score": 7.605836444344697
+          },
+          {
+            "doc_id": "D0408",
+            "score": 7.0927138229873545
+          },
+          {
+            "doc_id": "D0090",
+            "score": 5.929074520883759
+          },
+          {
+            "doc_id": "D0224",
+            "score": 5.120564358945065
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Biggest Loser Brunei radio division\"}",
+      "usage": {
+        "prompt_tokens": 1074,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1252
+      },
+      "seconds": 1.1415255420001813,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0147",
+            "score": 23.417028902028832
+          },
+          {
+            "doc_id": "D0376",
+            "score": 14.43239489334752
+          },
+          {
+            "doc_id": "D0260",
+            "score": 13.748616355115765
+          },
+          {
+            "doc_id": "D0196",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0484",
+            "score": 10.338086103240212
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Brunei Radio Television radio division prominent figure\"}",
+      "usage": {
+        "prompt_tokens": 1220,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1372
+      },
+      "seconds": 1.1563788329999625,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0217",
+            "score": 16.20280369715108
+          },
+          {
+            "doc_id": "D0243",
+            "score": 14.822729219487751
+          },
+          {
+            "doc_id": "D0173",
+            "score": 13.515777032448241
+          },
+          {
+            "doc_id": "D0323",
+            "score": 13.433279250509536
+          },
+          {
+            "doc_id": "D0170",
+            "score": 12.671831718687491
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0147\"}",
+      "usage": {
+        "prompt_tokens": 1368,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1498
+      },
+      "seconds": 1.1903936250000697,
+      "result": {
+        "ok": true,
+        "doc_id": "D0147",
+        "text": "The Biggest Loser Brunei (season 3): Lose It All is the third season of The Biggest Loser Brunei, which is the Bruneian version of the NBC reality television series The Biggest Loser. This season called Lose It All because this is the biggest show of this Brunei's series and to prove to people for keep losing weight weather on the ranch or outside the ranch. This season premiered March 13, 2012. This season introduce the new trainer, Cristine Phoebe for replacing Juliana Mikael which not return for her third season.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Radio Television Brunei radio division prominent figure\"}",
+      "usage": {
+        "prompt_tokens": 1541,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1694
+      },
+      "seconds": 1.7436330000000453,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0217",
+            "score": 16.20280369715108
+          },
+          {
+            "doc_id": "D0243",
+            "score": 14.822729219487751
+          },
+          {
+            "doc_id": "D0173",
+            "score": 13.515777032448241
+          },
+          {
+            "doc_id": "D0323",
+            "score": 13.433279250509536
+          },
+          {
+            "doc_id": "D0170",
+            "score": 12.671831718687491
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Radio Television Brunei radio division director\"}",
+      "usage": {
+        "prompt_tokens": 1687,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1820
+      },
+      "seconds": 1.8276085420000072,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0217",
+            "score": 16.20280369715108
+          },
+          {
+            "doc_id": "D0243",
+            "score": 14.822729219487751
+          },
+          {
+            "doc_id": "D0173",
+            "score": 13.515777032448241
+          },
+          {
+            "doc_id": "D0170",
+            "score": 12.671831718687491
+          },
+          {
+            "doc_id": "D0341",
+            "score": 12.030419463623291
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0217\"}",
+      "usage": {
+        "prompt_tokens": 1832,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1943
+      },
+      "seconds": 1.3374349170001096,
+      "result": {
+        "ok": true,
+        "doc_id": "D0217",
+        "text": "Ivan Levaï (born 18 March 1937 in Budapest) is a journalist in France. He has occupied many positions in radio, television and press journalism. For several years he presented the review of the press in the morning news show on France Inter radio. As of 2011 he presents a press review on France Inter on Saturday and Sunday mornings.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Radio Television Brunei founder creator\"}",
+      "usage": {
+        "prompt_tokens": 1966,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2085
+      },
+      "seconds": 1.1872549580000396,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0147",
+            "score": 11.89688589077074
+          },
+          {
+            "doc_id": "D0217",
+            "score": 10.071207447642653
+          },
+          {
+            "doc_id": "D0243",
+            "score": 9.657267848787939
+          },
+          {
+            "doc_id": "D0173",
+            "score": 8.805765595126996
+          },
+          {
+            "doc_id": "D0278",
+            "score": 8.350864837105014
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0243\"}",
+      "usage": {
+        "prompt_tokens": 2110,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2205
+      },
+      "seconds": 1.408254917000022,
+      "result": {
+        "ok": true,
+        "doc_id": "D0243",
+        "text": "\"American Bandstand\" premiered locally in late March 1950 as Bandstand on Philadelphia television station WFIL-TV Channel 6 (now WPVI-TV), as a replacement for a weekday movie that had shown predominantly British films. Hosted by Bob Horn as a television adjunct to his radio show of the same name on WFIL radio, \"Bandstand\" mainly featured short musical films produced by Snader Telescriptions and Official Films, with occasional studio guests. This incarnation was an early predecessor of sorts of the music video shows that became popular in the 1980s, featuring films that are themselves the ancestors of music videos.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0278\"}",
+      "usage": {
+        "prompt_tokens": 2298,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2431
+      },
+      "seconds": 1.3685579580001104,
+      "result": {
+        "ok": true,
+        "doc_id": "D0278",
+        "text": "The Embassy of the Philippines in Bandar Seri Begawan is the diplomatic mission of the Republic of the Philippines to the Sultanate of Brunei. Opened in 1984 after Brunei gained independence from the United Kingdom, it is currently located in the Diplomatic Enclave of Bandar Seri Begawan, behind the offices of the country's Ministry of Culture, Youth and Sports.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0173\"}",
+      "usage": {
+        "prompt_tokens": 2436,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2583
+      },
+      "seconds": 1.3407418330000382,
+      "result": {
+        "ok": true,
+        "doc_id": "D0173",
+        "text": "Belgrade (also known as Belgrade with Boris Malagurski) is a 2013 Serbian documentary film directed by Boris Malagurski about Belgrade, the capital of Serbia. The documentary film had its world premiere on 19 October 2013 at Sava Centar in Belgrade and was aired on Radio Television Serbia on 20 October 2014.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0376\"}",
+      "usage": {
+        "prompt_tokens": 2567,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2718
+      },
+      "seconds": 1.248528958999941,
+      "result": {
+        "ok": true,
+        "doc_id": "D0376",
+        "text": "Alison \"Ali\" Vincent is the winner of the of the fitness reality television show \"The Biggest Loser\", which aired in early 2008. Vincent's in-competition weight loss of 112 pounds earned her a $250,000 prize, and the first win by a female of a United States \"The Biggest Loser\" season. Vincent is to be featured as a spokeswoman in print and television advertisements for fitness center chain 24 Hour Fitness, Biggest Loser ProteinG manufactured by Designer Whey and Infinity Insurance.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Johnny Dare\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2734,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2906
+      },
+      "seconds": 1.983399208000037,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0147",
+    "D0217",
+    "D0243",
+    "D0278",
+    "D0173",
+    "D0376"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 23764,
+    "experiment_input_tokens": 25644,
+    "completion_tokens": 198,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 18.422162458000003,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Johnny Dare",
+  "compliant": true,
+  "identity": "3152a4fba2e7dbb9f2b955e809dced7ba4318ead06086abb54936cdea86de61f",
+  "complete": true,
+  "qid": "4hop1__107309_457883_650651_7262",
+  "parent": "dada8bf76f7582d43251d46270540f251a094af789da29f8791c2f3d9fc744aa",
+  "sha256": "8ea1058b0d630162ef40a98a1efcb6e07201aaa0c54958539c122d30417c451f"
+}

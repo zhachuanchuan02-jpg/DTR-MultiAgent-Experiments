@@ -1,0 +1,243 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Genesis advantages\"}",
+      "usage": {
+        "prompt_tokens": 15264,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 322
+      },
+      "seconds": 13.239890958000615,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0023",
+            "score": 5.6172834961558
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0002",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0003",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0004",
+            "score": 0.0
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0023\"}",
+      "usage": {
+        "prompt_tokens": 15384,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 418
+      },
+      "seconds": 15.312302917000125,
+      "result": {
+        "ok": true,
+        "doc_id": "D0023",
+        "text": "To compete with the popular Family Computer in Japan, NEC Home Electronics launched the PC Engine in 1987, and Sega Enterprises followed suit with the Mega Drive in 1988. The two platforms were later launched in North America in 1989 as the TurboGrafx-16 and the Genesis respectively. Both systems were built on 16-bit architectures and offered improved graphics and sound over the 8-bit NES. However, it took several years for Sega's system to become successful. Nintendo executives were in no rush to design a new system, but they reconsidered when they began to see their dominance in the market slipping.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"NES NFL\"}",
+      "usage": {
+        "prompt_tokens": 15568,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 640
+      },
+      "seconds": 14.242261667000093,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0465",
+            "score": 6.306696340897089
+          },
+          {
+            "doc_id": "D0377",
+            "score": 6.222174792274902
+          },
+          {
+            "doc_id": "D0046",
+            "score": 5.485610254849805
+          },
+          {
+            "doc_id": "D0464",
+            "score": 5.2267893353331045
+          },
+          {
+            "doc_id": "D0450",
+            "score": 5.211047414145847
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0465\"}",
+      "usage": {
+        "prompt_tokens": 15698,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 751
+      },
+      "seconds": 12.908957874999942,
+      "result": {
+        "ok": true,
+        "doc_id": "D0465",
+        "text": "Brady has been honored with four Super Bowl MVP awards (Super Bowl XXXVI, XXXVIII, XLIX, and LI), the most ever by a single player, has won two league MVP awards (2007 and 2010), has been selected to 12 Pro Bowls, and has led his team to more division titles (14) than any other quarterback in NFL history. As of the end of the 2016 season, Brady is fourth all - time in career passing yards, fourth in career touchdown passes, and third in career passer rating. His career postseason record is 25 -- 9, winning more playoff games than any other quarterback, and he has appeared in more playoff games than any player at any position. Brady has never had a losing season as a starting quarterback in the NFL. His combined regular - season and postseason wins are also the most of any quarterback in NFL history. Because of his accomplishments and accolades, many analysts and sportswriters consider Brady to be among the greatest quarterbacks of all time. Due to his late draft selection, Brady is considered to be the biggest ``steal ''in the history of the NFL Draft.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nintendo Entertainment System NFL video game\"}",
+      "usage": {
+        "prompt_tokens": 15987,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1104
+      },
+      "seconds": 13.74291041700053,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0377",
+            "score": 35.833504144721005
+          },
+          {
+            "doc_id": "D0450",
+            "score": 24.86839411863698
+          },
+          {
+            "doc_id": "D0378",
+            "score": 12.374527871407455
+          },
+          {
+            "doc_id": "D0023",
+            "score": 9.065563435834553
+          },
+          {
+            "doc_id": "D0028",
+            "score": 8.511443839504052
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0377\"}",
+      "usage": {
+        "prompt_tokens": 16124,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1225
+      },
+      "seconds": 10.89123495899912,
+      "result": {
+        "ok": true,
+        "doc_id": "D0377",
+        "text": "NFL is a 1989 football video game, developed by Atlus and published by LJN exclusively for the Nintendo Entertainment System.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Improved graphics and sound over the 8-bit NES.\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16201,
+        "completion_tokens": 27,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1309
+      },
+      "seconds": 13.804243000000497,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 0,
+          "rounds": 9
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0023",
+    "D0465",
+    "D0377"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 3,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 110226,
+    "experiment_input_tokens": 5769,
+    "completion_tokens": 124,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 94.14518345800025,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Improved graphics and sound over the 8-bit NES.",
+  "compliant": true,
+  "identity": "d18e3c674a1014c17e0db85b7e2ae093be11dd8550c01c86bb0f71d0ba8ac942",
+  "complete": true,
+  "qid": "4hop1__40316_497223_15840_36002",
+  "parent": "adc554569fa77a7280a2381024f3ed822a822baf8dea3042cbb8e675027917ac",
+  "sha256": "f9eba9f4a0b72a594c2d724bb936d0759925d369387b91b26ec8a0b69518d074"
+}

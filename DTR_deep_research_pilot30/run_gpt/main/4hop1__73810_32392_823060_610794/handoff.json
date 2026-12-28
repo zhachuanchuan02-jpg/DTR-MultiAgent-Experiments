@@ -1,0 +1,38 @@
+{
+  "evidence": [
+    {
+      "doc_id": "D0164",
+      "quote": "The 2017 -- 18 NCAA Division I men's basketball season began on November 10, 2017. The first tournament was the 2K Sports Classic and the season ended with the Final Four in San Antonio on April 2, 2018. Practices officially began on September 29, 2017."
+    },
+    {
+      "doc_id": "D0402",
+      "quote": "NCAA Division I Women's Basketball Tournament Current season, competition or edition: 2018 NCAA Division I Women's Basketball Tournament Sport Women's Basketball Founded 1982 No. of teams 64 Country NCAA Division I (USA) Most recent champion (s) South Carolina (1st) Most titles Connecticut (11) TV partner (s) ESPN, ESPN2, ESPNU, WatchESPN Official website NCAA.com"
+    },
+    {
+      "doc_id": "D0365",
+      "quote": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms part of its southern border, and the River Danube its eastern border. It shares borders with the Hungarian counties Somogy, Tolna, and Bács-Kiskun. The capital of Baranya county is Pécs."
+    },
+    {
+      "doc_id": "D0025",
+      "quote": "Forest Acres is a city in Richland County, South Carolina, United States. The population was 10,361 at the 2010 census. It is part of the Columbia, South Carolina, Metropolitan Statistical Area."
+    },
+    {
+      "doc_id": "D0227",
+      "quote": "WWNQ is a radio station licensed to Forest Acres, South Carolina, serving the Columbia, South Carolina market. Owned by Midlands Media Group LLC, the station broadcasts a country music format branded as 94.3 The Dude."
+    }
+  ],
+  "guess": {
+    "candidate_answer": "Richland County",
+    "direction": "relation"
+  },
+  "zero_evidence": false,
+  "verification": {
+    "ok": true,
+    "valid": 5,
+    "total": 5,
+    "errors": []
+  },
+  "parent": "976d43dee2813a31b1171319a77c67f31048f4b688076368f6a9970472efcc77",
+  "stop": null,
+  "sha256": "20633682def6577e94ba00fb59f01d6ede19893027800b0c20e0da406283e434"
+}

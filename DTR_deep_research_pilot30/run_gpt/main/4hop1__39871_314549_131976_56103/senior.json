@@ -1,0 +1,265 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Williamsburg Main Street Station\"}",
+      "usage": {
+        "prompt_tokens": 15257,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 306
+      },
+      "seconds": 11.841489833000196,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0050",
+            "score": 17.38665342315477
+          },
+          {
+            "doc_id": "D0515",
+            "score": 14.481385440519572
+          },
+          {
+            "doc_id": "D0364",
+            "score": 13.447035392473225
+          },
+          {
+            "doc_id": "D0448",
+            "score": 11.357827881702065
+          },
+          {
+            "doc_id": "D0077",
+            "score": 10.738965751769545
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0050\"}",
+      "usage": {
+        "prompt_tokens": 15392,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 424
+      },
+      "seconds": 11.309116999999787,
+      "result": {
+        "ok": true,
+        "doc_id": "D0050",
+        "text": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular service from north of Richmond including Washington, D.C., Philadelphia, and New York. The suburban Staples Mill Road Station is located on a major north-south freight line and receives all service to and from all points south including, Raleigh, Durham, Savannah, Newport News, Williamsburg and Florida. Richmond's only railway station located within the city limits, the historic Main Street Station, was renovated in 2004. As of 2010, the station only receives trains headed to and from Newport News and Williamsburg due to track layout. As a result, the Staples Mill Road station receives more trains and serves more passengers overall.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Richmond Virginia Atlantic Ocean\"}",
+      "usage": {
+        "prompt_tokens": 15588,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 682
+      },
+      "seconds": 12.879679749999923,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0398",
+            "score": 12.770675887335274
+          },
+          {
+            "doc_id": "D0132",
+            "score": 12.667339569108698
+          },
+          {
+            "doc_id": "D0396",
+            "score": 11.025730122269316
+          },
+          {
+            "doc_id": "D0139",
+            "score": 9.61667818106136
+          },
+          {
+            "doc_id": "D0356",
+            "score": 9.499887918641093
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0398\"}",
+      "usage": {
+        "prompt_tokens": 15724,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 801
+      },
+      "seconds": 18.639767792000384,
+      "result": {
+        "ok": true,
+        "doc_id": "D0398",
+        "text": "Virginia has a total area of , including of water, making it the 35th-largest state by area. Virginia is bordered by Maryland and Washington, D.C. to the north and east; by the Atlantic Ocean to the east; by North Carolina to the south; by Tennessee to the southwest; by Kentucky to the west; and by West Virginia to the north and west. Virginia's boundary with Maryland and Washington, D.C. extends to the low-water mark of the south shore of the Potomac River. The southern border is defined as the 36° 30′ parallel north, though surveyor error led to deviations of as much as three arcminutes. The border with Tennessee was not settled until 1893, when their dispute was brought to the U.S. Supreme Court.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"North Atlantic Ocean hurricanes season\"}",
+      "usage": {
+        "prompt_tokens": 15940,
+        "completion_tokens": 33,
+        "reasoning_tokens": 14,
+        "experiment_input_tokens": 1051
+      },
+      "seconds": 15.582177999999658,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0139",
+            "score": 12.985054771867198
+          },
+          {
+            "doc_id": "D0132",
+            "score": 12.667339569108698
+          },
+          {
+            "doc_id": "D0356",
+            "score": 12.337190277486162
+          },
+          {
+            "doc_id": "D0523",
+            "score": 11.25897097186353
+          },
+          {
+            "doc_id": "D0396",
+            "score": 11.025730122269316
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0139\"}",
+      "usage": {
+        "prompt_tokens": 16074,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1171
+      },
+      "seconds": 15.23599383400051,
+      "result": {
+        "ok": true,
+        "doc_id": "D0139",
+        "text": "The Gulf of Mexico (Spanish: Golfo de México) is an ocean basin and a marginal sea of the Atlantic Ocean,  largely surrounded by the North American continent. It is bounded on the northeast, north and northwest by the Gulf Coast of the United States, on the southwest and south by Mexico, and on the southeast by Cuba. The U.S. states of Texas, Louisiana, Mississippi, Alabama, and Florida border the Gulf on the north, which are often referred to as the \"Third Coast\", in comparison with the U.S. Atlantic and Pacific coasts.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0132\"}",
+      "usage": {
+        "prompt_tokens": 16244,
+        "completion_tokens": 73,
+        "reasoning_tokens": 54,
+        "experiment_input_tokens": 1370
+      },
+      "seconds": 18.586227290999886,
+      "result": {
+        "ok": true,
+        "doc_id": "D0132",
+        "text": "An Atlantic hurricane or tropical storm is a tropical cyclone that forms in the Atlantic Ocean, usually in the summer or fall. A hurricane differs from a cyclone or typhoon only on the basis of location. A hurricane is a storm that occurs in the Atlantic Ocean and northeastern Pacific Ocean, a typhoon occurs in the northwestern Pacific Ocean, and a cyclone occurs in the south Pacific or Indian Ocean.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Usually in the summer or fall.\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 16376,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1532
+      },
+      "seconds": 12.338411541999449,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 0,
+          "rounds": 8
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0050",
+    "D0398",
+    "D0139",
+    "D0132"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 4,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 126595,
+    "experiment_input_tokens": 7337,
+    "completion_tokens": 213,
+    "reasoning_tokens": 68
+  },
+  "elapsed": 116.41720141699989,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Usually in the summer or fall.",
+  "compliant": true,
+  "identity": "f57a3f2436656e2be77f76c17806f102e83248fade54db673cbd0bf682757d93",
+  "complete": true,
+  "qid": "4hop1__39871_314549_131976_56103",
+  "parent": null,
+  "sha256": "520a99ea1bab9dcba3d2f2915d5a3f5fc098aa31b93a3e6d369d1efc1f8b1bff"
+}

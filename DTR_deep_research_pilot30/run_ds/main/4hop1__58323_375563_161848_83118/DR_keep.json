@@ -1,0 +1,455 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Zealand daylight saving clocks April\"}",
+      "usage": {
+        "prompt_tokens": 2184,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2225
+      },
+      "seconds": 1.114290957999856,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0174",
+            "score": 29.251070839072057
+          },
+          {
+            "doc_id": "D0175",
+            "score": 18.03699512663735
+          },
+          {
+            "doc_id": "D0272",
+            "score": 17.840993174514278
+          },
+          {
+            "doc_id": "D0366",
+            "score": 17.198573681534054
+          },
+          {
+            "doc_id": "D0525",
+            "score": 16.036975121673972
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"First Sunday in April\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2328,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2346
+      },
+      "seconds": 1.1074230839999473,
+      "result": {
+        "ok": false,
+        "error": "Read or recheck a document in this stage.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0175\"}",
+      "usage": {
+        "prompt_tokens": 2395,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2411
+      },
+      "seconds": 1.4144944170000144,
+      "result": {
+        "ok": true,
+        "doc_id": "D0175",
+        "text": "Daylight saving time starts on the second Sunday in March and ends on the first Sunday in November, with the time changes taking place at 2: 00 a.m. local time. With a mnemonic word play referring to seasons, clocks ``spring forward, fall back ''-- that is, in springtime the clocks are moved forward from 2: 00 a.m. to 3: 00 a.m. and in fall they are moved back from 2: 00 a.m. to 1: 00 a.m. Daylight saving time lasts for a total of 34 weeks (238 days) every year, about 65% of the entire year.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Zealand daylight saving clocks April\"}",
+      "usage": {
+        "prompt_tokens": 2594,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2601
+      },
+      "seconds": 1.1365545840001232,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0174",
+            "score": 26.922939615651302
+          },
+          {
+            "doc_id": "D0175",
+            "score": 18.03699512663735
+          },
+          {
+            "doc_id": "D0272",
+            "score": 17.840993174514278
+          },
+          {
+            "doc_id": "D0366",
+            "score": 15.469433426567903
+          },
+          {
+            "doc_id": "D0496",
+            "score": 14.539516851948427
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0496\"}",
+      "usage": {
+        "prompt_tokens": 2739,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2721
+      },
+      "seconds": 1.2282442079999782,
+      "result": {
+        "ok": true,
+        "doc_id": "D0496",
+        "text": "Mexico adopted daylight saving time (Spanish: horario de verano) nationwide in 1996, even in its tropical regions, because of its increasing economic ties to the United States. Although the United States has changed the schedule for DST beginning in 2007, only the municipalities located less than 20 km from the border have adopted the change. Daylight saving time for Mexico begins the first Sunday of April and ends last Sunday of October; and is usually referred to as the ``Summer Schedule ''(Horario de Verano). Add one hour.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Zealand daylight saving clocks April\"}",
+      "usage": {
+        "prompt_tokens": 2910,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2920
+      },
+      "seconds": 1.4067645000000084,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0174",
+            "score": 26.922939615651302
+          },
+          {
+            "doc_id": "D0175",
+            "score": 18.03699512663735
+          },
+          {
+            "doc_id": "D0272",
+            "score": 17.840993174514278
+          },
+          {
+            "doc_id": "D0366",
+            "score": 15.469433426567903
+          },
+          {
+            "doc_id": "D0496",
+            "score": 14.539516851948427
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0272\"}",
+      "usage": {
+        "prompt_tokens": 3055,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3040
+      },
+      "seconds": 1.4670450419998815,
+      "result": {
+        "ok": true,
+        "doc_id": "D0272",
+        "text": "In the U.S., daylight saving time starts on the second Sunday in March and ends on the first Sunday in November, with the time changes taking place at 2: 00 a.m. local time. With a mnemonic word play referring to seasons, clocks ``spring forward, fall back ''-- that is, in springtime the clocks are moved forward from 2: 00 a.m. to 3: 00 a.m. and in fall they are moved back from 2: 00 a.m. to 1: 00 a.m. Daylight saving time lasts for a total of 34 weeks (238 days) every year, about 65% of the entire year.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Zealand Chatham Daylight Time April clocks\"}",
+      "usage": {
+        "prompt_tokens": 3258,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3233
+      },
+      "seconds": 1.070540750000191,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0174",
+            "score": 33.41218321972923
+          },
+          {
+            "doc_id": "D0175",
+            "score": 16.5697929195321
+          },
+          {
+            "doc_id": "D0272",
+            "score": 16.405043028314306
+          },
+          {
+            "doc_id": "D0348",
+            "score": 12.207927598951478
+          },
+          {
+            "doc_id": "D0496",
+            "score": 12.108019053770686
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0175\"}",
+      "usage": {
+        "prompt_tokens": 3405,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3354
+      },
+      "seconds": 1.1558336250000139,
+      "result": {
+        "ok": true,
+        "doc_id": "D0175",
+        "text": "Daylight saving time starts on the second Sunday in March and ends on the first Sunday in November, with the time changes taking place at 2: 00 a.m. local time. With a mnemonic word play referring to seasons, clocks ``spring forward, fall back ''-- that is, in springtime the clocks are moved forward from 2: 00 a.m. to 3: 00 a.m. and in fall they are moved back from 2: 00 a.m. to 1: 00 a.m. Daylight saving time lasts for a total of 34 weeks (238 days) every year, about 65% of the entire year.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Chatham Daylight Time clocks April\"}",
+      "usage": {
+        "prompt_tokens": 3604,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3543
+      },
+      "seconds": 1.244105042000001,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0174",
+            "score": 28.73759292406502
+          },
+          {
+            "doc_id": "D0175",
+            "score": 16.5697929195321
+          },
+          {
+            "doc_id": "D0272",
+            "score": 16.405043028314306
+          },
+          {
+            "doc_id": "D0348",
+            "score": 12.207927598951478
+          },
+          {
+            "doc_id": "D0496",
+            "score": 12.108019053770686
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0174\"}",
+      "usage": {
+        "prompt_tokens": 3749,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3661
+      },
+      "seconds": 1.7745824589999302,
+      "result": {
+        "ok": true,
+        "doc_id": "D0174",
+        "text": "During summer months -- from the last Sunday in September until the first Sunday in April -- daylight saving time is observed and clocks are advanced one hour. New Zealand Daylight Time (NZDT) is 13 hours ahead of UTC, and Chatham Daylight Time (CHADT) 13 hours 45 minutes ahead.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Chatham Daylight Time first Sunday April\"}",
+      "usage": {
+        "prompt_tokens": 3872,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3788
+      },
+      "seconds": 1.3524343749998025,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0174",
+            "score": 31.108701561521386
+          },
+          {
+            "doc_id": "D0525",
+            "score": 20.842265057502004
+          },
+          {
+            "doc_id": "D0496",
+            "score": 19.382637265207684
+          },
+          {
+            "doc_id": "D0109",
+            "score": 18.79926148437278
+          },
+          {
+            "doc_id": "D0520",
+            "score": 16.92776442502803
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0525\"}",
+      "usage": {
+        "prompt_tokens": 4018,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3909
+      },
+      "seconds": 1.2903718330001084,
+      "result": {
+        "ok": true,
+        "doc_id": "D0525",
+        "text": "Australia Oceania Austral / South First Sunday October First Sunday April Main article: Daylight saving time in Australia DST used only in Australian Capital Territory, Jervis Bay Territory, New South Wales, Victoria, Tasmania, South Australia and Lord Howe Island.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"First Sunday in April\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 4128,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4032
+      },
+      "seconds": 1.1879045000000588,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 2
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0175",
+    "D0496",
+    "D0272",
+    "D0175",
+    "D0174",
+    "D0525"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 44239,
+    "experiment_input_tokens": 43784,
+    "completion_tokens": 217,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 17.973951666999938,
+  "status": "submitted",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "First Sunday in April",
+  "compliant": false,
+  "identity": "23373be8ceb1c7504969a00f57cae516f0ed45dcc9c5493824b1d8c0f22074a7",
+  "complete": true,
+  "qid": "4hop1__58323_375563_161848_83118",
+  "parent": "57f5dbc3e98cd5149a9ac0778126dae398f5350731fae7c200bd9cb90c2a48b2",
+  "sha256": "6b013dc595c17ec502e40b22d705123b952cad495a0b50860080cba54f0acc32"
+}

@@ -1,0 +1,455 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dhi Qar Governorate established 1976 Iraq administrative\"}",
+      "usage": {
+        "prompt_tokens": 2356,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2336
+      },
+      "seconds": 1.148965125000018,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 23.380570714210297
+          },
+          {
+            "doc_id": "D0499",
+            "score": 11.032757196858828
+          },
+          {
+            "doc_id": "D0085",
+            "score": 10.393169357293655
+          },
+          {
+            "doc_id": "D0392",
+            "score": 8.693935599802176
+          },
+          {
+            "doc_id": "D0033",
+            "score": 8.171849071334709
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Basra Governorate established 1976 Iraq\"}",
+      "usage": {
+        "prompt_tokens": 2506,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2461
+      },
+      "seconds": 1.1401656669999625,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 11.610697995650685
+          },
+          {
+            "doc_id": "D0499",
+            "score": 11.032757196858828
+          },
+          {
+            "doc_id": "D0085",
+            "score": 10.393169357293655
+          },
+          {
+            "doc_id": "D0392",
+            "score": 8.693935599802176
+          },
+          {
+            "doc_id": "D0033",
+            "score": 8.171849071334709
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Basra Governorate history Ottoman 1976\"}",
+      "usage": {
+        "prompt_tokens": 2654,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2581
+      },
+      "seconds": 1.3430972080000174,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0085",
+            "score": 10.393169357293655
+          },
+          {
+            "doc_id": "D0392",
+            "score": 8.693935599802176
+          },
+          {
+            "doc_id": "D0498",
+            "score": 6.504821032995089
+          },
+          {
+            "doc_id": "D0051",
+            "score": 6.2417380517398575
+          },
+          {
+            "doc_id": "D0499",
+            "score": 5.414679632989516
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Basra Governorate Ottoman vilayet 1884 history\"}",
+      "usage": {
+        "prompt_tokens": 2803,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2701
+      },
+      "seconds": 1.2214251660000173,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0085",
+            "score": 10.393169357293655
+          },
+          {
+            "doc_id": "D0392",
+            "score": 8.693935599802176
+          },
+          {
+            "doc_id": "D0498",
+            "score": 6.504821032995089
+          },
+          {
+            "doc_id": "D0279",
+            "score": 6.1282700245021395
+          },
+          {
+            "doc_id": "D0009",
+            "score": 5.041731581844431
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 2,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0499\"}",
+      "usage": {
+        "prompt_tokens": 2955,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2824
+      },
+      "seconds": 1.4643255409999938,
+      "result": {
+        "ok": true,
+        "doc_id": "D0499",
+        "text": "Jeremy Ray Staat (born October 10, 1976) is a former American football defensive end who played for the Pittsburgh Steelers from 1998 and the St. Louis Rams for two games in 2003. He also played for the Los Angeles Avengers arena football team. He is a United States Marine, and has served in Iraq.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Basra Governorate Ottoman vilayet 1884\"}",
+      "usage": {
+        "prompt_tokens": 3085,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2956
+      },
+      "seconds": 1.0860025409999707,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0085",
+            "score": 10.393169357293655
+          },
+          {
+            "doc_id": "D0392",
+            "score": 8.693935599802176
+          },
+          {
+            "doc_id": "D0498",
+            "score": 6.504821032995089
+          },
+          {
+            "doc_id": "D0279",
+            "score": 6.1282700245021395
+          },
+          {
+            "doc_id": "D0009",
+            "score": 5.041731581844431
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Basra Governorate Ottoman vilayet 1884\"}",
+      "usage": {
+        "prompt_tokens": 3236,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3076
+      },
+      "seconds": 1.5918889170000057,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0085",
+            "score": 10.393169357293655
+          },
+          {
+            "doc_id": "D0392",
+            "score": 8.693935599802176
+          },
+          {
+            "doc_id": "D0498",
+            "score": 6.504821032995089
+          },
+          {
+            "doc_id": "D0279",
+            "score": 6.1282700245021395
+          },
+          {
+            "doc_id": "D0009",
+            "score": 5.041731581844431
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 0,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0498\"}",
+      "usage": {
+        "prompt_tokens": 3387,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3196
+      },
+      "seconds": 1.1689633329999651,
+      "result": {
+        "ok": true,
+        "doc_id": "D0498",
+        "text": "The province of Kanije was established in 1600 after the town of Kanije was captured from Habsburgs. This newly conquered area was joined with territory of Zigetvar Province, which was formed in 1596 from some sanjaks of Budin Province (which had been expanded as a result of the Ottoman territorial gains during the Long War) and Bosnia Province. The Kanije Eyalet existed until the capture of Kanije by Habsburg Monarchy in 1690. It was formally ceded to Habsburg Monarchy by the Treaty of Karlowitz in 1699.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1976\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 3567,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3389
+      },
+      "seconds": 1.4975907920000395,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0279\"}",
+      "usage": {
+        "prompt_tokens": 3637,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3458
+      },
+      "seconds": 1.398799624999981,
+      "result": {
+        "ok": true,
+        "doc_id": "D0279",
+        "text": "Alfred Mayssonnié, nicknamed \"Maysso\" (10 February 1884 – 6 September 1914), was a French rugby union player who appeared three times for the country's national team, and was also the first rugby international from any country to die in action in World War I. A native of Lavernose, a village near Toulouse, he played as scrum-half and fly-half and is credited to this day by Stade Toulousain as the strategist of the club's first great teams in the early 20th century.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0001\"}",
+      "usage": {
+        "prompt_tokens": 3814,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3640
+      },
+      "seconds": 1.0662721670000224,
+      "result": {
+        "ok": true,
+        "doc_id": "D0001",
+        "text": "The recorded history of Maryland dates back to when Europeans began exploring the area, starting with the Italian / Venetian John Cabot (c. 1450 -- c. 1500), exploring the coast of the continent of North America for England in 1498. The first European settlements were made in 1634, when the English arrived in significant numbers and created a permanent colony. Maryland was notable for having been established with religious freedom for Roman Catholics. Like other colonies of the Chesapeake Bay, its economy was based on tobacco as a commodity crop, cultivated primarily by African slave labor, although many young people came from Britain as indentured servants in the early years.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0499\"}",
+      "usage": {
+        "prompt_tokens": 4007,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3883
+      },
+      "seconds": 1.3682372920000034,
+      "result": {
+        "ok": true,
+        "doc_id": "D0499",
+        "text": "Jeremy Ray Staat (born October 10, 1976) is a former American football defensive end who played for the Pittsburgh Steelers from 1998 and the St. Louis Rams for two games in 2003. He also played for the Los Angeles Avengers arena football team. He is a United States Marine, and has served in Iraq.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0051\"}",
+      "usage": {
+        "prompt_tokens": 4137,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4016
+      },
+      "seconds": 1.7610423749999882,
+      "result": {
+        "ok": true,
+        "doc_id": "D0051",
+        "text": "Michigan Wolverines men's basketball 2018 -- 19 Michigan Wolverines men's basketball team University University of Michigan First season 1909 All - time record 1,474 -- 1,034 (. 588) Head coach John Beilein (12th season) Conference Big Ten Location Ann Arbor, Michigan Arena Crisler Center (Capacity: 12,707) Nickname Wolverines Student section Maize Rage Colors Maize and Blue Uniforms Home Away Alternate NCAA Tournament champions 1989 NCAA Tournament runner - up 1965, 1976, 1992 *, 1993 *, 2013, 2018 NCAA Tournament Final Four 1964, 1965, 1976, 1989, 1992 *, 1993 *, 2013, 2018 NCAA Tournament Elite Eight 1948, 1964, 1965, 1966, 1974, 1976, 1977, 1989, 1992, 1993 *, 1994, 2013, 2014, 2018 NCAA Tournament Sweet Sixteen 1964, 1965, 1966, 1974, 1976, 1977, 1988, 1989, 1992, 1993 *, 1994, 2013, 2014, 2017, 2018 NCAA Tournament appearances 1948, 1964, 1965, 1966, 1974, 1975, 1976, 1977, 1985, 1986, 1987, 1988, 1989, 1990, 1992, 1993 *, 1994, 1995, 1996 *, 1998 *, 2009, 2011, 2012, 2013, 2014, 2016, 2017, 2018 Conference tournament champions 1998 *, 2017, 2018 Conference regular season champions 1921, 1926, 1927, 1929, 1948, 1964, 1965, 1966, 1974, 1977, 1985, 1986, 2012, 2014 * vacated by NCAA",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1976\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 4678,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4408
+      },
+      "seconds": 1.3013740000000098,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0499",
+    "D0498",
+    "D0279",
+    "D0001",
+    "D0499",
+    "D0051"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 0,
+    "new_read": false,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 46822,
+    "experiment_input_tokens": 44925,
+    "completion_tokens": 238,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 18.58517762500003,
+  "status": "input_limit",
+  "violations": 2,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "0da715b3378164936e882f9ebc18a79d853a44c189f6b600005e228b29e932be",
+  "complete": true,
+  "qid": "4hop1__343844_17130_70784_79935",
+  "parent": "1e3afa3c09cb8109b9124aa9dd541ee38255d7e98725b8e746195260fe990083",
+  "sha256": "8894760ab4f3cb845507a061e8e687d6c66363ee833da72ba1eecc23a53b0174"
+}

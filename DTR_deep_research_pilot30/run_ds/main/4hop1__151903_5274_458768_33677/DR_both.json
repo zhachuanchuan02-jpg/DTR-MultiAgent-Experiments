@@ -1,0 +1,496 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mahavishnu Orchestra record label Sony Music Entertainment Columbia Records\"}",
+      "usage": {
+        "prompt_tokens": 1432,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1775
+      },
+      "seconds": 0.8809321670000259,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0294",
+            "score": 34.11597296027459
+          },
+          {
+            "doc_id": "D0453",
+            "score": 27.11989650040209
+          },
+          {
+            "doc_id": "D0223",
+            "score": 26.032596352132863
+          },
+          {
+            "doc_id": "D0508",
+            "score": 23.828226922669863
+          },
+          {
+            "doc_id": "D0507",
+            "score": 22.43588768986402
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"BFC award city most recent\"}",
+      "usage": {
+        "prompt_tokens": 1582,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1905
+      },
+      "seconds": 1.615640625000026,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0041",
+            "score": 9.987226437330204
+          },
+          {
+            "doc_id": "D0247",
+            "score": 9.60372138224447
+          },
+          {
+            "doc_id": "D0199",
+            "score": 7.640042441096153
+          },
+          {
+            "doc_id": "D0054",
+            "score": 7.537035598659991
+          },
+          {
+            "doc_id": "D0029",
+            "score": 6.647997761612636
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"BFC award most recent city\"}",
+      "usage": {
+        "prompt_tokens": 1727,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2021
+      },
+      "seconds": 1.1710637079999628,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0041",
+            "score": 9.987226437330204
+          },
+          {
+            "doc_id": "D0247",
+            "score": 9.60372138224447
+          },
+          {
+            "doc_id": "D0199",
+            "score": 7.640042441096153
+          },
+          {
+            "doc_id": "D0054",
+            "score": 7.537035598659991
+          },
+          {
+            "doc_id": "D0029",
+            "score": 6.647997761612636
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0294\"}",
+      "usage": {
+        "prompt_tokens": 1872,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2136
+      },
+      "seconds": 0.98760783299997,
+      "result": {
+        "ok": true,
+        "doc_id": "D0294",
+        "text": "The Lost Trident Sessions is a studio album by jazz fusion group the Mahavishnu Orchestra, released on 21 September 1999 through Sony Music Entertainment. It was originally recorded in June 1973 at Trident Studios but was not released until 26 years later. According to the album's detailed liner notes, in November 1998 Columbia Records producer Bob Belden stumbled upon two quarter-inch tapes in Columbia's Los Angeles vault whilst gathering material for a remastered reissue of the Mahavishnu Orchestra's 1973 album \"Birds of Fire\". The tapes were otherwise unlabelled besides the recording location, but upon further inspection, they were revealed to be the two-track mixes for what would have been the Mahavishnu Orchestra's third studio album at the time.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Draymond Green Golden State Warriors city Oakland BFC award\"}",
+      "usage": {
+        "prompt_tokens": 2094,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2402
+      },
+      "seconds": 1.2229548329999602,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0041",
+            "score": 31.91270323585895
+          },
+          {
+            "doc_id": "D0533",
+            "score": 11.161037270470475
+          },
+          {
+            "doc_id": "D0489",
+            "score": 7.8274364184935346
+          },
+          {
+            "doc_id": "D0120",
+            "score": 7.375636145275015
+          },
+          {
+            "doc_id": "D0500",
+            "score": 6.772824959218211
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Draymond Green Golden State Warriors Oakland BFC award\"}",
+      "usage": {
+        "prompt_tokens": 2246,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2528
+      },
+      "seconds": 1.285387749999984,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0041",
+            "score": 31.91270323585895
+          },
+          {
+            "doc_id": "D0533",
+            "score": 11.161037270470475
+          },
+          {
+            "doc_id": "D0489",
+            "score": 7.8274364184935346
+          },
+          {
+            "doc_id": "D0435",
+            "score": 5.993691549014682
+          },
+          {
+            "doc_id": "D0199",
+            "score": 5.747476720578229
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0041\"}",
+      "usage": {
+        "prompt_tokens": 2397,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2653
+      },
+      "seconds": 1.3791124580000087,
+      "result": {
+        "ok": true,
+        "doc_id": "D0041",
+        "text": "Since its inception, the award has been given to 21 different players. Dikembe Mutombo and Ben Wallace have each won the award a record four times. Dwight Howard is the only player to ever win the award in three consecutive seasons. Sidney Moncrief, Mark Eaton, Dennis Rodman, Hakeem Olajuwon, Alonzo Mourning, and Kawhi Leonard have each won it twice. The most recent award recipient is Draymond Green of the Golden State Warriors.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Golden State Warriors Oakland arena city\"}\n\n{\"action\":\"search\",\"query\":\"Golden State Warriors Oakland arena city\"}",
+      "usage": {
+        "prompt_tokens": 2559,
+        "completion_tokens": 30,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2823
+      },
+      "seconds": 1.7870230830000082,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Golden State Warriors Oakland\"}",
+      "usage": {
+        "prompt_tokens": 2646,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2919
+      },
+      "seconds": 1.2972823329999983,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0041",
+            "score": 14.195921297548463
+          },
+          {
+            "doc_id": "D0435",
+            "score": 5.993691549014682
+          },
+          {
+            "doc_id": "D0218",
+            "score": 5.132046176912318
+          },
+          {
+            "doc_id": "D0517",
+            "score": 5.132046176912318
+          },
+          {
+            "doc_id": "D0104",
+            "score": 4.080901425476928
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0435\"}",
+      "usage": {
+        "prompt_tokens": 2789,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3036
+      },
+      "seconds": 1.2977378749999957,
+      "result": {
+        "ok": true,
+        "doc_id": "D0435",
+        "text": "Victoria is located 30 miles inland from the Gulf of Mexico. It is a regional hub for a seven - county area known as the ``Golden Crescent '', and serves a retail trade area of over 250,000 people. Victoria is known as`` The Crossroads'' because of its location within a two - hour drive of Corpus Christi, Houston, San Antonio, and Austin.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0533\"}",
+      "usage": {
+        "prompt_tokens": 2925,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3181
+      },
+      "seconds": 1.569563374999973,
+      "result": {
+        "ok": true,
+        "doc_id": "D0533",
+        "text": "Born in Green Bay, Wisconsin, Quinn was a realtor and served on the Green Bay Common Council, the Brown County, Wisconsin Board of Supervisors, the local Board of Education, and the Wisconsin State Assembly from 1955 until 1973. He was a Republican.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0507\"}",
+      "usage": {
+        "prompt_tokens": 3041,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3299
+      },
+      "seconds": 1.604601917000025,
+      "result": {
+        "ok": true,
+        "doc_id": "D0507",
+        "text": "MCA Records was an American record label owned by MCA Inc., which later gave way to the larger MCA Music Entertainment Group (now Universal Music Group), which the label was part of until its dissolution in 2003. The label's country division MCA Nashville is a still active imprint of Universal Music Group Nashville.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2017\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 3165,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3437
+      },
+      "seconds": 1.5397277499999973,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Draymond Green award 2017\"}",
+      "usage": {
+        "prompt_tokens": 3235,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3506
+      },
+      "seconds": 1.1363865829999895,
+      "result": {
+        "ok": false,
+        "soft_limit": true,
+        "error": "Search limit reached (6/6). Do NOT search again; call read_doc or submit now.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0247\"}",
+      "usage": {
+        "prompt_tokens": 3316,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3582
+      },
+      "seconds": 1.655331375000003,
+      "result": {
+        "ok": true,
+        "doc_id": "D0247",
+        "text": "Willie Mays World Series MVP Award George Springer, 2017 World Series MVP Given for Annual Most Valuable Player of the World Series Country United States Presented by Major League Baseball History First award 1955 Most recent George Springer, 2017 Houston Astros",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2017\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 3429,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3704
+      },
+      "seconds": 1.398926082999992,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0294",
+    "D0041",
+    "D0435",
+    "D0533",
+    "D0507",
+    "D0247"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 40455,
+    "experiment_input_tokens": 44907,
+    "completion_tokens": 272,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 21.85909458399999,
+  "status": "round_limit",
+  "violations": 3,
+  "soft_limit_hits": 1,
+  "answer": "",
+  "compliant": false,
+  "identity": "33280a6295f7b73d8fc561bb3a9c32ad9bf42bbd717828c26e5f1808f9bf0536",
+  "complete": true,
+  "qid": "4hop1__151903_5274_458768_33677",
+  "parent": "eb89606d7ed7197783c17146083948928d56e1cd892940f84755b623a8c04918",
+  "sha256": "c326130bac2ab48f89a74e1b740e2b247760ecd2723ef8a0dfef47410f995bd3"
+}

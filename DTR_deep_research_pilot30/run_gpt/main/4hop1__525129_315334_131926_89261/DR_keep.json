@@ -1,0 +1,199 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta Louisiana\"}",
+      "usage": {
+        "prompt_tokens": 16542,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1623
+      },
+      "seconds": 18.86206679199995,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 19.86482762582586
+          },
+          {
+            "doc_id": "D0152",
+            "score": 12.400460057135131
+          },
+          {
+            "doc_id": "D0420",
+            "score": 9.278393315833839
+          },
+          {
+            "doc_id": "D0526",
+            "score": 9.053251309447624
+          },
+          {
+            "doc_id": "D0139",
+            "score": 8.997206059586999
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River drainage watershed Louisiana\"}",
+      "usage": {
+        "prompt_tokens": 16679,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1741
+      },
+      "seconds": 21.027722250000352,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 27.838924868773006
+          },
+          {
+            "doc_id": "D0152",
+            "score": 12.400460057135131
+          },
+          {
+            "doc_id": "D0420",
+            "score": 9.278393315833839
+          },
+          {
+            "doc_id": "D0526",
+            "score": 9.053251309447624
+          },
+          {
+            "doc_id": "D0139",
+            "score": 8.997206059586999
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River tributaries discharge Gulf of Mexico\"}",
+      "usage": {
+        "prompt_tokens": 16816,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1864
+      },
+      "seconds": 11.748200083000029,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 25.524265033851176
+          },
+          {
+            "doc_id": "D0477",
+            "score": 15.183822410965316
+          },
+          {
+            "doc_id": "D0139",
+            "score": 13.509368122507553
+          },
+          {
+            "doc_id": "D0420",
+            "score": 9.278393315833839
+          },
+          {
+            "doc_id": "D0149",
+            "score": 9.104556845878534
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0420\"}",
+      "usage": {
+        "prompt_tokens": 16960,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1988
+      },
+      "seconds": 16.81005445899973,
+      "result": {
+        "ok": true,
+        "doc_id": "D0420",
+        "text": "Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence with the Minnesota River, and adjoins Saint Paul, the state's capital. The city is abundantly rich in water, with 13 lakes, wetlands, the Mississippi River, creeks and waterfalls; many connected by parkways in the Chain of Lakes and the Grand Rounds National Scenic Byway. It was once the world's flour milling capital and a hub for timber. The city and surrounding region is the primary business center between Chicago and Seattle. As of 2018, Minneapolis was home to 6 Fortune 500 companies, and the Twin Cities were the fifth-largest hub of major corporate headquarters in the United States. As an integral link to the global economy, Minneapolis is categorized as a global city.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Mississippi River Delta\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 17171,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2258
+      },
+      "seconds": 11.792382292000184,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 11
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0420"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 1,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 84168,
+    "experiment_input_tokens": 9474,
+    "completion_tokens": 93,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 80.24387583399994,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Mississippi River Delta",
+  "compliant": true,
+  "identity": "9a6a52cdffd7fc7f4f27a8fee62daf7faa91984fbc37d6ae7850a5807b963248",
+  "complete": true,
+  "qid": "4hop1__525129_315334_131926_89261",
+  "parent": "d09523584c1fd668f6834a243ba63edeac049888d85df192dbc645a15c719275",
+  "sha256": "1a6e2255dcd1a82d17346107f428264a073cbdf05b25a2296af4cae22dc95385"
+}

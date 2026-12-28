@@ -1,0 +1,433 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century filmed state based on book author\"}",
+      "usage": {
+        "prompt_tokens": 285,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 331
+      },
+      "seconds": 1.1471682920000603,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0451",
+            "score": 11.139037226763811
+          },
+          {
+            "doc_id": "D0015",
+            "score": 9.670670421221079
+          },
+          {
+            "doc_id": "D0547",
+            "score": 9.083096567982437
+          },
+          {
+            "doc_id": "D0302",
+            "score": 8.888595284496771
+          },
+          {
+            "doc_id": "D0036",
+            "score": 8.314122684795219
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0451\"}",
+      "usage": {
+        "prompt_tokens": 433,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 455
+      },
+      "seconds": 1.2233267919999662,
+      "result": {
+        "ok": true,
+        "doc_id": "D0451",
+        "text": "Margo Tamez (born 28 January 1962 in Austin, Texas, United States) is a Lipan Apache author of the Hada'didla Nde' (\"Lightning Storm People\"), Konitsaii Nde' (\"Big Water People\") and an enrolled citizen of the Lipan Apache Band of Texas.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century miniseries filmed location Stephen King\"}",
+      "usage": {
+        "prompt_tokens": 565,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 572
+      },
+      "seconds": 1.230639999999994,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0005",
+            "score": 13.176868291773577
+          },
+          {
+            "doc_id": "D0132",
+            "score": 11.43474188732138
+          },
+          {
+            "doc_id": "D0097",
+            "score": 11.33539704146214
+          },
+          {
+            "doc_id": "D0396",
+            "score": 10.694389082766815
+          },
+          {
+            "doc_id": "D0182",
+            "score": 6.893643386264474
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0005\"}",
+      "usage": {
+        "prompt_tokens": 715,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 698
+      },
+      "seconds": 1.0122496249999813,
+      "result": {
+        "ok": true,
+        "doc_id": "D0005",
+        "text": "\"Herman Wouk Is Still Alive\" is a short story by American author Stephen King. It was originally published in the May 2011 issue of \"The Atlantic\" magazine. The short story won the 2011 Best Short Fiction Bram Stoker Award.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Stephen King Storm of the Century filmed Nova Scotia\"}",
+      "usage": {
+        "prompt_tokens": 828,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 810
+      },
+      "seconds": 1.2447437499999978,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0005",
+            "score": 13.176868291773577
+          },
+          {
+            "doc_id": "D0097",
+            "score": 11.33539704146214
+          },
+          {
+            "doc_id": "D0132",
+            "score": 7.410876406447912
+          },
+          {
+            "doc_id": "D0419",
+            "score": 6.353589497860915
+          },
+          {
+            "doc_id": "D0396",
+            "score": 6.156418529617991
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0097\"}",
+      "usage": {
+        "prompt_tokens": 976,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 934
+      },
+      "seconds": 1.2254602079999586,
+      "result": {
+        "ok": true,
+        "doc_id": "D0097",
+        "text": "A very powerful blizzard hits the fictional small town of Little Tall Island (also the setting of King's novel Dolores Claiborne) off the coast of Maine. The storm is so powerful that all access off the island is blocked, and no one is able to leave the island until the storm is over. While trying to deal with the storm, tragedy strikes when one of the town's residents is brutally murdered by André Linoge (Colm Feore), a menacing stranger who appears to know the town members' darkest secrets, and who gives no hint of his motives other than the cryptic statement ``Give me what I want, and I'll go away. ''",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nova Scotia alcohol sales start time\"}",
+      "usage": {
+        "prompt_tokens": 1171,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1156
+      },
+      "seconds": 1.2992684170000075,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0430",
+            "score": 10.02651166692588
+          },
+          {
+            "doc_id": "D0436",
+            "score": 8.421713984979872
+          },
+          {
+            "doc_id": "D0274",
+            "score": 8.04316968826762
+          },
+          {
+            "doc_id": "D0541",
+            "score": 5.8274752214559875
+          },
+          {
+            "doc_id": "D0314",
+            "score": 5.412158137016318
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0430\"}",
+      "usage": {
+        "prompt_tokens": 1318,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1275
+      },
+      "seconds": 1.4693177909999804,
+      "result": {
+        "ok": true,
+        "doc_id": "D0430",
+        "text": "Alcohol may be sold between the hours of 5am and 1am each day of the week. On New Year's Day, alcohol may be sold until 2 a.m.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nova Scotia liquor sales hours 5am 1am\"}",
+      "usage": {
+        "prompt_tokens": 1415,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1358
+      },
+      "seconds": 1.226028790999976,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0430",
+            "score": 24.174278278381188
+          },
+          {
+            "doc_id": "D0174",
+            "score": 8.24244664057361
+          },
+          {
+            "doc_id": "D0314",
+            "score": 5.412158137016318
+          },
+          {
+            "doc_id": "D0536",
+            "score": 4.342111644014903
+          },
+          {
+            "doc_id": "D0518",
+            "score": 3.5812803175892887
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5am\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 1567,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1478
+      },
+      "seconds": 1.657095666000032,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"alcohol may be sold between hours 5am 1am each day week New Year's Day\"}",
+      "usage": {
+        "prompt_tokens": 1637,
+        "completion_tokens": 29,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1546
+      },
+      "seconds": 1.3114339170000449,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0430",
+            "score": 70.83106008641701
+          },
+          {
+            "doc_id": "D0391",
+            "score": 20.65783376589449
+          },
+          {
+            "doc_id": "D0360",
+            "score": 11.23312412638179
+          },
+          {
+            "doc_id": "D0504",
+            "score": 11.165889803391563
+          },
+          {
+            "doc_id": "D0282",
+            "score": 10.63305714206502
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0391\"}",
+      "usage": {
+        "prompt_tokens": 1796,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1675
+      },
+      "seconds": 1.3881463330000088,
+      "result": {
+        "ok": true,
+        "doc_id": "D0391",
+        "text": "Opening Day is the day on which professional baseball leagues begin their regular season. For Major League Baseball and most of the minor leagues, this day typically falls during the first week of April.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5am\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 1893,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1780
+      },
+      "seconds": 1.3999158340000122,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0451",
+    "D0005",
+    "D0097",
+    "D0430",
+    "D0391"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 5,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 14599,
+    "experiment_input_tokens": 14068,
+    "completion_tokens": 228,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 16.855132750000053,
+  "status": "submitted",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "5am",
+  "compliant": false,
+  "identity": "598f766c719d2a8950c684bdcfa1e9b4172a4739c19a6166dac34e0f70b11bf6",
+  "complete": true,
+  "qid": "4hop1__625463_229349_66759_54221",
+  "parent": "3932ac23089a0049c3c6e7169422a746b5c055cb136062711e63ecab83f0cdb0",
+  "sha256": "b53206126137b8b7c31becc926f1f5d956eb83f7ad874f9f7627549f44e50226"
+}

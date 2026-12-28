@@ -1,0 +1,265 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tito final resting place\"}",
+      "usage": {
+        "prompt_tokens": 15264,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 315
+      },
+      "seconds": 26.157348749999983,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0166",
+            "score": 21.127789545293957
+          },
+          {
+            "doc_id": "D0213",
+            "score": 9.498917932865062
+          },
+          {
+            "doc_id": "D0156",
+            "score": 8.959304519424775
+          },
+          {
+            "doc_id": "D0439",
+            "score": 7.139542953544033
+          },
+          {
+            "doc_id": "D0074",
+            "score": 6.223525786618338
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0166\"}",
+      "usage": {
+        "prompt_tokens": 15403,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 430
+      },
+      "seconds": 13.46422029200005,
+      "result": {
+        "ok": true,
+        "doc_id": "D0166",
+        "text": "Every year a \"Brotherhood and Unity\" relay race is organized in Montenegro, Macedonia and Serbia which ends at the \"House of Flowers\" in Belgrade on May 25 – the final resting place of Tito. At the same time, runners in Slovenia, Croatia and Bosnia and Herzegovina set off for Kumrovec, Tito's birthplace in northern Croatia. The relay is a left-over from Yugoslav times, when young people made a similar yearly trek on foot through Yugoslavia that ended in Belgrade with a massive celebration.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Belgrade film language\"}",
+      "usage": {
+        "prompt_tokens": 15564,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 620
+      },
+      "seconds": 15.727670458000034,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0173",
+            "score": 15.160178689617688
+          },
+          {
+            "doc_id": "D0351",
+            "score": 10.454935562640944
+          },
+          {
+            "doc_id": "D0013",
+            "score": 10.168428483356596
+          },
+          {
+            "doc_id": "D0439",
+            "score": 10.078723163991729
+          },
+          {
+            "doc_id": "D0166",
+            "score": 7.180964676342435
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0173\"}",
+      "usage": {
+        "prompt_tokens": 15697,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 736
+      },
+      "seconds": 10.712564124999972,
+      "result": {
+        "ok": true,
+        "doc_id": "D0173",
+        "text": "Belgrade (also known as Belgrade with Boris Malagurski) is a 2013 Serbian documentary film directed by Boris Malagurski about Belgrade, the capital of Serbia. The documentary film had its world premiere on 19 October 2013 at Sava Centar in Belgrade and was aired on Radio Television Serbia on 20 October 2014.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Serbian co-official language Olympics first participation\"}",
+      "usage": {
+        "prompt_tokens": 15830,
+        "completion_tokens": 48,
+        "reasoning_tokens": 25,
+        "experiment_input_tokens": 872
+      },
+      "seconds": 22.92800695799997,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0167",
+            "score": 20.628021237760112
+          },
+          {
+            "doc_id": "D0351",
+            "score": 20.297048257219902
+          },
+          {
+            "doc_id": "D0367",
+            "score": 16.259629558757474
+          },
+          {
+            "doc_id": "D0352",
+            "score": 13.674671178562289
+          },
+          {
+            "doc_id": "D0522",
+            "score": 12.979994520147258
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0167\"}",
+      "usage": {
+        "prompt_tokens": 15970,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 999
+      },
+      "seconds": 22.72390212499988,
+      "result": {
+        "ok": true,
+        "doc_id": "D0167",
+        "text": "Serbian (српски / srpski, pronounced [sr̩̂pskiː]) is the standardized variety of the Serbo-Croatian language mainly used by Serbs. It is the official language of Serbia, co-official in the territory of Kosovo, and one of the three official languages of Bosnia and Herzegovina. In addition, it is a recognized minority language in Montenegro, where it is spoken by the relative majority of the population, as well as in Croatia, North Macedonia, Romania, Hungary, Slovakia, and the Czech Republic.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Kosovo first attended Olympic Games\"}",
+      "usage": {
+        "prompt_tokens": 16139,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1188
+      },
+      "seconds": 39.078763292000076,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0522",
+            "score": 15.004786128868691
+          },
+          {
+            "doc_id": "D0417",
+            "score": 14.95901802859683
+          },
+          {
+            "doc_id": "D0269",
+            "score": 14.587382035217413
+          },
+          {
+            "doc_id": "D0456",
+            "score": 13.519638506897449
+          },
+          {
+            "doc_id": "D0300",
+            "score": 12.103071985156102
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0166",
+    "D0173",
+    "D0167"
+  ],
+  "counts": {
+    "search": 4,
+    "read_doc": 3,
+    "followups": 3,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 109867,
+    "experiment_input_tokens": 6467,
+    "completion_tokens": 150,
+    "reasoning_tokens": 25
+  },
+  "elapsed": 180.01904879199992,
+  "status": "timeout",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "5fa6f32b07dd6cd31154f7d39d21f08fc5646f0e4ea20f9eeeaa1639bb478ec5",
+  "complete": true,
+  "qid": "4hop1__9007_698949_157828_162309",
+  "parent": "60174e063ba7ae5e206d9c2efbea11c339fc5f59c7407e0ae2fb58e606db9b07",
+  "sha256": "ac8e5ca3882e483f137f3f33d7ae1ce558cac4887f2c366dde2f09e97551f561"
+}

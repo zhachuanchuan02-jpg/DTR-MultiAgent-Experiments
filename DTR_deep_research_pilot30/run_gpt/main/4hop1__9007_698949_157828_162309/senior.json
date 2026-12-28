@@ -1,0 +1,351 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tito final resting place\"}",
+      "usage": {
+        "prompt_tokens": 15266,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 315
+      },
+      "seconds": 14.500197041999968,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0166",
+            "score": 21.127789545293957
+          },
+          {
+            "doc_id": "D0213",
+            "score": 9.498917932865062
+          },
+          {
+            "doc_id": "D0156",
+            "score": 8.959304519424775
+          },
+          {
+            "doc_id": "D0439",
+            "score": 7.139542953544033
+          },
+          {
+            "doc_id": "D0074",
+            "score": 6.223525786618338
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0166\"}",
+      "usage": {
+        "prompt_tokens": 15405,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 430
+      },
+      "seconds": 25.627643208999984,
+      "result": {
+        "ok": true,
+        "doc_id": "D0166",
+        "text": "Every year a \"Brotherhood and Unity\" relay race is organized in Montenegro, Macedonia and Serbia which ends at the \"House of Flowers\" in Belgrade on May 25 – the final resting place of Tito. At the same time, runners in Slovenia, Croatia and Bosnia and Herzegovina set off for Kumrovec, Tito's birthplace in northern Croatia. The relay is a left-over from Yugoslav times, when young people made a similar yearly trek on foot through Yugoslavia that ended in Belgrade with a massive celebration.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Belgrade film language\"}",
+      "usage": {
+        "prompt_tokens": 15562,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 620
+      },
+      "seconds": 14.526278374999947,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0173",
+            "score": 15.160178689617688
+          },
+          {
+            "doc_id": "D0351",
+            "score": 10.454935562640944
+          },
+          {
+            "doc_id": "D0013",
+            "score": 10.168428483356596
+          },
+          {
+            "doc_id": "D0439",
+            "score": 10.078723163991729
+          },
+          {
+            "doc_id": "D0166",
+            "score": 7.180964676342435
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0173\"}",
+      "usage": {
+        "prompt_tokens": 15701,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 736
+      },
+      "seconds": 19.270190291000063,
+      "result": {
+        "ok": true,
+        "doc_id": "D0173",
+        "text": "Belgrade (also known as Belgrade with Boris Malagurski) is a 2013 Serbian documentary film directed by Boris Malagurski about Belgrade, the capital of Serbia. The documentary film had its world premiere on 19 October 2013 at Sava Centar in Belgrade and was aired on Radio Television Serbia on 20 October 2014.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Serbian co-official language country Olympics\"}",
+      "usage": {
+        "prompt_tokens": 15830,
+        "completion_tokens": 38,
+        "reasoning_tokens": 16,
+        "experiment_input_tokens": 872
+      },
+      "seconds": 15.013491416999955,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0167",
+            "score": 20.628021237760112
+          },
+          {
+            "doc_id": "D0351",
+            "score": 20.297048257219902
+          },
+          {
+            "doc_id": "D0367",
+            "score": 17.444812540900813
+          },
+          {
+            "doc_id": "D0190",
+            "score": 13.880408211945191
+          },
+          {
+            "doc_id": "D0352",
+            "score": 13.674671178562289
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0167\"}",
+      "usage": {
+        "prompt_tokens": 15969,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 995
+      },
+      "seconds": 18.304059458999973,
+      "result": {
+        "ok": true,
+        "doc_id": "D0167",
+        "text": "Serbian (српски / srpski, pronounced [sr̩̂pskiː]) is the standardized variety of the Serbo-Croatian language mainly used by Serbs. It is the official language of Serbia, co-official in the territory of Kosovo, and one of the three official languages of Bosnia and Herzegovina. In addition, it is a recognized minority language in Montenegro, where it is spoken by the relative majority of the population, as well as in Croatia, North Macedonia, Romania, Hungary, Slovakia, and the Czech Republic.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Kosovo first participation Olympic Games\"}",
+      "usage": {
+        "prompt_tokens": 16138,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1185
+      },
+      "seconds": 13.225605958000074,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0522",
+            "score": 21.000329712733706
+          },
+          {
+            "doc_id": "D0417",
+            "score": 14.95901802859683
+          },
+          {
+            "doc_id": "D0269",
+            "score": 14.587382035217413
+          },
+          {
+            "doc_id": "D0456",
+            "score": 13.519638506897449
+          },
+          {
+            "doc_id": "D0300",
+            "score": 12.103071985156102
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0522\"}",
+      "usage": {
+        "prompt_tokens": 16281,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1305
+      },
+      "seconds": 17.197326915999952,
+      "result": {
+        "ok": true,
+        "doc_id": "D0522",
+        "text": "Zimbabwe participated for the first time at the Olympic Games under its current name in 1980, and has sent athletes to compete in every Summer Olympic Games since then. Previously, it competed at the Games under the name Rhodesia in 1928, 1960 and 1964. The 2014 Winter Olympics in Sochi marked Zimbabwe's first participation at the Winter Olympic Games, with Oskar Hauser, the Austrian born Zimbabwean, participating in the biathlon.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0351\"}",
+      "usage": {
+        "prompt_tokens": 16426,
+        "completion_tokens": 37,
+        "reasoning_tokens": 18,
+        "experiment_input_tokens": 1477
+      },
+      "seconds": 18.849332167000057,
+      "result": {
+        "ok": true,
+        "doc_id": "D0351",
+        "text": "The White Suit () is a 1999 Serbian language film directed by Lazar Ristovski. It was a co-production between the United Kingdom and Federal Republic of Yugoslavia. It was Yugoslavia's official Best Foreign Language Film submission at the 72nd Academy Awards, but did not manage to receive a nomination.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Kosovo competed Summer Olympics 2016\"}",
+      "usage": {
+        "prompt_tokens": 16544,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1611
+      },
+      "seconds": 14.234839500000021,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0456",
+            "score": 21.064269999339785
+          },
+          {
+            "doc_id": "D0209",
+            "score": 20.761460857710755
+          },
+          {
+            "doc_id": "D0305",
+            "score": 15.874216468775174
+          },
+          {
+            "doc_id": "D0521",
+            "score": 13.825001551543576
+          },
+          {
+            "doc_id": "D0522",
+            "score": 13.150129766831716
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0166",
+    "D0173",
+    "D0167",
+    "D0522",
+    "D0351"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 5,
+    "followups": 4,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 159122,
+    "experiment_input_tokens": 11277,
+    "completion_tokens": 214,
+    "reasoning_tokens": 34
+  },
+  "elapsed": 180.01964941699998,
+  "status": "timeout",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "d970e3cae2f6de1874cd58b169a518b355735b289042d3bba076eece94603896",
+  "complete": true,
+  "qid": "4hop1__9007_698949_157828_162309",
+  "parent": null,
+  "sha256": "60174e063ba7ae5e206d9c2efbea11c339fc5f59c7407e0ae2fb58e606db9b07"
+}

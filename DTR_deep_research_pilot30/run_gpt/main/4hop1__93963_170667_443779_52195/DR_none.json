@@ -1,0 +1,371 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Timor Leste Commission of Truth and Friendship\"}",
+      "usage": {
+        "prompt_tokens": 15265,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 325
+      },
+      "seconds": 15.720206125000004,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 35.302882365034
+          },
+          {
+            "doc_id": "D0415",
+            "score": 15.531535414284516
+          },
+          {
+            "doc_id": "D0108",
+            "score": 9.91038091355435
+          },
+          {
+            "doc_id": "D0259",
+            "score": 9.465780615418414
+          },
+          {
+            "doc_id": "D0341",
+            "score": 5.357796255077791
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0024\"}",
+      "usage": {
+        "prompt_tokens": 15407,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 446
+      },
+      "seconds": 12.429957124999419,
+      "result": {
+        "ok": true,
+        "doc_id": "D0024",
+        "text": "The Indonesia–Timor Leste Commission on Truth and Friendship was a truth commission established jointly by the governments of Indonesia and East Timor in August 2005. The commission was officially created to investigate acts of violence that occurred around the independence referendum held in East Timor in 1999 and sought to find the \"conclusive truth\" behind the events. After holding private hearings and document reviews, the commission handed in the final report on July 15, 2008 to the presidents of both nations, and was fully endorsed by Indonesian President Susilo Bambang Yudhoyono, providing the first acknowledgement by the government of Indonesia of the human rights violations committed by state institutions in Timor. The commission is notable for being the first modern truth commission to be bilateral.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"East Timor newly independent president\"}",
+      "usage": {
+        "prompt_tokens": 15619,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 729
+      },
+      "seconds": 12.735346708999714,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 14.9450639254877
+          },
+          {
+            "doc_id": "D0415",
+            "score": 14.115785426690916
+          },
+          {
+            "doc_id": "D0238",
+            "score": 8.701600603679552
+          },
+          {
+            "doc_id": "D0108",
+            "score": 7.79114628876558
+          },
+          {
+            "doc_id": "D0287",
+            "score": 7.203370724093185
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0415\"}",
+      "usage": {
+        "prompt_tokens": 15754,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 848
+      },
+      "seconds": 13.762323540999205,
+      "result": {
+        "ok": true,
+        "doc_id": "D0415",
+        "text": "United Nations Security Council resolution 1264, adopted unanimously on 15 September 1999, after recalling previous resolutions on East Timor (Timor-Leste), the Council authorised the establishment of the multinational International Force for East Timor (INTERFET) to restore peace and security in the territory, facilitate humanitarian assistance and protect the United Nations Mission in East Timor (UNAMET).",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"East Timor independence 1999 referendum president declared\"}",
+      "usage": {
+        "prompt_tokens": 15893,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1013
+      },
+      "seconds": 16.348060958000133,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 26.19919435973017
+          },
+          {
+            "doc_id": "D0415",
+            "score": 18.638929745190257
+          },
+          {
+            "doc_id": "D0108",
+            "score": 13.483022534876792
+          },
+          {
+            "doc_id": "D0049",
+            "score": 12.266798969898552
+          },
+          {
+            "doc_id": "D0094",
+            "score": 12.133644767939646
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0238\"}",
+      "usage": {
+        "prompt_tokens": 16034,
+        "completion_tokens": 31,
+        "reasoning_tokens": 12,
+        "experiment_input_tokens": 1139
+      },
+      "seconds": 16.029630541999722,
+      "result": {
+        "ok": true,
+        "doc_id": "D0238",
+        "text": "The Namibian Constitution adopted in February 1990 incorporated protection for human rights, compensation for state expropriations of private property, an independent judiciary and an executive presidency (the constituent assembly became the national assembly). The country officially became independent on 21 March 1990. Sam Nujoma was sworn in as the first President of Namibia watched by Nelson Mandela (who had been released from prison the previous month) and representatives from 147 countries, including 20 heads of state. Walvis Bay was ceded to Namibia in 1994 upon the end of Apartheid in South Africa.[citation needed]",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Indonesia Lion Air airport\"}",
+      "usage": {
+        "prompt_tokens": 16208,
+        "completion_tokens": 40,
+        "reasoning_tokens": 22,
+        "experiment_input_tokens": 1366
+      },
+      "seconds": 14.695638375000271,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0172",
+            "score": 14.012109628072947
+          },
+          {
+            "doc_id": "D0469",
+            "score": 11.383352918393797
+          },
+          {
+            "doc_id": "D0390",
+            "score": 10.313930786584692
+          },
+          {
+            "doc_id": "D0297",
+            "score": 9.878573485239919
+          },
+          {
+            "doc_id": "D0449",
+            "score": 9.595914613371853
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0172\"}",
+      "usage": {
+        "prompt_tokens": 16343,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1483
+      },
+      "seconds": 14.889048125000045,
+      "result": {
+        "ok": true,
+        "doc_id": "D0172",
+        "text": "BULLET::::- On 4 March 2006, Lion Air Flight 8987, a McDonnell Douglas MD-82, crashed after landing at Juanda International Airport. Reverse thrust was used during landing, although the left thrust reverser was stated to be out of service. This caused the aircraft to veer to the right and skid off the runway, coming to rest about from the approach end of the runway. There were no fatalities, but the aircraft was badly damaged and later written off.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"East Timor territory president newly declared independent Xanana Gusmão Francisco Xavier do Amaral\"}",
+      "usage": {
+        "prompt_tokens": 16504,
+        "completion_tokens": 71,
+        "reasoning_tokens": 39,
+        "experiment_input_tokens": 1659
+      },
+      "seconds": 15.542648166000617,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0415",
+            "score": 17.423265343519653
+          },
+          {
+            "doc_id": "D0024",
+            "score": 14.9450639254877
+          },
+          {
+            "doc_id": "D0108",
+            "score": 12.822855897354811
+          },
+          {
+            "doc_id": "D0416",
+            "score": 10.415479074787905
+          },
+          {
+            "doc_id": "D0122",
+            "score": 10.160972131780877
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0108\"}",
+      "usage": {
+        "prompt_tokens": 16653,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1796
+      },
+      "seconds": 12.54410637500041,
+      "result": {
+        "ok": true,
+        "doc_id": "D0108",
+        "text": "Democratic Republic of Timor - Leste Repúblika Demokrátika Timór Lorosa'e (Tetum) República Democrática de Timor - Leste (Portuguese) Flag Coat of arms Motto: Unidade, Acção, Progresso (Portuguese) Unidade, Asaun, Progresu (Tetum) (English: ``Unity, Action, Progress '') Anthem: Pátria (Portuguese) (English:`` Fatherland'') Capital and largest city Dili 8 ° 20 ′ S 125 ° 20 ′ E ﻿ / ﻿ 8.34 ° S 125.34 ° E ﻿ / - 8.34; 125.34 Coordinates: 8 ° 20 ′ S 125 ° 20 ′ E ﻿ / ﻿ 8.34 ° S 125.34 ° E ﻿ / - 8.34; 125.34 Official languages Tetum Portuguese National languages 15 languages (show) Atauru Baikeno Bekais Bunak Fataluku Galoli Habun Idalaka Kawaimina Kemak Makalero Makasae Makuva Mambai Tokodede Religion (2010) 96.9% Roman Catholic 3.1% other religions Demonym East Timorese Timorese Maubere (informal) Government Unitary semi-presidential constitutional republic President Francisco Guterres Prime Minister Mari Alkatiri Legislature National Parliament Formation Portuguese Timor 16th century Independence declared 28 November 1975 Annexation by Indonesia 17 July 1976 Administered by UNTAET 25 October 1999 Independence restored 20 May 2002 Area Total 15,410 km (5,950 sq mi) (154th) Water (%) negligible Population 2015 census 1,167,242 Density 78 / km (202.0 / sq mi) GDP (PPP) 2017 estimate Total $4.567 billion Per capita $5,479 (148th) GDP (nominal) 2014 estimate Total $2.498 billion Per capita $3,330 HDI (2015) 0.605 medium 133rd Currency United States Dollar (USD) Time zone (UTC + 9) Drives on the left Calling code + 670 ISO 3166 code TL Internet TLD. tl Website timor-leste.gov.tl Fifteen further ``national languages ''are recognised by the Constitution. Centavo coins also used.. tp has been phased out.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Francisco Guterres\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 17220,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2335
+      },
+      "seconds": 13.176269958000375,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 0,
+          "rounds": 5
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0024",
+    "D0415",
+    "D0238",
+    "D0172",
+    "D0108"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 5,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 176900,
+    "experiment_input_tokens": 13139,
+    "completion_tokens": 292,
+    "reasoning_tokens": 73
+  },
+  "elapsed": 157.88089087499975,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Francisco Guterres",
+  "compliant": true,
+  "identity": "c9e088522141db7c4a885d860cf4f61fb4c75fdefc7faa5974751bc0309d97b9",
+  "complete": true,
+  "qid": "4hop1__93963_170667_443779_52195",
+  "parent": "0776bd48d68b022e06abe5fccd4c9b3b7b4f9cdfe4210d2c4211c60690963016",
+  "sha256": "dca6c1d6deadc3452e91cf2601993ea6fdfdf76adedb7a543720610bc4aa0e4e"
+}

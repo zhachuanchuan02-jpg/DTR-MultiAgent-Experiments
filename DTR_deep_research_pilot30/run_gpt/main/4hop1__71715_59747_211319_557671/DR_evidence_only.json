@@ -1,0 +1,221 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlanta Georgia county\"}",
+      "usage": {
+        "prompt_tokens": 16219,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1468
+      },
+      "seconds": 13.923394458000018,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0163",
+            "score": 12.674890880882476
+          },
+          {
+            "doc_id": "D0008",
+            "score": 12.038585402331197
+          },
+          {
+            "doc_id": "D0168",
+            "score": 7.694109159768088
+          },
+          {
+            "doc_id": "D0121",
+            "score": 7.258468879032179
+          },
+          {
+            "doc_id": "D0209",
+            "score": 6.493292938448563
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlanta Fulton County Cobb border\"}",
+      "usage": {
+        "prompt_tokens": 16352,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1583
+      },
+      "seconds": 13.856538208000018,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 9.543404349390828
+          },
+          {
+            "doc_id": "D0163",
+            "score": 7.898516496455524
+          },
+          {
+            "doc_id": "D0168",
+            "score": 7.694109159768088
+          },
+          {
+            "doc_id": "D0065",
+            "score": 7.200029128431634
+          },
+          {
+            "doc_id": "D0293",
+            "score": 7.006634822414518
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0365\"}",
+      "usage": {
+        "prompt_tokens": 16494,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1701
+      },
+      "seconds": 18.579006666999987,
+      "result": {
+        "ok": true,
+        "doc_id": "D0365",
+        "text": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms part of its southern border, and the River Danube its eastern border. It shares borders with the Hungarian counties Somogy, Tolna, and Bács-Kiskun. The capital of Baranya county is Pécs.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlanta municipality Fulton DeKalb counties\"}",
+      "usage": {
+        "prompt_tokens": 16614,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1827
+      },
+      "seconds": 12.916570416000013,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0163",
+            "score": 12.17986569200445
+          },
+          {
+            "doc_id": "D0285",
+            "score": 6.5623548348579455
+          },
+          {
+            "doc_id": "D0209",
+            "score": 6.493292938448563
+          },
+          {
+            "doc_id": "D0008",
+            "score": 6.356481411442308
+          },
+          {
+            "doc_id": "D0404",
+            "score": 5.809816194222536
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0168\"}",
+      "usage": {
+        "prompt_tokens": 16751,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1948
+      },
+      "seconds": 15.200105958999984,
+      "result": {
+        "ok": true,
+        "doc_id": "D0168",
+        "text": "Sno*Drift is a rally racing event held in Montmorency County, Michigan, annually, with headquarters in Atlanta, Michigan. The event is currently the first Rally America National Rally Championship event of the season. Currently the event is organized into three distinct rallies: the national championship event covering both days of rallying, and two regional rally events each covering one of the two days. Competitors may be entered in any or all of these events simultaneously.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Cobb County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16900,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2133
+      },
+      "seconds": 12.119882999999959,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0365",
+    "D0168"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 99330,
+    "experiment_input_tokens": 10660,
+    "completion_tokens": 104,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 86.59920758300001,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Cobb County",
+  "compliant": true,
+  "identity": "a91e54413221e347ab634f344cfbcb3b63f7730f41499e9eece1e9504e9913ce",
+  "complete": true,
+  "qid": "4hop1__71715_59747_211319_557671",
+  "parent": "990576e1aaece9c3d2955a157b0995c45bd6a4732a3414e3fafd53a79963e9fa",
+  "sha256": "7932ab7d02b71c30821f5f2d016964dde62853325c2304447ba9411397bda971"
+}

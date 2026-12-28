@@ -1,0 +1,243 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century filmed\"}",
+      "usage": {
+        "prompt_tokens": 15267,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 316
+      },
+      "seconds": 15.877482874999714,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0097",
+            "score": 7.471478986300316
+          },
+          {
+            "doc_id": "D0132",
+            "score": 7.410876406447912
+          },
+          {
+            "doc_id": "D0419",
+            "score": 6.353589497860915
+          },
+          {
+            "doc_id": "D0396",
+            "score": 6.156418529617991
+          },
+          {
+            "doc_id": "D0451",
+            "score": 5.845246859663392
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0097\"}",
+      "usage": {
+        "prompt_tokens": 15406,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 432
+      },
+      "seconds": 14.673052000000098,
+      "result": {
+        "ok": true,
+        "doc_id": "D0097",
+        "text": "A very powerful blizzard hits the fictional small town of Little Tall Island (also the setting of King's novel Dolores Claiborne) off the coast of Maine. The storm is so powerful that all access off the island is blocked, and no one is able to leave the island until the storm is over. While trying to deal with the storm, tragedy strikes when one of the town's residents is brutally murdered by André Linoge (Colm Feore), a menacing stranger who appears to know the town members' darkest secrets, and who gives no hint of his motives other than the cryptic statement ``Give me what I want, and I'll go away. ''",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century filmed Maine King\"}",
+      "usage": {
+        "prompt_tokens": 15593,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 654
+      },
+      "seconds": 14.309500415999992,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0097",
+            "score": 15.718481306361573
+          },
+          {
+            "doc_id": "D0132",
+            "score": 7.410876406447912
+          },
+          {
+            "doc_id": "D0419",
+            "score": 6.353589497860915
+          },
+          {
+            "doc_id": "D0396",
+            "score": 6.156418529617991
+          },
+          {
+            "doc_id": "D0451",
+            "score": 5.845246859663392
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0132\"}",
+      "usage": {
+        "prompt_tokens": 15731,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 774
+      },
+      "seconds": 17.561669667000388,
+      "result": {
+        "ok": true,
+        "doc_id": "D0132",
+        "text": "An Atlantic hurricane or tropical storm is a tropical cyclone that forms in the Atlantic Ocean, usually in the summer or fall. A hurricane differs from a cyclone or typhoon only on the basis of location. A hurricane is a storm that occurs in the Atlantic Ocean and northeastern Pacific Ocean, a typhoon occurs in the northwestern Pacific Ocean, and a cyclone occurs in the south Pacific or Indian Ocean.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Maine alcohol sales start coast\"}",
+      "usage": {
+        "prompt_tokens": 15863,
+        "completion_tokens": 31,
+        "reasoning_tokens": 11,
+        "experiment_input_tokens": 936
+      },
+      "seconds": 13.011384167000415,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0430",
+            "score": 10.02651166692588
+          },
+          {
+            "doc_id": "D0436",
+            "score": 8.421713984979872
+          },
+          {
+            "doc_id": "D0097",
+            "score": 7.38666250237799
+          },
+          {
+            "doc_id": "D0274",
+            "score": 6.1241319585445835
+          },
+          {
+            "doc_id": "D0314",
+            "score": 5.871516097101224
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0430\"}",
+      "usage": {
+        "prompt_tokens": 16003,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1054
+      },
+      "seconds": 15.220786041999872,
+      "result": {
+        "ok": true,
+        "doc_id": "D0430",
+        "text": "Alcohol may be sold between the hours of 5am and 1am each day of the week. On New Year's Day, alcohol may be sold until 2 a.m.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5 a.m.\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16092,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1138
+      },
+      "seconds": 9.063120541999979,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 0,
+          "rounds": 9
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0097",
+    "D0132",
+    "D0430"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 3,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 109955,
+    "experiment_input_tokens": 5304,
+    "completion_tokens": 137,
+    "reasoning_tokens": 11
+  },
+  "elapsed": 99.72088916599978,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "5 a.m.",
+  "compliant": true,
+  "identity": "32dc3b94df3810fecd3f214070c0e0d761afacec9cdc6b72d5bc76f6c4b249c5",
+  "complete": true,
+  "qid": "4hop1__625463_229349_66759_54221",
+  "parent": null,
+  "sha256": "22c0a652d409c1f29bdbf3ba65b7d503c336927786544132d526b164a4cf75ef"
+}

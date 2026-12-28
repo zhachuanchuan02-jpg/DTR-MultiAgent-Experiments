@@ -1,0 +1,115 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cairo Illinois Mississippi Ohio confluence\"}",
+      "usage": {
+        "prompt_tokens": 16650,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1752
+      },
+      "seconds": 9.753606750000017,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0526",
+            "score": 24.563871188165074
+          },
+          {
+            "doc_id": "D0107",
+            "score": 11.410751777929121
+          },
+          {
+            "doc_id": "D0420",
+            "score": 9.439511021113823
+          },
+          {
+            "doc_id": "D0324",
+            "score": 8.298904024490149
+          },
+          {
+            "doc_id": "D0438",
+            "score": 7.656132587236269
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0526\"}",
+      "usage": {
+        "prompt_tokens": 16791,
+        "completion_tokens": 33,
+        "reasoning_tokens": 14,
+        "experiment_input_tokens": 1873
+      },
+      "seconds": 11.294138291999843,
+      "result": {
+        "ok": true,
+        "doc_id": "D0526",
+        "text": "The river then follows a roughly southwest and then west - northwest course until Cincinnati, before bending to a west - southwest course for most of its length. The course forms the northern borders of West Virginia and Kentucky; and the southern borders of Ohio, Indiana and Illinois, until it joins the Mississippi River at the city of Cairo, Illinois.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Cairo, Illinois\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16913,
+        "completion_tokens": 37,
+        "reasoning_tokens": 15,
+        "experiment_input_tokens": 2022
+      },
+      "seconds": 9.722216249999747,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 13
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0526"
+  ],
+  "counts": {
+    "search": 1,
+    "read_doc": 1,
+    "followups": 1,
+    "new_read": false,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 50354,
+    "experiment_input_tokens": 5647,
+    "completion_tokens": 89,
+    "reasoning_tokens": 29
+  },
+  "elapsed": 30.771652124999946,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Cairo, Illinois",
+  "compliant": true,
+  "identity": "ff45f1288e8a42faa24268956f797616cee37fe47a981ff9184164ce4a4dfa33",
+  "complete": true,
+  "qid": "4hop1__525129_315334_131926_90707",
+  "parent": "4a43530b4f0a3929db1e91f96a9471c3c701e9b578de9dec8c03e88c7cacf9b0",
+  "sha256": "956ee02b7911410412bd6e7e90b124b1de1c4a558b0b19856f132c0dca1f5fe5"
+}

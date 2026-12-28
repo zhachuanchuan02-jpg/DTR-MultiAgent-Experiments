@@ -1,0 +1,221 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"MVP awards after competition most titles\"}",
+      "usage": {
+        "prompt_tokens": 15555,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 682
+      },
+      "seconds": 20.039439665999907,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0110",
+            "score": 15.039960588065998
+          },
+          {
+            "doc_id": "D0253",
+            "score": 14.563847461185901
+          },
+          {
+            "doc_id": "D0542",
+            "score": 12.41279009249878
+          },
+          {
+            "doc_id": "D0465",
+            "score": 11.240994424742263
+          },
+          {
+            "doc_id": "D0402",
+            "score": 9.82461169527281
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series MVP award most championships Yankees\"}",
+      "usage": {
+        "prompt_tokens": 15694,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 802
+      },
+      "seconds": 16.511455583000043,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 20.002780505168005
+          },
+          {
+            "doc_id": "D0110",
+            "score": 15.739056319680483
+          },
+          {
+            "doc_id": "D0253",
+            "score": 15.269600988619327
+          },
+          {
+            "doc_id": "D0067",
+            "score": 12.739905704589596
+          },
+          {
+            "doc_id": "D0218",
+            "score": 11.10783361186136
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0247\"}",
+      "usage": {
+        "prompt_tokens": 15834,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 926
+      },
+      "seconds": 12.769562124999993,
+      "result": {
+        "ok": true,
+        "doc_id": "D0247",
+        "text": "Willie Mays World Series MVP Award George Springer, 2017 World Series MVP Given for Annual Most Valuable Player of the World Series Country United States Presented by Major League Baseball History First award 1955 Most recent George Springer, 2017 Houston Astros",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Major League Baseball Opening Day regular season April\"}",
+      "usage": {
+        "prompt_tokens": 15939,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1049
+      },
+      "seconds": 12.87171516699982,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0391",
+            "score": 39.02412101299008
+          },
+          {
+            "doc_id": "D0070",
+            "score": 24.778999550527562
+          },
+          {
+            "doc_id": "D0274",
+            "score": 24.718761918828587
+          },
+          {
+            "doc_id": "D0165",
+            "score": 15.824554054616087
+          },
+          {
+            "doc_id": "D0335",
+            "score": 14.916463821266534
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0391\"}",
+      "usage": {
+        "prompt_tokens": 16080,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1174
+      },
+      "seconds": 12.362864749999972,
+      "result": {
+        "ok": true,
+        "doc_id": "D0391",
+        "text": "Opening Day is the day on which professional baseball leagues begin their regular season. For Major League Baseball and most of the minor leagues, this day typically falls during the first week of April.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The first week of April\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16168,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1280
+      },
+      "seconds": 16.26039962499999,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0247",
+    "D0391"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 95270,
+    "experiment_input_tokens": 5913,
+    "completion_tokens": 113,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 90.81908812499978,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "The first week of April",
+  "compliant": true,
+  "identity": "db8869cd699fbb66670b6f20fce337f1a9b943ed1f66fd911722da1d68e734e6",
+  "complete": true,
+  "qid": "4hop1__88342_49853_128008_92225",
+  "parent": "422f86a396cd05472324d548fc0783517f3cd7d3157256c964ec065a35eca384",
+  "sha256": "d0450c88da5a356ad607a0b2698b95bb38733f3610d74e7ee8ebf606df19ed84"
+}

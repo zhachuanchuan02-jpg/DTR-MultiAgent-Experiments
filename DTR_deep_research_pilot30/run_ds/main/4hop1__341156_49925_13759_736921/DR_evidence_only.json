@@ -1,0 +1,325 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Daraga Church religion reform Marian devotion sermon\"}",
+      "usage": {
+        "prompt_tokens": 1281,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1634
+      },
+      "seconds": 2.1006643329999974,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0408",
+            "score": 14.958800834752644
+          },
+          {
+            "doc_id": "D0349",
+            "score": 12.827981047931656
+          },
+          {
+            "doc_id": "D0155",
+            "score": 12.23078823940236
+          },
+          {
+            "doc_id": "D0304",
+            "score": 11.508961581474729
+          },
+          {
+            "doc_id": "D0234",
+            "score": 10.622979850908838
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0155\"}",
+      "usage": {
+        "prompt_tokens": 1427,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1759
+      },
+      "seconds": 1.1880079579999574,
+      "result": {
+        "ok": true,
+        "doc_id": "D0155",
+        "text": "Despite Martin Luther's harsh polemics against his Roman Catholic opponents over issues concerning Mary and the saints, theologians appear to agree that Luther adhered to the Marian decrees of the ecumenical councils and dogmas of the church. He held fast to the belief that Mary was a perpetual virgin and the Theotokos or Mother of God. Special attention is given to the assertion that Luther, some three-hundred years before the dogmatization of the Immaculate Conception by Pope Pius IX in 1854, was a firm adherent of that view. Others maintain that Luther in later years changed his position on the Immaculate Conception, which, at that time was undefined in the Church, maintaining however the sinlessness of Mary throughout her life. For Luther, early in his life, the Assumption of Mary was an understood fact, although he later stated that the Bible did not say anything about it and stopped celebrating its feast. Important to him was the belief that Mary and the saints do live on after death. \"Throughout his career as a priest-professor-reformer, Luther preached, taught, and argued about the veneration of Mary with a verbosity that ranged from childlike piety to sophisticated polemics. His views are intimately linked to his Christocentric theology and its consequences for liturgy and piety.\" Luther, while revering Mary, came to criticize the \"Papists\" for blurring the line, between high admiration of the grace of God wherever it is seen in a human being, and religious service given to another creature. He considered the Roman Catholic practice of celebrating saints' days and making intercessory requests addressed especially to Mary and other departed saints to be idolatry. His final thoughts on Marian devotion and veneration are preserved in a sermon preached at Wittenberg only a month before his death:",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Wittenberg district Saxony-Anhalt\"}",
+      "usage": {
+        "prompt_tokens": 1853,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2331
+      },
+      "seconds": 1.232503166000015,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0128",
+            "score": 31.270970964633605
+          },
+          {
+            "doc_id": "D0343",
+            "score": 5.6200729095568205
+          },
+          {
+            "doc_id": "D0403",
+            "score": 5.421353753072569
+          },
+          {
+            "doc_id": "D0187",
+            "score": 5.420325621267645
+          },
+          {
+            "doc_id": "D0131",
+            "score": 5.279639680029122
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Saxony-Anhalt\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2001,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2450
+      },
+      "seconds": 1.6677312499999744,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Luther sermon Wittenberg Marian devotion month before death\"}",
+      "usage": {
+        "prompt_tokens": 2074,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2523
+      },
+      "seconds": 1.5455616670000154,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0155",
+            "score": 26.742686955915378
+          },
+          {
+            "doc_id": "D0304",
+            "score": 8.698566041793542
+          },
+          {
+            "doc_id": "D0180",
+            "score": 8.22133139246824
+          },
+          {
+            "doc_id": "D0349",
+            "score": 8.012466142009586
+          },
+          {
+            "doc_id": "D0124",
+            "score": 6.9730852301668484
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Wittenberg district Saxony-Anhalt Luther\"}",
+      "usage": {
+        "prompt_tokens": 2225,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2648
+      },
+      "seconds": 1.6160683339999764,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0128",
+            "score": 31.270970964633605
+          },
+          {
+            "doc_id": "D0155",
+            "score": 10.820892897354497
+          },
+          {
+            "doc_id": "D0180",
+            "score": 8.22133139246824
+          },
+          {
+            "doc_id": "D0239",
+            "score": 6.800532610379005
+          },
+          {
+            "doc_id": "D0176",
+            "score": 6.424158858890534
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0128\"}",
+      "usage": {
+        "prompt_tokens": 2373,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2769
+      },
+      "seconds": 1.2647119160000102,
+      "result": {
+        "ok": true,
+        "doc_id": "D0128",
+        "text": "Wittenberg is a district () in the east of Saxony-Anhalt, Germany. Neighboring districts are (from west clockwise) Anhalt-Bitterfeld, the district-free city of Dessau-Roßlau, the districts of Potsdam-Mittelmark, Teltow-Fläming and Elbe-Elster in Brandenburg, and the district of Nordsachsen in the Free State of Saxony.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Wittenberg district east Saxony-Anhalt neighboring Anhalt-Bitterfeld\"}",
+      "usage": {
+        "prompt_tokens": 2519,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2907
+      },
+      "seconds": 1.5602079999999887,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0128",
+            "score": 58.79492403088644
+          },
+          {
+            "doc_id": "D0187",
+            "score": 7.826844442958516
+          },
+          {
+            "doc_id": "D0079",
+            "score": 7.677088040077146
+          },
+          {
+            "doc_id": "D0446",
+            "score": 6.706565858792015
+          },
+          {
+            "doc_id": "D0078",
+            "score": 6.568176558760616
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Saxony-Anhalt\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2673,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3035
+      },
+      "seconds": 1.5602772500000128,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 7
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0155",
+    "D0128"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 2,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 18426,
+    "experiment_input_tokens": 22056,
+    "completion_tokens": 162,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 13.755126041999972,
+  "status": "submitted",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "Saxony-Anhalt",
+  "compliant": false,
+  "identity": "d9e049f2fe98292a3d071c9e9d23cd860655f941afe02f268df8e2353bccb913",
+  "complete": true,
+  "qid": "4hop1__341156_49925_13759_736921",
+  "parent": "bc0a98ae9ffc07b51035b044f9024e291212ab2765d545d1c68d80bde0fed80d",
+  "sha256": "0ce070b98f3cb44fdd20425983b599119eb78aa626c98709a419dbcd9118145f"
+}

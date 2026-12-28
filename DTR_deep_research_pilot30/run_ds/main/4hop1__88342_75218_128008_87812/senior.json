@@ -1,0 +1,495 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"MLB MVP awarded series games most games\"}",
+      "usage": {
+        "prompt_tokens": 266,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 307
+      },
+      "seconds": 1.197165165999877,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0281",
+            "score": 14.194392421157616
+          },
+          {
+            "doc_id": "D0536",
+            "score": 12.709352117788555
+          },
+          {
+            "doc_id": "D0335",
+            "score": 12.365359097655405
+          },
+          {
+            "doc_id": "D0284",
+            "score": 12.311737897149676
+          },
+          {
+            "doc_id": "D0021",
+            "score": 12.309734126572781
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"MLB MVP awarded series games most games\"}",
+      "usage": {
+        "prompt_tokens": 412,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 428
+      },
+      "seconds": 1.394618833999857,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0281",
+            "score": 14.194392421157616
+          },
+          {
+            "doc_id": "D0536",
+            "score": 12.709352117788555
+          },
+          {
+            "doc_id": "D0335",
+            "score": 12.365359097655405
+          },
+          {
+            "doc_id": "D0284",
+            "score": 12.311737897149676
+          },
+          {
+            "doc_id": "D0021",
+            "score": 12.309734126572781
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0281\"}",
+      "usage": {
+        "prompt_tokens": 559,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 549
+      },
+      "seconds": 0.9927835409998806,
+      "result": {
+        "ok": true,
+        "doc_id": "D0281",
+        "text": "Lacrosse was a demonstration sport at the 1932 Summer Olympics in Los Angeles. Teams from Canada and the United States played three games, with the team from the United States winning the series 2 games to 1. Games were played in the new Los Angeles Memorial Coliseum in front of large crowds.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"MLB Most Valuable Player award World Series games\"}",
+      "usage": {
+        "prompt_tokens": 683,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 680
+      },
+      "seconds": 1.2378722500000094,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0067",
+            "score": 28.364861123911396
+          },
+          {
+            "doc_id": "D0247",
+            "score": 24.015404276004723
+          },
+          {
+            "doc_id": "D0394",
+            "score": 16.64757434843683
+          },
+          {
+            "doc_id": "D0542",
+            "score": 14.764786191430701
+          },
+          {
+            "doc_id": "D0536",
+            "score": 14.744843174770029
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series MVP award named after series\"}",
+      "usage": {
+        "prompt_tokens": 832,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 804
+      },
+      "seconds": 1.9104134169999725,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 24.915900937850054
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.50427405810793
+          },
+          {
+            "doc_id": "D0253",
+            "score": 17.92502092689452
+          },
+          {
+            "doc_id": "D0067",
+            "score": 16.918359159156655
+          },
+          {
+            "doc_id": "D0159",
+            "score": 13.384814924770629
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0247\"}",
+      "usage": {
+        "prompt_tokens": 978,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 925
+      },
+      "seconds": 1.2808533330000955,
+      "result": {
+        "ok": true,
+        "doc_id": "D0247",
+        "text": "Willie Mays World Series MVP Award George Springer, 2017 World Series MVP Given for Annual Most Valuable Player of the World Series Country United States Presented by Major League Baseball History First award 1955 Most recent George Springer, 2017 Houston Astros",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series MVP award series games most games\"}",
+      "usage": {
+        "prompt_tokens": 1091,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1048
+      },
+      "seconds": 1.3147705829999268,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 24.915900937850054
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.50427405810793
+          },
+          {
+            "doc_id": "D0253",
+            "score": 17.92502092689452
+          },
+          {
+            "doc_id": "D0281",
+            "score": 17.475087938978533
+          },
+          {
+            "doc_id": "D0067",
+            "score": 16.918359159156655
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0067\"}",
+      "usage": {
+        "prompt_tokens": 1238,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1170
+      },
+      "seconds": 1.1406267920001483,
+      "result": {
+        "ok": true,
+        "doc_id": "D0067",
+        "text": "Robinson had an exceptional 10 - year MLB career. He was the recipient of the inaugural MLB Rookie of the Year Award in 1947, was an All - Star for six consecutive seasons from 1949 through 1954, and won the National League Most Valuable Player Award in 1949 -- the first black player so honored. Robinson played in six World Series and contributed to the Dodgers' 1955 World Series championship.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series MVP award named after Willie Mays opening day league\"}",
+      "usage": {
+        "prompt_tokens": 1388,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1330
+      },
+      "seconds": 1.1415026659999512,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 35.59083846278325
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.286573197919765
+          },
+          {
+            "doc_id": "D0253",
+            "score": 17.715964259605787
+          },
+          {
+            "doc_id": "D0199",
+            "score": 17.350936764954934
+          },
+          {
+            "doc_id": "D0159",
+            "score": 16.98674895258712
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0110\"}",
+      "usage": {
+        "prompt_tokens": 1539,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1458
+      },
+      "seconds": 1.5641301250000197,
+      "result": {
+        "ok": true,
+        "doc_id": "D0110",
+        "text": "The Dodgers as a franchise have won six World Series titles and 21 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 17 Rookie of the Year Award winners, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0536\"}",
+      "usage": {
+        "prompt_tokens": 1697,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1628
+      },
+      "seconds": 1.0612643750000643,
+      "result": {
+        "ok": true,
+        "doc_id": "D0536",
+        "text": "MLB Tonight is the signature program that airs on MLB Network and is simulcast on MLB Network Radio. The show offers complete coverage of all Major League Baseball games from 6pm ET till 1am ET during the regular season, and gives news from all 30 MLB teams during the offseason. It is taped live in Studio 3 of the MLB Network facility in Secaucus, New Jersey, but also features segments taped in Studio 42. The program aired from the beginning of Spring Training to the end of the World Series and was replaced in the offseason by \"Hot Stove\", until it started to air in the offseason, and \"Hot Stove\" became MLB Network's weekday morning show. The show won the Sports Emmy Award for best Daily Outstanding Studio Show for 2010, 2011, 2012, 2014 and 2015.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0253\"}",
+      "usage": {
+        "prompt_tokens": 1936,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1893
+      },
+      "seconds": 2.6436515420000433,
+      "result": {
+        "ok": true,
+        "doc_id": "D0253",
+        "text": "The Dodgers as a franchise have won six World Series titles and 22 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 18 Rookie of the Year Award winners, twice as many as the next closest team, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The question is ambiguous: the MLB MVP is awarded by the Baseball Writers' Association of America, not after a series. If it means the World Series MVP (Willie Mays World Series MVP Award), the team with the most games in that series is not determinable from the evidence; the league's opening day is not given.\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2103,
+        "completion_tokens": 80,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2075
+      },
+      "seconds": 1.9393723329999375,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The question cannot be answered from the available evidence. The MLB MVP is awarded by the BBWAA, not after a series; the World Series MVP (Willie Mays World Series MVP Award) is awarded after the World Series, but the evidence does not identify the team with the most games in that series or that league's opening day.\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2238,
+        "completion_tokens": 82,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2233
+      },
+      "seconds": 1.4546738330000153,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The question cannot be answered from the available evidence. The MLB MVP is awarded by the BBWAA, not after a series; the World Series MVP (Willie Mays World Series MVP Award) is awarded after the World Series, but the evidence does not identify the team with the most games in that series or that league's opening day.\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2375,
+        "completion_tokens": 82,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2393
+      },
+      "seconds": 1.3571442909999405,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The question cannot be answered from the available evidence. The MLB MVP is awarded by the BBWAA, not after a series; the World Series MVP (Willie Mays World Series MVP Award) is awarded after the World Series, but the evidence does not identify the team with the most games in that series or that league's opening day.\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2512,
+        "completion_tokens": 82,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2553
+      },
+      "seconds": 1.4527076669999133,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0281",
+    "D0247",
+    "D0067",
+    "D0110",
+    "D0536",
+    "D0253"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 21847,
+    "experiment_input_tokens": 21474,
+    "completion_tokens": 522,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 23.11794699999996,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "7cbf7b799fe8f7bf34d6363fbea48a112805fcd9b4eafc1fd6ecfb2fa66224cd",
+  "complete": true,
+  "qid": "4hop1__88342_75218_128008_87812",
+  "parent": null,
+  "sha256": "bb35709038e9458a823bbc4505863afe923358713cef1c87794312aa6bca0ee3"
+}

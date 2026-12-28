@@ -1,0 +1,495 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Israel secure southern Lebanon invasion 1978\"}",
+      "usage": {
+        "prompt_tokens": 1192,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1491
+      },
+      "seconds": 2.4033697500000244,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0210",
+            "score": 34.663573834872565
+          },
+          {
+            "doc_id": "D0265",
+            "score": 9.948698643134273
+          },
+          {
+            "doc_id": "D0309",
+            "score": 8.04977670796317
+          },
+          {
+            "doc_id": "D0246",
+            "score": 7.848308239643716
+          },
+          {
+            "doc_id": "D0325",
+            "score": 6.9730852301668484
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Persian Gulf region established history\"}",
+      "usage": {
+        "prompt_tokens": 1339,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1612
+      },
+      "seconds": 1.8329143750000867,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 11.840691905094134
+          },
+          {
+            "doc_id": "D0551",
+            "score": 11.22331781265871
+          },
+          {
+            "doc_id": "D0004",
+            "score": 9.75908854775852
+          },
+          {
+            "doc_id": "D0424",
+            "score": 9.379282485689757
+          },
+          {
+            "doc_id": "D0103",
+            "score": 8.665045076938522
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0210\"}",
+      "usage": {
+        "prompt_tokens": 1484,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1732
+      },
+      "seconds": 1.5215645829999858,
+      "result": {
+        "ok": true,
+        "doc_id": "D0210",
+        "text": "On 11 March 1978, a PLO guerilla raid from Lebanon led to the Coastal Road Massacre. Israel responded by launching an invasion of southern Lebanon to destroy the PLO bases south of the Litani River. Most PLO fighters withdrew, but Israel was able to secure southern Lebanon until a UN force and the Lebanese army could take over. The PLO soon resumed its policy of attacks against Israel. In the next few years, the PLO infiltrated the south and kept up a sporadic shelling across the border. Israel carried out numerous retaliatory attacks by air and on the ground.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"region north of Israel Lebanon Syria established history\"}",
+      "usage": {
+        "prompt_tokens": 1666,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1941
+      },
+      "seconds": 1.5671082920000572,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0210",
+            "score": 15.685353874446367
+          },
+          {
+            "doc_id": "D0265",
+            "score": 15.509433155324768
+          },
+          {
+            "doc_id": "D0246",
+            "score": 11.616642032732992
+          },
+          {
+            "doc_id": "D0309",
+            "score": 8.04977670796317
+          },
+          {
+            "doc_id": "D0001",
+            "score": 7.899521914096862
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Syria established independence 1946 region north Israel\"}",
+      "usage": {
+        "prompt_tokens": 1813,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2066
+      },
+      "seconds": 1.5724931659999584,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0246",
+            "score": 12.4193206653465
+          },
+          {
+            "doc_id": "D0265",
+            "score": 11.941202862123955
+          },
+          {
+            "doc_id": "D0540",
+            "score": 7.667067375645862
+          },
+          {
+            "doc_id": "D0426",
+            "score": 7.538755412086925
+          },
+          {
+            "doc_id": "D0305",
+            "score": 7.485706636786645
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0246\"}",
+      "usage": {
+        "prompt_tokens": 1962,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2190
+      },
+      "seconds": 1.67971,
+      "result": {
+        "ok": true,
+        "doc_id": "D0246",
+        "text": "The Hope is a historical novel by Herman Wouk about pivotal events in the history of the State of Israel from 1948 to 1967. These include Israel's War of Independence, the 1956 Sinai War (known in Israel as \"Operation Kadesh\"), and the Six-Day War. The narrative is continued in the sequel \"The Glory\".",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Syria history independence 1946 French mandate\"}",
+      "usage": {
+        "prompt_tokens": 2096,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2326
+      },
+      "seconds": 1.8291824589999806,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0540",
+            "score": 8.724600466155
+          },
+          {
+            "doc_id": "D0246",
+            "score": 8.339346218792059
+          },
+          {
+            "doc_id": "D0546",
+            "score": 7.497977980957579
+          },
+          {
+            "doc_id": "D0286",
+            "score": 6.636373259324806
+          },
+          {
+            "doc_id": "D0226",
+            "score": 6.623024014511847
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Syria established 1946 independence French mandate\"}",
+      "usage": {
+        "prompt_tokens": 2243,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2446
+      },
+      "seconds": 1.1891026250000323,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0540",
+            "score": 8.724600466155
+          },
+          {
+            "doc_id": "D0305",
+            "score": 7.485706636786645
+          },
+          {
+            "doc_id": "D0286",
+            "score": 6.636373259324806
+          },
+          {
+            "doc_id": "D0024",
+            "score": 6.303340906206072
+          },
+          {
+            "doc_id": "D0426",
+            "score": 6.056334467639916
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0540\"}",
+      "usage": {
+        "prompt_tokens": 2390,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2568
+      },
+      "seconds": 1.112332457999969,
+      "result": {
+        "ok": true,
+        "doc_id": "D0540",
+        "text": "He left his country on a French steamer in 1911 and traveled extensively around the world participating actively in the Communist International before returning to Vietnam in 1941. He then organized and led the Viet Minh to fight for Vietnamese Independence. He became more popular for his declaration of Vietnam independence from France, which paraphrased a part of the U.S declaration of independence that says ``All men are created equal... ''Since 1945, he became a prime minister and president of the Democratic Republic of Vietnam (North Vietnam). In the late 1950s, Ho Chi Minh organized another communist guerrilla movement widely known as Viet Cong in South Vietnam.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0265\"}",
+      "usage": {
+        "prompt_tokens": 2580,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2808
+      },
+      "seconds": 1.5304874170000176,
+      "result": {
+        "ok": true,
+        "doc_id": "D0265",
+        "text": "Israel (/ˈɪzreɪəl/ or /ˈɪzriːəl/; Hebrew: יִשְׂרָאֵל‎ Yisrā'el; Arabic: إِسْرَائِيل‎ Isrāʼīl), officially the State of Israel (Hebrew: מְדִינַת יִשְׂרָאֵל‎ Medīnat Yisrā'el [mediˈnat jisʁaˈʔel] ( listen); Arabic: دولة إِسْرَائِيل‎ Dawlat Isrāʼīl [dawlat ʔisraːˈʔiːl]), is a sovereign state in Western Asia. The country is situated in the Middle East at the southeastern shore of the Mediterranean Sea and the northern shore of the Gulf of Aqaba in the Red Sea. It shares land borders with Lebanon to the north, Syria in the northeast, Jordan on the east, the Palestinian territories (which are claimed by the State of Palestine and are partially controlled by Israel) comprising the West Bank and Gaza Strip to the east and west, respectively, and Egypt to the southwest. It contains geographically diverse features within its relatively small area. Israel's financial and technology center is Tel Aviv while Jerusalem is both the self-designated capital and most populous individual city under the country's governmental administration. Israeli sovereignty over Jerusalem is internationally unrecognized.[note 1]",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0305\"}",
+      "usage": {
+        "prompt_tokens": 2940,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3173
+      },
+      "seconds": 1.3783963329999551,
+      "result": {
+        "ok": true,
+        "doc_id": "D0305",
+        "text": "Sport plays an important role in Estonian culture. After declaring independence from Russia in 1918, Estonia first competed as a nation at the 1920 Summer Olympics, although the National Olympic Committee was established in 1923. Estonian athletes took part of the Olympic Games until the country was annexed by the Soviet Union in 1940. The 1980 Summer Olympics Sailing regatta was held in the capital city Tallinn. After regaining independence in 1991, Estonia has participated in all Olympics. Estonia has won most of its medals in athletics, weightlifting, wrestling and cross-country skiing. Estonia has had very good success at the Olympic games given the country's small population. Estonia's best results were being ranked 13th in the medal table at the 1936 Summer Olympics, and 12th at the 2006 Winter Olympics.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0355\"}",
+      "usage": {
+        "prompt_tokens": 3174,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3455
+      },
+      "seconds": 1.3395612499999743,
+      "result": {
+        "ok": true,
+        "doc_id": "D0355",
+        "text": "The Arabian Sea is a region of the northern Indian Ocean bounded on the northeast and east by the Indian Peninsula on the west by Somalia and the Arabian Peninsula, on the north by Pakistan and Iran and on the South by the Maldives. Historically the sea has been known by other names including the Erythraean Sea and the Persian Sea. Its total area is 3,862,000 km (1,491,000 sq mi) and its maximum depth is 4,652 metres (15,262 ft). The Gulf of Aden is in the southwest, connecting the Arabian Sea to the Red Sea through the strait of Bab - el - Mandeb, and the Gulf of Oman is in the northwest, connecting it to the Persian Gulf.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1946\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 3384,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3683
+      },
+      "seconds": 1.7868140000000494,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1946\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 3454,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3752
+      },
+      "seconds": 1.1706904999999779,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1946\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 3524,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3821
+      },
+      "seconds": 1.19506520799996,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1946\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 3594,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3890
+      },
+      "seconds": 1.5957061660000136,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0210",
+    "D0246",
+    "D0540",
+    "D0265",
+    "D0305",
+    "D0355"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 38835,
+    "experiment_input_tokens": 42954,
+    "completion_tokens": 254,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 24.731599082999992,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "00b12f84229d57b28a24855f28dae97b8a4cfc447c681c9edf57fb06f20c7ef4",
+  "complete": true,
+  "qid": "4hop1__17192_17130_70784_61381",
+  "parent": "662fb90e2a8f38d73167d26b177efeaf02f5bfbe5c23df9a86aaaeecf00f5857",
+  "sha256": "b0cbad5c6e4841e9177b742cb66936cacd6e2e26d673e6d43212fd9186bac8c9"
+}

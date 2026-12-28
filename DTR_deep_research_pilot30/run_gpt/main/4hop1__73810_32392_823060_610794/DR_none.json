@@ -1,0 +1,435 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Basketball Tournament\"}",
+      "usage": {
+        "prompt_tokens": 15261,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 307
+      },
+      "seconds": 13.587119000000257,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0164",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0512",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0051",
+            "score": 17.522032490393322
+          },
+          {
+            "doc_id": "D0402",
+            "score": 17.44131875949667
+          },
+          {
+            "doc_id": "D0485",
+            "score": 16.860077136810403
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0164\"}",
+      "usage": {
+        "prompt_tokens": 15398,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 424
+      },
+      "seconds": 10.852669125000375,
+      "result": {
+        "ok": true,
+        "doc_id": "D0164",
+        "text": "The 2017 -- 18 NCAA Division I men's basketball season began on November 10, 2017. The first tournament was the 2K Sports Classic and the season ended with the Final Four in San Antonio on April 2, 2018. Practices officially began on September 29, 2017.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Division I men's basketball tournament winner\"}",
+      "usage": {
+        "prompt_tokens": 15514,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 544
+      },
+      "seconds": 8.72795966600006,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0164",
+            "score": 28.404071152217554
+          },
+          {
+            "doc_id": "D0512",
+            "score": 28.404071152217554
+          },
+          {
+            "doc_id": "D0485",
+            "score": 25.720526349789733
+          },
+          {
+            "doc_id": "D0386",
+            "score": 25.132411040299957
+          },
+          {
+            "doc_id": "D0402",
+            "score": 24.900652442130212
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0512\"}",
+      "usage": {
+        "prompt_tokens": 15654,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 670
+      },
+      "seconds": 9.818809541000064,
+      "result": {
+        "ok": true,
+        "doc_id": "D0512",
+        "text": "The 2017 -- 18 NCAA Division I men's basketball season will begin on November 10, 2017 The first tournament will be the 2K Sports Classic and the season will end with the Final Four in San Antonio on April 2, 2018. Practices officially began on September 29, 2017.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"North Carolina Raleigh shares a border city county April\"}",
+      "usage": {
+        "prompt_tokens": 15776,
+        "completion_tokens": 52,
+        "reasoning_tokens": 29,
+        "experiment_input_tokens": 793
+      },
+      "seconds": 16.270483958000113,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 14.45426839117178
+          },
+          {
+            "doc_id": "D0392",
+            "score": 12.390611377831146
+          },
+          {
+            "doc_id": "D0025",
+            "score": 12.324120546244423
+          },
+          {
+            "doc_id": "D0329",
+            "score": 12.206853851671871
+          },
+          {
+            "doc_id": "D0204",
+            "score": 11.333449282780126
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0365\"}",
+      "usage": {
+        "prompt_tokens": 15920,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 919
+      },
+      "seconds": 10.565225875000124,
+      "result": {
+        "ok": true,
+        "doc_id": "D0365",
+        "text": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms part of its southern border, and the River Danube its eastern border. It shares borders with the Hungarian counties Somogy, Tolna, and Bács-Kiskun. The capital of Baranya county is Pécs.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Raleigh Durham North Carolina Wake County southern contiguous border\"}",
+      "usage": {
+        "prompt_tokens": 16038,
+        "completion_tokens": 58,
+        "reasoning_tokens": 34,
+        "experiment_input_tokens": 1045
+      },
+      "seconds": 12.928607542000009,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 14.074485733290516
+          },
+          {
+            "doc_id": "D0398",
+            "score": 13.048292165721247
+          },
+          {
+            "doc_id": "D0050",
+            "score": 12.608108518538609
+          },
+          {
+            "doc_id": "D0329",
+            "score": 12.206853851671871
+          },
+          {
+            "doc_id": "D0091",
+            "score": 10.709817596473766
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0398\"}",
+      "usage": {
+        "prompt_tokens": 16183,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1174
+      },
+      "seconds": 16.642972999999984,
+      "result": {
+        "ok": true,
+        "doc_id": "D0398",
+        "text": "Virginia has a total area of , including of water, making it the 35th-largest state by area. Virginia is bordered by Maryland and Washington, D.C. to the north and east; by the Atlantic Ocean to the east; by North Carolina to the south; by Tennessee to the southwest; by Kentucky to the west; and by West Virginia to the north and west. Virginia's boundary with Maryland and Washington, D.C. extends to the low-water mark of the south shore of the Potomac River. The southern border is defined as the 36° 30′ parallel north, though surveyor error led to deviations of as much as three arcminutes. The border with Tennessee was not settled until 1893, when their dispute was brought to the U.S. Supreme Court.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Raleigh Durham boundary\"}",
+      "usage": {
+        "prompt_tokens": 16391,
+        "completion_tokens": 61,
+        "reasoning_tokens": 43,
+        "experiment_input_tokens": 1423
+      },
+      "seconds": 11.84365274999982,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0050",
+            "score": 10.087583247173002
+          },
+          {
+            "doc_id": "D0143",
+            "score": 6.290634791238867
+          },
+          {
+            "doc_id": "D0212",
+            "score": 5.692655036998194
+          },
+          {
+            "doc_id": "D0398",
+            "score": 4.47334167883986
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0050\"}",
+      "usage": {
+        "prompt_tokens": 16524,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1534
+      },
+      "seconds": 11.030695791000198,
+      "result": {
+        "ok": true,
+        "doc_id": "D0050",
+        "text": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular service from north of Richmond including Washington, D.C., Philadelphia, and New York. The suburban Staples Mill Road Station is located on a major north-south freight line and receives all service to and from all points south including, Raleigh, Durham, Savannah, Newport News, Williamsburg and Florida. Richmond's only railway station located within the city limits, the historic Main Street Station, was renovated in 2004. As of 2010, the station only receives trains headed to and from Newport News and Williamsburg due to track layout. As a result, the Staples Mill Road station receives more trains and serves more passengers overall.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Raleigh city limits Cary Garner Wake Forest Durham County\"}",
+      "usage": {
+        "prompt_tokens": 16716,
+        "completion_tokens": 48,
+        "reasoning_tokens": 24,
+        "experiment_input_tokens": 1792
+      },
+      "seconds": 10.99462716700009,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0050",
+            "score": 15.447382996701016
+          },
+          {
+            "doc_id": "D0025",
+            "score": 12.595944989229945
+          },
+          {
+            "doc_id": "D0214",
+            "score": 11.140613770233362
+          },
+          {
+            "doc_id": "D0120",
+            "score": 7.956939801513348
+          },
+          {
+            "doc_id": "D0500",
+            "score": 7.009639779819704
+          }
+        ],
+        "followups": 5,
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0025\"}",
+      "usage": {
+        "prompt_tokens": 16865,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1918
+      },
+      "seconds": 14.990120791999743,
+      "result": {
+        "ok": true,
+        "doc_id": "D0025",
+        "text": "Forest Acres is a city in Richland County, South Carolina, United States. The population was 10,361 at the 2010 census. It is part of the Columbia, South Carolina, Metropolitan Statistical Area.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Richland County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16962,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2020
+      },
+      "seconds": 11.260629958000209,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0164",
+    "D0512",
+    "D0365",
+    "D0398",
+    "D0050",
+    "D0025"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 5,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 209202,
+    "experiment_input_tokens": 14563,
+    "completion_tokens": 378,
+    "reasoning_tokens": 130
+  },
+  "elapsed": 159.5196675000002,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Richland County",
+  "compliant": true,
+  "identity": "930a8da60600a118a87750c3b6cd2b8c208482071cacf5d2bed3420d8df7eee4",
+  "complete": true,
+  "qid": "4hop1__73810_32392_823060_610794",
+  "parent": "976d43dee2813a31b1171319a77c67f31048f4b688076368f6a9970472efcc77",
+  "sha256": "3f6c3c885caba12f3912c9f55d7d717ff28e7ab118d99b49d9b16b3421a32136"
+}

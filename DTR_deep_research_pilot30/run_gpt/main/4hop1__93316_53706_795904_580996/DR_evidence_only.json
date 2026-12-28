@@ -1,0 +1,371 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"geothermal energy California\"}",
+      "usage": {
+        "prompt_tokens": 16130,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1431
+      },
+      "seconds": 17.122978959000022,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0452",
+            "score": 12.083878782820214
+          },
+          {
+            "doc_id": "D0018",
+            "score": 11.11660807596439
+          },
+          {
+            "doc_id": "D0330",
+            "score": 10.237874878278104
+          },
+          {
+            "doc_id": "D0022",
+            "score": 10.142494711653406
+          },
+          {
+            "doc_id": "D0092",
+            "score": 9.05926506918945
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"went to work during California Gold Rush San Francisco\"}",
+      "usage": {
+        "prompt_tokens": 16266,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1548
+      },
+      "seconds": 11.422265790999973,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0135",
+            "score": 23.560647408511848
+          },
+          {
+            "doc_id": "D0505",
+            "score": 19.506600692114834
+          },
+          {
+            "doc_id": "D0270",
+            "score": 16.944543997026404
+          },
+          {
+            "doc_id": "D0548",
+            "score": 11.968898882013864
+          },
+          {
+            "doc_id": "D0489",
+            "score": 11.117517821524167
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0489\"}",
+      "usage": {
+        "prompt_tokens": 16408,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1673
+      },
+      "seconds": 13.588632000000018,
+      "result": {
+        "ok": true,
+        "doc_id": "D0489",
+        "text": "Buster Posey Posey in September 2013 at Petco Park San Francisco Giants -- No. 28 Catcher / First baseman Born: (1987 - 03 - 27) March 27, 1987 (age 30) Leesburg, Georgia Bats: Right Throws: Right MLB debut September 11, 2009, for the San Francisco Giants MLB statistics (through September 29, 2017) Batting average. 308 Hits 1,160 Home runs 128 Runs batted in 594 Teams San Francisco Giants (2009 -- present) Career highlights and awards 5 × All - Star (2012, 2013, 2015 -- 2017) 3 × World Series champion (2010, 2012, 2014) NL MVP (2012) NL Rookie of the Year (2010) 3 × Silver Slugger Award (2012, 2014, 2015) Gold Glove Award (2016) NL Hank Aaron Award (2012) NL Comeback Player of the Year (2012) NL batting champion (2012) Golden Spikes Award (2008) Dick Howser Trophy (2008) Medals (hide) Men's baseball Representing United States World Baseball Classic 2017 Los Angeles Team",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"shares a border with San Francisco California Daly City merchant Brannan\"}",
+      "usage": {
+        "prompt_tokens": 16732,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1973
+      },
+      "seconds": 17.919842124999946,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0505",
+            "score": 26.5902135570327
+          },
+          {
+            "doc_id": "D0270",
+            "score": 15.705863805117364
+          },
+          {
+            "doc_id": "D0340",
+            "score": 11.622624390172529
+          },
+          {
+            "doc_id": "D0516",
+            "score": 11.076212100392908
+          },
+          {
+            "doc_id": "D0365",
+            "score": 10.582415348136468
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0340\"}",
+      "usage": {
+        "prompt_tokens": 16877,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2103
+      },
+      "seconds": 13.186892709000006,
+      "result": {
+        "ok": true,
+        "doc_id": "D0340",
+        "text": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus Sutter, Jr. in 1848 around an embarcadero that his father, John Sutter, Sr. constructed at the confluence of the American and Sacramento Rivers a few years prior.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sacramento shares a border with city California Gold Rush went to work\"}",
+      "usage": {
+        "prompt_tokens": 16988,
+        "completion_tokens": 50,
+        "reasoning_tokens": 23,
+        "experiment_input_tokens": 2225
+      },
+      "seconds": 13.149352542000031,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0135",
+            "score": 15.794014095540597
+          },
+          {
+            "doc_id": "D0340",
+            "score": 13.825426140662938
+          },
+          {
+            "doc_id": "D0548",
+            "score": 13.508359672755459
+          },
+          {
+            "doc_id": "D0270",
+            "score": 10.747631490815188
+          },
+          {
+            "doc_id": "D0365",
+            "score": 10.582415348136468
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0365\"}",
+      "usage": {
+        "prompt_tokens": 17134,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2355
+      },
+      "seconds": 27.009202500000015,
+      "result": {
+        "ok": true,
+        "doc_id": "D0365",
+        "text": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms part of its southern border, and the River Danube its eastern border. It shares borders with the Hungarian counties Somogy, Tolna, and Bács-Kiskun. The capital of Baranya county is Pécs.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"San Francisco neighboring cities borders peninsula prospecting\"}",
+      "usage": {
+        "prompt_tokens": 17254,
+        "completion_tokens": 110,
+        "reasoning_tokens": 88,
+        "experiment_input_tokens": 2480
+      },
+      "seconds": 15.303073708999989,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0505",
+            "score": 18.416319161256446
+          },
+          {
+            "doc_id": "D0236",
+            "score": 9.354676523899057
+          },
+          {
+            "doc_id": "D0270",
+            "score": 8.77733805442639
+          },
+          {
+            "doc_id": "D0489",
+            "score": 8.687592988589273
+          },
+          {
+            "doc_id": "D0198",
+            "score": 8.10155907666974
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0236\"}",
+      "usage": {
+        "prompt_tokens": 17393,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2606
+      },
+      "seconds": 23.17704629100001,
+      "result": {
+        "ok": true,
+        "doc_id": "D0236",
+        "text": "The franchise with the most Monday night appearances is the Miami Dolphins. The San Francisco 49ers won their record 48th Monday Night game with a 28 -- 0 win over the Los Angeles Rams on September 12, 2016.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"San Diego Tijuana shares border San Francisco Daly City Brisbane California\"}",
+      "usage": {
+        "prompt_tokens": 17500,
+        "completion_tokens": 53,
+        "reasoning_tokens": 27,
+        "experiment_input_tokens": 2713
+      },
+      "seconds": 17.843276459000094,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0516",
+            "score": 28.702070408805334
+          },
+          {
+            "doc_id": "D0270",
+            "score": 28.599316964623707
+          },
+          {
+            "doc_id": "D0342",
+            "score": 20.14034494249152
+          },
+          {
+            "doc_id": "D0505",
+            "score": 16.116081700663386
+          },
+          {
+            "doc_id": "D0236",
+            "score": 13.358713917508435
+          }
+        ],
+        "followups": 5,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0489",
+    "D0340",
+    "D0365",
+    "D0236"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 4,
+    "followups": 5,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 168682,
+    "experiment_input_tokens": 23951,
+    "completion_tokens": 342,
+    "reasoning_tokens": 138
+  },
+  "elapsed": 180.013419709,
+  "status": "timeout",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "940ffe1b2ace5a21f3389ecb5347fd252a8039449d2445f7c2276e7033008cd2",
+  "complete": true,
+  "qid": "4hop1__93316_53706_795904_580996",
+  "parent": "211b193c5ab6a02a92d04942881275b7a018f5529d858cf5cacc7d9d8bc65265",
+  "sha256": "d49cb0ea01eb76d007a209a22508f29335fe073ea155a29d0b90e75a95adba93"
+}

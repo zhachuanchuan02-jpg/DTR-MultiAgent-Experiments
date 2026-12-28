@@ -1,0 +1,495 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eric Carmen born\"}",
+      "usage": {
+        "prompt_tokens": 670,
+        "completion_tokens": 12,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 778
+      },
+      "seconds": 1.1403717919999963,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0345",
+            "score": 11.316536878402772
+          },
+          {
+            "doc_id": "D0461",
+            "score": 6.652200290814318
+          },
+          {
+            "doc_id": "D0424",
+            "score": 4.057139099338393
+          },
+          {
+            "doc_id": "D0346",
+            "score": 3.7894094260097932
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eric Carmen birthplace\"}",
+      "usage": {
+        "prompt_tokens": 812,
+        "completion_tokens": 12,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 892
+      },
+      "seconds": 1.1598690419999684,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0345",
+            "score": 11.316536878402772
+          },
+          {
+            "doc_id": "D0461",
+            "score": 6.652200290814318
+          },
+          {
+            "doc_id": "D0166",
+            "score": 5.741329639929991
+          },
+          {
+            "doc_id": "D0516",
+            "score": 5.132046176912318
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eric Carmen birthplace Cleveland Ohio\"}",
+      "usage": {
+        "prompt_tokens": 954,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1007
+      },
+      "seconds": 1.188783208000018,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0345",
+            "score": 21.238501259363815
+          },
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0329",
+            "score": 9.5434049375874
+          },
+          {
+            "doc_id": "D0254",
+            "score": 6.743643614526066
+          },
+          {
+            "doc_id": "D0461",
+            "score": 6.652200290814318
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0345\"}",
+      "usage": {
+        "prompt_tokens": 1098,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1126
+      },
+      "seconds": 1.754705708000074,
+      "result": {
+        "ok": true,
+        "doc_id": "D0345",
+        "text": "The Definitive Collection is a 1997 greatest hits compilation album of all the singles released by Cleveland, Ohio singer-songwriter Eric Carmen. It features five hits by the Raspberries, a power pop group which he led in the early 1970s. It also contains his versions of two major hits which he wrote for Shaun Cassidy, two popular songs from the movie \"Dirty Dancing\", and his greatest hit, \"All By Myself\".",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cuyahoga County Ohio\"}",
+      "usage": {
+        "prompt_tokens": 1250,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1292
+      },
+      "seconds": 1.1395494159999089,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0208",
+            "score": 8.482075519996181
+          },
+          {
+            "doc_id": "D0183",
+            "score": 7.702498346887786
+          },
+          {
+            "doc_id": "D0254",
+            "score": 6.743643614526066
+          },
+          {
+            "doc_id": "D0406",
+            "score": 6.615908025892838
+          },
+          {
+            "doc_id": "D0308",
+            "score": 6.416855920404873
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cuyahoga County border counties\"}",
+      "usage": {
+        "prompt_tokens": 1395,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1406
+      },
+      "seconds": 1.6835813330001201,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 15.17702879850168
+          },
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0404",
+            "score": 8.817933352842278
+          },
+          {
+            "doc_id": "D0293",
+            "score": 7.006634822414518
+          },
+          {
+            "doc_id": "D0230",
+            "score": 6.050516944144891
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0365\"}",
+      "usage": {
+        "prompt_tokens": 1541,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1524
+      },
+      "seconds": 1.2000814170000922,
+      "result": {
+        "ok": true,
+        "doc_id": "D0365",
+        "text": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms part of its southern border, and the River Danube its eastern border. It shares borders with the Hungarian counties Somogy, Tolna, and Bács-Kiskun. The capital of Baranya county is Pécs.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Geauga County Ohio\"}",
+      "usage": {
+        "prompt_tokens": 1665,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1649
+      },
+      "seconds": 1.3450417920000746,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0208",
+            "score": 8.482075519996181
+          },
+          {
+            "doc_id": "D0183",
+            "score": 7.702498346887786
+          },
+          {
+            "doc_id": "D0254",
+            "score": 6.743643614526066
+          },
+          {
+            "doc_id": "D0406",
+            "score": 6.615908025892838
+          },
+          {
+            "doc_id": "D0308",
+            "score": 6.416855920404873
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0254\"}",
+      "usage": {
+        "prompt_tokens": 1809,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1763
+      },
+      "seconds": 2.110434791999978,
+      "result": {
+        "ok": true,
+        "doc_id": "D0254",
+        "text": "The Allegheny River (/ ˌæləˈɡeɪni / AL - ə - GAY - nee) is a principal tributary of the Ohio River; it is located in the Eastern United States. The Allegheny River joins with the Monongahela River to form the Ohio River at the ``Point ''of Point State Park in Downtown Pittsburgh, Pennsylvania. The Allegheny River is, by volume, the main headstream of the Ohio River.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0208\"}",
+      "usage": {
+        "prompt_tokens": 1963,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1915
+      },
+      "seconds": 1.4641766249999364,
+      "result": {
+        "ok": true,
+        "doc_id": "D0208",
+        "text": "Beach City is a village in Stark County, Ohio, United States. The population was 1,033 at the 2010 census. It is part of the Canton-Massillon, OH Metropolitan Statistical Area.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0183\"}",
+      "usage": {
+        "prompt_tokens": 2067,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2013
+      },
+      "seconds": 1.2497753749998992,
+      "result": {
+        "ok": true,
+        "doc_id": "D0183",
+        "text": "Hubbard is a city in Trumbull County, Ohio, United States. It is formed from part of Hubbard Township, which was formed from the Connecticut Western Reserve. The population was 7,874 at the 2010 census. It is part of the Youngstown-Warren-Boardman, OH-PA Metropolitan Statistical Area.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0325\"}",
+      "usage": {
+        "prompt_tokens": 2196,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2142
+      },
+      "seconds": 1.4634092500000406,
+      "result": {
+        "ok": true,
+        "doc_id": "D0325",
+        "text": "Change of Heart is a 1978 album by Eric Carmen. It was his third solo LP, and reached #137 on the \"Billboard\" album chart.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Geauga County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2289,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2225
+      },
+      "seconds": 1.1865638750000471,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Geauga County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2361,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2298
+      },
+      "seconds": 1.3452356669999972,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Geauga County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2433,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2370
+      },
+      "seconds": 1.1452309579999564,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Geauga County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2505,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2443
+      },
+      "seconds": 1.1288813749999917,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0345",
+    "D0365",
+    "D0254",
+    "D0208",
+    "D0183",
+    "D0325"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 27008,
+    "experiment_input_tokens": 26843,
+    "completion_tokens": 241,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 21.734611874999928,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "746928479b1704a1096319bbc6ebdf72d4fbb587c0bec3f7355f012842906cb7",
+  "complete": true,
+  "qid": "4hop1__767417_624859_355213_203322",
+  "parent": "10f78a728c869c836417e93efd11242a8ab5ccb5a4a91a73b2078405bf526e81",
+  "sha256": "ad77c410eb4e864d5d3ccd1a59b7e864282d0f85761364795c11a0afbe14ce91"
+}

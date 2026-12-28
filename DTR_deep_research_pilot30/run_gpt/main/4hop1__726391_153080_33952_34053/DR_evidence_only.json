@@ -1,0 +1,221 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Oh Yeah performer\"}",
+      "usage": {
+        "prompt_tokens": 15897,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 998
+      },
+      "seconds": 18.391383625000003,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0081",
+            "score": 12.914575168010979
+          },
+          {
+            "doc_id": "D0406",
+            "score": 9.171089036826789
+          },
+          {
+            "doc_id": "D0312",
+            "score": 8.693935599802176
+          },
+          {
+            "doc_id": "D0475",
+            "score": 7.9921647954521085
+          },
+          {
+            "doc_id": "D0208",
+            "score": 6.06549808520591
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Charles Mingus birthplace Arizona\"}",
+      "usage": {
+        "prompt_tokens": 16035,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1112
+      },
+      "seconds": 10.390478083000005,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0471",
+            "score": 20.78615752775355
+          },
+          {
+            "doc_id": "D0081",
+            "score": 13.378318035741739
+          },
+          {
+            "doc_id": "D0244",
+            "score": 6.810807178180331
+          },
+          {
+            "doc_id": "D0301",
+            "score": 6.496431305730449
+          },
+          {
+            "doc_id": "D0322",
+            "score": 5.864757717058407
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson wettest year precipitation\"}",
+      "usage": {
+        "prompt_tokens": 16175,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1230
+      },
+      "seconds": 13.27793004099999,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0178",
+            "score": 16.103463634017857
+          },
+          {
+            "doc_id": "D0244",
+            "score": 9.145462855684155
+          },
+          {
+            "doc_id": "D0060",
+            "score": 8.28527703706223
+          },
+          {
+            "doc_id": "D0319",
+            "score": 7.696956252420414
+          },
+          {
+            "doc_id": "D0322",
+            "score": 6.349699536774635
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0060\"}",
+      "usage": {
+        "prompt_tokens": 16313,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1348
+      },
+      "seconds": 17.35316579199997,
+      "result": {
+        "ok": true,
+        "doc_id": "D0060",
+        "text": "Tucson is located 118 mi (190 km) southeast of Phoenix and 60 mi (97 km) north of the United States - Mexico border. The 2010 United States Census puts the city's population at 520,116 with a metropolitan area population at 980,263. In 2009, Tucson ranked as the 32nd largest city and 52nd largest metropolitan area in the United States. A major city in the Arizona Sun Corridor, Tucson is the largest city in southern Arizona, the second largest in the state after Phoenix. It is also the largest city in the area of the Gadsden Purchase. As of 2015, The Greater Tucson Metro area has exceeded a population of 1 million.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0178\"}",
+      "usage": {
+        "prompt_tokens": 16512,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1573
+      },
+      "seconds": 16.514889041000004,
+      "result": {
+        "ok": true,
+        "doc_id": "D0178",
+        "text": "At the University of Arizona, where records have been kept since 1894, the record maximum temperature was 115 °F (46 °C) on June 19, 1960, and July 28, 1995, and the record minimum temperature was 6 °F (−14 °C) on January 7, 1913. There are an average of 150.1 days annually with highs of 90 °F (32 °C) or higher and an average of 26.4 days with lows reaching or below the freezing mark. Average annual precipitation is 11.15 in (283 mm). There is an average of 49 days with measurable precipitation. The wettest year was 1905 with 24.17 in (614 mm) and the driest year was 1924 with 5.07 in (129 mm). The most precipitation in one month was 7.56 in (192 mm) in July 1984. The most precipitation in 24 hours was 4.16 in (106 mm) on October 1, 1983. Annual snowfall averages 0.7 in (1.8 cm). The most snow in one year was 7.2 in (18 cm) in 1987. The most snow in one month was 6.0 in (15 cm) in January 1898 and March 1922.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1905\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16855,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1884
+      },
+      "seconds": 25.69651533399997,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0060",
+    "D0178"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 97787,
+    "experiment_input_tokens": 8145,
+    "completion_tokens": 103,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 101.62812620800003,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "1905",
+  "compliant": true,
+  "identity": "22b5a1caa906d7845f5db903f1a394c736b947f34a0974f46af2beae38f20b63",
+  "complete": true,
+  "qid": "4hop1__726391_153080_33952_34053",
+  "parent": "95429f1755eb4355287295ed1630b5971b14704623b2b679618561eecf1fdac5",
+  "sha256": "20f3bbf38d0fb4fbea9e62a3b2128b0ee9a763eb59cf8dde1ba10453f9bce17d"
+}

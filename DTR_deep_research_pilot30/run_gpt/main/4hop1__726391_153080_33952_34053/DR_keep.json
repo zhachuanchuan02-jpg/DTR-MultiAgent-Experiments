@@ -1,0 +1,157 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"University of Arizona 1905 rainfall records\"}",
+      "usage": {
+        "prompt_tokens": 16702,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1712
+      },
+      "seconds": 15.717814458000007,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0178",
+            "score": 10.97164869485389
+          },
+          {
+            "doc_id": "D0244",
+            "score": 9.147168884748487
+          },
+          {
+            "doc_id": "D0322",
+            "score": 8.818925423352942
+          },
+          {
+            "doc_id": "D0120",
+            "score": 5.8777820367093385
+          },
+          {
+            "doc_id": "D0060",
+            "score": 5.834060076696425
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson wettest driest 1924 precipitation\"}",
+      "usage": {
+        "prompt_tokens": 16845,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1833
+      },
+      "seconds": 12.256742709000008,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0178",
+            "score": 20.416042772889675
+          },
+          {
+            "doc_id": "D0244",
+            "score": 9.145462855684155
+          },
+          {
+            "doc_id": "D0060",
+            "score": 8.28527703706223
+          },
+          {
+            "doc_id": "D0319",
+            "score": 7.696956252420414
+          },
+          {
+            "doc_id": "D0322",
+            "score": 6.349699536774635
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0178\"}",
+      "usage": {
+        "prompt_tokens": 16987,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1953
+      },
+      "seconds": 11.536099250000007,
+      "result": {
+        "ok": true,
+        "doc_id": "D0178",
+        "text": "At the University of Arizona, where records have been kept since 1894, the record maximum temperature was 115 °F (46 °C) on June 19, 1960, and July 28, 1995, and the record minimum temperature was 6 °F (−14 °C) on January 7, 1913. There are an average of 150.1 days annually with highs of 90 °F (32 °C) or higher and an average of 26.4 days with lows reaching or below the freezing mark. Average annual precipitation is 11.15 in (283 mm). There is an average of 49 days with measurable precipitation. The wettest year was 1905 with 24.17 in (614 mm) and the driest year was 1924 with 5.07 in (129 mm). The most precipitation in one month was 7.56 in (192 mm) in July 1984. The most precipitation in 24 hours was 4.16 in (106 mm) on October 1, 1983. Annual snowfall averages 0.7 in (1.8 cm). The most snow in one year was 7.2 in (18 cm) in 1987. The most snow in one month was 6.0 in (15 cm) in January 1898 and March 1922.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1905\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 17328,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2264
+      },
+      "seconds": 19.776094375000014,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 12
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0178"
+  ],
+  "counts": {
+    "search": 2,
+    "read_doc": 1,
+    "followups": 2,
+    "new_read": false,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 67862,
+    "experiment_input_tokens": 7762,
+    "completion_tokens": 78,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 59.288936500000005,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "1905",
+  "compliant": true,
+  "identity": "8c606d2370229a60e9efebf424d78b24bfa6e8673bcc2551c712c681b8dac2b5",
+  "complete": true,
+  "qid": "4hop1__726391_153080_33952_34053",
+  "parent": "95429f1755eb4355287295ed1630b5971b14704623b2b679618561eecf1fdac5",
+  "sha256": "4ef7e705455f731e5b17127d2ddf2961f3a94b237e09b4b2e24f8fe58121cc04"
+}

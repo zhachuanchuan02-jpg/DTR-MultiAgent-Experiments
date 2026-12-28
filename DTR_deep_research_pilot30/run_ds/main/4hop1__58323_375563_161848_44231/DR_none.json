@@ -1,0 +1,455 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Book Thief writer citizenship\"}",
+      "usage": {
+        "prompt_tokens": 263,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 301
+      },
+      "seconds": 0.9967609999999922,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0491",
+            "score": 14.595115648019693
+          },
+          {
+            "doc_id": "D0036",
+            "score": 11.499959000992344
+          },
+          {
+            "doc_id": "D0547",
+            "score": 9.804496433732723
+          },
+          {
+            "doc_id": "D0144",
+            "score": 9.398632897603528
+          },
+          {
+            "doc_id": "D0478",
+            "score": 7.344937631269084
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0491\"}",
+      "usage": {
+        "prompt_tokens": 407,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 419
+      },
+      "seconds": 1.2201137089999747,
+      "result": {
+        "ok": true,
+        "doc_id": "D0491",
+        "text": "Demon Thief is a book in Darren Shan's \"Demonata\" series. Though it is the second book in the series, it is a prequel to \"Lord Loss\", the first book in the series. The protagonist is also different from that of the first book. The narrator here is a new character called Kernel Fleck, as opposed to Grubbs Grady, the protagonist of the first book. Demon Thief takes place about thirty years before \"Lord Loss\" so most of the characters from the first book did not appear, though a few did. It was also actually the sixth book of the Demonata to be written, although it was the second released.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Markus Zusak citizenship\"}",
+      "usage": {
+        "prompt_tokens": 603,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 638
+      },
+      "seconds": 1.3591158750000432,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0372",
+            "score": 15.129809453929091
+          },
+          {
+            "doc_id": "D0036",
+            "score": 9.41084956856428
+          },
+          {
+            "doc_id": "D0144",
+            "score": 9.398632897603528
+          },
+          {
+            "doc_id": "D0547",
+            "score": 7.606743168710905
+          },
+          {
+            "doc_id": "D0106",
+            "score": 6.815932217170094
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0372\"}",
+      "usage": {
+        "prompt_tokens": 748,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 753
+      },
+      "seconds": 1.1927434169999742,
+      "result": {
+        "ok": true,
+        "doc_id": "D0372",
+        "text": "The Messenger is a 2002 Novel by Markus Zusak, and winner of the 2003 Children's Book Council of Australia Book of the Year Award.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Markus Zusak Australian author citizenship\"}",
+      "usage": {
+        "prompt_tokens": 841,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 838
+      },
+      "seconds": 1.461123165999993,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0372",
+            "score": 15.129809453929091
+          },
+          {
+            "doc_id": "D0036",
+            "score": 9.41084956856428
+          },
+          {
+            "doc_id": "D0144",
+            "score": 9.398632897603528
+          },
+          {
+            "doc_id": "D0156",
+            "score": 7.63162429235718
+          },
+          {
+            "doc_id": "D0547",
+            "score": 7.606743168710905
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Australia prime minister World War II\"}",
+      "usage": {
+        "prompt_tokens": 988,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 958
+      },
+      "seconds": 1.8475057079999715,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0366",
+            "score": 17.987749807145843
+          },
+          {
+            "doc_id": "D0288",
+            "score": 15.509480980315123
+          },
+          {
+            "doc_id": "D0524",
+            "score": 12.534325522685945
+          },
+          {
+            "doc_id": "D0036",
+            "score": 10.591319217795213
+          },
+          {
+            "doc_id": "D0311",
+            "score": 10.487551591469513
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0366\"}",
+      "usage": {
+        "prompt_tokens": 1133,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1079
+      },
+      "seconds": 1.5432737500000258,
+      "result": {
+        "ok": true,
+        "doc_id": "D0366",
+        "text": "The choice of whether to use daylight saving time (DST) in Australia is a matter for the individual states and territories. However, during World War I and World War II all states and territories had daylight saving. In 1968 Tasmania became the first state since the war to practise daylight saving. In 1971, New South Wales, Victoria, Queensland, South Australia, and the Australian Capital Territory followed Tasmania by observing daylight saving. Western Australia and the Northern Territory did not. Queensland abandoned daylight saving time in 1972. Queensland and Western Australia have observed daylight saving over the past 40 years from time to time on trial bases.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"John Curtin prime minister Australia 1941\"}",
+      "usage": {
+        "prompt_tokens": 1321,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1319
+      },
+      "seconds": 1.8760847500000182,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0540",
+            "score": 13.278874377065627
+          },
+          {
+            "doc_id": "D0524",
+            "score": 12.534325522685945
+          },
+          {
+            "doc_id": "D0288",
+            "score": 10.232827355487
+          },
+          {
+            "doc_id": "D0049",
+            "score": 9.732340911858161
+          },
+          {
+            "doc_id": "D0527",
+            "score": 8.058713145936059
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0540\"}",
+      "usage": {
+        "prompt_tokens": 1468,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1439
+      },
+      "seconds": 1.2151068329999362,
+      "result": {
+        "ok": true,
+        "doc_id": "D0540",
+        "text": "He left his country on a French steamer in 1911 and traveled extensively around the world participating actively in the Communist International before returning to Vietnam in 1941. He then organized and led the Viet Minh to fight for Vietnamese Independence. He became more popular for his declaration of Vietnam independence from France, which paraphrased a part of the U.S declaration of independence that says ``All men are created equal... ''Since 1945, he became a prime minister and president of the Democratic Republic of Vietnam (North Vietnam). In the late 1950s, Ho Chi Minh organized another communist guerrilla movement widely known as Viet Cong in South Vietnam.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0524\"}",
+      "usage": {
+        "prompt_tokens": 1658,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1679
+      },
+      "seconds": 1.1526536249999708,
+      "result": {
+        "ok": true,
+        "doc_id": "D0524",
+        "text": "The 120th and current Governor is the Canadian Mark Carney, appointed in 2013. He is the first non-Briton to be appointed to the post, but made a commitment to the Prime Minister to take up British citizenship.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0288\"}",
+      "usage": {
+        "prompt_tokens": 1767,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1786
+      },
+      "seconds": 1.3529257919999509,
+      "result": {
+        "ok": true,
+        "doc_id": "D0288",
+        "text": "There was also a strong sentimental link between the former British colony and the United Kingdom, with many seeing Britain as the ``mother country ''or`` Home''. The New Zealand Prime Minister of the time Michael Joseph Savage summed this up at the outbreak of war with a broadcast on 5 September (largely written by the Solicitor - General Henry Cornish) that became a popular cry in New Zealand during the war:",
+        "remaining": {
+          "search": 1,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"John Curtin\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1911,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1952
+      },
+      "seconds": 1.445057166999959,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Michael Joseph Savage New Zealand Prime Minister 1935\"}",
+      "usage": {
+        "prompt_tokens": 1982,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2024
+      },
+      "seconds": 1.3387084160000313,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0288",
+            "score": 37.71176990395657
+          },
+          {
+            "doc_id": "D0524",
+            "score": 12.534325522685945
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0049",
+            "score": 9.732340911858161
+          },
+          {
+            "doc_id": "D0286",
+            "score": 8.314752456305504
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Michael Joseph Savage\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2131,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2148
+      },
+      "seconds": 1.806328207999968,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 2
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0491",
+    "D0372",
+    "D0366",
+    "D0540",
+    "D0524",
+    "D0288"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 17221,
+    "experiment_input_tokens": 17333,
+    "completion_tokens": 221,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 19.831612915999926,
+  "status": "submitted",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "Michael Joseph Savage",
+  "compliant": false,
+  "identity": "323e87c2909949c694b9e3799cc60439453c1e1eaa587029b60e5c7e6be25884",
+  "complete": true,
+  "qid": "4hop1__58323_375563_161848_44231",
+  "parent": "84f22efce19e9cf2e733d66f5df64c7b909e4f785bb86686762ba73a2e40c2d4",
+  "sha256": "66e678f821386766cf3d7b32cac6b98d0e19080a46e0eefe4e51294b567bd1d2"
+}

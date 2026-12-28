@@ -1,0 +1,389 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"KUAT-TV 6\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 770,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 874
+      },
+      "seconds": 1.1555133340000339,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 6,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson PBS station KUAT\"}",
+      "usage": {
+        "prompt_tokens": 842,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 946
+      },
+      "seconds": 1.2747550830001728,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0322",
+            "score": 19.456260112682934
+          },
+          {
+            "doc_id": "D0244",
+            "score": 9.145462855684155
+          },
+          {
+            "doc_id": "D0060",
+            "score": 8.28527703706223
+          },
+          {
+            "doc_id": "D0319",
+            "score": 7.696956252420414
+          },
+          {
+            "doc_id": "D0493",
+            "score": 5.71352579152482
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson television stations PBS affiliate University Arizona\"}",
+      "usage": {
+        "prompt_tokens": 988,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1061
+      },
+      "seconds": 1.6057708330001788,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0322",
+            "score": 33.582753792416646
+          },
+          {
+            "doc_id": "D0244",
+            "score": 18.29263174043264
+          },
+          {
+            "doc_id": "D0060",
+            "score": 14.119337113758654
+          },
+          {
+            "doc_id": "D0319",
+            "score": 7.696956252420414
+          },
+          {
+            "doc_id": "D0374",
+            "score": 6.839862880823377
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0322\"}",
+      "usage": {
+        "prompt_tokens": 1136,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1187
+      },
+      "seconds": 1.4728789589998996,
+      "result": {
+        "ok": true,
+        "doc_id": "D0322",
+        "text": "The Tucson metro area is served by many local television stations and is the 68th largest designated market area (DMA) in the U.S. with 433,310 homes (0.39% of the total U.S.). It is limited to the three counties of southeastern Arizona (Pima, Santa Cruz, and Cochise) The major television networks serving Tucson are: KVOA 4 (NBC), KGUN 9 (ABC), KMSB-TV 11 (Fox), KOLD-TV 13 (CBS), KTTU 18 (My Network TV) and KWBA 58 (The CW). KUAT-TV 6 is a PBS affiliate run by the University of Arizona (as is sister station KUAS 27).",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Arizona second largest city Phoenix population\"}",
+      "usage": {
+        "prompt_tokens": 1349,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1384
+      },
+      "seconds": 1.2373592499998267,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0060",
+            "score": 25.685736505939502
+          },
+          {
+            "doc_id": "D0244",
+            "score": 23.094435884706748
+          },
+          {
+            "doc_id": "D0359",
+            "score": 13.432964675487172
+          },
+          {
+            "doc_id": "D0438",
+            "score": 12.809345132421154
+          },
+          {
+            "doc_id": "D0500",
+            "score": 12.634790487543718
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Phoenix PBS station Arizona PBS affiliate\"}",
+      "usage": {
+        "prompt_tokens": 1495,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1507
+      },
+      "seconds": 1.3770649999999023,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0322",
+            "score": 24.267437944862845
+          },
+          {
+            "doc_id": "D0060",
+            "score": 12.921617606248422
+          },
+          {
+            "doc_id": "D0244",
+            "score": 12.774590031565225
+          },
+          {
+            "doc_id": "D0493",
+            "score": 5.71352579152482
+          },
+          {
+            "doc_id": "D0422",
+            "score": 5.503467126008954
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Phoenix Arizona PBS station KAET Channel 8\"}",
+      "usage": {
+        "prompt_tokens": 1641,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1628
+      },
+      "seconds": 1.5704405419999148,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0322",
+            "score": 13.675198641070569
+          },
+          {
+            "doc_id": "D0060",
+            "score": 12.921617606248422
+          },
+          {
+            "doc_id": "D0244",
+            "score": 12.774590031565225
+          },
+          {
+            "doc_id": "D0419",
+            "score": 8.79059416562068
+          },
+          {
+            "doc_id": "D0308",
+            "score": 7.947809081337759
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0060\"}",
+      "usage": {
+        "prompt_tokens": 1790,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1748
+      },
+      "seconds": 1.1930186250001498,
+      "result": {
+        "ok": true,
+        "doc_id": "D0060",
+        "text": "Tucson is located 118 mi (190 km) southeast of Phoenix and 60 mi (97 km) north of the United States - Mexico border. The 2010 United States Census puts the city's population at 520,116 with a metropolitan area population at 980,263. In 2009, Tucson ranked as the 32nd largest city and 52nd largest metropolitan area in the United States. A major city in the Arizona Sun Corridor, Tucson is the largest city in southern Arizona, the second largest in the state after Phoenix. It is also the largest city in the area of the Gadsden Purchase. As of 2015, The Greater Tucson Metro area has exceeded a population of 1 million.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"KAET PBS Phoenix Arizona State University\"}",
+      "usage": {
+        "prompt_tokens": 2000,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1973
+      },
+      "seconds": 1.6688032499998826,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0244",
+            "score": 15.11095173813338
+          },
+          {
+            "doc_id": "D0060",
+            "score": 14.835536753945407
+          },
+          {
+            "doc_id": "D0322",
+            "score": 14.11504507524908
+          },
+          {
+            "doc_id": "D0120",
+            "score": 9.713040934702097
+          },
+          {
+            "doc_id": "D0273",
+            "score": 7.672849702936693
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0244\"}",
+      "usage": {
+        "prompt_tokens": 2146,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2093
+      },
+      "seconds": 1.133037915999921,
+      "result": {
+        "ok": true,
+        "doc_id": "D0244",
+        "text": "Tucson (/ˈtuːsɒn/ /tuːˈsɒn/) is a city and the county seat of Pima County, Arizona, United States, and home to the University of Arizona. The 2010 United States Census put the population at 520,116, while the 2013 estimated population of the entire Tucson metropolitan statistical area (MSA) was 996,544. The Tucson MSA forms part of the larger Tucson-Nogales combined statistical area (CSA), with a total population of 980,263 as of the 2010 Census. Tucson is the second-largest populated city in Arizona behind Phoenix, both of which anchor the Arizona Sun Corridor. The city is  located 108 miles (174 km) southeast of Phoenix and 60 mi (97 km) north of the U.S.-Mexico border. Tucson is the 33rd largest city and the 59th largest metropolitan area in the United States. Roughly 150 Tucson companies are involved in the design and manufacture of optics and optoelectronics systems, earning Tucson the nickname Optics Valley.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"KUAT-TV 6\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2429,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2406
+      },
+      "seconds": 3.7038780000000315,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 0,
+          "rounds": 5
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0322",
+    "D0060",
+    "D0244"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 3,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 16586,
+    "experiment_input_tokens": 16807,
+    "completion_tokens": 182,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 17.41230450000012,
+  "status": "submitted",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "KUAT-TV 6",
+  "compliant": false,
+  "identity": "5b03f2b2108b21708fda9e0c4da65c747a274e0b3454ba3a4c8cb91e9d0bdcbd",
+  "complete": true,
+  "qid": "4hop1__342858_131850_33952_34109",
+  "parent": "a48164fd107566fe4190a619a8f77810f43cd16881b8223fff3b54bcf5ad51f3",
+  "sha256": "c949f88edb600c89b5370b4d58d1e4c0251d7189ed8da927ec082e2438358837"
+}

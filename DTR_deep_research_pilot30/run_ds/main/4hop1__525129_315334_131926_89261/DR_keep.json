@@ -1,0 +1,435 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta passes outlet channel\"}",
+      "usage": {
+        "prompt_tokens": 2124,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2130
+      },
+      "seconds": 1.0659653750000189,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 20.51519209039604
+          },
+          {
+            "doc_id": "D0261",
+            "score": 14.077287543477414
+          },
+          {
+            "doc_id": "D0420",
+            "score": 9.278393315833839
+          },
+          {
+            "doc_id": "D0526",
+            "score": 9.053251309447624
+          },
+          {
+            "doc_id": "D0152",
+            "score": 7.983897502904039
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta outlet channel passes\"}",
+      "usage": {
+        "prompt_tokens": 2269,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2252
+      },
+      "seconds": 1.0376045410000643,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 20.51519209039604
+          },
+          {
+            "doc_id": "D0261",
+            "score": 14.077287543477414
+          },
+          {
+            "doc_id": "D0420",
+            "score": 9.278393315833839
+          },
+          {
+            "doc_id": "D0526",
+            "score": 9.053251309447624
+          },
+          {
+            "doc_id": "D0152",
+            "score": 7.983897502904039
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta outlet channel passes\"}",
+      "usage": {
+        "prompt_tokens": 2415,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2373
+      },
+      "seconds": 1.2021306660000164,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 20.51519209039604
+          },
+          {
+            "doc_id": "D0261",
+            "score": 14.077287543477414
+          },
+          {
+            "doc_id": "D0420",
+            "score": 9.278393315833839
+          },
+          {
+            "doc_id": "D0526",
+            "score": 9.053251309447624
+          },
+          {
+            "doc_id": "D0152",
+            "score": 7.983897502904039
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta outlet channel passes\"}",
+      "usage": {
+        "prompt_tokens": 2561,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2495
+      },
+      "seconds": 1.4295512500000314,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 20.51519209039604
+          },
+          {
+            "doc_id": "D0261",
+            "score": 14.077287543477414
+          },
+          {
+            "doc_id": "D0420",
+            "score": 9.278393315833839
+          },
+          {
+            "doc_id": "D0526",
+            "score": 9.053251309447624
+          },
+          {
+            "doc_id": "D0152",
+            "score": 7.983897502904039
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta outlet channel passes\"}",
+      "usage": {
+        "prompt_tokens": 2707,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2617
+      },
+      "seconds": 1.1811556669999845,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 20.51519209039604
+          },
+          {
+            "doc_id": "D0261",
+            "score": 14.077287543477414
+          },
+          {
+            "doc_id": "D0420",
+            "score": 9.278393315833839
+          },
+          {
+            "doc_id": "D0526",
+            "score": 9.053251309447624
+          },
+          {
+            "doc_id": "D0152",
+            "score": 7.983897502904039
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta outlet channel passes\"}",
+      "usage": {
+        "prompt_tokens": 2853,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2738
+      },
+      "seconds": 1.3866722500000606,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 20.51519209039604
+          },
+          {
+            "doc_id": "D0261",
+            "score": 14.077287543477414
+          },
+          {
+            "doc_id": "D0420",
+            "score": 9.278393315833839
+          },
+          {
+            "doc_id": "D0526",
+            "score": 9.053251309447624
+          },
+          {
+            "doc_id": "D0152",
+            "score": 7.983897502904039
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0261\"}",
+      "usage": {
+        "prompt_tokens": 2999,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2860
+      },
+      "seconds": 1.7082481249999546,
+      "result": {
+        "ok": true,
+        "doc_id": "D0261",
+        "text": "Powwow Pond is a water body in Rockingham County in southeastern New Hampshire, United States. The outlet of the pond is located in the town of East Kingston, but most of the lake lies in the town of Kingston. The Powwow River, the outlet of the pond, flows to the Merrimack River in Amesbury, Massachusetts.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0139\"}",
+      "usage": {
+        "prompt_tokens": 3130,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2995
+      },
+      "seconds": 1.5754944579999801,
+      "result": {
+        "ok": true,
+        "doc_id": "D0139",
+        "text": "The Gulf of Mexico (Spanish: Golfo de México) is an ocean basin and a marginal sea of the Atlantic Ocean,  largely surrounded by the North American continent. It is bounded on the northeast, north and northwest by the Gulf Coast of the United States, on the southwest and south by Mexico, and on the southeast by Cuba. The U.S. states of Texas, Louisiana, Mississippi, Alabama, and Florida border the Gulf on the north, which are often referred to as the \"Third Coast\", in comparison with the U.S. Atlantic and Pacific coasts.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0149\"}",
+      "usage": {
+        "prompt_tokens": 3304,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3194
+      },
+      "seconds": 1.5613749590000907,
+      "result": {
+        "ok": true,
+        "doc_id": "D0149",
+        "text": "The Gulf of Mexico formed approximately 300 million years ago as a result of plate tectonics. The Gulf of Mexico basin is roughly oval and is approximately 810 nautical miles (1,500 km; 930 mi) wide and floored by sedimentary rocks and recent sediments. It is connected to part of the Atlantic Ocean through the Florida Straits between the U.S. and Cuba, and with the Caribbean Sea (with which it forms the American Mediterranean Sea) via the Yucatán Channel between Mexico and Cuba. With the narrow connection to the Atlantic, the Gulf experiences very small tidal ranges. The size of the Gulf basin is approximately 1.6 million km (615,000 sq mi). Almost half of the basin is shallow continental shelf waters. The basin contains a volume of roughly 2,500 quadrillion liters (550 quadrillion Imperial gallons, 660 quadrillion US gallons, 2.5 million km or 600,000 cu mi). The Gulf of Mexico is one of the most important offshore petroleum production regions in the world, comprising one - sixth of the United States' total production.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0526\"}",
+      "usage": {
+        "prompt_tokens": 3588,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3537
+      },
+      "seconds": 1.5086565000000292,
+      "result": {
+        "ok": true,
+        "doc_id": "D0526",
+        "text": "The river then follows a roughly southwest and then west - northwest course until Cincinnati, before bending to a west - southwest course for most of its length. The course forms the northern borders of West Virginia and Kentucky; and the southern borders of Ohio, Indiana and Illinois, until it joins the Mississippi River at the city of Cairo, Illinois.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0152\"}",
+      "usage": {
+        "prompt_tokens": 3715,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3686
+      },
+      "seconds": 1.4658522500000117,
+      "result": {
+        "ok": true,
+        "doc_id": "D0152",
+        "text": "The outcome was one of the most significant developments in a century of Anglo - French conflict. France ceded to Great Britain its territory east of the Mississippi. It ceded French Louisiana west of the Mississippi River (including New Orleans) to its ally Spain in compensation for Spain's loss to Britain of Florida. (Spain had ceded Florida to Britain in exchange for the return of Havana, Cuba.) France's colonial presence north of the Caribbean was reduced to the islands of Saint Pierre and Miquelon, confirming Great Britain's position as the dominant colonial power in eastern North America.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0261\"}",
+      "usage": {
+        "prompt_tokens": 3890,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3905
+      },
+      "seconds": 1.556981583000038,
+      "result": {
+        "ok": true,
+        "doc_id": "D0261",
+        "text": "Powwow Pond is a water body in Rockingham County in southeastern New Hampshire, United States. The outlet of the pond is located in the town of East Kingston, but most of the lake lies in the town of Kingston. The Powwow River, the outlet of the pond, flows to the Merrimack River in Amesbury, Massachusetts.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Mississippi River Delta\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 4021,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4040
+      },
+      "seconds": 1.4766404160000093,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0261",
+    "D0139",
+    "D0149",
+    "D0526",
+    "D0152",
+    "D0261"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 39576,
+    "experiment_input_tokens": 38822,
+    "completion_tokens": 203,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 18.177133916999992,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Mississippi River Delta",
+  "compliant": true,
+  "identity": "ef8a063b43493af72cccd8cff703ee794b0010f807573071912fdd3a086e6200",
+  "complete": true,
+  "qid": "4hop1__525129_315334_131926_89261",
+  "parent": "f1b578fca51c768a5c2b1495b87833001cb16591e0c68fe29c59685bfd03f287",
+  "sha256": "3c2caed569a78d2edc04e10b237c327c37e101171aad651d271691f5e088409d"
+}

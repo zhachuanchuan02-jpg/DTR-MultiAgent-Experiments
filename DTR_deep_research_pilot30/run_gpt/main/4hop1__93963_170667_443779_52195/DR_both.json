@@ -1,0 +1,221 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"East Timor newly declared independent president\"}",
+      "usage": {
+        "prompt_tokens": 16413,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1662
+      },
+      "seconds": 15.728551833999518,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 14.9450639254877
+          },
+          {
+            "doc_id": "D0415",
+            "score": 14.115785426690916
+          },
+          {
+            "doc_id": "D0049",
+            "score": 9.714026839865
+          },
+          {
+            "doc_id": "D0108",
+            "score": 9.471808307582776
+          },
+          {
+            "doc_id": "D0238",
+            "score": 8.701600603679552
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Juanda International Airport Indonesia Lion Air\"}",
+      "usage": {
+        "prompt_tokens": 16549,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1783
+      },
+      "seconds": 15.725107833999573,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0172",
+            "score": 23.26213182342333
+          },
+          {
+            "doc_id": "D0390",
+            "score": 20.008589027113853
+          },
+          {
+            "doc_id": "D0469",
+            "score": 16.184920120569515
+          },
+          {
+            "doc_id": "D0449",
+            "score": 14.377654973748253
+          },
+          {
+            "doc_id": "D0297",
+            "score": 13.097351694900299
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Timor Leste independence declared 1975 president Dili\"}",
+      "usage": {
+        "prompt_tokens": 16689,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1906
+      },
+      "seconds": 13.383600166000178,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0108",
+            "score": 19.493904625791764
+          },
+          {
+            "doc_id": "D0024",
+            "score": 19.345515258866218
+          },
+          {
+            "doc_id": "D0094",
+            "score": 19.22823821864931
+          },
+          {
+            "doc_id": "D0415",
+            "score": 15.531535414284516
+          },
+          {
+            "doc_id": "D0049",
+            "score": 12.266798969898552
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0390\"}",
+      "usage": {
+        "prompt_tokens": 16838,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2031
+      },
+      "seconds": 13.902911041999687,
+      "result": {
+        "ok": true,
+        "doc_id": "D0390",
+        "text": "Cathay Pacific Flight 780 was a flight from Surabaya Juanda International Airport in Indonesia to Hong Kong International Airport on 13 April 2010. There were 309 passengers and a crew of 13 on board. As Flight 780 neared Hong Kong the crew were unable to change the thrust output of the engines. The aircraft, an Airbus A330-342, landed at almost twice the speed of a normal landing, suffering minor damage. The 57 passengers who sustained injuries were hurt in the ensuing slide evacuation; one of them received serious injuries.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0108\"}",
+      "usage": {
+        "prompt_tokens": 17000,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2230
+      },
+      "seconds": 15.923519124999984,
+      "result": {
+        "ok": true,
+        "doc_id": "D0108",
+        "text": "Democratic Republic of Timor - Leste Repúblika Demokrátika Timór Lorosa'e (Tetum) República Democrática de Timor - Leste (Portuguese) Flag Coat of arms Motto: Unidade, Acção, Progresso (Portuguese) Unidade, Asaun, Progresu (Tetum) (English: ``Unity, Action, Progress '') Anthem: Pátria (Portuguese) (English:`` Fatherland'') Capital and largest city Dili 8 ° 20 ′ S 125 ° 20 ′ E ﻿ / ﻿ 8.34 ° S 125.34 ° E ﻿ / - 8.34; 125.34 Coordinates: 8 ° 20 ′ S 125 ° 20 ′ E ﻿ / ﻿ 8.34 ° S 125.34 ° E ﻿ / - 8.34; 125.34 Official languages Tetum Portuguese National languages 15 languages (show) Atauru Baikeno Bekais Bunak Fataluku Galoli Habun Idalaka Kawaimina Kemak Makalero Makasae Makuva Mambai Tokodede Religion (2010) 96.9% Roman Catholic 3.1% other religions Demonym East Timorese Timorese Maubere (informal) Government Unitary semi-presidential constitutional republic President Francisco Guterres Prime Minister Mari Alkatiri Legislature National Parliament Formation Portuguese Timor 16th century Independence declared 28 November 1975 Annexation by Indonesia 17 July 1976 Administered by UNTAET 25 October 1999 Independence restored 20 May 2002 Area Total 15,410 km (5,950 sq mi) (154th) Water (%) negligible Population 2015 census 1,167,242 Density 78 / km (202.0 / sq mi) GDP (PPP) 2017 estimate Total $4.567 billion Per capita $5,479 (148th) GDP (nominal) 2014 estimate Total $2.498 billion Per capita $3,330 HDI (2015) 0.605 medium 133rd Currency United States Dollar (USD) Time zone (UTC + 9) Drives on the left Calling code + 670 ISO 3166 code TL Internet TLD. tl Website timor-leste.gov.tl Fifteen further ``national languages ''are recognised by the Constitution. Centavo coins also used.. tp has been phased out.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Francisco Guterres\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 17565,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2769
+      },
+      "seconds": 12.3638957080002,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0390",
+    "D0108"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 101054,
+    "experiment_input_tokens": 12381,
+    "completion_tokens": 117,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 87.03206750000027,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Francisco Guterres",
+  "compliant": true,
+  "identity": "91426fbb6fd5bfd650d100756b0f5bf37e5b1ee710fb76c57c8578d57f0e38a2",
+  "complete": true,
+  "qid": "4hop1__93963_170667_443779_52195",
+  "parent": "0776bd48d68b022e06abe5fccd4c9b3b7b4f9cdfe4210d2c4211c60690963016",
+  "sha256": "27e1acc2100d6dff3f71523b7f6377c22891ac3dc2d19a1546920ed527466c1f"
+}

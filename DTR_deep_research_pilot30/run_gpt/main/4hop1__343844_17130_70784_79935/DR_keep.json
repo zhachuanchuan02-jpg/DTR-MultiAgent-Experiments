@@ -1,0 +1,325 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Arabian Peninsula Red Sea created immediately north Persian Gulf Western Asia\"}",
+      "usage": {
+        "prompt_tokens": 17648,
+        "completion_tokens": 127,
+        "reasoning_tokens": 101,
+        "experiment_input_tokens": 2698
+      },
+      "seconds": 17.676097875000323,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 35.28304071496753
+          },
+          {
+            "doc_id": "D0334",
+            "score": 29.03644114750508
+          },
+          {
+            "doc_id": "D0072",
+            "score": 18.897264633090895
+          },
+          {
+            "doc_id": "D0215",
+            "score": 16.418540158096278
+          },
+          {
+            "doc_id": "D0551",
+            "score": 15.546634910681338
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Persian Gulf\\\" Southwest Asia sovereign state created\"}",
+      "usage": {
+        "prompt_tokens": 17794,
+        "completion_tokens": 62,
+        "reasoning_tokens": 33,
+        "experiment_input_tokens": 2829
+      },
+      "seconds": 11.367203415999938,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0072",
+            "score": 17.21640170169306
+          },
+          {
+            "doc_id": "D0334",
+            "score": 15.637691611848263
+          },
+          {
+            "doc_id": "D0265",
+            "score": 15.000167092813207
+          },
+          {
+            "doc_id": "D0355",
+            "score": 14.579238903059462
+          },
+          {
+            "doc_id": "D0551",
+            "score": 12.15772955785039
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Iraq Western Asia region immediately north Persian Gulf Central Asia Eurasia created\"}",
+      "usage": {
+        "prompt_tokens": 17946,
+        "completion_tokens": 52,
+        "reasoning_tokens": 24,
+        "experiment_input_tokens": 2963
+      },
+      "seconds": 19.258499624999786,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0072",
+            "score": 28.576689063514003
+          },
+          {
+            "doc_id": "D0200",
+            "score": 20.093293154103176
+          },
+          {
+            "doc_id": "D0334",
+            "score": 17.66936152914168
+          },
+          {
+            "doc_id": "D0551",
+            "score": 16.312579702009376
+          },
+          {
+            "doc_id": "D0033",
+            "score": 15.838560738797902
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Persian Gulf\\\" created Sumerian Euphrates region\"}",
+      "usage": {
+        "prompt_tokens": 18091,
+        "completion_tokens": 86,
+        "reasoning_tokens": 54,
+        "experiment_input_tokens": 3096
+      },
+      "seconds": 12.522530957999606,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 24.573434321990128
+          },
+          {
+            "doc_id": "D0355",
+            "score": 13.681247815803962
+          },
+          {
+            "doc_id": "D0103",
+            "score": 11.366579686671031
+          },
+          {
+            "doc_id": "D0334",
+            "score": 10.492294058671026
+          },
+          {
+            "doc_id": "D0004",
+            "score": 9.75908854775852
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 2,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Iraq Kuwait immediately north Arabian Peninsula Persian Gulf created borders\"}",
+      "usage": {
+        "prompt_tokens": 18248,
+        "completion_tokens": 81,
+        "reasoning_tokens": 56,
+        "experiment_input_tokens": 3229
+      },
+      "seconds": 13.346546499999931,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 25.59359212276112
+          },
+          {
+            "doc_id": "D0033",
+            "score": 22.208250105450865
+          },
+          {
+            "doc_id": "D0334",
+            "score": 17.07015656516733
+          },
+          {
+            "doc_id": "D0382",
+            "score": 16.24341677096033
+          },
+          {
+            "doc_id": "D0198",
+            "score": 13.24685860128361
+          }
+        ],
+        "followups": 5,
+        "remaining": {
+          "search": 1,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Persian Gulf\\\" Gulf of Oman region created formed\"}",
+      "usage": {
+        "prompt_tokens": 18390,
+        "completion_tokens": 70,
+        "reasoning_tokens": 40,
+        "experiment_input_tokens": 3359
+      },
+      "seconds": 11.488538500000232,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 22.25256808818376
+          },
+          {
+            "doc_id": "D0334",
+            "score": 17.16818924395092
+          },
+          {
+            "doc_id": "D0551",
+            "score": 16.93716841087946
+          },
+          {
+            "doc_id": "D0382",
+            "score": 16.738716967856497
+          },
+          {
+            "doc_id": "D0395",
+            "score": 15.48299804172334
+          }
+        ],
+        "followups": 6,
+        "remaining": {
+          "search": 0,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0103\"}",
+      "usage": {
+        "prompt_tokens": 18545,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3491
+      },
+      "seconds": 12.671339915999852,
+      "result": {
+        "ok": true,
+        "doc_id": "D0103",
+        "text": "Jidda Islands () are a group of 3 small uninhabited islets in Bahrain. It lies to the west of Bahrain Island and just north of Umm an Nasan in Persian Gulf. They lie west of the capital, Manama, on Bahrain Island.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1902\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 18654,
+        "completion_tokens": 153,
+        "reasoning_tokens": 133,
+        "experiment_input_tokens": 3599
+      },
+      "seconds": 15.454151291000016,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 8
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0103"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 1,
+    "followups": 6,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 145316,
+    "experiment_input_tokens": 25264,
+    "completion_tokens": 648,
+    "reasoning_tokens": 441
+  },
+  "elapsed": 113.79227604199968,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "1902",
+  "compliant": true,
+  "identity": "b7662040f359bad5505e2c016235bdd92924c6df5b63aa2b4dcaa246599437d2",
+  "complete": true,
+  "qid": "4hop1__343844_17130_70784_79935",
+  "parent": "0d89f9d7fe0b3a0f198ff425078af3a442ae3deaad4cec153cfe56f1fd89fab6",
+  "sha256": "2d968bb96ae397eaf106431a46f6e50eeec11146e5fee0f09d65a0010853cea7"
+}

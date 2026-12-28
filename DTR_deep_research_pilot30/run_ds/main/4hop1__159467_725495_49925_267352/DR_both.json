@@ -1,0 +1,455 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lesotho church New Zealand Christians\"}",
+      "usage": {
+        "prompt_tokens": 1378,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1901
+      },
+      "seconds": 1.6708060409999916,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0497",
+            "score": 11.714138815419643
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0411",
+            "score": 8.62998368875828
+          },
+          {
+            "doc_id": "D0286",
+            "score": 8.314752456305504
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lesotho Christian church New Zealand percentage\"}",
+      "usage": {
+        "prompt_tokens": 1522,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2020
+      },
+      "seconds": 1.3370168750000175,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0538",
+            "score": 10.634135724341432
+          },
+          {
+            "doc_id": "D0057",
+            "score": 10.532236396705198
+          },
+          {
+            "doc_id": "D0410",
+            "score": 10.438423957488727
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0490",
+            "score": 10.089750492947815
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"church active in Lesotho New Zealand Christians percentage\"}",
+      "usage": {
+        "prompt_tokens": 1668,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2144
+      },
+      "seconds": 1.3295981660000393,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0497",
+            "score": 11.714138815419643
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0040",
+            "score": 9.281323889562618
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0411",
+            "score": 8.62998368875828
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lesotho church New Zealand 12.6% Christians\"}",
+      "usage": {
+        "prompt_tokens": 1816,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2269
+      },
+      "seconds": 2.0878850839999927,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0410",
+            "score": 12.565393625569481
+          },
+          {
+            "doc_id": "D0497",
+            "score": 11.714138815419643
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0411",
+            "score": 8.62998368875828
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0410\"}",
+      "usage": {
+        "prompt_tokens": 1966,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2391
+      },
+      "seconds": 3.457820792000007,
+      "result": {
+        "ok": true,
+        "doc_id": "D0410",
+        "text": "Christianity is the predominant religion in New Zealand, although its society is among the most secular in the world. In the 2013 census, 55.0% of the population identified with one or more religions, including 49.0% identifying as Christians. Another 41.9% indicated that they had no religion. The main Christian denominations are, by number of adherents, Roman Catholicism (12.6%), Anglicanism (11.8%), Presbyterianism (8.5%) and \"Christian not further defined\" (i.e. people identifying as Christian but not stating the denomination, 5.5%). The Māori-based Ringatū and Rātana religions (1.4%) are also Christian in origin. Immigration and demographic change in recent decades has contributed to the growth of minority religions, such as Hinduism (2.1%), Buddhism (1.5%), Islam (1.2%) and Sikhism (0.5%). The Auckland Region exhibited the greatest religious diversity.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Roman Catholicism Lesotho New Zealand\"}",
+      "usage": {
+        "prompt_tokens": 2227,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2687
+      },
+      "seconds": 1.0037860409999553,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0410",
+            "score": 11.449257019956892
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0286",
+            "score": 8.314752456305504
+          },
+          {
+            "doc_id": "D0527",
+            "score": 7.283045711106969
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Roman Catholic Church Lesotho movement challenged\"}\n\n{\"action\":\"search\",\"query\":\"Roman Catholic Church Lesotho movement challenged\"}",
+      "usage": {
+        "prompt_tokens": 2372,
+        "completion_tokens": 32,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2807
+      },
+      "seconds": 1.1151258749999897,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lesotho Roman Catholic Church challenged movement\"}",
+      "usage": {
+        "prompt_tokens": 2461,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2908
+      },
+      "seconds": 1.483229332999997,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0252",
+            "score": 19.441010573561115
+          },
+          {
+            "doc_id": "D0408",
+            "score": 16.410572938614546
+          },
+          {
+            "doc_id": "D0197",
+            "score": 14.54950849943213
+          },
+          {
+            "doc_id": "D0455",
+            "score": 14.27864600723094
+          },
+          {
+            "doc_id": "D0263",
+            "score": 13.73113196277484
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 0,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0252\"}",
+      "usage": {
+        "prompt_tokens": 2607,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3031
+      },
+      "seconds": 1.1884764159999577,
+      "result": {
+        "ok": true,
+        "doc_id": "D0252",
+        "text": "Political and economic relations were drastically influenced by these theories as the concept of the guild was subordinated to the theory of free trade, and Roman Catholic dominance of theology was increasingly challenged by Protestant churches subordinate to each nation-state, which also (in a fashion the Roman Catholic Church often decried angrily) preached in the vulgar or native language of each region. However, the enlightenment was an outright attack on religion, particularly Christianity. The most outspoken critic of the church in France was François Marie Arouet de Voltaire, a representative figure of the enlightenment. After Voltaire, religion would never be the same again in France.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0408\"}",
+      "usage": {
+        "prompt_tokens": 2792,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3278
+      },
+      "seconds": 1.1648092909999832,
+      "result": {
+        "ok": true,
+        "doc_id": "D0408",
+        "text": "Nuestra Señora de la Porteria Parish Church (also \"Our Lady of the Gate Parish Church\"), commonly known as Daraga Church, is a Roman Catholic Church in the municipality of Daraga, Albay, Philippines under the jurisdiction of the Roman Catholic Diocese of Legazpi. The church was built by the Franciscans in 1772 under the patronage of the Our Lady of the Gate. Certain church sections were declared as a National Cultural Treasure of the Philippines in 2007.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0197\"}",
+      "usage": {
+        "prompt_tokens": 2951,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3457
+      },
+      "seconds": 1.3989307919999874,
+      "result": {
+        "ok": true,
+        "doc_id": "D0197",
+        "text": "There are also Christian movements which cross denominational lines and even branches, and cannot be classified on the same level previously mentioned forms. Evangelicalism is a prominent example. Some of those movements are active exclusively within Protestantism, some are Christian-wide. Transdenominational movements are sometimes capable of affecting parts of the Roman Catholic Church, such as does it the Charismatic Movement, which aims to incorporate beliefs and practices similar to Pentecostals into the various branches of Christianity. Neo-charismatic churches are sometimes regarded as a subgroup of the Charismatic Movement. Nondenominational churches often adopt, or are akin to one of these movements.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0455\"}",
+      "usage": {
+        "prompt_tokens": 3138,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3710
+      },
+      "seconds": 1.2351712919999613,
+      "result": {
+        "ok": true,
+        "doc_id": "D0455",
+        "text": "While the Armenian Apostolic Church remains the most prominent church in the Armenian community throughout the world, Armenians (especially in the diaspora) subscribe to any number of other Christian denominations. These include the Armenian Catholic Church (which follows its own liturgy but recognizes the Roman Catholic Pope), the Armenian Evangelical Church, which started as a reformation in the Mother church but later broke away, and the Armenian Brotherhood Church, which was born in the Armenian Evangelical Church, but later broke apart from it. There are other numerous Armenian churches belonging to Protestant denominations of all kinds.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0263\"}",
+      "usage": {
+        "prompt_tokens": 3309,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3943
+      },
+      "seconds": 1.335346999999956,
+      "result": {
+        "ok": true,
+        "doc_id": "D0263",
+        "text": "Presbyterian history is part of the history of Christianity, but the beginning of Presbyterianism as a distinct movement occurred during the 16th - century Protestant Reformation. As the Catholic Church resisted the reformers, several different theological movements splintered from the Church and bore different denominations. Presbyterianism was especially influenced by the French theologian John Calvin, who is credited with the development of Reformed theology, and the work of John Knox, a Scotsman and a Roman Catholic Priest, who studied with Calvin in Geneva, Switzerland. He brought back Reformed teachings to Scotland. The Presbyterian church traces its ancestry back primarily to England and Scotland. In August 1560 the Parliament of Scotland adopted the Scots Confession as the creed of the Scottish Kingdom. In December 1560, the First Book of Discipline was published, outlining important doctrinal issues but also establishing regulations for church government, including the creation of ten ecclesiastical districts with appointed superintendents which later became known as presbyteries.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Protestant Reformation\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 3564,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4306
+      },
+      "seconds": 1.323580375000006,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 2
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0410",
+    "D0252",
+    "D0408",
+    "D0197",
+    "D0455",
+    "D0263"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 33771,
+    "experiment_input_tokens": 40852,
+    "completion_tokens": 239,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 21.156903166999996,
+  "status": "submitted",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "Protestant Reformation",
+  "compliant": false,
+  "identity": "db981e295d79443d2b7f4099c1d2fcbf86852b92337da7ba817fd0967e0c6d69",
+  "complete": true,
+  "qid": "4hop1__159467_725495_49925_267352",
+  "parent": "987424e07a30792fb87bd42acb8fdc35c76ea0346c27a05099fbb4b648f00b5b",
+  "sha256": "c82e7159160ad59ecb1b633201e95448766e12a5e6730fc5c1e4cd372c11fa59"
+}

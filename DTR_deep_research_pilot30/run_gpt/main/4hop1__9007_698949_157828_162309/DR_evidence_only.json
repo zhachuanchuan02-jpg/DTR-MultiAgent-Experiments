@@ -1,0 +1,221 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Kosovo Olympics\"}",
+      "usage": {
+        "prompt_tokens": 15786,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 957
+      },
+      "seconds": 29.474807083000087,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0456",
+            "score": 11.839852175623076
+          },
+          {
+            "doc_id": "D0305",
+            "score": 7.033962254432029
+          },
+          {
+            "doc_id": "D0209",
+            "score": 6.951435537818564
+          },
+          {
+            "doc_id": "D0154",
+            "score": 6.618534391144329
+          },
+          {
+            "doc_id": "D0167",
+            "score": 5.622148354641846
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0456\"}",
+      "usage": {
+        "prompt_tokens": 15925,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1070
+      },
+      "seconds": 19.41564004199995,
+      "result": {
+        "ok": true,
+        "doc_id": "D0456",
+        "text": "Federal Republic of Yugoslavia, formed as a joint state by only Montenegro and Serbia after the breakup of Yugoslavia, from 1992–2002 (due to UN ban allowed to compete as Independent Olympic Participants at the 1992 Summer Olympics and was not allowed to compete at 1994 Winter Olympics)Two of the successor nations (Croatia and Slovenia) began to compete as independent teams at the Olympics starting at the 1992 Winter Games and Bosnia and Herzegovina at the 1992 Summer Games and as of the 2008 Summer Olympics, all six successor nations, former socialist republics, have participated independently. Kosovo, a former autonomous province, made its Olympic debut as an independent national team at the 2016 Summer Olympics.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Kosovo independent national team debut 2016 Summer Olympics\"}",
+      "usage": {
+        "prompt_tokens": 16129,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1325
+      },
+      "seconds": 12.61313995899991,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0456",
+            "score": 34.90269832208685
+          },
+          {
+            "doc_id": "D0209",
+            "score": 21.902614247761214
+          },
+          {
+            "doc_id": "D0521",
+            "score": 14.382502772294767
+          },
+          {
+            "doc_id": "D0305",
+            "score": 14.20506723005752
+          },
+          {
+            "doc_id": "D0532",
+            "score": 13.316227439896005
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Kosovo Olympic debut Yugoslavia successor nations\"}",
+      "usage": {
+        "prompt_tokens": 16273,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1451
+      },
+      "seconds": 19.70229454199989,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0456",
+            "score": 31.67291229935592
+          },
+          {
+            "doc_id": "D0269",
+            "score": 11.229931286299374
+          },
+          {
+            "doc_id": "D0231",
+            "score": 9.85245641030011
+          },
+          {
+            "doc_id": "D0300",
+            "score": 9.069664602098623
+          },
+          {
+            "doc_id": "D0521",
+            "score": 8.382193249595733
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0209\"}",
+      "usage": {
+        "prompt_tokens": 16417,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1574
+      },
+      "seconds": 14.324731874999998,
+      "result": {
+        "ok": true,
+        "doc_id": "D0209",
+        "text": "Moldova competed in the Summer Olympic Games as an independent nation for the first time at the 1996 Summer Olympics in Atlanta, United States. Previously, Moldovan athletes competed for the Unified Team at the 1992 Winter Olympics.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2016 Summer Olympics\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 16518,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1688
+      },
+      "seconds": 19.390658874999872,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0456",
+    "D0209"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 97048,
+    "experiment_input_tokens": 8065,
+    "completion_tokens": 113,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 114.92565200000013,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "2016 Summer Olympics",
+  "compliant": true,
+  "identity": "7eb2fe93cb3168a69b5f1097999185f56390812e5681c184cd600f43a58bdd5d",
+  "complete": true,
+  "qid": "4hop1__9007_698949_157828_162309",
+  "parent": "60174e063ba7ae5e206d9c2efbea11c339fc5f59c7407e0ae2fb58e606db9b07",
+  "sha256": "3027303390f10f7181430183a412fbd1d1b97c88a3e2715ab736ac167c435631"
+}

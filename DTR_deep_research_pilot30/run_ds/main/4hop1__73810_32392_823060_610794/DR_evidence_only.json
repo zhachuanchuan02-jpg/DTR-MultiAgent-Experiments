@@ -1,0 +1,435 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Basketball Tournament champion\"}",
+      "usage": {
+        "prompt_tokens": 752,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 878
+      },
+      "seconds": 1.488645541999972,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0402",
+            "score": 21.763966391967543
+          },
+          {
+            "doc_id": "D0164",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0512",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0051",
+            "score": 17.522032490393322
+          },
+          {
+            "doc_id": "D0485",
+            "score": 16.860077136810403
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Basketball Tournament champion North Carolina\"}",
+      "usage": {
+        "prompt_tokens": 896,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 999
+      },
+      "seconds": 1.4147235000000364,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0402",
+            "score": 25.79497484535229
+          },
+          {
+            "doc_id": "D0520",
+            "score": 18.910430461678946
+          },
+          {
+            "doc_id": "D0164",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0512",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0051",
+            "score": 17.522032490393322
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"North Carolina capital Raleigh border city county\"}",
+      "usage": {
+        "prompt_tokens": 1043,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1124
+      },
+      "seconds": 1.2607504169999402,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0204",
+            "score": 13.80625156841193
+          },
+          {
+            "doc_id": "D0365",
+            "score": 12.891108510341919
+          },
+          {
+            "doc_id": "D0025",
+            "score": 12.324120546244423
+          },
+          {
+            "doc_id": "D0329",
+            "score": 12.206853851671871
+          },
+          {
+            "doc_id": "D0230",
+            "score": 11.05732235180488
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Raleigh North Carolina neighboring cities Wake County\"}",
+      "usage": {
+        "prompt_tokens": 1189,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1247
+      },
+      "seconds": 1.5306318749999264,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0329",
+            "score": 12.206853851671871
+          },
+          {
+            "doc_id": "D0091",
+            "score": 10.709817596473766
+          },
+          {
+            "doc_id": "D0025",
+            "score": 9.997152101732885
+          },
+          {
+            "doc_id": "D0292",
+            "score": 9.660873614990225
+          },
+          {
+            "doc_id": "D0050",
+            "score": 7.564316894952109
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0329\"}",
+      "usage": {
+        "prompt_tokens": 1336,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1371
+      },
+      "seconds": 1.3332950839999285,
+      "result": {
+        "ok": true,
+        "doc_id": "D0329",
+        "text": "Cleveland is a town in the Cleveland Township of Rowan County, North Carolina, United States. The population was 871 at the 2010 census.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"South Carolina capital Columbia neighboring city county\"}",
+      "usage": {
+        "prompt_tokens": 1428,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1458
+      },
+      "seconds": 1.6446143330000496,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0025",
+            "score": 21.32027855170828
+          },
+          {
+            "doc_id": "D0227",
+            "score": 15.020043458022407
+          },
+          {
+            "doc_id": "D0129",
+            "score": 13.802580299003502
+          },
+          {
+            "doc_id": "D0204",
+            "score": 10.175140345201562
+          },
+          {
+            "doc_id": "D0121",
+            "score": 9.511960862008792
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Columbia South Carolina capital city border town county\"}",
+      "usage": {
+        "prompt_tokens": 1574,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1583
+      },
+      "seconds": 1.2572028749999618,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0025",
+            "score": 21.32027855170828
+          },
+          {
+            "doc_id": "D0227",
+            "score": 15.020043458022407
+          },
+          {
+            "doc_id": "D0329",
+            "score": 13.867094821561238
+          },
+          {
+            "doc_id": "D0129",
+            "score": 13.802580299003502
+          },
+          {
+            "doc_id": "D0204",
+            "score": 12.986781321855025
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 0,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0025\"}",
+      "usage": {
+        "prompt_tokens": 1721,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1708
+      },
+      "seconds": 1.5182709580000164,
+      "result": {
+        "ok": true,
+        "doc_id": "D0025",
+        "text": "Forest Acres is a city in Richland County, South Carolina, United States. The population was 10,361 at the 2010 census. It is part of the Columbia, South Carolina, Metropolitan Statistical Area.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0227\"}",
+      "usage": {
+        "prompt_tokens": 1825,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1811
+      },
+      "seconds": 1.6430327919999854,
+      "result": {
+        "ok": true,
+        "doc_id": "D0227",
+        "text": "WWNQ is a radio station licensed to Forest Acres, South Carolina, serving the Columbia, South Carolina market. Owned by Midlands Media Group LLC, the station broadcasts a country music format branded as 94.3 The Dude.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0204\"}",
+      "usage": {
+        "prompt_tokens": 1933,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1920
+      },
+      "seconds": 1.4099862080000776,
+      "result": {
+        "ok": true,
+        "doc_id": "D0204",
+        "text": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United States. Tennessee is the 36th largest and the 17th most populous of the 50 United States. Tennessee is bordered by Kentucky and Virginia to the north, North Carolina to the east, Georgia, Alabama, and Mississippi to the south, and Arkansas and Missouri to the west. The Appalachian Mountains dominate the eastern part of the state, and the Mississippi River forms the state's western border. Tennessee's capital and second largest city is Nashville, which has a population of 601,222. Memphis is the state's largest city, with a population of 653,450.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0129\"}",
+      "usage": {
+        "prompt_tokens": 2149,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2152
+      },
+      "seconds": 1.1873252079999475,
+      "result": {
+        "ok": true,
+        "doc_id": "D0129",
+        "text": "Although the city lost the status of state capital to Columbia in 1786, Charleston became even more prosperous in the plantation-dominated economy of the post-Revolutionary years. The invention of the cotton gin in 1793 revolutionized the processing of this crop, making short-staple cotton profitable. It was more easily grown in the upland areas, and cotton quickly became South Carolina's major export commodity. The Piedmont region was developed into cotton plantations, to which the sea islands and Lowcountry were already devoted. Slaves were also the primary labor force within the city, working as domestics, artisans, market workers, and laborers.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0091\"}",
+      "usage": {
+        "prompt_tokens": 2338,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2387
+      },
+      "seconds": 1.615841957999919,
+      "result": {
+        "ok": true,
+        "doc_id": "D0091",
+        "text": "Gold Hill is a small unincorporated community in southeastern Rowan County, North Carolina near the Cabarrus County line. It is situated near the Yadkin River and is served by U.S. Highway 52 and Old Beatty Ford Road. Gold was found in this small town outside Salisbury in the 19th century.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Richland County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2463,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2517
+      },
+      "seconds": 2.055367083999954,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0329",
+    "D0025",
+    "D0227",
+    "D0204",
+    "D0129",
+    "D0091"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 20647,
+    "experiment_input_tokens": 21155,
+    "completion_tokens": 204,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 19.382287958000006,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Richland County",
+  "compliant": true,
+  "identity": "c346e24b39bf751230a2be37d984c9ecfeb01808777fd340b624bcef9de5c15c",
+  "complete": true,
+  "qid": "4hop1__73810_32392_823060_610794",
+  "parent": "5e0b5fb8b84240031bf8e9712879d913fb21dc91cf5753887ff6be70acb4d8ee",
+  "sha256": "915ea18ef849cc13215e87be7fc5338c250a63a1f18c47befc485fdbdde856a7"
+}

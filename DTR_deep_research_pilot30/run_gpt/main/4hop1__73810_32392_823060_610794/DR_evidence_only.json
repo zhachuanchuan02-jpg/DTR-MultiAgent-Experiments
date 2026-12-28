@@ -1,0 +1,221 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Basketball Tournament South Carolina\"}",
+      "usage": {
+        "prompt_tokens": 15623,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 738
+      },
+      "seconds": 11.399742832999891,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0402",
+            "score": 23.606372857278057
+          },
+          {
+            "doc_id": "D0520",
+            "score": 20.941151825999373
+          },
+          {
+            "doc_id": "D0164",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0512",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0051",
+            "score": 17.522032490393322
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Forest Acres shares a border with Columbia South Carolina\"}",
+      "usage": {
+        "prompt_tokens": 15764,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 861
+      },
+      "seconds": 10.146765624999716,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0025",
+            "score": 30.373674332117222
+          },
+          {
+            "doc_id": "D0227",
+            "score": 28.69668249179017
+          },
+          {
+            "doc_id": "D0392",
+            "score": 11.613414277809728
+          },
+          {
+            "doc_id": "D0365",
+            "score": 10.582415348136468
+          },
+          {
+            "doc_id": "D0398",
+            "score": 9.891390870218505
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0025\"}",
+      "usage": {
+        "prompt_tokens": 15904,
+        "completion_tokens": 72,
+        "reasoning_tokens": 53,
+        "experiment_input_tokens": 986
+      },
+      "seconds": 12.302001166000082,
+      "result": {
+        "ok": true,
+        "doc_id": "D0025",
+        "text": "Forest Acres is a city in Richland County, South Carolina, United States. The population was 10,361 at the 2010 census. It is part of the Columbia, South Carolina, Metropolitan Statistical Area.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Division I men's basketball tournament North Carolina champion\"}",
+      "usage": {
+        "prompt_tokens": 16001,
+        "completion_tokens": 60,
+        "reasoning_tokens": 35,
+        "experiment_input_tokens": 1090
+      },
+      "seconds": 12.846089792000384,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0402",
+            "score": 33.254308527985835
+          },
+          {
+            "doc_id": "D0164",
+            "score": 28.404071152217554
+          },
+          {
+            "doc_id": "D0512",
+            "score": 28.404071152217554
+          },
+          {
+            "doc_id": "D0485",
+            "score": 25.720526349789733
+          },
+          {
+            "doc_id": "D0386",
+            "score": 25.132411040299957
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0402\"}",
+      "usage": {
+        "prompt_tokens": 16145,
+        "completion_tokens": 38,
+        "reasoning_tokens": 19,
+        "experiment_input_tokens": 1220
+      },
+      "seconds": 10.985533166000096,
+      "result": {
+        "ok": true,
+        "doc_id": "D0402",
+        "text": "NCAA Division I Women's Basketball Tournament Current season, competition or edition: 2018 NCAA Division I Women's Basketball Tournament Sport Women's Basketball Founded 1982 No. of teams 64 Country NCAA Division I (USA) Most recent champion (s) South Carolina (1st) Most titles Connecticut (11) TV partner (s) ESPN, ESPN2, ESPNU, WatchESPN Official website NCAA.com",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Richland County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16280,
+        "completion_tokens": 56,
+        "reasoning_tokens": 35,
+        "experiment_input_tokens": 1372
+      },
+      "seconds": 17.10613395900009,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0025",
+    "D0402"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 95717,
+    "experiment_input_tokens": 6267,
+    "completion_tokens": 266,
+    "reasoning_tokens": 142
+  },
+  "elapsed": 74.78903241600028,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Richland County",
+  "compliant": true,
+  "identity": "6edf76220baf47a4faed79a2aad512c420a71f683229838f1dd0fafbb2d3118f",
+  "complete": true,
+  "qid": "4hop1__73810_32392_823060_610794",
+  "parent": "976d43dee2813a31b1171319a77c67f31048f4b688076368f6a9970472efcc77",
+  "sha256": "374ffc4ed5e11e495d06a21c324afa143797f36f7fc5833d9b0c0fc8b4bc602d"
+}

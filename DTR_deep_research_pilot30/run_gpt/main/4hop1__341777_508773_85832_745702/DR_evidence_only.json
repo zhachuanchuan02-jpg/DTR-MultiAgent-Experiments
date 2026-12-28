@@ -1,0 +1,221 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Italian navigator England\"}",
+      "usage": {
+        "prompt_tokens": 15613,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 736
+      },
+      "seconds": 16.686407208999753,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0380",
+            "score": 12.510628115585877
+          },
+          {
+            "doc_id": "D0318",
+            "score": 11.61646670191293
+          },
+          {
+            "doc_id": "D0416",
+            "score": 8.099976512349656
+          },
+          {
+            "doc_id": "D0160",
+            "score": 7.721468052869624
+          },
+          {
+            "doc_id": "D0122",
+            "score": 7.385020480288851
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"John Cabot Newfoundland\"}",
+      "usage": {
+        "prompt_tokens": 15750,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 851
+      },
+      "seconds": 9.482083417000013,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0318",
+            "score": 15.666136085996476
+          },
+          {
+            "doc_id": "D0266",
+            "score": 15.014780286148547
+          },
+          {
+            "doc_id": "D0380",
+            "score": 13.557355990034864
+          },
+          {
+            "doc_id": "D0160",
+            "score": 12.983928670979548
+          },
+          {
+            "doc_id": "D0001",
+            "score": 6.940375683659656
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sebastian Cabot Mattea\"}",
+      "usage": {
+        "prompt_tokens": 15885,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 968
+      },
+      "seconds": 9.890694625000378,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0160",
+            "score": 24.929622876748144
+          },
+          {
+            "doc_id": "D0318",
+            "score": 7.66968327956583
+          },
+          {
+            "doc_id": "D0266",
+            "score": 7.439436631440699
+          },
+          {
+            "doc_id": "D0380",
+            "score": 4.945387318991996
+          },
+          {
+            "doc_id": "D0001",
+            "score": 4.223027943264359
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0380\"}",
+      "usage": {
+        "prompt_tokens": 16024,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1082
+      },
+      "seconds": 13.405881042000146,
+      "result": {
+        "ok": true,
+        "doc_id": "D0380",
+        "text": "Italian navigator and explorer Giovanni Caboto (known in English as John Cabot) is credited with the discovery of continental North America on June 24, 1497, under the commission of Henry VII of England. Though the exact location of his discovery remains disputed, the Canadian and United Kingdom governments' official position is that he landed on the island of Newfoundland. The English presence through Giovanni Caboto was signaled in Juan de la Cosa's map of 1500.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0160\"}",
+      "usage": {
+        "prompt_tokens": 16174,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1264
+      },
+      "seconds": 11.270865958000286,
+      "result": {
+        "ok": true,
+        "doc_id": "D0160",
+        "text": "Sebastian Cabot (Italian and , ; , \"Gaboto\" or \"Cabot\"; 1474 – December 1557) was an Italian explorer, likely born in the Venetian Republic. He was the son of Italian explorer John Cabot (Giovanni Caboto) and his Venetian wife Mattea.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Sebastian Cabot\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16290,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1380
+      },
+      "seconds": 10.44851745799997,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0380",
+    "D0160"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 95736,
+    "experiment_input_tokens": 6281,
+    "completion_tokens": 103,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 71.18729350000012,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Sebastian Cabot",
+  "compliant": true,
+  "identity": "cc6f03cac12342c0f270a4e687ceb20b24a3149ee0b266115c7b32e09741df2e",
+  "complete": true,
+  "qid": "4hop1__341777_508773_85832_745702",
+  "parent": "868a683e0c48c3ac6c8652879db73be93de5fa58ae6b76ed05bfa902114f2994",
+  "sha256": "d89d02e6bc5d5394d4c5e60d6cee7abc1536268159688ffc6783405791dd8826"
+}

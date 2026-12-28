@@ -1,0 +1,199 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Major League Baseball career hits record 4,256 switch hitter George Davis\"}",
+      "usage": {
+        "prompt_tokens": 16725,
+        "completion_tokens": 26,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1791
+      },
+      "seconds": 19.218793625000103,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0065",
+            "score": 59.19543107333125
+          },
+          {
+            "doc_id": "D0148",
+            "score": 21.020879830641636
+          },
+          {
+            "doc_id": "D0315",
+            "score": 20.942553767755737
+          },
+          {
+            "doc_id": "D0247",
+            "score": 16.879130972718347
+          },
+          {
+            "doc_id": "D0159",
+            "score": 16.854781200974696
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New York Yankees Philadelphia Athletics World Series won 27 Cardinals\"}",
+      "usage": {
+        "prompt_tokens": 16875,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1921
+      },
+      "seconds": 20.975414375000014,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0218",
+            "score": 41.21766169702969
+          },
+          {
+            "doc_id": "D0517",
+            "score": 41.21766169702969
+          },
+          {
+            "doc_id": "D0138",
+            "score": 17.06954630537045
+          },
+          {
+            "doc_id": "D0067",
+            "score": 11.074637098622595
+          },
+          {
+            "doc_id": "D0301",
+            "score": 9.520925989434733
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series championships Yankees Cincinnati Reds Brooklyn Dodgers American League\"}",
+      "usage": {
+        "prompt_tokens": 17017,
+        "completion_tokens": 45,
+        "reasoning_tokens": 21,
+        "experiment_input_tokens": 2050
+      },
+      "seconds": 14.132277041999942,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0218",
+            "score": 34.164340113898035
+          },
+          {
+            "doc_id": "D0517",
+            "score": 34.164340113898035
+          },
+          {
+            "doc_id": "D0067",
+            "score": 15.215606484206026
+          },
+          {
+            "doc_id": "D0110",
+            "score": 14.712683773302945
+          },
+          {
+            "doc_id": "D0253",
+            "score": 14.253505941496327
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0315\"}",
+      "usage": {
+        "prompt_tokens": 17162,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2184
+      },
+      "seconds": 21.717733207999913,
+      "result": {
+        "ok": true,
+        "doc_id": "D0315",
+        "text": "Ichiro Suzuki / ˈiːtʃɪroʊ suːˈzuːki / (鈴木一朗, Suzuki Ichirō, born October 22, 1973), often referred to mononymously as Ichiro (イチロー, Ichirō), is a Japanese professional baseball outfielder. With 27 seasons combined in top - level professional leagues, he spent the bulk of his career with two teams: nine seasons with the Orix Blue Wave of Nippon Professional Baseball (NPB) in Japan, where he began his career, and 12 with the Seattle Mariners of Major League Baseball (MLB) in the United States. After playing for the Mariners, he played two and a half seasons in MLB with the New York Yankees before signing with the Miami Marlins. Ichiro played three seasons with the Marlins before returning to the Mariners in 2018. Ichiro established a number of batting records, including MLB's single - season record for hits with 262. He achieved 10 consecutive 200 - hit seasons, the longest streak by any player in history. Between his major league career in both Japan and the United States, Ichiro has the most hits by any player in top - tier professional leagues. He also has recorded the most hits of all Japanese born players in MLB history.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Pete Rose\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 17490,
+        "completion_tokens": 34,
+        "reasoning_tokens": 14,
+        "experiment_input_tokens": 2557
+      },
+      "seconds": 31.989357499999983,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 11
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0315"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 1,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 85269,
+    "experiment_input_tokens": 10503,
+    "completion_tokens": 145,
+    "reasoning_tokens": 35
+  },
+  "elapsed": 108.03835587499998,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Pete Rose",
+  "compliant": true,
+  "identity": "2fa0198f8721112f82054433826d66b2baed47eed00b9c073c750393cec44c75",
+  "complete": true,
+  "qid": "4hop1__88342_49853_128008_80286",
+  "parent": "8f1b700cb305a4ad935ba135c386af289dee5cfecf50af3319dd3cd99da13826",
+  "sha256": "4bd03b4f7c6207bb11df4f742760b7b69732a5441b3a3924003c589e4f40bf50"
+}

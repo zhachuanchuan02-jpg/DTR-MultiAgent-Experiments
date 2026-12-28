@@ -1,0 +1,26 @@
+{
+  "evidence": [
+    {
+      "doc_id": "D0023",
+      "quote": "To compete with the popular Family Computer in Japan, NEC Home Electronics launched the PC Engine in 1987, and Sega Enterprises followed suit with the Mega Drive in 1988. The two platforms were later launched in North America in 1989 as the TurboGrafx-16 and the Genesis respectively. Both systems were built on 16-bit architectures and offered improved graphics and sound over the 8-bit NES. However, it took several years for Sega's system to become successful. Nintendo executives were in no rush to design a new system, but they reconsidered when they began to see their dominance in the market slipping."
+    },
+    {
+      "doc_id": "D0377",
+      "quote": "NFL is a 1989 football video game, developed by Atlus and published by LJN exclusively for the Nintendo Entertainment System."
+    }
+  ],
+  "guess": {
+    "candidate_answer": "",
+    "direction": "relation"
+  },
+  "zero_evidence": false,
+  "verification": {
+    "ok": true,
+    "valid": 2,
+    "total": 2,
+    "errors": []
+  },
+  "parent": "adc554569fa77a7280a2381024f3ed822a822baf8dea3042cbb8e675027917ac",
+  "stop": null,
+  "sha256": "ca9292360ada9a367757e83f43e3e35c2b0aa31b26d4ba97e5d47b4cd6b01199"
+}

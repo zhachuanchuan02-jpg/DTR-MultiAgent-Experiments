@@ -1,0 +1,435 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mahavishnu Orchestra record label\"}",
+      "usage": {
+        "prompt_tokens": 1418,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1759
+      },
+      "seconds": 1.3235426669999697,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0294",
+            "score": 17.631795321011676
+          },
+          {
+            "doc_id": "D0035",
+            "score": 10.28519564401769
+          },
+          {
+            "doc_id": "D0461",
+            "score": 9.746264131246669
+          },
+          {
+            "doc_id": "D0508",
+            "score": 9.548021464678113
+          },
+          {
+            "doc_id": "D0553",
+            "score": 9.198336293353918
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"BFC award city\"}",
+      "usage": {
+        "prompt_tokens": 1563,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1877
+      },
+      "seconds": 1.5234679579999693,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0041",
+            "score": 6.119210746686711
+          },
+          {
+            "doc_id": "D0199",
+            "score": 5.747476720578229
+          },
+          {
+            "doc_id": "D0110",
+            "score": 5.525776665771275
+          },
+          {
+            "doc_id": "D0253",
+            "score": 5.403619609050367
+          },
+          {
+            "doc_id": "D0247",
+            "score": 5.28906629804843
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Draymond Green Golden State Warriors city\"}",
+      "usage": {
+        "prompt_tokens": 1706,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1989
+      },
+      "seconds": 1.6859248749999551,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0041",
+            "score": 25.793492489172237
+          },
+          {
+            "doc_id": "D0533",
+            "score": 11.161037270470475
+          },
+          {
+            "doc_id": "D0120",
+            "score": 7.375636145275015
+          },
+          {
+            "doc_id": "D0500",
+            "score": 6.772824959218211
+          },
+          {
+            "doc_id": "D0225",
+            "score": 6.476759422690684
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mahavishnu Orchestra members count\"}",
+      "usage": {
+        "prompt_tokens": 1853,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2110
+      },
+      "seconds": 1.1259759579999695,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0294",
+            "score": 17.631795321011676
+          },
+          {
+            "doc_id": "D0301",
+            "score": 9.940938328034772
+          },
+          {
+            "doc_id": "D0538",
+            "score": 5.309708403675348
+          },
+          {
+            "doc_id": "D0541",
+            "score": 4.705284674160478
+          },
+          {
+            "doc_id": "D0311",
+            "score": 4.0310084533847474
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0294\"}",
+      "usage": {
+        "prompt_tokens": 2000,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2229
+      },
+      "seconds": 1.32142670799999,
+      "result": {
+        "ok": true,
+        "doc_id": "D0294",
+        "text": "The Lost Trident Sessions is a studio album by jazz fusion group the Mahavishnu Orchestra, released on 21 September 1999 through Sony Music Entertainment. It was originally recorded in June 1973 at Trident Studios but was not released until 26 years later. According to the album's detailed liner notes, in November 1998 Columbia Records producer Bob Belden stumbled upon two quarter-inch tapes in Columbia's Los Angeles vault whilst gathering material for a remastered reissue of the Mahavishnu Orchestra's 1973 album \"Birds of Fire\". The tapes were otherwise unlabelled besides the recording location, but upon further inspection, they were revealed to be the two-track mixes for what would have been the Mahavishnu Orchestra's third studio album at the time.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Golden State Warriors BFC award\"}",
+      "usage": {
+        "prompt_tokens": 2222,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2495
+      },
+      "seconds": 1.0546269580000285,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0041",
+            "score": 20.315132044235174
+          },
+          {
+            "doc_id": "D0489",
+            "score": 7.8274364184935346
+          },
+          {
+            "doc_id": "D0435",
+            "score": 5.993691549014682
+          },
+          {
+            "doc_id": "D0199",
+            "score": 5.747476720578229
+          },
+          {
+            "doc_id": "D0110",
+            "score": 5.525776665771275
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0041\"}",
+      "usage": {
+        "prompt_tokens": 2368,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2613
+      },
+      "seconds": 1.6048632920000045,
+      "result": {
+        "ok": true,
+        "doc_id": "D0041",
+        "text": "Since its inception, the award has been given to 21 different players. Dikembe Mutombo and Ben Wallace have each won the award a record four times. Dwight Howard is the only player to ever win the award in three consecutive seasons. Sidney Moncrief, Mark Eaton, Dennis Rodman, Hakeem Olajuwon, Alonzo Mourning, and Kawhi Leonard have each won it twice. The most recent award recipient is Draymond Green of the Golden State Warriors.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Draymond Green award year\"}",
+      "usage": {
+        "prompt_tokens": 2530,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2783
+      },
+      "seconds": 1.246640541999966,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0041",
+            "score": 17.716781938310486
+          },
+          {
+            "doc_id": "D0067",
+            "score": 9.310452383104405
+          },
+          {
+            "doc_id": "D0372",
+            "score": 8.8779392482802
+          },
+          {
+            "doc_id": "D0533",
+            "score": 8.319628375454867
+          },
+          {
+            "doc_id": "D0110",
+            "score": 8.318267506374063
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0533\"}",
+      "usage": {
+        "prompt_tokens": 2675,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2898
+      },
+      "seconds": 1.6046793749999892,
+      "result": {
+        "ok": true,
+        "doc_id": "D0533",
+        "text": "Born in Green Bay, Wisconsin, Quinn was a realtor and served on the Green Bay Common Council, the Brown County, Wisconsin Board of Supervisors, the local Board of Education, and the Wisconsin State Assembly from 1955 until 1973. He was a Republican.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0063\"}",
+      "usage": {
+        "prompt_tokens": 2791,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3017
+      },
+      "seconds": 3.3794094169999767,
+      "result": {
+        "ok": true,
+        "doc_id": "D0063",
+        "text": "ARC was acquired in 1938 by the Columbia Broadcasting System (CBS, which, in turn, had been formed by the Columbia Phonograph Company, but then sold off). ARC was renamed Columbia Recording Corporation. The Columbia Phonograph Company had international subsidiaries and affiliates such as the Columbia Graphophone Company in the United Kingdom, but they were sold off prior to CBS acquiring American Columbia. RCA Victor Records executive Ted Wallerstein convinced CBS head William S. Paley to buy ARC and Paley made Wallerstein head of the newly acquired record company. The renamed company made Columbia its flagship label with Okeh its subsidiary label while deemphasizing ARC's other labels. This allowed ARC's leased labels Brunswick Records and Vocalion Records to revert to former owner Warner Bros. which sold the labels to Decca Records. Columbia kept the Brunswick catalogue recorded from December 1931 onward which was reissued on the Columbia label as well as the Vocalion label material from the same time period which was reissued on the Okeh label. Wallerstein, who was promoted at the end of 1947 from president to chairman of the record company, restored Columbia's status as a leading record company and spearheaded the successful introduction of the long playing (LP) record before he retired as Columbia's chairman in 1951. James Conkling then became head of Columbia Records. Also in 1951, Columbia severed its ties with the EMI-owned record label of the same name and began a UK distribution deal with Philips Records, whereas Okeh Records continued to be distributed by EMI on the Columbia label.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0507\"}",
+      "usage": {
+        "prompt_tokens": 3171,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3527
+      },
+      "seconds": 1.365384000000006,
+      "result": {
+        "ok": true,
+        "doc_id": "D0507",
+        "text": "MCA Records was an American record label owned by MCA Inc., which later gave way to the larger MCA Music Entertainment Group (now Universal Music Group), which the label was part of until its dissolution in 2003. The label's country division MCA Nashville is a still active imprint of Universal Music Group Nashville.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0489\"}",
+      "usage": {
+        "prompt_tokens": 3295,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3665
+      },
+      "seconds": 1.4870533750000163,
+      "result": {
+        "ok": true,
+        "doc_id": "D0489",
+        "text": "Buster Posey Posey in September 2013 at Petco Park San Francisco Giants -- No. 28 Catcher / First baseman Born: (1987 - 03 - 27) March 27, 1987 (age 30) Leesburg, Georgia Bats: Right Throws: Right MLB debut September 11, 2009, for the San Francisco Giants MLB statistics (through September 29, 2017) Batting average. 308 Hits 1,160 Home runs 128 Runs batted in 594 Teams San Francisco Giants (2009 -- present) Career highlights and awards 5 × All - Star (2012, 2013, 2015 -- 2017) 3 × World Series champion (2010, 2012, 2014) NL MVP (2012) NL Rookie of the Year (2010) 3 × Silver Slugger Award (2012, 2014, 2015) Gold Glove Award (2016) NL Hank Aaron Award (2012) NL Comeback Player of the Year (2012) NL batting champion (2012) Golden Spikes Award (2008) Dick Howser Trophy (2008) Medals (hide) Men's baseball Representing United States World Baseball Classic 2017 Los Angeles Team",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2017\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 3628,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3964
+      },
+      "seconds": 1.1833499999999617,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0294",
+    "D0041",
+    "D0533",
+    "D0063",
+    "D0507",
+    "D0489"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 31220,
+    "experiment_input_tokens": 34926,
+    "completion_tokens": 197,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 19.930411375000006,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "2017",
+  "compliant": true,
+  "identity": "7c89013849a15e650297f839d0a4d557739b331ff30973927b9b3c8bd9bc5dec",
+  "complete": true,
+  "qid": "4hop1__151903_5274_458768_33677",
+  "parent": "eb89606d7ed7197783c17146083948928d56e1cd892940f84755b623a8c04918",
+  "sha256": "450634249182b35f9d1c87f3d5baf0db9429774456cfa353c9c8c725499bdb3d"
+}

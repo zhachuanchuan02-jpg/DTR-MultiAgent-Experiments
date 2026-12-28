@@ -1,0 +1,157 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Martin Luther wife marriage Protestant Reformation\"}",
+      "usage": {
+        "prompt_tokens": 16454,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1616
+      },
+      "seconds": 18.32464325000001,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0180",
+            "score": 30.21841146736839
+          },
+          {
+            "doc_id": "D0239",
+            "score": 18.294865155331383
+          },
+          {
+            "doc_id": "D0176",
+            "score": 12.848317717781068
+          },
+          {
+            "doc_id": "D0444",
+            "score": 11.73369624727878
+          },
+          {
+            "doc_id": "D0497",
+            "score": 11.660072289709355
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Luther Ninety-five Theses Katharina von Bora\"}",
+      "usage": {
+        "prompt_tokens": 16593,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1739
+      },
+      "seconds": 10.931882917000621,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0180",
+            "score": 30.67726500993196
+          },
+          {
+            "doc_id": "D0239",
+            "score": 18.388170750190213
+          },
+          {
+            "doc_id": "D0155",
+            "score": 7.914201246876015
+          },
+          {
+            "doc_id": "D0176",
+            "score": 6.424158858890534
+          },
+          {
+            "doc_id": "D0346",
+            "score": 4.845386437273821
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0180\"}",
+      "usage": {
+        "prompt_tokens": 16737,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1861
+      },
+      "seconds": 13.659993291999854,
+      "result": {
+        "ok": true,
+        "doc_id": "D0180",
+        "text": "Katharina von Bora (; 29 January 1499 – 20 December 1552), after her wedding Katharina Luther, also referred to as \"die Lutherin\" (\"the Lutheress\"), was the wife of Martin Luther, German reformer and a seminal figure of the Protestant Reformation. Beyond what is found in the writings of Luther and some of his contemporaries, little is known about her. Despite this, Katharina is often considered one of the most important participants in the Reformation because of her role in helping to define Protestant family life and setting the tone for clergy marriages.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Katharina von Bora\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16911,
+        "completion_tokens": 33,
+        "reasoning_tokens": 11,
+        "experiment_input_tokens": 2070
+      },
+      "seconds": 20.448329374999958,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 12
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0180"
+  ],
+  "counts": {
+    "search": 2,
+    "read_doc": 1,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 66695,
+    "experiment_input_tokens": 7286,
+    "completion_tokens": 92,
+    "reasoning_tokens": 11
+  },
+  "elapsed": 63.36736262500017,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Katharina von Bora",
+  "compliant": true,
+  "identity": "f7aa66db6a84773480e22ffe365cd940ba7598f6e64b545b3f26f7be23aab0e1",
+  "complete": true,
+  "qid": "4hop1__159467_725495_49925_349426",
+  "parent": "0da36c27d703b71c99146d74ea19e107ae5d1056e4d2cab47cf6e4fb4f65263b",
+  "sha256": "fcb4aecd12b8a32106a13ca1d37baa9b0098a53bab700530e7b7aafa7d1b97e9"
+}

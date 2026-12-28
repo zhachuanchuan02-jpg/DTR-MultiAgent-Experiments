@@ -1,0 +1,221 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eduardo Cuervo\"}",
+      "usage": {
+        "prompt_tokens": 15280,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 336
+      },
+      "seconds": 9.427772125000047,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0264",
+            "score": 15.45090334592546
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0002",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0003",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0004",
+            "score": 0.0
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0264\"}",
+      "usage": {
+        "prompt_tokens": 15398,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 432
+      },
+      "seconds": 10.344819166999969,
+      "result": {
+        "ok": true,
+        "doc_id": "D0264",
+        "text": "Eduardo Cuervo (born August 2, 1977 in Guadalajara, Jalisco) is a Mexican actor. Best known for his participation in various telenovelas produced by Televisa, such as Abrázame muy fuerte, Amigas y Rivales, and Mujer de Madera.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Guadalajara Mexico North America\"}",
+      "usage": {
+        "prompt_tokens": 15513,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 544
+      },
+      "seconds": 11.27582808399984,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0535",
+            "score": 14.064551926549356
+          },
+          {
+            "doc_id": "D0084",
+            "score": 13.370924072179378
+          },
+          {
+            "doc_id": "D0215",
+            "score": 12.3897724842307
+          },
+          {
+            "doc_id": "D0429",
+            "score": 11.010907726908783
+          },
+          {
+            "doc_id": "D0031",
+            "score": 8.698009297288205
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"John Cabot Sebastian Cabot Italian navigator Mexican\"}",
+      "usage": {
+        "prompt_tokens": 15654,
+        "completion_tokens": 42,
+        "reasoning_tokens": 19,
+        "experiment_input_tokens": 663
+      },
+      "seconds": 10.736325833000137,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0160",
+            "score": 37.66015380090833
+          },
+          {
+            "doc_id": "D0318",
+            "score": 26.525787433454347
+          },
+          {
+            "doc_id": "D0380",
+            "score": 21.938254744825098
+          },
+          {
+            "doc_id": "D0266",
+            "score": 17.67799297532435
+          },
+          {
+            "doc_id": "D0001",
+            "score": 14.794625246774292
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0160\"}",
+      "usage": {
+        "prompt_tokens": 15792,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 787
+      },
+      "seconds": 10.3226642919999,
+      "result": {
+        "ok": true,
+        "doc_id": "D0160",
+        "text": "Sebastian Cabot (Italian and , ; , \"Gaboto\" or \"Cabot\"; 1474 – December 1557) was an Italian explorer, likely born in the Venetian Republic. He was the son of Italian explorer John Cabot (Giovanni Caboto) and his Venetian wife Mattea.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Sebastian Cabot\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 15914,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 903
+      },
+      "seconds": 9.593231082999864,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0264",
+    "D0160"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 93551,
+    "experiment_input_tokens": 3665,
+    "completion_tokens": 130,
+    "reasoning_tokens": 19
+  },
+  "elapsed": 61.703088624999964,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Sebastian Cabot",
+  "compliant": true,
+  "identity": "efe75c2ae86668956909e1ec074472d274f5a40bf8b0289499f8c407cf7a3253",
+  "complete": true,
+  "qid": "4hop1__341777_508773_85832_745702",
+  "parent": "868a683e0c48c3ac6c8652879db73be93de5fa58ae6b76ed05bfa902114f2994",
+  "sha256": "d884721ca20e1e0c1227966f5afaa326bba81e288e1d96a4f613425cce472317"
+}

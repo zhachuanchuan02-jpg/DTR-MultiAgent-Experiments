@@ -1,0 +1,243 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eduardo Cuervo\"}",
+      "usage": {
+        "prompt_tokens": 15265,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 316
+      },
+      "seconds": 12.09644970799991,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0264",
+            "score": 15.45090334592546
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0002",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0003",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0004",
+            "score": 0.0
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0264\"}",
+      "usage": {
+        "prompt_tokens": 15385,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 412
+      },
+      "seconds": 9.139811250000093,
+      "result": {
+        "ok": true,
+        "doc_id": "D0264",
+        "text": "Eduardo Cuervo (born August 2, 1977 in Guadalajara, Jalisco) is a Mexican actor. Best known for his participation in various telenovelas produced by Televisa, such as Abrázame muy fuerte, Amigas y Rivales, and Mujer de Madera.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Guadalajara Jalisco Mexico North America\"}",
+      "usage": {
+        "prompt_tokens": 15500,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 524
+      },
+      "seconds": 13.159266624999873,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0264",
+            "score": 14.343986064107058
+          },
+          {
+            "doc_id": "D0535",
+            "score": 14.064551926549356
+          },
+          {
+            "doc_id": "D0084",
+            "score": 13.370924072179378
+          },
+          {
+            "doc_id": "D0215",
+            "score": 12.3897724842307
+          },
+          {
+            "doc_id": "D0429",
+            "score": 11.010907726908783
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0535\"}",
+      "usage": {
+        "prompt_tokens": 15639,
+        "completion_tokens": 41,
+        "reasoning_tokens": 22,
+        "experiment_input_tokens": 645
+      },
+      "seconds": 10.202146791999894,
+      "result": {
+        "ok": true,
+        "doc_id": "D0535",
+        "text": "Refugio is a station on line 1 of the Guadalajara light rail system in the Guadalajara Metropolitan Area, Mexico. The station is located just north of the Parish Church of Our Lady of Refuge (La Parroquia de Nuestra Señora del Refugio) on Del Federalismo between Joaquín Angulo and Herrera y Cairo streets in the city centre.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Italian navigator sailed England eastern coast North America John Cabot Mexican\"}",
+      "usage": {
+        "prompt_tokens": 15764,
+        "completion_tokens": 33,
+        "reasoning_tokens": 7,
+        "experiment_input_tokens": 786
+      },
+      "seconds": 11.162866874999963,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0318",
+            "score": 32.593959085817474
+          },
+          {
+            "doc_id": "D0266",
+            "score": 26.706372897542387
+          },
+          {
+            "doc_id": "D0380",
+            "score": 26.063441821315507
+          },
+          {
+            "doc_id": "D0001",
+            "score": 21.211154479061634
+          },
+          {
+            "doc_id": "D0160",
+            "score": 20.70539672384917
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0318\"}",
+      "usage": {
+        "prompt_tokens": 15909,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 918
+      },
+      "seconds": 11.92500812499975,
+      "result": {
+        "ok": true,
+        "doc_id": "D0318",
+        "text": "John Cabot (Italian: Giovanni Caboto; c. 1450 -- c. 1500) was a Venetian navigator and explorer whose 1497 discovery of the coast of North America under the commission of Henry VII of England was the first European exploration of coastal North America since the Norse visits to Vinland in the eleventh century. To mark the celebration of the 500th anniversary of Cabot's expedition, both the Canadian and British governments elected Cape Bonavista, Newfoundland, as representing Cabot's first landing site. However, alternative locations have also been proposed.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Sebastian Cabot\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16081,
+        "completion_tokens": 35,
+        "reasoning_tokens": 13,
+        "experiment_input_tokens": 1126
+      },
+      "seconds": 11.561895290999928,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 0,
+          "rounds": 9
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0264",
+    "D0535",
+    "D0318"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 3,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 109543,
+    "experiment_input_tokens": 4727,
+    "completion_tokens": 179,
+    "reasoning_tokens": 42
+  },
+  "elapsed": 79.25034962500013,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Sebastian Cabot",
+  "compliant": true,
+  "identity": "3c95694636f2daeb2583d239bb31e31ee57897460f2ba224348f327e1b51edb6",
+  "complete": true,
+  "qid": "4hop1__341777_508773_85832_745702",
+  "parent": "868a683e0c48c3ac6c8652879db73be93de5fa58ae6b76ed05bfa902114f2994",
+  "sha256": "2f6ec5ba9b0011761cd637699b90c931772c17515c9abf316d4ad3630e4b0fec"
+}

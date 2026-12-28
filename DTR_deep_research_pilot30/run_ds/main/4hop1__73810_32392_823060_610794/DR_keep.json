@@ -1,0 +1,435 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Raleigh North Carolina capital Wake County\"}",
+      "usage": {
+        "prompt_tokens": 1972,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1898
+      },
+      "seconds": 1.0995841249999785,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0329",
+            "score": 12.206853851671871
+          },
+          {
+            "doc_id": "D0091",
+            "score": 10.709817596473766
+          },
+          {
+            "doc_id": "D0350",
+            "score": 10.172237550480546
+          },
+          {
+            "doc_id": "D0025",
+            "score": 9.997152101732885
+          },
+          {
+            "doc_id": "D0205",
+            "score": 9.952712934137645
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Raleigh Wake County city border\"}",
+      "usage": {
+        "prompt_tokens": 2117,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2019
+      },
+      "seconds": 1.6578291250000348,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 9.543404349390828
+          },
+          {
+            "doc_id": "D0440",
+            "score": 8.306861908995023
+          },
+          {
+            "doc_id": "D0230",
+            "score": 7.954104562081529
+          },
+          {
+            "doc_id": "D0244",
+            "score": 7.227274254680607
+          },
+          {
+            "doc_id": "D0500",
+            "score": 7.009639779819704
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0365\"}",
+      "usage": {
+        "prompt_tokens": 2262,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2137
+      },
+      "seconds": 1.2044163340000296,
+      "result": {
+        "ok": true,
+        "doc_id": "D0365",
+        "text": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms part of its southern border, and the River Danube its eastern border. It shares borders with the Hungarian counties Somogy, Tolna, and Bács-Kiskun. The capital of Baranya county is Pécs.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Raleigh Wake County city border\"}",
+      "usage": {
+        "prompt_tokens": 2386,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2262
+      },
+      "seconds": 1.3638641249999637,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 9.543404349390828
+          },
+          {
+            "doc_id": "D0440",
+            "score": 8.306861908995023
+          },
+          {
+            "doc_id": "D0230",
+            "score": 7.954104562081529
+          },
+          {
+            "doc_id": "D0244",
+            "score": 7.227274254680607
+          },
+          {
+            "doc_id": "D0500",
+            "score": 7.009639779819704
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Wake County municipalities Raleigh border town\"}",
+      "usage": {
+        "prompt_tokens": 2531,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2380
+      },
+      "seconds": 1.3036269589999847,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0293",
+            "score": 12.329053705733307
+          },
+          {
+            "doc_id": "D0365",
+            "score": 9.543404349390828
+          },
+          {
+            "doc_id": "D0496",
+            "score": 8.300924625588811
+          },
+          {
+            "doc_id": "D0329",
+            "score": 8.134688912104675
+          },
+          {
+            "doc_id": "D0261",
+            "score": 8.09647357008545
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0293\"}",
+      "usage": {
+        "prompt_tokens": 2676,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2502
+      },
+      "seconds": 1.4186783750000131,
+      "result": {
+        "ok": true,
+        "doc_id": "D0293",
+        "text": "Gmina Włodawa is a rural gmina (administrative district) in Włodawa County, Lublin Voivodeship, in eastern Poland, on the border with Belarus and Ukraine. Its seat is the town of Włodawa, although the town is not part of the territory of the gmina.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Raleigh Wake County municipalities Cary Apex Garner border\"}",
+      "usage": {
+        "prompt_tokens": 2800,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2620
+      },
+      "seconds": 1.365083874999982,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 9.543404349390828
+          },
+          {
+            "doc_id": "D0496",
+            "score": 8.300924625588811
+          },
+          {
+            "doc_id": "D0293",
+            "score": 7.006634822414518
+          },
+          {
+            "doc_id": "D0039",
+            "score": 6.452681333815233
+          },
+          {
+            "doc_id": "D0230",
+            "score": 6.050516944144891
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0496\"}",
+      "usage": {
+        "prompt_tokens": 2949,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2745
+      },
+      "seconds": 1.257964750000042,
+      "result": {
+        "ok": true,
+        "doc_id": "D0496",
+        "text": "Mexico adopted daylight saving time (Spanish: horario de verano) nationwide in 1996, even in its tropical regions, because of its increasing economic ties to the United States. Although the United States has changed the schedule for DST beginning in 2007, only the municipalities located less than 20 km from the border have adopted the change. Daylight saving time for Mexico begins the first Sunday of April and ends last Sunday of October; and is usually referred to as the ``Summer Schedule ''(Horario de Verano). Add one hour.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cary North Carolina Wake County border Raleigh\"}",
+      "usage": {
+        "prompt_tokens": 3120,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2944
+      },
+      "seconds": 1.4547082909999745,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0329",
+            "score": 12.206853851671871
+          },
+          {
+            "doc_id": "D0091",
+            "score": 10.709817596473766
+          },
+          {
+            "doc_id": "D0398",
+            "score": 10.668998842399628
+          },
+          {
+            "doc_id": "D0025",
+            "score": 9.997152101732885
+          },
+          {
+            "doc_id": "D0365",
+            "score": 9.543404349390828
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0398\"}",
+      "usage": {
+        "prompt_tokens": 3267,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3066
+      },
+      "seconds": 1.6442418340000131,
+      "result": {
+        "ok": true,
+        "doc_id": "D0398",
+        "text": "Virginia has a total area of , including of water, making it the 35th-largest state by area. Virginia is bordered by Maryland and Washington, D.C. to the north and east; by the Atlantic Ocean to the east; by North Carolina to the south; by Tennessee to the southwest; by Kentucky to the west; and by West Virginia to the north and west. Virginia's boundary with Maryland and Washington, D.C. extends to the low-water mark of the south shore of the Potomac River. The southern border is defined as the 36° 30′ parallel north, though surveyor error led to deviations of as much as three arcminutes. The border with Tennessee was not settled until 1893, when their dispute was brought to the U.S. Supreme Court.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0025\"}",
+      "usage": {
+        "prompt_tokens": 3486,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3316
+      },
+      "seconds": 1.0284431659999882,
+      "result": {
+        "ok": true,
+        "doc_id": "D0025",
+        "text": "Forest Acres is a city in Richland County, South Carolina, United States. The population was 10,361 at the 2010 census. It is part of the Columbia, South Carolina, Metropolitan Statistical Area.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0440\"}",
+      "usage": {
+        "prompt_tokens": 3590,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3419
+      },
+      "seconds": 1.2428877920000332,
+      "result": {
+        "ok": true,
+        "doc_id": "D0440",
+        "text": "Detroit (/dᵻˈtrɔɪt/) is the most populous city in the U.S. state of Michigan, the fourth-largest city in the Midwest and the largest city on the United States–Canada border. It is the seat of Wayne County, the most populous county in the state. Detroit's metropolitan area, known as Metro Detroit, is home to 5.3 million people, making it the fourteenth-most populous metropolitan area in the United States and the second-largest in the Midwestern United States (behind Chicago). It is a major port on the Detroit River, a strait that connects the Great Lakes system to the Saint Lawrence Seaway. The City of Detroit anchors the second-largest economic region in the Midwest, behind Chicago, and the thirteenth-largest in the United States.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Wake County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 3811,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3678
+      },
+      "seconds": 1.30890316600005,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0365",
+    "D0293",
+    "D0496",
+    "D0398",
+    "D0025",
+    "D0440"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 36967,
+    "experiment_input_tokens": 34986,
+    "completion_tokens": 202,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 17.379509625000082,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Wake County",
+  "compliant": true,
+  "identity": "4358542a19ff8adb031c1ae4121024ad4a484e03e98472ebce637a361afa6a7d",
+  "complete": true,
+  "qid": "4hop1__73810_32392_823060_610794",
+  "parent": "5e0b5fb8b84240031bf8e9712879d913fb21dc91cf5753887ff6be70acb4d8ee",
+  "sha256": "a0dbc4fb0da705608d33e978f49b4a89fc5ed3119ac3cd75d2d086c3eeed2316"
+}

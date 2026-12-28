@@ -1,0 +1,221 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"American League most career hits\"}",
+      "usage": {
+        "prompt_tokens": 15771,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 931
+      },
+      "seconds": 10.617397624999967,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0065",
+            "score": 16.276742191656034
+          },
+          {
+            "doc_id": "D0315",
+            "score": 12.481080149153227
+          },
+          {
+            "doc_id": "D0148",
+            "score": 10.173632896485099
+          },
+          {
+            "doc_id": "D0159",
+            "score": 9.354524532544819
+          },
+          {
+            "doc_id": "D0394",
+            "score": 8.871192896978291
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ty Cobb American League hits record\"}",
+      "usage": {
+        "prompt_tokens": 15908,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1049
+      },
+      "seconds": 16.2586644590001,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0065",
+            "score": 28.267317059915122
+          },
+          {
+            "doc_id": "D0148",
+            "score": 10.108396464811229
+          },
+          {
+            "doc_id": "D0125",
+            "score": 9.870611340470564
+          },
+          {
+            "doc_id": "D0315",
+            "score": 9.728159166342767
+          },
+          {
+            "doc_id": "D0159",
+            "score": 8.560526316823294
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0065\"}",
+      "usage": {
+        "prompt_tokens": 16051,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1168
+      },
+      "seconds": 18.31171104200007,
+      "result": {
+        "ok": true,
+        "doc_id": "D0065",
+        "text": "Pete Rose holds the Major League record for most career hits, with 4,256. Rose and Ty Cobb are the only players with 4,000 career hits. George Davis was the first switch hitter to collect 2,000 hits, doing so during the 1902 season. Ichiro Suzuki is the current active leader.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"American League career hits leaders Cobb Rose 4000\"}",
+      "usage": {
+        "prompt_tokens": 16165,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1295
+      },
+      "seconds": 14.716244749999987,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0065",
+            "score": 31.03291237532827
+          },
+          {
+            "doc_id": "D0315",
+            "score": 12.481080149153227
+          },
+          {
+            "doc_id": "D0148",
+            "score": 10.173632896485099
+          },
+          {
+            "doc_id": "D0159",
+            "score": 9.354524532544819
+          },
+          {
+            "doc_id": "D0102",
+            "score": 9.047983991881356
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0315\"}",
+      "usage": {
+        "prompt_tokens": 16312,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1418
+      },
+      "seconds": 20.25473895799996,
+      "result": {
+        "ok": true,
+        "doc_id": "D0315",
+        "text": "Ichiro Suzuki / ˈiːtʃɪroʊ suːˈzuːki / (鈴木一朗, Suzuki Ichirō, born October 22, 1973), often referred to mononymously as Ichiro (イチロー, Ichirō), is a Japanese professional baseball outfielder. With 27 seasons combined in top - level professional leagues, he spent the bulk of his career with two teams: nine seasons with the Orix Blue Wave of Nippon Professional Baseball (NPB) in Japan, where he began his career, and 12 with the Seattle Mariners of Major League Baseball (MLB) in the United States. After playing for the Mariners, he played two and a half seasons in MLB with the New York Yankees before signing with the Miami Marlins. Ichiro played three seasons with the Marlins before returning to the Mariners in 2018. Ichiro established a number of batting records, including MLB's single - season record for hits with 262. He achieved 10 consecutive 200 - hit seasons, the longest streak by any player in history. Between his major league career in both Japan and the United States, Ichiro has the most hits by any player in top - tier professional leagues. He also has recorded the most hits of all Japanese born players in MLB history.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Pete Rose\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16638,
+        "completion_tokens": 52,
+        "reasoning_tokens": 32,
+        "experiment_input_tokens": 1792
+      },
+      "seconds": 14.335343749999993,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0065",
+    "D0315"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 96845,
+    "experiment_input_tokens": 7653,
+    "completion_tokens": 143,
+    "reasoning_tokens": 32
+  },
+  "elapsed": 94.49743762499998,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Pete Rose",
+  "compliant": true,
+  "identity": "713408b9528b78f40a8421f00bd9c3839e62155b20cb84f9e8f747ed29f5a6d0",
+  "complete": true,
+  "qid": "4hop1__88342_49853_128008_80286",
+  "parent": "8f1b700cb305a4ad935ba135c386af289dee5cfecf50af3319dd3cd99da13826",
+  "sha256": "7b1f3da7f03738ad4a8e812d410a1315ed8b27d2dff1c99e35234536699c0df3"
+}

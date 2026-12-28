@@ -1,0 +1,373 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"geothermal energy\"}",
+      "usage": {
+        "prompt_tokens": 15262,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 310
+      },
+      "seconds": 12.892830959000008,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0452",
+            "score": 12.083878782820214
+          },
+          {
+            "doc_id": "D0018",
+            "score": 11.11660807596439
+          },
+          {
+            "doc_id": "D0330",
+            "score": 10.237874878278104
+          },
+          {
+            "doc_id": "D0022",
+            "score": 10.142494711653406
+          },
+          {
+            "doc_id": "D0092",
+            "score": 9.05926506918945
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0452\"}",
+      "usage": {
+        "prompt_tokens": 15401,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 424
+      },
+      "seconds": 10.754543417000008,
+      "result": {
+        "ok": true,
+        "doc_id": "D0452",
+        "text": "In 2016 while total world energy came from 80% fossil fuels, 10% biofuels, 5% nuclear and 5% renewable (hydro, wind, solar, geothermal), only 18% of that total world energy was in the form of electricity. Most of the other 82% was used for heat and transportation.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"geothermal electricity California United States\"}",
+      "usage": {
+        "prompt_tokens": 15522,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 547
+      },
+      "seconds": 13.931789041999991,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0090",
+            "score": 13.78472618853051
+          },
+          {
+            "doc_id": "D0018",
+            "score": 11.927115622761061
+          },
+          {
+            "doc_id": "D0452",
+            "score": 11.71573664328658
+          },
+          {
+            "doc_id": "D0022",
+            "score": 10.812245602918374
+          },
+          {
+            "doc_id": "D0275",
+            "score": 9.97940449856931
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0090\"}",
+      "usage": {
+        "prompt_tokens": 15663,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 670
+      },
+      "seconds": 14.901611042000013,
+      "result": {
+        "ok": true,
+        "doc_id": "D0090",
+        "text": "Geothermal power capacity grew from around 1 GW in 1975 to almost 10 GW in 2008. The United States is the world leader in terms of installed capacity, representing 3.1 GW. Other countries with significant installed capacity include the Philippines (1.9 GW), Indonesia (1.2 GW), Mexico (1.0 GW), Italy (0.8 GW), Iceland (0.6 GW), Japan (0.5 GW), and New Zealand (0.5 GW). In some countries, geothermal power accounts for a significant share of the total electricity supply, such as in the Philippines, where geothermal represented 17 percent of the total power mix at the end of 2008.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"California gold rush went to work grew\"}",
+      "usage": {
+        "prompt_tokens": 15859,
+        "completion_tokens": 40,
+        "reasoning_tokens": 19,
+        "experiment_input_tokens": 884
+      },
+      "seconds": 18.301641791999998,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0135",
+            "score": 15.794014095540597
+          },
+          {
+            "doc_id": "D0548",
+            "score": 11.968898882013864
+          },
+          {
+            "doc_id": "D0488",
+            "score": 9.878511466977592
+          },
+          {
+            "doc_id": "D0505",
+            "score": 8.22102843767481
+          },
+          {
+            "doc_id": "D0270",
+            "score": 8.167205942600013
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0135\"}",
+      "usage": {
+        "prompt_tokens": 16001,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1004
+      },
+      "seconds": 12.449199916999987,
+      "result": {
+        "ok": true,
+        "doc_id": "D0135",
+        "text": "The Klondike Gold Rush was a migration by an estimated 100,000 prospectors to the Klondike region of the Yukon in north - western Canada between 1896 and 1899. Gold was discovered there by local miners on August 16, 1896, and, when news reached Seattle and San Francisco the following year, it triggered a stampede of prospectors. Some became wealthy, but the majority went in vain. It has been immortalized in photographs, books, films, and artifacts.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0548\"}",
+      "usage": {
+        "prompt_tokens": 16161,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1180
+      },
+      "seconds": 15.703797915999985,
+      "result": {
+        "ok": true,
+        "doc_id": "D0548",
+        "text": "Atlantic City is a census-designated place (CDP) in Fremont County, Wyoming, United States. The population was 37 at the 2010 census. The community is a small mining settlement in a gulch near South Pass in southwestern Wyoming. It was founded as a mining camp following the 1867 gold rush in the region. The town declined following the end of the placer gold rush in the early 1870s, but continued to exist as advances in mining technology allowed further extraction of gold. From the 1960s until 1983, it was the location of US Steel iron ore mine. The town is accessible by gravel roads from nearby Wyoming Highway 28.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"San Francisco California gold rush worked\"}",
+      "usage": {
+        "prompt_tokens": 16353,
+        "completion_tokens": 32,
+        "reasoning_tokens": 12,
+        "experiment_input_tokens": 1405
+      },
+      "seconds": 18.505785375000016,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0505",
+            "score": 19.506600692114834
+          },
+          {
+            "doc_id": "D0135",
+            "score": 18.58137458361762
+          },
+          {
+            "doc_id": "D0270",
+            "score": 13.12543825690219
+          },
+          {
+            "doc_id": "D0548",
+            "score": 11.968898882013864
+          },
+          {
+            "doc_id": "D0489",
+            "score": 11.117517821524165
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0505\"}",
+      "usage": {
+        "prompt_tokens": 16490,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1526
+      },
+      "seconds": 16.89199924999997,
+      "result": {
+        "ok": true,
+        "doc_id": "D0505",
+        "text": "Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper publisher and merchant Samuel Brannan. Brannan hurriedly set up a store to sell gold prospecting supplies, and walked through the streets of San Francisco, holding aloft a vial of gold, shouting ``Gold! Gold! Gold from the American River! ''",
+        "remaining": {
+          "search": 2,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"San Francisco borders Daly City streets\"}",
+      "usage": {
+        "prompt_tokens": 16616,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1667
+      },
+      "seconds": 14.37072595799998,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0505",
+            "score": 16.648149176785385
+          },
+          {
+            "doc_id": "D0236",
+            "score": 9.354676523899057
+          },
+          {
+            "doc_id": "D0270",
+            "score": 8.77733805442639
+          },
+          {
+            "doc_id": "D0489",
+            "score": 8.687592988589273
+          },
+          {
+            "doc_id": "D0140",
+            "score": 8.44140203338517
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0236\"}",
+      "usage": {
+        "prompt_tokens": 16753,
+        "completion_tokens": 40,
+        "reasoning_tokens": 21,
+        "experiment_input_tokens": 1786
+      },
+      "seconds": 20.27405404199999,
+      "result": {
+        "ok": true,
+        "doc_id": "D0236",
+        "text": "The franchise with the most Monday night appearances is the Miami Dolphins. The San Francisco 49ers won their record 48th Monday Night game with a 28 -- 0 win over the Los Angeles Rams on September 12, 2016.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0452",
+    "D0090",
+    "D0135",
+    "D0548",
+    "D0505",
+    "D0236"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 6,
+    "followups": 4,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 176081,
+    "experiment_input_tokens": 13296,
+    "completion_tokens": 248,
+    "reasoning_tokens": 52
+  },
+  "elapsed": 180.014557042,
+  "status": "timeout",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "7d85148793694f28ec93e182e6037f47dbc44d24f74671322e678325a101fcb3",
+  "complete": true,
+  "qid": "4hop1__93316_53706_795904_580996",
+  "parent": "211b193c5ab6a02a92d04942881275b7a018f5529d858cf5cacc7d9d8bc65265",
+  "sha256": "d75ad0b872d4622318a2f80e45b1c287332e1b665d5a9a7ea30030c94797488e"
+}

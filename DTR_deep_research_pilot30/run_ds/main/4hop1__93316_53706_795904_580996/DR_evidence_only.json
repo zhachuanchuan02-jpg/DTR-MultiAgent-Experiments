@@ -1,0 +1,435 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"state used the most geothermal energy in the US\"}",
+      "usage": {
+        "prompt_tokens": 1070,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1253
+      },
+      "seconds": 1.0420280840000018,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0452",
+            "score": 15.793269478998774
+          },
+          {
+            "doc_id": "D0018",
+            "score": 13.801176551532842
+          },
+          {
+            "doc_id": "D0022",
+            "score": 12.654572463124167
+          },
+          {
+            "doc_id": "D0216",
+            "score": 12.045131774247338
+          },
+          {
+            "doc_id": "D0375",
+            "score": 12.007720489274424
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"California gold rush city where person went to work\"}",
+      "usage": {
+        "prompt_tokens": 1217,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1376
+      },
+      "seconds": 1.5614067089999963,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0135",
+            "score": 15.794014095540597
+          },
+          {
+            "doc_id": "D0548",
+            "score": 13.50835967275546
+          },
+          {
+            "doc_id": "D0488",
+            "score": 9.878511466977592
+          },
+          {
+            "doc_id": "D0505",
+            "score": 8.22102843767481
+          },
+          {
+            "doc_id": "D0270",
+            "score": 8.167205942600013
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"California geothermal capacity 80.7% state\"}",
+      "usage": {
+        "prompt_tokens": 1365,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1499
+      },
+      "seconds": 1.411158499999999,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0467",
+            "score": 18.28448539805524
+          },
+          {
+            "doc_id": "D0090",
+            "score": 13.056421614468238
+          },
+          {
+            "doc_id": "D0452",
+            "score": 11.314728069617377
+          },
+          {
+            "doc_id": "D0255",
+            "score": 9.495581941222797
+          },
+          {
+            "doc_id": "D0464",
+            "score": 9.290685579087418
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0467\"}",
+      "usage": {
+        "prompt_tokens": 1513,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1620
+      },
+      "seconds": 1.2485167500000003,
+      "result": {
+        "ok": true,
+        "doc_id": "D0467",
+        "text": "State Capacity (MW) Share of U.S total California 2,732.2 80.7% Nevada 517.5 15.3% Utah 48.1 1.4% Hawaii 38.0 1.1% Oregon 33.3 1.0% Idaho 15.8 0.5% New Mexico 4.0 0.1% Alaska 0.7 < 0.1% Wyoming 0.3 < 0.1% Total 3,389.9 100%",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Klondike gold rush person went to work city\"}",
+      "usage": {
+        "prompt_tokens": 1688,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1732
+      },
+      "seconds": 1.3541667500000045,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0135",
+            "score": 24.940004508591716
+          },
+          {
+            "doc_id": "D0548",
+            "score": 13.50835967275546
+          },
+          {
+            "doc_id": "D0505",
+            "score": 8.22102843767481
+          },
+          {
+            "doc_id": "D0234",
+            "score": 7.397312937222316
+          },
+          {
+            "doc_id": "D0504",
+            "score": 7.324181819128976
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Klondike gold rush Seattle San Francisco prospectors\"}",
+      "usage": {
+        "prompt_tokens": 1837,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1853
+      },
+      "seconds": 1.216835500000002,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0135",
+            "score": 42.26435157274013
+          },
+          {
+            "doc_id": "D0505",
+            "score": 19.506600692114834
+          },
+          {
+            "doc_id": "D0548",
+            "score": 11.968898882013864
+          },
+          {
+            "doc_id": "D0489",
+            "score": 11.117517821524167
+          },
+          {
+            "doc_id": "D0236",
+            "score": 9.354676523899057
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0135\"}",
+      "usage": {
+        "prompt_tokens": 1986,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1977
+      },
+      "seconds": 1.1131249580000002,
+      "result": {
+        "ok": true,
+        "doc_id": "D0135",
+        "text": "The Klondike Gold Rush was a migration by an estimated 100,000 prospectors to the Klondike region of the Yukon in north - western Canada between 1896 and 1899. Gold was discovered there by local miners on August 16, 1896, and, when news reached Seattle and San Francisco the following year, it triggered a stampede of prospectors. Some became wealthy, but the majority went in vain. It has been immortalized in photographs, books, films, and artifacts.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Seattle border city gold rush prospectors\"}",
+      "usage": {
+        "prompt_tokens": 2152,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2153
+      },
+      "seconds": 1.3448519580000067,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0135",
+            "score": 25.35172784671776
+          },
+          {
+            "doc_id": "D0548",
+            "score": 13.508359672755459
+          },
+          {
+            "doc_id": "D0044",
+            "score": 9.013574754592423
+          },
+          {
+            "doc_id": "D0505",
+            "score": 8.22102843767481
+          },
+          {
+            "doc_id": "D0504",
+            "score": 7.324181819128976
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0548\"}",
+      "usage": {
+        "prompt_tokens": 2299,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2273
+      },
+      "seconds": 1.3098875830000054,
+      "result": {
+        "ok": true,
+        "doc_id": "D0548",
+        "text": "Atlantic City is a census-designated place (CDP) in Fremont County, Wyoming, United States. The population was 37 at the 2010 census. The community is a small mining settlement in a gulch near South Pass in southwestern Wyoming. It was founded as a mining camp following the 1867 gold rush in the region. The town declined following the end of the placer gold rush in the early 1870s, but continued to exist as advances in mining technology allowed further extraction of gold. From the 1960s until 1983, it was the location of US Steel iron ore mine. The town is accessible by gravel roads from nearby Wyoming Highway 28.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0505\"}",
+      "usage": {
+        "prompt_tokens": 2500,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2498
+      },
+      "seconds": 1.0995802919999988,
+      "result": {
+        "ok": true,
+        "doc_id": "D0505",
+        "text": "Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper publisher and merchant Samuel Brannan. Brannan hurriedly set up a store to sell gold prospecting supplies, and walked through the streets of San Francisco, holding aloft a vial of gold, shouting ``Gold! Gold! Gold from the American River! ''",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0044\"}",
+      "usage": {
+        "prompt_tokens": 2631,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2640
+      },
+      "seconds": 1.3180686669999915,
+      "result": {
+        "ok": true,
+        "doc_id": "D0044",
+        "text": "Elliott Bay is a part of the Central Basin region of Puget Sound in the U.S. state of Washington that extends southeastward between West Point in the north and Alki Point in the south. Seattle was founded on this body of water in the 1850s and has since grown to encompass it completely. The waterway it provides to the Pacific Ocean has served as a key element of the city's economy, enabling the Port of Seattle to become one of the busiest ports in the United States.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0234\"}",
+      "usage": {
+        "prompt_tokens": 2795,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2821
+      },
+      "seconds": 1.1201169160000006,
+      "result": {
+        "ok": true,
+        "doc_id": "D0234",
+        "text": "In the Union of Utrecht of 20 January 1579, Holland and Zeeland were granted the right to accept only one religion (in practice, Calvinism). Every other province had the freedom to regulate the religious question as it wished, although the Union stated every person should be free in the choice of personal religion and that no person should be prosecuted based on religious choice. William of Orange had been a strong supporter of public and personal freedom of religion and hoped to unite Protestants and Catholics in the new union, and, for him, the Union was a defeat. In practice, Catholic services in all provinces were quickly forbidden, and the Reformed Church became the \"public\" or \"privileged\" church in the Republic.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"San Francisco\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2999,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3078
+      },
+      "seconds": 1.4297629160000014,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0467",
+    "D0135",
+    "D0548",
+    "D0505",
+    "D0044",
+    "D0234"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 26052,
+    "experiment_input_tokens": 26773,
+    "completion_tokens": 214,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 16.590639333,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "San Francisco",
+  "compliant": true,
+  "identity": "236ebf11960f4a36227ab996d60c2a583db2e2527aab199a4c770dfe8d93544c",
+  "complete": true,
+  "qid": "4hop1__93316_53706_795904_580996",
+  "parent": "62bf765c6b186da1b786ace31f0823ceaeb20640aabdf29f40cc02bf34f273c5",
+  "sha256": "b30eb3fea038f7d7b00234a8153f4caf54665ea48ece32f5c2840cf7618eee9f"
+}

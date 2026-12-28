@@ -1,0 +1,347 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Genesis advantages over game system 3 letter abbreviation football league Los Angeles Rams\"}",
+      "usage": {
+        "prompt_tokens": 272,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 322
+      },
+      "seconds": 1.1412376670000413,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0048",
+            "score": 27.175334824652705
+          },
+          {
+            "doc_id": "D0546",
+            "score": 25.983278099723343
+          },
+          {
+            "doc_id": "D0464",
+            "score": 24.389904576921957
+          },
+          {
+            "doc_id": "D0119",
+            "score": 23.740908894227147
+          },
+          {
+            "doc_id": "D0255",
+            "score": 22.173914957890965
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sega Genesis advantages over NES\"}",
+      "usage": {
+        "prompt_tokens": 424,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 457
+      },
+      "seconds": 1.5818965840001056,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0023",
+            "score": 18.89053747254945
+          },
+          {
+            "doc_id": "D0450",
+            "score": 5.211047414145847
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0002",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0003",
+            "score": 0.0
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sega Genesis vs NES hardware advantages 16-bit graphics sound\"}",
+      "usage": {
+        "prompt_tokens": 558,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 563
+      },
+      "seconds": 1.5095593329999701,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0023",
+            "score": 41.01133094780575
+          },
+          {
+            "doc_id": "D0450",
+            "score": 10.422094828291694
+          },
+          {
+            "doc_id": "D0116",
+            "score": 7.0927138229873545
+          },
+          {
+            "doc_id": "D0198",
+            "score": 4.98804821829786
+          },
+          {
+            "doc_id": "D0044",
+            "score": 4.945387318991996
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0023\"}",
+      "usage": {
+        "prompt_tokens": 711,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 689
+      },
+      "seconds": 1.5649454160000005,
+      "result": {
+        "ok": true,
+        "doc_id": "D0023",
+        "text": "To compete with the popular Family Computer in Japan, NEC Home Electronics launched the PC Engine in 1987, and Sega Enterprises followed suit with the Mega Drive in 1988. The two platforms were later launched in North America in 1989 as the TurboGrafx-16 and the Genesis respectively. Both systems were built on 16-bit architectures and offered improved graphics and sound over the 8-bit NES. However, it took several years for Sega's system to become successful. Nintendo executives were in no rush to design a new system, but they reconsidered when they began to see their dominance in the market slipping.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0450\"}",
+      "usage": {
+        "prompt_tokens": 900,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 910
+      },
+      "seconds": 1.5426093749999836,
+      "result": {
+        "ok": true,
+        "doc_id": "D0450",
+        "text": "The Nintendo Entertainment System (also abbreviated as NES) is an 8-bit home video game console that was developed and manufactured by Nintendo. It was initially released in Japan as the Family Computer (Japanese: ファミリーコンピュータ, Hepburn: Famirī Konpyūta?) (also known by the portmanteau abbreviation Famicom (ファミコン, Famikon?) and abbreviated as FC) on July 15, 1983, and was later released in North America during 1985, in Europe during 1986, and Australia in 1987. In South Korea, it was known as the Hyundai Comboy (현대 컴보이 Hyeondae Keomboi) and was distributed by SK Hynix which then was known as Hyundai Electronics. It was succeeded by the Super Nintendo Entertainment System.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Genesis 16-bit improved graphics sound over 8-bit NES\"}",
+      "usage": {
+        "prompt_tokens": 1134,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1152
+      },
+      "seconds": 1.3749834170000668,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0023",
+            "score": 48.81480538869039
+          },
+          {
+            "doc_id": "D0450",
+            "score": 18.567073836382676
+          },
+          {
+            "doc_id": "D0116",
+            "score": 7.0927138229873545
+          },
+          {
+            "doc_id": "D0198",
+            "score": 4.98804821829786
+          },
+          {
+            "doc_id": "D0044",
+            "score": 4.945387318991996
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The Genesis had a 16-bit architecture and offered improved graphics and sound over the 8-bit NES.\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1287,
+        "completion_tokens": 35,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1276
+      },
+      "seconds": 1.702121457999965,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nintendo executives dominance market slipping Sega success\"}",
+      "usage": {
+        "prompt_tokens": 1377,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1372
+      },
+      "seconds": 1.201137375000144,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0023",
+            "score": 33.115303496002866
+          },
+          {
+            "doc_id": "D0450",
+            "score": 7.536398947692293
+          },
+          {
+            "doc_id": "D0377",
+            "score": 7.0582025902544245
+          },
+          {
+            "doc_id": "D0277",
+            "score": 6.933908992351047
+          },
+          {
+            "doc_id": "D0227",
+            "score": 5.809816194222536
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0377\"}",
+      "usage": {
+        "prompt_tokens": 1526,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1498
+      },
+      "seconds": 1.4289108749999286,
+      "result": {
+        "ok": true,
+        "doc_id": "D0377",
+        "text": "NFL is a 1989 football video game, developed by Atlus and published by LJN exclusively for the Nintendo Entertainment System.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The Genesis had a 16-bit architecture and offered improved graphics and sound over the 8-bit NES.\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1613,
+        "completion_tokens": 35,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1581
+      },
+      "seconds": 1.517902040999843,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 0,
+          "rounds": 6
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0023",
+    "D0450",
+    "D0377"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 3,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 9802,
+    "experiment_input_tokens": 9820,
+    "completion_tokens": 216,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 14.584849542000029,
+  "status": "submitted",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "The Genesis had a 16-bit architecture and offered improved graphics and sound over the 8-bit NES.",
+  "compliant": false,
+  "identity": "dda0417641c513c3750e28c0abcdba8b4e8b27ffbcf818462c17bee2df1b8641",
+  "complete": true,
+  "qid": "4hop1__40316_497223_15840_36002",
+  "parent": null,
+  "sha256": "afdc4ef3db57751c742ec8afb673f41fb629c1fa0b6f9a123fbf7115a6a3d549"
+}

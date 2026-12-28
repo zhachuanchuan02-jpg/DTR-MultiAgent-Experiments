@@ -1,0 +1,455 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Pangaea breakup Atlantic Ocean Jurassic rifting 200 million years\"}",
+      "usage": {
+        "prompt_tokens": 2209,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2352
+      },
+      "seconds": 1.1057339169999523,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0523",
+            "score": 29.951350220592474
+          },
+          {
+            "doc_id": "D0132",
+            "score": 12.667339569108698
+          },
+          {
+            "doc_id": "D0399",
+            "score": 12.259459133813086
+          },
+          {
+            "doc_id": "D0149",
+            "score": 11.354992804468013
+          },
+          {
+            "doc_id": "D0396",
+            "score": 11.025730122269316
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Irminger Basin North Atlantic Igneous Province opening\"}\n\n{\"action\":\"read_doc\",\"doc_id\":\"D0149\"}",
+      "usage": {
+        "prompt_tokens": 2360,
+        "completion_tokens": 35,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2480
+      },
+      "seconds": 1.46431829200003,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Irminger Basin North Atlantic Igneous Province opening\"}",
+      "usage": {
+        "prompt_tokens": 2452,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2571
+      },
+      "seconds": 1.387818834000086,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0523",
+            "score": 23.049205726103605
+          },
+          {
+            "doc_id": "D0139",
+            "score": 12.68265294817447
+          },
+          {
+            "doc_id": "D0399",
+            "score": 10.375818925797244
+          },
+          {
+            "doc_id": "D0149",
+            "score": 9.772811867149485
+          },
+          {
+            "doc_id": "D0498",
+            "score": 7.524728980843639
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Irminger Basin North Atlantic Igneous Province opening\"}",
+      "usage": {
+        "prompt_tokens": 2602,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2696
+      },
+      "seconds": 1.9337387500000887,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0523",
+            "score": 23.049205726103605
+          },
+          {
+            "doc_id": "D0139",
+            "score": 12.68265294817447
+          },
+          {
+            "doc_id": "D0399",
+            "score": 10.375818925797244
+          },
+          {
+            "doc_id": "D0149",
+            "score": 9.772811867149485
+          },
+          {
+            "doc_id": "D0498",
+            "score": 7.524728980843639
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Irminger Basin North Atlantic Igneous Province opening\"}",
+      "usage": {
+        "prompt_tokens": 2752,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2820
+      },
+      "seconds": 1.3755912090000493,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0523",
+            "score": 23.049205726103605
+          },
+          {
+            "doc_id": "D0139",
+            "score": 12.68265294817447
+          },
+          {
+            "doc_id": "D0399",
+            "score": 10.375818925797244
+          },
+          {
+            "doc_id": "D0149",
+            "score": 9.772811867149485
+          },
+          {
+            "doc_id": "D0498",
+            "score": 7.524728980843639
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0149\"}",
+      "usage": {
+        "prompt_tokens": 2902,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2945
+      },
+      "seconds": 1.233513124999945,
+      "result": {
+        "ok": true,
+        "doc_id": "D0149",
+        "text": "The Gulf of Mexico formed approximately 300 million years ago as a result of plate tectonics. The Gulf of Mexico basin is roughly oval and is approximately 810 nautical miles (1,500 km; 930 mi) wide and floored by sedimentary rocks and recent sediments. It is connected to part of the Atlantic Ocean through the Florida Straits between the U.S. and Cuba, and with the Caribbean Sea (with which it forms the American Mediterranean Sea) via the Yucatán Channel between Mexico and Cuba. With the narrow connection to the Atlantic, the Gulf experiences very small tidal ranges. The size of the Gulf basin is approximately 1.6 million km (615,000 sq mi). Almost half of the basin is shallow continental shelf waters. The basin contains a volume of roughly 2,500 quadrillion liters (550 quadrillion Imperial gallons, 660 quadrillion US gallons, 2.5 million km or 600,000 cu mi). The Gulf of Mexico is one of the most important offshore petroleum production regions in the world, comprising one - sixth of the United States' total production.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cenozoic Laurentia Eurasia Atlantic Ocean expand\"}",
+      "usage": {
+        "prompt_tokens": 3186,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3288
+      },
+      "seconds": 2.2611399579999443,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0523",
+            "score": 24.945918976901986
+          },
+          {
+            "doc_id": "D0132",
+            "score": 12.667339569108698
+          },
+          {
+            "doc_id": "D0396",
+            "score": 11.025730122269316
+          },
+          {
+            "doc_id": "D0139",
+            "score": 9.61667818106136
+          },
+          {
+            "doc_id": "D0356",
+            "score": 9.499887918641093
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0396\"}",
+      "usage": {
+        "prompt_tokens": 3335,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3410
+      },
+      "seconds": 1.1544366250000166,
+      "result": {
+        "ok": true,
+        "doc_id": "D0396",
+        "text": "A typhoon differs from a cyclone or hurricane only on the basis of location. A hurricane is a storm that occurs in the Atlantic Ocean and northeastern Pacific Ocean, a typhoon occurs in the northwestern Pacific Ocean, and a cyclone occurs in the south Pacific or Indian Ocean.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cenozoic Laurentia Eurasia Atlantic Ocean expand\"}",
+      "usage": {
+        "prompt_tokens": 3449,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3537
+      },
+      "seconds": 1.4595735840000543,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0523",
+            "score": 24.945918976901986
+          },
+          {
+            "doc_id": "D0132",
+            "score": 12.667339569108698
+          },
+          {
+            "doc_id": "D0396",
+            "score": 11.025730122269316
+          },
+          {
+            "doc_id": "D0139",
+            "score": 9.61667818106136
+          },
+          {
+            "doc_id": "D0356",
+            "score": 9.499887918641093
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0139\"}",
+      "usage": {
+        "prompt_tokens": 3598,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3659
+      },
+      "seconds": 1.2686156250000522,
+      "result": {
+        "ok": true,
+        "doc_id": "D0139",
+        "text": "The Gulf of Mexico (Spanish: Golfo de México) is an ocean basin and a marginal sea of the Atlantic Ocean,  largely surrounded by the North American continent. It is bounded on the northeast, north and northwest by the Gulf Coast of the United States, on the southwest and south by Mexico, and on the southeast by Cuba. The U.S. states of Texas, Louisiana, Mississippi, Alabama, and Florida border the Gulf on the north, which are often referred to as the \"Third Coast\", in comparison with the U.S. Atlantic and Pacific coasts.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0356\"}",
+      "usage": {
+        "prompt_tokens": 3772,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3858
+      },
+      "seconds": 1.1549964580000278,
+      "result": {
+        "ok": true,
+        "doc_id": "D0356",
+        "text": "The United States shares land borders with Canada (to the north) and Mexico (to the south), and a territorial water border with Russia in the northwest, and two territorial water borders in the southeast between Florida and Cuba, and Florida and the Bahamas. The contiguous forty-eight states are otherwise bounded by the Pacific Ocean on the west, the Atlantic Ocean on the east, and the Gulf of Mexico to the southeast. Alaska borders the Pacific Ocean to the south, the Bering Strait to the west, and the Arctic Ocean to the north, while Hawaii lies far to the southwest of the mainland in the Pacific Ocean.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0523\"}",
+      "usage": {
+        "prompt_tokens": 3954,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4080
+      },
+      "seconds": 1.425506917000007,
+      "result": {
+        "ok": true,
+        "doc_id": "D0523",
+        "text": "Rocks from the North Atlantic Igneous Province have been found in Greenland, the Irminger Basin, Faroe Islands, Vøring Plateau (off Norway), Faroe - Shetland Basin, Hebrides, Outer Moray Firth and Denmark. The supercontinent known as Pangea existed during the late Paleozoic and early Mesozoic eras and began to rift around 200 million years ago. Pangea had three major phases of breakup. The first major phase began in the Early - Middle Jurassic, taking place between North America and Africa. The second major phase of breakup began in the Early Cretaceous. The South Atlantic Ocean opened around 140 million years ago as Africa separated from South America, and about the same time, India separated from Antarctica and Australia, forming the central Indian Ocean. The final major phase of breakup occurred in the early Cenozoic, as Laurentia separated from Eurasia. As the two plates broke free from each other, the Atlantic Ocean continued to expand.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0523\"}",
+      "usage": {
+        "prompt_tokens": 4215,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4400
+      },
+      "seconds": 1.456392625000035,
+      "result": {
+        "ok": true,
+        "doc_id": "D0523",
+        "text": "Rocks from the North Atlantic Igneous Province have been found in Greenland, the Irminger Basin, Faroe Islands, Vøring Plateau (off Norway), Faroe - Shetland Basin, Hebrides, Outer Moray Firth and Denmark. The supercontinent known as Pangea existed during the late Paleozoic and early Mesozoic eras and began to rift around 200 million years ago. Pangea had three major phases of breakup. The first major phase began in the Early - Middle Jurassic, taking place between North America and Africa. The second major phase of breakup began in the Early Cretaceous. The South Atlantic Ocean opened around 140 million years ago as Africa separated from South America, and about the same time, India separated from Antarctica and Australia, forming the central Indian Ocean. The final major phase of breakup occurred in the early Cenozoic, as Laurentia separated from Eurasia. As the two plates broke free from each other, the Atlantic Ocean continued to expand.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Around 200 million years ago, during the breakup of Pangaea in the Early–Middle Jurassic.\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 4476,
+        "completion_tokens": 33,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4720
+      },
+      "seconds": 1.267737000000011,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 2
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0149",
+    "D0396",
+    "D0139",
+    "D0356",
+    "D0523",
+    "D0523"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 45262,
+    "experiment_input_tokens": 46816,
+    "completion_tokens": 278,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 19.977557250000018,
+  "status": "submitted",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "Around 200 million years ago, during the breakup of Pangaea in the Early–Middle Jurassic.",
+  "compliant": false,
+  "identity": "b802dcccd405bc01ea738906c9f782dc8d2ec4b4fe1326bfcfa8261146ab8562",
+  "complete": true,
+  "qid": "4hop1__39871_314549_131976_44892",
+  "parent": "a5df94cd9c2261e5b302cc2ed7a2c411c841703daea10dd4ee7db48c2cdad7f3",
+  "sha256": "e3c4d666e4a7c7106e61c27182fb886d90535eb669e84257e6461f6d8748f862"
+}

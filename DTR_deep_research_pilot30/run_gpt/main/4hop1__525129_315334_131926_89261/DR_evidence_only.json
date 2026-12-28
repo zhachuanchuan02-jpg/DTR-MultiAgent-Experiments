@@ -1,0 +1,221 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Minneapolis Mississippi River\"}",
+      "usage": {
+        "prompt_tokens": 15722,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 895
+      },
+      "seconds": 11.27014837500019,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0420",
+            "score": 16.57216473943208
+          },
+          {
+            "doc_id": "D0324",
+            "score": 13.389372269993405
+          },
+          {
+            "doc_id": "D0107",
+            "score": 11.602321060608318
+          },
+          {
+            "doc_id": "D0526",
+            "score": 9.053251309447624
+          },
+          {
+            "doc_id": "D0152",
+            "score": 7.983897502904039
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0420\"}",
+      "usage": {
+        "prompt_tokens": 15862,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1012
+      },
+      "seconds": 10.239794250000159,
+      "result": {
+        "ok": true,
+        "doc_id": "D0420",
+        "text": "Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence with the Minnesota River, and adjoins Saint Paul, the state's capital. The city is abundantly rich in water, with 13 lakes, wetlands, the Mississippi River, creeks and waterfalls; many connected by parkways in the Chain of Lakes and the Grand Rounds National Scenic Byway. It was once the world's flour milling capital and a hub for timber. The city and surrounding region is the primary business center between Chicago and Seattle. As of 2018, Minneapolis was home to 6 Fortune 500 companies, and the Twin Cities were the fifth-largest hub of major corporate headquarters in the United States. As an integral link to the global economy, Minneapolis is categorized as a global city.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta Gulf of Mexico Louisiana\"}",
+      "usage": {
+        "prompt_tokens": 16073,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1282
+      },
+      "seconds": 10.887022792000153,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 24.73008398137569
+          },
+          {
+            "doc_id": "D0139",
+            "score": 18.291167711905594
+          },
+          {
+            "doc_id": "D0152",
+            "score": 12.400460057135131
+          },
+          {
+            "doc_id": "D0420",
+            "score": 9.278393315833839
+          },
+          {
+            "doc_id": "D0149",
+            "score": 9.104556845878534
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River watershed tributaries Gulf of Mexico mouth\"}",
+      "usage": {
+        "prompt_tokens": 16216,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1404
+      },
+      "seconds": 11.121484582999983,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 25.524265033851176
+          },
+          {
+            "doc_id": "D0477",
+            "score": 15.183822410965316
+          },
+          {
+            "doc_id": "D0139",
+            "score": 13.509368122507553
+          },
+          {
+            "doc_id": "D0420",
+            "score": 9.278393315833839
+          },
+          {
+            "doc_id": "D0149",
+            "score": 9.104556845878534
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0139\"}",
+      "usage": {
+        "prompt_tokens": 16361,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1531
+      },
+      "seconds": 9.64756883400014,
+      "result": {
+        "ok": true,
+        "doc_id": "D0139",
+        "text": "The Gulf of Mexico (Spanish: Golfo de México) is an ocean basin and a marginal sea of the Atlantic Ocean,  largely surrounded by the North American continent. It is bounded on the northeast, north and northwest by the Gulf Coast of the United States, on the southwest and south by Mexico, and on the southeast by Cuba. The U.S. states of Texas, Louisiana, Mississippi, Alabama, and Florida border the Gulf on the north, which are often referred to as the \"Third Coast\", in comparison with the U.S. Atlantic and Pacific coasts.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The Mississippi River Delta\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16525,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1730
+      },
+      "seconds": 16.298307208000097,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0420",
+    "D0139"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 96759,
+    "experiment_input_tokens": 7854,
+    "completion_tokens": 112,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 69.46762424999997,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "The Mississippi River Delta",
+  "compliant": true,
+  "identity": "4da32f329176e5b4b1224b558879d32e20c8798455fcefa463d06fc34365e84e",
+  "complete": true,
+  "qid": "4hop1__525129_315334_131926_89261",
+  "parent": "d09523584c1fd668f6834a243ba63edeac049888d85df192dbc645a15c719275",
+  "sha256": "d0d2f8d9d69bd01a218b8a652b72530f8552d92b81aae05dd78abda0f8d8cdd0"
+}

@@ -1,0 +1,495 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"palitaw country of origin\"}",
+      "usage": {
+        "prompt_tokens": 283,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 325
+      },
+      "seconds": 1.3710284579999552,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0012",
+            "score": 6.1793716528378475
+          },
+          {
+            "doc_id": "D0460",
+            "score": 5.719974823777081
+          },
+          {
+            "doc_id": "D0104",
+            "score": 5.120372057786605
+          },
+          {
+            "doc_id": "D0171",
+            "score": 5.051141908900439
+          },
+          {
+            "doc_id": "D0144",
+            "score": 3.646151600347223
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"palitaw Philippines\"}\n\n{\"action\":\"search\",\"query\":\"palitaw Philippines\"}\n\n{\"action\":\"search\",\"query\":\"palitaw Philippines\"}\n\n{\"action\":\"search\",\"query\":\"palitaw Philippines\"}\n\n{\"action\":\"search\",\"query\":\"palitaw Philippines\"}",
+      "usage": {
+        "prompt_tokens": 428,
+        "completion_tokens": 65,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 441
+      },
+      "seconds": 1.2350721249999879,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"palitaw Filipino rice cake\"}",
+      "usage": {
+        "prompt_tokens": 568,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 578
+      },
+      "seconds": 1.389333957999952,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0012",
+            "score": 19.787777523608064
+          },
+          {
+            "doc_id": "D0224",
+            "score": 6.5624249788785844
+          },
+          {
+            "doc_id": "D0436",
+            "score": 4.804290203903601
+          },
+          {
+            "doc_id": "D0483",
+            "score": 4.314441343757549
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0012\"}",
+      "usage": {
+        "prompt_tokens": 710,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 690
+      },
+      "seconds": 1.6356517910001003,
+      "result": {
+        "ok": true,
+        "doc_id": "D0012",
+        "text": "Palitaw (from \"litaw\", the Tagalog word for \"float\" or \"rise\") is a small, flat, sweet rice cake eaten in the Philippines. They are made from washed, soaked, and ground malagkit (sticky rice). After excess water is let out from the grinding process, scoops of the batter are rolled and flattened to a circular shape and cooked by dropping into boiling water; floating to the surface is an indication that they're done. Before serving, they are dipped in grated coconut, and presented with a separate mix of sugar and toasted sesame seeds.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Embassy of Philippines Bandar Seri Begawan Brunei\"}",
+      "usage": {
+        "prompt_tokens": 891,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 893
+      },
+      "seconds": 1.0855674160000035,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0278",
+            "score": 49.31577406599075
+          },
+          {
+            "doc_id": "D0320",
+            "score": 24.70255608864457
+          },
+          {
+            "doc_id": "D0147",
+            "score": 8.534163435096724
+          },
+          {
+            "doc_id": "D0408",
+            "score": 7.0927138229873545
+          },
+          {
+            "doc_id": "D0296",
+            "score": 6.578069628764919
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0278\"}",
+      "usage": {
+        "prompt_tokens": 1042,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1016
+      },
+      "seconds": 1.4865440830001262,
+      "result": {
+        "ok": true,
+        "doc_id": "D0278",
+        "text": "The Embassy of the Philippines in Bandar Seri Begawan is the diplomatic mission of the Republic of the Philippines to the Sultanate of Brunei. Opened in 1984 after Brunei gained independence from the United Kingdom, it is currently located in the Diplomatic Enclave of Bandar Seri Begawan, behind the offices of the country's Ministry of Culture, Youth and Sports.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Biggest Loser creator radio division\"}",
+      "usage": {
+        "prompt_tokens": 1180,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1168
+      },
+      "seconds": 1.2662978339999427,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0147",
+            "score": 14.88286546693211
+          },
+          {
+            "doc_id": "D0376",
+            "score": 14.43239489334752
+          },
+          {
+            "doc_id": "D0260",
+            "score": 13.748616355115765
+          },
+          {
+            "doc_id": "D0196",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0484",
+            "score": 10.338086103240212
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0147\"}",
+      "usage": {
+        "prompt_tokens": 1326,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1288
+      },
+      "seconds": 1.513872708000008,
+      "result": {
+        "ok": true,
+        "doc_id": "D0147",
+        "text": "The Biggest Loser Brunei (season 3): Lose It All is the third season of The Biggest Loser Brunei, which is the Bruneian version of the NBC reality television series The Biggest Loser. This season called Lose It All because this is the biggest show of this Brunei's series and to prove to people for keep losing weight weather on the ranch or outside the ranch. This season premiered March 13, 2012. This season introduce the new trainer, Cristine Phoebe for replacing Juliana Mikael which not return for her third season.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Biggest Loser creator radio division prominent figure\"}",
+      "usage": {
+        "prompt_tokens": 1499,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1484
+      },
+      "seconds": 1.363893624999946,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0147",
+            "score": 14.88286546693211
+          },
+          {
+            "doc_id": "D0376",
+            "score": 14.43239489334752
+          },
+          {
+            "doc_id": "D0260",
+            "score": 13.748616355115765
+          },
+          {
+            "doc_id": "D0323",
+            "score": 13.52747918233882
+          },
+          {
+            "doc_id": "D0397",
+            "score": 12.16522906739118
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0376\"}",
+      "usage": {
+        "prompt_tokens": 1647,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1609
+      },
+      "seconds": 1.4976739589999397,
+      "result": {
+        "ok": true,
+        "doc_id": "D0376",
+        "text": "Alison \"Ali\" Vincent is the winner of the of the fitness reality television show \"The Biggest Loser\", which aired in early 2008. Vincent's in-competition weight loss of 112 pounds earned her a $250,000 prize, and the first win by a female of a United States \"The Biggest Loser\" season. Vincent is to be featured as a spokeswoman in print and television advertisements for fitness center chain 24 Hour Fitness, Biggest Loser ProteinG manufactured by Designer Whey and Infinity Insurance.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Brunei radio division prominent figure\"}",
+      "usage": {
+        "prompt_tokens": 1814,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1797
+      },
+      "seconds": 1.3890327910000906,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0323",
+            "score": 9.147887016181144
+          },
+          {
+            "doc_id": "D0147",
+            "score": 8.534163435096724
+          },
+          {
+            "doc_id": "D0278",
+            "score": 8.350864837105014
+          },
+          {
+            "doc_id": "D0170",
+            "score": 6.3359158593437455
+          },
+          {
+            "doc_id": "D0217",
+            "score": 6.1315962495084255
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0323\"}",
+      "usage": {
+        "prompt_tokens": 1962,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1917
+      },
+      "seconds": 1.3018595829998958,
+      "result": {
+        "ok": true,
+        "doc_id": "D0323",
+        "text": "Johnny Dare (born John William Caprefoli) is an American radio personality. He is host of \"The Johnny Dare Morning Show\" the morning show for 98.9 The Rock in Kansas City, Missouri. He is one of the station's more prominent figures, and hosts the station's annual concert festival, Rockfest, which has grown to become the biggest one-day concert event in the country.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0260\"}",
+      "usage": {
+        "prompt_tokens": 2104,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2070
+      },
+      "seconds": 1.255224042000009,
+      "result": {
+        "ok": true,
+        "doc_id": "D0260",
+        "text": "The Biggest Loser (season 1) is the first season of the NBC reality television series entitled \"The Biggest Loser\", which premiered on October 19, 2004. The show features overweight contestants competing to lose the largest percentage of their body weight and receive the title of 'Biggest Loser,' along with a $250,000 grand prize. The first season featured twelve contestants divided into two teams of six players. The teams were each led by a personal trainer, Bob Harper with the Blue Team and Jillian Michaels with the Red Team. The first season was hosted by Caroline Rhea.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Johnny Dare\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2288,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2283
+      },
+      "seconds": 1.4326867919999131,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Johnny Dare\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2359,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2355
+      },
+      "seconds": 1.5108350000000428,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Johnny Dare\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2430,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2428
+      },
+      "seconds": 1.488162124999917,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0012",
+    "D0278",
+    "D0147",
+    "D0376",
+    "D0323",
+    "D0260"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 22531,
+    "experiment_input_tokens": 22342,
+    "completion_tokens": 303,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 22.24887324999986,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "01f376807bb7d8f13ec5c92b57a8b036077971cbfd2bb9c07aef85b0b1be421a",
+  "complete": true,
+  "qid": "4hop1__107309_457883_650651_7262",
+  "parent": "dada8bf76f7582d43251d46270540f251a094af789da29f8791c2f3d9fc744aa",
+  "sha256": "ae1a95c328589e1b2e52116b2e4e2b62190a52e68efdb0979fd4f9c05c5c09e4"
+}

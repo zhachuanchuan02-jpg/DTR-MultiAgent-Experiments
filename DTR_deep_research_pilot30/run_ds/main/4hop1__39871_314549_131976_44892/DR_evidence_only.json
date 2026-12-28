@@ -1,0 +1,409 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Williamsburg Main Street station Virginia\"}",
+      "usage": {
+        "prompt_tokens": 1106,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1414
+      },
+      "seconds": 1.273477625000055,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0050",
+            "score": 17.38665342315477
+          },
+          {
+            "doc_id": "D0515",
+            "score": 14.481385440519572
+          },
+          {
+            "doc_id": "D0364",
+            "score": 13.447035392473225
+          },
+          {
+            "doc_id": "D0448",
+            "score": 11.357827881702065
+          },
+          {
+            "doc_id": "D0077",
+            "score": 10.738965751769545
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic Ocean opened rifting Pangea Jurassic\"}",
+      "usage": {
+        "prompt_tokens": 1250,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1535
+      },
+      "seconds": 1.2110816670000304,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0523",
+            "score": 22.46747405854777
+          },
+          {
+            "doc_id": "D0132",
+            "score": 12.667339569108698
+          },
+          {
+            "doc_id": "D0396",
+            "score": 11.025730122269316
+          },
+          {
+            "doc_id": "D0139",
+            "score": 9.61667818106136
+          },
+          {
+            "doc_id": "D0356",
+            "score": 9.499887918641093
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0050\"}",
+      "usage": {
+        "prompt_tokens": 1398,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1657
+      },
+      "seconds": 1.5090842500000008,
+      "result": {
+        "ok": true,
+        "doc_id": "D0050",
+        "text": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular service from north of Richmond including Washington, D.C., Philadelphia, and New York. The suburban Staples Mill Road Station is located on a major north-south freight line and receives all service to and from all points south including, Raleigh, Durham, Savannah, Newport News, Williamsburg and Florida. Richmond's only railway station located within the city limits, the historic Main Street Station, was renovated in 2004. As of 2010, the station only receives trains headed to and from Newport News and Williamsburg due to track layout. As a result, the Staples Mill Road station receives more trains and serves more passengers overall.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Virginia Atlantic Ocean coast geological formation\"}\n\n{\"action\":\"search\",\"query\":\"Atlantic Ocean opened Jurassic 200 million years ago\"}\n\n{\"action\":\"read_doc\",\"doc_id\":\"D0398\"}\n\n{\"action\":\"read_doc\",\"doc_id\":\"D0523\"}\n\n{\"action\":\"submit\",\"answer\":\"Around 200 million years ago, during the Early–Middle Jurassic, when Pangea began to rift and the Atlantic Ocean started to open.\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 1603,
+        "completion_tokens": 105,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1915
+      },
+      "seconds": 1.4817679999999882,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Around 200 million years ago, during the Early–Middle Jurassic, when Pangea began to rift and the Atlantic Ocean started to open.\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 1785,
+        "completion_tokens": 42,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2102
+      },
+      "seconds": 1.2619693330000246,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Virginia Atlantic Ocean coast geological formation\"}",
+      "usage": {
+        "prompt_tokens": 1882,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2207
+      },
+      "seconds": 1.3222878330000185,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0139",
+            "score": 14.249751610506909
+          },
+          {
+            "doc_id": "D0398",
+            "score": 12.770675887335274
+          },
+          {
+            "doc_id": "D0132",
+            "score": 12.667339569108698
+          },
+          {
+            "doc_id": "D0413",
+            "score": 11.620227315793446
+          },
+          {
+            "doc_id": "D0396",
+            "score": 11.025730122269316
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0398\"}",
+      "usage": {
+        "prompt_tokens": 2027,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2331
+      },
+      "seconds": 1.1601796670000795,
+      "result": {
+        "ok": true,
+        "doc_id": "D0398",
+        "text": "Virginia has a total area of , including of water, making it the 35th-largest state by area. Virginia is bordered by Maryland and Washington, D.C. to the north and east; by the Atlantic Ocean to the east; by North Carolina to the south; by Tennessee to the southwest; by Kentucky to the west; and by West Virginia to the north and west. Virginia's boundary with Maryland and Washington, D.C. extends to the low-water mark of the south shore of the Potomac River. The southern border is defined as the 36° 30′ parallel north, though surveyor error led to deviations of as much as three arcminutes. The border with Tennessee was not settled until 1893, when their dispute was brought to the U.S. Supreme Court.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Pangea rift Atlantic Ocean Jurassic 200 million years\"}",
+      "usage": {
+        "prompt_tokens": 2246,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2581
+      },
+      "seconds": 1.0893813750000163,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0523",
+            "score": 33.90937052949731
+          },
+          {
+            "doc_id": "D0132",
+            "score": 12.667339569108698
+          },
+          {
+            "doc_id": "D0399",
+            "score": 12.259459133813086
+          },
+          {
+            "doc_id": "D0149",
+            "score": 11.354992804468013
+          },
+          {
+            "doc_id": "D0396",
+            "score": 11.025730122269316
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0523\"}",
+      "usage": {
+        "prompt_tokens": 2396,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2705
+      },
+      "seconds": 1.1732453339999438,
+      "result": {
+        "ok": true,
+        "doc_id": "D0523",
+        "text": "Rocks from the North Atlantic Igneous Province have been found in Greenland, the Irminger Basin, Faroe Islands, Vøring Plateau (off Norway), Faroe - Shetland Basin, Hebrides, Outer Moray Firth and Denmark. The supercontinent known as Pangea existed during the late Paleozoic and early Mesozoic eras and began to rift around 200 million years ago. Pangea had three major phases of breakup. The first major phase began in the Early - Middle Jurassic, taking place between North America and Africa. The second major phase of breakup began in the Early Cretaceous. The South Atlantic Ocean opened around 140 million years ago as Africa separated from South America, and about the same time, India separated from Antarctica and Australia, forming the central Indian Ocean. The final major phase of breakup occurred in the early Cenozoic, as Laurentia separated from Eurasia. As the two plates broke free from each other, the Atlantic Ocean continued to expand.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Pangea breakup Early Middle Jurassic North America Africa Atlantic\"}\n\n{\"action\":\"search\",\"query\":\"Pangea breakup Early Middle Jurassic North America Africa Atlantic\"}\n\n{\"action\":\"search\",\"query\":\"Pangea breakup Early Middle Jurassic North America Africa Atlantic\"}\n\n{\"action\":\"search\",\"query\":\"Pangea breakup Early Middle Jurassic North America Africa Atlantic\"}",
+      "usage": {
+        "prompt_tokens": 2657,
+        "completion_tokens": 80,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3026
+      },
+      "seconds": 1.639200292000055,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"North Atlantic Igneous Province rifting Early Jurassic age\"}",
+      "usage": {
+        "prompt_tokens": 2806,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3198
+      },
+      "seconds": 1.4674264589999666,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0523",
+            "score": 22.956932979719863
+          },
+          {
+            "doc_id": "D0413",
+            "score": 8.725486643678686
+          },
+          {
+            "doc_id": "D0139",
+            "score": 8.351981342421649
+          },
+          {
+            "doc_id": "D0498",
+            "score": 7.524728980843639
+          },
+          {
+            "doc_id": "D0468",
+            "score": 6.490783033646715
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0413\"}",
+      "usage": {
+        "prompt_tokens": 2956,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3323
+      },
+      "seconds": 1.3355644169998868,
+      "result": {
+        "ok": true,
+        "doc_id": "D0413",
+        "text": "Portugal spearheaded European exploration of the world and the Age of Discovery. Prince Henry the Navigator, son of King João I, became the main sponsor and patron of this endeavour. During this period, Portugal explored the Atlantic Ocean, discovering several Atlantic archipelagos like the Azores, Madeira, and Cape Verde, explored the African coast, colonized selected areas of Africa, discovered an eastern route to India via the Cape of Good Hope, discovered Brazil, explored the Indian Ocean, established trading routes throughout most of southern Asia, and sent the first direct European maritime trade and diplomatic missions to China and Japan.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Around 200 million years ago, in the Early–Middle Jurassic, when Pangea began to rift and the Atlantic Ocean started to open.\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 3138,
+        "completion_tokens": 42,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3557
+      },
+      "seconds": 1.354520750000006,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0050",
+    "D0398",
+    "D0523",
+    "D0413"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 4,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 27250,
+    "experiment_input_tokens": 31551,
+    "completion_tokens": 417,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 17.29592875000003,
+  "status": "submitted",
+  "violations": 3,
+  "soft_limit_hits": 0,
+  "answer": "Around 200 million years ago, in the Early–Middle Jurassic, when Pangea began to rift and the Atlantic Ocean started to open.",
+  "compliant": false,
+  "identity": "bd0550f3454d730d130ff92df16be08fccc698703f15b8013afbff3f4a9f4349",
+  "complete": true,
+  "qid": "4hop1__39871_314549_131976_44892",
+  "parent": "a5df94cd9c2261e5b302cc2ed7a2c411c841703daea10dd4ee7db48c2cdad7f3",
+  "sha256": "49c5663b8fef9b60e61a969a0d287f88ca3e8053da9d23757350043c4e466b25"
+}

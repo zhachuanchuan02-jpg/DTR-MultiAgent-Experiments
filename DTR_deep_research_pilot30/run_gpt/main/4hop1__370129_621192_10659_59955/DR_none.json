@@ -1,0 +1,221 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"expelled French Jews relocated\"}",
+      "usage": {
+        "prompt_tokens": 15261,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 314
+      },
+      "seconds": 14.014818415999798,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0389",
+            "score": 15.015782586902267
+          },
+          {
+            "doc_id": "D0076",
+            "score": 13.309188819315489
+          },
+          {
+            "doc_id": "D0240",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0479",
+            "score": 10.773899495301734
+          },
+          {
+            "doc_id": "D0357",
+            "score": 10.66510545078659
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0389\"}",
+      "usage": {
+        "prompt_tokens": 15400,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 432
+      },
+      "seconds": 10.661192124999616,
+      "result": {
+        "ok": true,
+        "doc_id": "D0389",
+        "text": "By the Middle Ages, large numbers of Jews lived in the Holy Roman Empire and had assimilated into German culture, including many Jews who had previously assimilated into French culture and had spoken a mixed Judeo-French language. Upon assimilating into German culture, the Jewish German peoples incorporated major parts of the German language and elements of other European languages into a mixed language known as Yiddish. However tolerance and assimilation of Jews in German society suddenly ended during the Crusades with many Jews being forcefully expelled from Germany and Western Yiddish disappeared as a language in Germany over the centuries, with German Jewish people fully adopting the German language.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"expelled French Jews Germany Yiddish relocation\"}",
+      "usage": {
+        "prompt_tokens": 15577,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 683
+      },
+      "seconds": 12.58948862499983,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0389",
+            "score": 27.12492298293814
+          },
+          {
+            "doc_id": "D0076",
+            "score": 18.39127905504121
+          },
+          {
+            "doc_id": "D0240",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0479",
+            "score": 10.773899495301734
+          },
+          {
+            "doc_id": "D0354",
+            "score": 7.578685081627274
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0076\"}",
+      "usage": {
+        "prompt_tokens": 15722,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 806
+      },
+      "seconds": 14.670622666999407,
+      "result": {
+        "ok": true,
+        "doc_id": "D0076",
+        "text": "France's blended Jewish community is typical of the cultural recombination that is going on among Jews throughout the world. Although France expelled its original Jewish population in the Middle Ages, by the time of the French Revolution, there were two distinct Jewish populations. One consisted of Sephardic Jews, originally refugees from the Inquisition and concentrated in the southwest, while the other community was Ashkenazi, concentrated in formerly German Alsace, and speaking mainly Yiddish. The two communities were so separate and different that the National Assembly emancipated them separately in 1790 and 1791.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Alsace Germany Lithuania Poland Marie Antoinette mother Austria\"}",
+      "usage": {
+        "prompt_tokens": 15887,
+        "completion_tokens": 45,
+        "reasoning_tokens": 20,
+        "experiment_input_tokens": 1032
+      },
+      "seconds": 14.10063883299972,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0474",
+            "score": 19.187469890064058
+          },
+          {
+            "doc_id": "D0093",
+            "score": 17.765354279533483
+          },
+          {
+            "doc_id": "D0363",
+            "score": 16.04661499705257
+          },
+          {
+            "doc_id": "D0089",
+            "score": 14.451450731120199
+          },
+          {
+            "doc_id": "D0230",
+            "score": 12.343160618336809
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Poland\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16033,
+        "completion_tokens": 38,
+        "reasoning_tokens": 18,
+        "experiment_input_tokens": 1160
+      },
+      "seconds": 13.959380082999814,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0389",
+    "D0076"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 93880,
+    "experiment_input_tokens": 4427,
+    "completion_tokens": 154,
+    "reasoning_tokens": 38
+  },
+  "elapsed": 79.99990883300052,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Poland",
+  "compliant": true,
+  "identity": "f1d1861428fa72f0ab4892e9a0f4f6a1bc8ab9c6a0c97b5fe43f432a594c9acf",
+  "complete": true,
+  "qid": "4hop1__370129_621192_10659_59955",
+  "parent": "1374b67243a88d1c772929a9782df96c35fb07658c2d62baa576510b65370ded",
+  "sha256": "60bb624bde6cc1f284e768c1267cb6dc51530fb8f8daec72efb1ff0961c35f17"
+}

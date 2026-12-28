@@ -1,0 +1,329 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"championship series MVP award\"}",
+      "usage": {
+        "prompt_tokens": 15259,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 306
+      },
+      "seconds": 23.63854483399996,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 15.921893753309961
+          },
+          {
+            "doc_id": "D0542",
+            "score": 14.23155650321021
+          },
+          {
+            "doc_id": "D0067",
+            "score": 13.792384978411881
+          },
+          {
+            "doc_id": "D0110",
+            "score": 13.442238932570095
+          },
+          {
+            "doc_id": "D0253",
+            "score": 13.063982747583996
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0247\"}",
+      "usage": {
+        "prompt_tokens": 15394,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 424
+      },
+      "seconds": 16.55041854199999,
+      "result": {
+        "ok": true,
+        "doc_id": "D0247",
+        "text": "Willie Mays World Series MVP Award George Springer, 2017 World Series MVP Given for Annual Most Valuable Player of the World Series Country United States Presented by Major League Baseball History First award 1955 Most recent George Springer, 2017 Houston Astros",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series most wins team\"}",
+      "usage": {
+        "prompt_tokens": 15501,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 546
+      },
+      "seconds": 26.17344854099997,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 8.994007184540092
+          },
+          {
+            "doc_id": "D0253",
+            "score": 8.7356834727725
+          },
+          {
+            "doc_id": "D0110",
+            "score": 7.882536267756951
+          },
+          {
+            "doc_id": "D0428",
+            "score": 7.764119011993157
+          },
+          {
+            "doc_id": "D0067",
+            "score": 7.649118499244114
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0253\"}",
+      "usage": {
+        "prompt_tokens": 15641,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 662
+      },
+      "seconds": 27.806777250000096,
+      "result": {
+        "ok": true,
+        "doc_id": "D0253",
+        "text": "The Dodgers as a franchise have won six World Series titles and 22 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 18 Rookie of the Year Award winners, twice as many as the next closest team, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New York Yankees World Series titles American League\"}",
+      "usage": {
+        "prompt_tokens": 15796,
+        "completion_tokens": 41,
+        "reasoning_tokens": 19,
+        "experiment_input_tokens": 844
+      },
+      "seconds": 15.171145874999866,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0138",
+            "score": 23.88532376774192
+          },
+          {
+            "doc_id": "D0218",
+            "score": 23.624744402999447
+          },
+          {
+            "doc_id": "D0517",
+            "score": 23.624744402999447
+          },
+          {
+            "doc_id": "D0335",
+            "score": 15.16230999524317
+          },
+          {
+            "doc_id": "D0247",
+            "score": 11.958252889598292
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0138\"}",
+      "usage": {
+        "prompt_tokens": 15937,
+        "completion_tokens": 38,
+        "reasoning_tokens": 19,
+        "experiment_input_tokens": 968
+      },
+      "seconds": 14.684901124999897,
+      "result": {
+        "ok": true,
+        "doc_id": "D0138",
+        "text": "The New York Yankees are an American professional baseball team based in the New York City borough of the Bronx. The Yankees compete in Major League Baseball (MLB) as a member club of the American League (AL) East division. They are one of two major league clubs based in New York City; the other club is the National League (NL)'s New York Mets. In the season, the club began play in the AL as the Baltimore Orioles (no relation to the modern Baltimore Orioles). Frank Farrell and Bill Devery purchased the franchise that had ceased operations and moved it to New York City, renaming the club the New York Highlanders. The Highlanders were officially renamed the Yankees in .",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"AL career hits leaders Ty Cobb\"}",
+      "usage": {
+        "prompt_tokens": 16133,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1209
+      },
+      "seconds": 14.940841625000076,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0065",
+            "score": 27.683754180133935
+          },
+          {
+            "doc_id": "D0153",
+            "score": 11.910337672720766
+          },
+          {
+            "doc_id": "D0315",
+            "score": 9.892926647121211
+          },
+          {
+            "doc_id": "D0394",
+            "score": 8.43122579526374
+          },
+          {
+            "doc_id": "D0148",
+            "score": 8.331074434316177
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0065\"}",
+      "usage": {
+        "prompt_tokens": 16276,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1326
+      },
+      "seconds": 13.925974292000092,
+      "result": {
+        "ok": true,
+        "doc_id": "D0065",
+        "text": "Pete Rose holds the Major League record for most career hits, with 4,256. Rose and Ty Cobb are the only players with 4,000 career hits. George Davis was the first switch hitter to collect 2,000 hits, doing so during the 1902 season. Ichiro Suzuki is the current active leader.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"American League most hits Ty Cobb Pete Rose 4256\"}",
+      "usage": {
+        "prompt_tokens": 16388,
+        "completion_tokens": 52,
+        "reasoning_tokens": 27,
+        "experiment_input_tokens": 1452
+      },
+      "seconds": 15.390152582999917,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0065",
+            "score": 39.05393240623748
+          },
+          {
+            "doc_id": "D0054",
+            "score": 8.415671440337768
+          },
+          {
+            "doc_id": "D0048",
+            "score": 8.208627312691492
+          },
+          {
+            "doc_id": "D0315",
+            "score": 7.894722945468839
+          },
+          {
+            "doc_id": "D0345",
+            "score": 7.241484431069446
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0247",
+    "D0253",
+    "D0138",
+    "D0065"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 4,
+    "followups": 4,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 142325,
+    "experiment_input_tokens": 9311,
+    "completion_tokens": 234,
+    "reasoning_tokens": 65
+  },
+  "elapsed": 180.02013024999997,
+  "status": "timeout",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "6d5e3d4ad2fb578aca38939951b7ba04aa130c2bea8497090f859001e819a9a1",
+  "complete": true,
+  "qid": "4hop1__88342_49853_128008_80286",
+  "parent": "8f1b700cb305a4ad935ba135c386af289dee5cfecf50af3319dd3cd99da13826",
+  "sha256": "fe942c80d74dea34eb93fb3d3fa1abd8b5fded1fc79a5f68e59459dada992283"
+}

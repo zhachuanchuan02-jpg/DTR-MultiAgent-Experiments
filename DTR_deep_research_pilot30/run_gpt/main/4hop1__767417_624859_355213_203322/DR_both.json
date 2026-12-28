@@ -1,0 +1,221 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eric Carmen born\"}",
+      "usage": {
+        "prompt_tokens": 15641,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 772
+      },
+      "seconds": 22.28686016700067,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0345",
+            "score": 11.316536878402772
+          },
+          {
+            "doc_id": "D0461",
+            "score": 6.652200290814318
+          },
+          {
+            "doc_id": "D0424",
+            "score": 4.057139099338393
+          },
+          {
+            "doc_id": "D0346",
+            "score": 3.7894094260097932
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cleveland Ohio county\"}",
+      "usage": {
+        "prompt_tokens": 15783,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 885
+      },
+      "seconds": 15.105460125000718,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0329",
+            "score": 13.02310942248791
+          },
+          {
+            "doc_id": "D0345",
+            "score": 9.921964380961045
+          },
+          {
+            "doc_id": "D0208",
+            "score": 8.482075519996181
+          },
+          {
+            "doc_id": "D0183",
+            "score": 7.702498346887786
+          },
+          {
+            "doc_id": "D0254",
+            "score": 6.743643614526066
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cuyahoga County Ohio Township bordering counties\"}",
+      "usage": {
+        "prompt_tokens": 15920,
+        "completion_tokens": 47,
+        "reasoning_tokens": 24,
+        "experiment_input_tokens": 1000
+      },
+      "seconds": 17.25898508299997,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0183",
+            "score": 13.864240951066623
+          },
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0329",
+            "score": 10.756046572376283
+          },
+          {
+            "doc_id": "D0140",
+            "score": 9.971307492932613
+          },
+          {
+            "doc_id": "D0365",
+            "score": 9.505477492146165
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0183\"}",
+      "usage": {
+        "prompt_tokens": 16062,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1123
+      },
+      "seconds": 10.7778249160001,
+      "result": {
+        "ok": true,
+        "doc_id": "D0183",
+        "text": "Hubbard is a city in Trumbull County, Ohio, United States. It is formed from part of Hubbard Township, which was formed from the Connecticut Western Reserve. The population was 7,874 at the 2010 census. It is part of the Youngstown-Warren-Boardman, OH-PA Metropolitan Statistical Area.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0140\"}",
+      "usage": {
+        "prompt_tokens": 16184,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1252
+      },
+      "seconds": 17.76637600000049,
+      "result": {
+        "ok": true,
+        "doc_id": "D0140",
+        "text": "The Monongahela City Bridge spans the Monongahela River from the City of Monongahela in Washington County, Pennsylvania to Forward Township in Allegheny County, Pennsylvania. It was constructed to replace a bridge which was 1/4 of a mile north of its location at First and Main Streets, and it opened to traffic in 1990.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Lorain County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16310,
+        "completion_tokens": 35,
+        "reasoning_tokens": 14,
+        "experiment_input_tokens": 1391
+      },
+      "seconds": 11.1801882080008,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0183",
+    "D0140"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 95900,
+    "experiment_input_tokens": 6423,
+    "completion_tokens": 147,
+    "reasoning_tokens": 38
+  },
+  "elapsed": 94.37845354199999,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Lorain County",
+  "compliant": true,
+  "identity": "11e2e0cef85827ee53ada5c01864a0fdf502d4c4bd7c6222370ae08e6dba3555",
+  "complete": true,
+  "qid": "4hop1__767417_624859_355213_203322",
+  "parent": "c0128695f4bf9a4d53b33cc018f075aae6f5eee1c5c7c5d0f941742d8213d26e",
+  "sha256": "4cb84ff7667f151e4e6173ef8e3094d58c573fb12ff295c022aa79f62b144a4e"
+}

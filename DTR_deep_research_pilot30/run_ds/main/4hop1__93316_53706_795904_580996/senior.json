@@ -1,0 +1,435 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"city shares border city person went to work during gold state most geothermal energy US\"}",
+      "usage": {
+        "prompt_tokens": 268,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 310
+      },
+      "seconds": 1.354193375,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0099",
+            "score": 15.807501404742055
+          },
+          {
+            "doc_id": "D0018",
+            "score": 15.664272172172755
+          },
+          {
+            "doc_id": "D0548",
+            "score": 12.907682534205517
+          },
+          {
+            "doc_id": "D0022",
+            "score": 12.654572463124167
+          },
+          {
+            "doc_id": "D0554",
+            "score": 12.569315628785436
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"state used most geothermal energy in US\"}",
+      "usage": {
+        "prompt_tokens": 421,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 445
+      },
+      "seconds": 1.379027584,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0452",
+            "score": 15.793269478998774
+          },
+          {
+            "doc_id": "D0018",
+            "score": 13.801176551532842
+          },
+          {
+            "doc_id": "D0022",
+            "score": 12.654572463124167
+          },
+          {
+            "doc_id": "D0216",
+            "score": 12.045131774247338
+          },
+          {
+            "doc_id": "D0375",
+            "score": 12.007720489274424
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0452\"}",
+      "usage": {
+        "prompt_tokens": 567,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 566
+      },
+      "seconds": 1.3991382079999997,
+      "result": {
+        "ok": true,
+        "doc_id": "D0452",
+        "text": "In 2016 while total world energy came from 80% fossil fuels, 10% biofuels, 5% nuclear and 5% renewable (hydro, wind, solar, geothermal), only 18% of that total world energy was in the form of electricity. Most of the other 82% was used for heat and transportation.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"geothermal energy state California Nevada Utah Idaho\"}",
+      "usage": {
+        "prompt_tokens": 696,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 689
+      },
+      "seconds": 1.7704256249999997,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0467",
+            "score": 21.818233451450133
+          },
+          {
+            "doc_id": "D0452",
+            "score": 12.083878782820214
+          },
+          {
+            "doc_id": "D0018",
+            "score": 11.11660807596439
+          },
+          {
+            "doc_id": "D0330",
+            "score": 10.237874878278104
+          },
+          {
+            "doc_id": "D0022",
+            "score": 10.142494711653406
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0467\"}",
+      "usage": {
+        "prompt_tokens": 843,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 814
+      },
+      "seconds": 1.5115559999999997,
+      "result": {
+        "ok": true,
+        "doc_id": "D0467",
+        "text": "State Capacity (MW) Share of U.S total California 2,732.2 80.7% Nevada 517.5 15.3% Utah 48.1 1.4% Hawaii 38.0 1.1% Oregon 33.3 1.0% Idaho 15.8 0.5% New Mexico 4.0 0.1% Alaska 0.7 < 0.1% Wyoming 0.3 < 0.1% Total 3,389.9 100%",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"California gold rush person went to work city\"}",
+      "usage": {
+        "prompt_tokens": 1018,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 925
+      },
+      "seconds": 1.7882828330000011,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0135",
+            "score": 15.794014095540597
+          },
+          {
+            "doc_id": "D0548",
+            "score": 13.50835967275546
+          },
+          {
+            "doc_id": "D0488",
+            "score": 9.878511466977592
+          },
+          {
+            "doc_id": "D0505",
+            "score": 8.22102843767481
+          },
+          {
+            "doc_id": "D0270",
+            "score": 8.167205942600013
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0135\"}",
+      "usage": {
+        "prompt_tokens": 1165,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1047
+      },
+      "seconds": 1.1317282080000002,
+      "result": {
+        "ok": true,
+        "doc_id": "D0135",
+        "text": "The Klondike Gold Rush was a migration by an estimated 100,000 prospectors to the Klondike region of the Yukon in north - western Canada between 1896 and 1899. Gold was discovered there by local miners on August 16, 1896, and, when news reached Seattle and San Francisco the following year, it triggered a stampede of prospectors. Some became wealthy, but the majority went in vain. It has been immortalized in photographs, books, films, and artifacts.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"California gold rush prospectors worked city\"}",
+      "usage": {
+        "prompt_tokens": 1331,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1223
+      },
+      "seconds": 1.232858084,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0135",
+            "score": 19.960731683697496
+          },
+          {
+            "doc_id": "D0548",
+            "score": 13.50835967275546
+          },
+          {
+            "doc_id": "D0488",
+            "score": 9.878511466977592
+          },
+          {
+            "doc_id": "D0505",
+            "score": 8.22102843767481
+          },
+          {
+            "doc_id": "D0504",
+            "score": 7.324181819128976
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0548\"}",
+      "usage": {
+        "prompt_tokens": 1477,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1344
+      },
+      "seconds": 1.397604124999999,
+      "result": {
+        "ok": true,
+        "doc_id": "D0548",
+        "text": "Atlantic City is a census-designated place (CDP) in Fremont County, Wyoming, United States. The population was 37 at the 2010 census. The community is a small mining settlement in a gulch near South Pass in southwestern Wyoming. It was founded as a mining camp following the 1867 gold rush in the region. The town declined following the end of the placer gold rush in the early 1870s, but continued to exist as advances in mining technology allowed further extraction of gold. From the 1960s until 1983, it was the location of US Steel iron ore mine. The town is accessible by gravel roads from nearby Wyoming Highway 28.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic City Wyoming South Pass gold rush nearby towns border\"}",
+      "usage": {
+        "prompt_tokens": 1678,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1569
+      },
+      "seconds": 1.1074217919999985,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0548",
+            "score": 35.79507018221145
+          },
+          {
+            "doc_id": "D0135",
+            "score": 10.814741270646374
+          },
+          {
+            "doc_id": "D0139",
+            "score": 10.178616560253449
+          },
+          {
+            "doc_id": "D0398",
+            "score": 9.54522679655248
+          },
+          {
+            "doc_id": "D0237",
+            "score": 9.312901762602323
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0018\"}",
+      "usage": {
+        "prompt_tokens": 1827,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1695
+      },
+      "seconds": 1.2683962499999986,
+      "result": {
+        "ok": true,
+        "doc_id": "D0018",
+        "text": "The centre of Southampton is located above a large hot water aquifer that provides geothermal power to some of the city's buildings. This energy is processed at a plant in the West Quay region in Southampton city centre, the only geothermal power station in the UK. The plant provides private electricity for the Port of Southampton and hot water to the Southampton District Energy Scheme used by many buildings including the WestQuay shopping centre. In a 2006 survey of carbon emissions in major UK cities conducted by British Gas, Southampton was ranked as being one of the lowest carbon emitting cities in the United Kingdom.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0488\"}",
+      "usage": {
+        "prompt_tokens": 2004,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1922
+      },
+      "seconds": 1.3883100829999986,
+      "result": {
+        "ok": true,
+        "doc_id": "D0488",
+        "text": "The term kangaroo court is often erroneously believed to have its origin from Australia's courts while it was a penal colony. However, the first published instance of the term is from an American source in the year 1853. Some sources suggest that it may have been popularized during the California Gold Rush of 1849, along with mustang court, as a description of the hastily carried - out proceedings used to deal with the issue of claim jumping miners. Ostensibly the term comes from the notion of justice proceeding ``by leaps '', like a kangaroo -- in other words,`` jumping over'' (intentionally ignoring) evidence that would be in favour of the defendant. Another possibility is that the phrase could refer to the pouch of a kangaroo, meaning the court is in someone's pocket. The phrase is popular in the UK, US, Australia and New Zealand and is still in common use.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"South Pass City\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2246,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2219
+      },
+      "seconds": 1.5481942920000016,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0452",
+    "D0467",
+    "D0135",
+    "D0548",
+    "D0018",
+    "D0488"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 15541,
+    "experiment_input_tokens": 14768,
+    "completion_tokens": 215,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 18.296696875,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "South Pass City",
+  "compliant": true,
+  "identity": "84867ce1ce8505e53ddf5e21a1c54af12a80569abbe447c4842fb412728c3c05",
+  "complete": true,
+  "qid": "4hop1__93316_53706_795904_580996",
+  "parent": null,
+  "sha256": "62bf765c6b186da1b786ace31f0823ceaeb20640aabdf29f40cc02bf34f273c5"
+}

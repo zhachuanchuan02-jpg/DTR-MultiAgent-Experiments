@@ -1,0 +1,435 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Brunei radio division Johnny Dare creator\"}",
+      "usage": {
+        "prompt_tokens": 2160,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2152
+      },
+      "seconds": 1.548592749999898,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0323",
+            "score": 21.895990185549117
+          },
+          {
+            "doc_id": "D0147",
+            "score": 8.534163435096724
+          },
+          {
+            "doc_id": "D0278",
+            "score": 8.350864837105014
+          },
+          {
+            "doc_id": "D0162",
+            "score": 6.452681333815233
+          },
+          {
+            "doc_id": "D0170",
+            "score": 6.3359158593437455
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"John William Caprefoli radio division creator\"}",
+      "usage": {
+        "prompt_tokens": 2307,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2272
+      },
+      "seconds": 1.1097072089999074,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0323",
+            "score": 19.53331604561511
+          },
+          {
+            "doc_id": "D0019",
+            "score": 7.566480626949577
+          },
+          {
+            "doc_id": "D0162",
+            "score": 6.452681333815233
+          },
+          {
+            "doc_id": "D0414",
+            "score": 6.423565826778843
+          },
+          {
+            "doc_id": "D0170",
+            "score": 6.3359158593437455
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Johnny Dare radio division creator The Biggest Loser\"}",
+      "usage": {
+        "prompt_tokens": 2455,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2394
+      },
+      "seconds": 1.2997989590000998,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0323",
+            "score": 26.275582351706788
+          },
+          {
+            "doc_id": "D0147",
+            "score": 14.88286546693211
+          },
+          {
+            "doc_id": "D0376",
+            "score": 14.43239489334752
+          },
+          {
+            "doc_id": "D0260",
+            "score": 13.748616355115765
+          },
+          {
+            "doc_id": "D0196",
+            "score": 11.95207977000426
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0019\"}",
+      "usage": {
+        "prompt_tokens": 2604,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2518
+      },
+      "seconds": 1.146354540999937,
+      "result": {
+        "ok": true,
+        "doc_id": "D0019",
+        "text": "Soft rock reached its commercial peak in the mid-to-late 1970s with acts such as Toto, England Dan & John Ford Coley, Air Supply, Seals and Crofts, America and the reformed Fleetwood Mac, whose Rumours (1977) was the best-selling album of the decade. By 1977, some radio stations, like New York's WTFM and NBC-owned WYNY, had switched to an all-soft rock format. By the 1980s, tastes had changed and radio formats reflected this change, including musical artists such as Journey. Walter Sabo and his team at NBC brought in major personalities from the AM Band to the FM Band taking the format from a background to a foreground listening experience. The addition of major radio stars such as Dan Daniel, Steve O'Brien, Dick Summers, Don Bleu and Tom Parker made it possible to fully monetize the format and provide the foundation for financial success enjoyed to this day",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"John William Caprefoli radio division creator\"}",
+      "usage": {
+        "prompt_tokens": 2861,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2814
+      },
+      "seconds": 1.1846834580001087,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0323",
+            "score": 19.53331604561511
+          },
+          {
+            "doc_id": "D0019",
+            "score": 7.566480626949577
+          },
+          {
+            "doc_id": "D0162",
+            "score": 6.452681333815233
+          },
+          {
+            "doc_id": "D0414",
+            "score": 6.423565826778843
+          },
+          {
+            "doc_id": "D0170",
+            "score": 6.3359158593437455
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0162\"}",
+      "usage": {
+        "prompt_tokens": 3009,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2936
+      },
+      "seconds": 1.1313056250000955,
+      "result": {
+        "ok": true,
+        "doc_id": "D0162",
+        "text": "\"The Invitations\" is the 22nd and final episode of the seventh season of \"Seinfeld\" and the 134th overall episode. It originally aired on May 16, 1996, and is notable as being the last episode written by co-creator Larry David before he left the series at the end of this season. He did return, however, to write the series finale in 1998. This episode was directed by Andy Ackerman.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"John William Caprefoli radio division creator The Biggest Loser\"}",
+      "usage": {
+        "prompt_tokens": 3164,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3094
+      },
+      "seconds": 1.3242992919999779,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0323",
+            "score": 23.91290821177278
+          },
+          {
+            "doc_id": "D0147",
+            "score": 14.88286546693211
+          },
+          {
+            "doc_id": "D0376",
+            "score": 14.43239489334752
+          },
+          {
+            "doc_id": "D0260",
+            "score": 13.748616355115765
+          },
+          {
+            "doc_id": "D0196",
+            "score": 11.95207977000426
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0414\"}",
+      "usage": {
+        "prompt_tokens": 3315,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3221
+      },
+      "seconds": 1.2716707909999059,
+      "result": {
+        "ok": true,
+        "doc_id": "D0414",
+        "text": "Hux Records is a British record label based in England, which was launched in 1998. They specialise in releasing old material, especially in unreleased BBC recordings such as John Peel Sessions and BBC Radio 1 concerts. Hux has gained a reputation as an excellent independent record label, offering an eclectic selection of classic archive recordings. Hux has also re-released recordings by such artists as Malcolm Morley's Sam Apple Pie and Help Yourself; and Man's debut album, which was recorded in 1976 but not released latterly (the master tapes were lost and only discovered recently).",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Johnny Dare radio division creator The Biggest Loser Kansas City\"}",
+      "usage": {
+        "prompt_tokens": 3493,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3437
+      },
+      "seconds": 1.4682838749999974,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0323",
+            "score": 32.75744446524828
+          },
+          {
+            "doc_id": "D0147",
+            "score": 14.88286546693211
+          },
+          {
+            "doc_id": "D0376",
+            "score": 14.43239489334752
+          },
+          {
+            "doc_id": "D0260",
+            "score": 13.748616355115765
+          },
+          {
+            "doc_id": "D0029",
+            "score": 12.658199600404867
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0323\"}",
+      "usage": {
+        "prompt_tokens": 3644,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3564
+      },
+      "seconds": 1.3793084999999792,
+      "result": {
+        "ok": true,
+        "doc_id": "D0323",
+        "text": "Johnny Dare (born John William Caprefoli) is an American radio personality. He is host of \"The Johnny Dare Morning Show\" the morning show for 98.9 The Rock in Kansas City, Missouri. He is one of the station's more prominent figures, and hosts the station's annual concert festival, Rockfest, which has grown to become the biggest one-day concert event in the country.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0196\"}",
+      "usage": {
+        "prompt_tokens": 3786,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3717
+      },
+      "seconds": 1.224684625000009,
+      "result": {
+        "ok": true,
+        "doc_id": "D0196",
+        "text": "The Biggest Loser: Glory Days is the sixteenth season of The Biggest Loser which premiered on September 11, 2014 on NBC. Bob Harper and Dolvett Quince returned as trainers, while Jillian Michaels decided to leave the show. There are two new trainers this season: Jessie Pavelka and Jennifer Widerstrom. This season, the contestants are all former athletes including former National Football League players and Olympic Gold medalists. The contestants competed to win a $250,000 prize which was awarded to Toma Dobrosavljevic, the contestant with the highest percentage of weight loss.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0029\"}",
+      "usage": {
+        "prompt_tokens": 3970,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3931
+      },
+      "seconds": 1.39031749999981,
+      "result": {
+        "ok": true,
+        "doc_id": "D0029",
+        "text": "The NCAA Division I Women's Volleyball Championship is the annual championship in women's volleyball from teams in Division I contested by the NCAA each winter since 1981. Nebraska won the most recent tournament, defeating Florida 3 - 1 at the Sprint Center in Kansas City.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Johnny Dare (John William Caprefoli)\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 4085,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4056
+      },
+      "seconds": 1.3483553749999828,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0019",
+    "D0162",
+    "D0414",
+    "D0323",
+    "D0196",
+    "D0029"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 40853,
+    "experiment_input_tokens": 40106,
+    "completion_tokens": 224,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 16.847543416999997,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Johnny Dare (John William Caprefoli)",
+  "compliant": true,
+  "identity": "445799a8be0d4c66bf8cd172a99fe5e5c80348e6697eda9c76f97cb3bf94e2c4",
+  "complete": true,
+  "qid": "4hop1__107309_457883_650651_7262",
+  "parent": "dada8bf76f7582d43251d46270540f251a094af789da29f8791c2f3d9fc744aa",
+  "sha256": "6957da7b8242d17fe651ccd3fb5a63ecd1a451ebd1dedd98fded12cbbf31a489"
+}

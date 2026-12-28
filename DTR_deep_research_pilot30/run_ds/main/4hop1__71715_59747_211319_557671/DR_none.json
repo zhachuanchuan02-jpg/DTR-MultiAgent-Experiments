@@ -1,0 +1,495 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dukes of Hazzard state\"}",
+      "usage": {
+        "prompt_tokens": 267,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 308
+      },
+      "seconds": 1.442544208000001,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0038",
+            "score": 17.376492976806233
+          },
+          {
+            "doc_id": "D0026",
+            "score": 9.88017849535624
+          },
+          {
+            "doc_id": "D0104",
+            "score": 4.080901425476928
+          },
+          {
+            "doc_id": "D0062",
+            "score": 3.9620205501398393
+          },
+          {
+            "doc_id": "D0083",
+            "score": 3.9620205501398393
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dukes of Hazzard Georgia\"}",
+      "usage": {
+        "prompt_tokens": 414,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 423
+      },
+      "seconds": 1.2425480419999957,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0038",
+            "score": 17.376492976806233
+          },
+          {
+            "doc_id": "D0026",
+            "score": 12.166360788279832
+          },
+          {
+            "doc_id": "D0046",
+            "score": 5.8044007889574685
+          },
+          {
+            "doc_id": "D0008",
+            "score": 5.682103990888889
+          },
+          {
+            "doc_id": "D0163",
+            "score": 4.776374384426953
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0038\"}",
+      "usage": {
+        "prompt_tokens": 561,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 540
+      },
+      "seconds": 1.540466582999997,
+      "result": {
+        "ok": true,
+        "doc_id": "D0038",
+        "text": "The Dukes of Hazzard Genre Action / Adventure Family Comedy - drama Created by Gy Waldron and Jerry Rushing Starring Tom Wopat John Schneider Catherine Bach Denver Pyle Rick Hurst Sonny Shroyer Ben Jones James Best Sorrell Booke Waylon Jennings Byron Cherry Christopher Mayer Narrated by Waylon Jennings Opening theme ``Good Ol 'Boys ''performed by Waylon Jennings Country of origin United States Original language (s) English No. of seasons 7 No. of episodes 147 (list of episodes) Production Camera setup Single - camera Running time 45 -- 49 minutes Production company (s) Paul R. Picard Productions and Piggy Productions, Inc. (season 1) Lou Step Productions (seasons 2 -- 7) Warner Bros. Television Distributor Warner Bros. Television Distribution Release Original network CBS Audio format Mono Original release January 26, 1979 (1979 - 01 - 26) -- February 8, 1985 (1985 - 02 - 08) Chronology Followed by The Dukes The Dukes of Hazzard: Reunion! The Dukes of Hazzard: Hazzard in Hollywood The Dukes of Hazzard (film) The Dukes of Hazzard: The Beginning Related shows Moonrunners (movie) Enos External links Website www.warnervideo.com/dukesofhazzarddvd/",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"most populous city Georgia\"}",
+      "usage": {
+        "prompt_tokens": 914,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 918
+      },
+      "seconds": 1.5887495420000022,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0204",
+            "score": 9.778644601335925
+          },
+          {
+            "doc_id": "D0500",
+            "score": 9.237338913805516
+          },
+          {
+            "doc_id": "D0214",
+            "score": 8.586079030381011
+          },
+          {
+            "doc_id": "D0052",
+            "score": 8.496086622690854
+          },
+          {
+            "doc_id": "D0440",
+            "score": 8.467636001098528
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0204\"}",
+      "usage": {
+        "prompt_tokens": 1057,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1034
+      },
+      "seconds": 1.1627662920000148,
+      "result": {
+        "ok": true,
+        "doc_id": "D0204",
+        "text": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United States. Tennessee is the 36th largest and the 17th most populous of the 50 United States. Tennessee is bordered by Kentucky and Virginia to the north, North Carolina to the east, Georgia, Alabama, and Mississippi to the south, and Arkansas and Missouri to the west. The Appalachian Mountains dominate the eastern part of the state, and the Mississippi River forms the state's western border. Tennessee's capital and second largest city is Nashville, which has a population of 601,222. Memphis is the state's largest city, with a population of 653,450.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Georgia most populous city county\"}",
+      "usage": {
+        "prompt_tokens": 1273,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1266
+      },
+      "seconds": 1.2493212079999978,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0500",
+            "score": 12.865754419120117
+          },
+          {
+            "doc_id": "D0052",
+            "score": 11.854297549540739
+          },
+          {
+            "doc_id": "D0214",
+            "score": 11.845605536932661
+          },
+          {
+            "doc_id": "D0440",
+            "score": 11.39632863073035
+          },
+          {
+            "doc_id": "D0359",
+            "score": 10.254050416415174
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0500\"}",
+      "usage": {
+        "prompt_tokens": 1417,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1386
+      },
+      "seconds": 1.6146939999999859,
+      "result": {
+        "ok": true,
+        "doc_id": "D0500",
+        "text": "According to the U.S. Census Bureau's estimate, the city had a population of 396,394 in 2017, making it the second-largest city in the county (after Fort Worth) and the third-largest in the metropolitan area. Arlington is the forty-eighth-most populous city in the United States, the seventh-most populous city in the state of Texas, and the largest city in the state that is not a county seat.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlanta Georgia county\"}",
+      "usage": {
+        "prompt_tokens": 1565,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1545
+      },
+      "seconds": 1.273607334000019,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0163",
+            "score": 12.674890880882476
+          },
+          {
+            "doc_id": "D0008",
+            "score": 12.038585402331197
+          },
+          {
+            "doc_id": "D0168",
+            "score": 7.694109159768088
+          },
+          {
+            "doc_id": "D0121",
+            "score": 7.258468879032179
+          },
+          {
+            "doc_id": "D0209",
+            "score": 6.493292938448563
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0163\"}",
+      "usage": {
+        "prompt_tokens": 1708,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1660
+      },
+      "seconds": 0.9963712500000099,
+      "result": {
+        "ok": true,
+        "doc_id": "D0163",
+        "text": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the smallest municipality by population is Edge Hill with 24 residents. The largest municipality by land area is Augusta, a consolidated city - county, which spans 302.47 sq mi (783.4 km), while Edge Hill and Santa Claus are tied for the smallest at 0.18 sq mi (0.47 km) each.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fulton County Georgia borders\"}",
+      "usage": {
+        "prompt_tokens": 1853,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1812
+      },
+      "seconds": 1.112201916999993,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 8.180455194988754
+          },
+          {
+            "doc_id": "D0503",
+            "score": 7.77571867766318
+          },
+          {
+            "doc_id": "D0163",
+            "score": 7.331635101441952
+          },
+          {
+            "doc_id": "D0121",
+            "score": 7.258468879032179
+          },
+          {
+            "doc_id": "D0046",
+            "score": 5.8044007889574685
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0365\"}",
+      "usage": {
+        "prompt_tokens": 1998,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1929
+      },
+      "seconds": 1.9775348750000035,
+      "result": {
+        "ok": true,
+        "doc_id": "D0365",
+        "text": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms part of its southern border, and the River Danube its eastern border. It shares borders with the Hungarian counties Somogy, Tolna, and Bács-Kiskun. The capital of Baranya county is Pécs.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0121\"}",
+      "usage": {
+        "prompt_tokens": 2122,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2054
+      },
+      "seconds": 1.3992395420000037,
+      "result": {
+        "ok": true,
+        "doc_id": "D0121",
+        "text": "Tallahassee / ˌtæləˈhæsi / is the capital of the U.S. state of Florida. It is the county seat and only incorporated municipality in Leon County. Tallahassee became the capital of Florida, then the Florida Territory, in 1824. In 2016, the population was 190,894, making it the 7th - largest city in the U.S state of Florida, and the 126th - largest city in the United States. The population of the Tallahassee metropolitan area was 379,627 as of 2016. Tallahassee is the largest city in the Florida Panhandle region, and the main center for trade and agriculture in the Florida Big Bend and Southwest Georgia regions.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fulton County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2335,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2278
+      },
+      "seconds": 1.6769150840000009,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fulton County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2406,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2350
+      },
+      "seconds": 1.185664791000022,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fulton County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2477,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2423
+      },
+      "seconds": 1.3287594999999897,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fulton County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2548,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2496
+      },
+      "seconds": 1.4203007090000028,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0038",
+    "D0204",
+    "D0500",
+    "D0163",
+    "D0365",
+    "D0121"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 0,
+    "new_read": false,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 24915,
+    "experiment_input_tokens": 24422,
+    "completion_tokens": 240,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 22.23521616699999,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "fd48df32f60d1bef4906ea726b45c1b3ce1fdb29a3b62a767457a6137f4b854b",
+  "complete": true,
+  "qid": "4hop1__71715_59747_211319_557671",
+  "parent": "9d67a3f1628e7d0b61444f14b29fa1cf4fad5dafaec87232eada1521688cf5e3",
+  "sha256": "3961a5353af2b2df81714c92170b4d99f2392aef7620afd289a98adbd85800b7"
+}

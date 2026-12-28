@@ -1,0 +1,475 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"geothermal energy state most capacity California\"}",
+      "usage": {
+        "prompt_tokens": 1085,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1273
+      },
+      "seconds": 1.3843597500000016,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0090",
+            "score": 13.056421614468238
+          },
+          {
+            "doc_id": "D0452",
+            "score": 12.083878782820214
+          },
+          {
+            "doc_id": "D0018",
+            "score": 11.11660807596439
+          },
+          {
+            "doc_id": "D0330",
+            "score": 10.237874878278104
+          },
+          {
+            "doc_id": "D0022",
+            "score": 10.142494711653406
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"California Gold Rush person went to work city\"}",
+      "usage": {
+        "prompt_tokens": 1230,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1396
+      },
+      "seconds": 1.1524594579999956,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0135",
+            "score": 15.794014095540597
+          },
+          {
+            "doc_id": "D0548",
+            "score": 13.50835967275546
+          },
+          {
+            "doc_id": "D0488",
+            "score": 9.878511466977592
+          },
+          {
+            "doc_id": "D0505",
+            "score": 8.22102843767481
+          },
+          {
+            "doc_id": "D0270",
+            "score": 8.167205942600013
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0548\"}",
+      "usage": {
+        "prompt_tokens": 1377,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1518
+      },
+      "seconds": 1.1148293749999993,
+      "result": {
+        "ok": true,
+        "doc_id": "D0548",
+        "text": "Atlantic City is a census-designated place (CDP) in Fremont County, Wyoming, United States. The population was 37 at the 2010 census. The community is a small mining settlement in a gulch near South Pass in southwestern Wyoming. It was founded as a mining camp following the 1867 gold rush in the region. The town declined following the end of the placer gold rush in the early 1870s, but continued to exist as advances in mining technology allowed further extraction of gold. From the 1960s until 1983, it was the location of US Steel iron ore mine. The town is accessible by gravel roads from nearby Wyoming Highway 28.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"South Pass City Wyoming gold rush miner worked\"}",
+      "usage": {
+        "prompt_tokens": 1578,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1743
+      },
+      "seconds": 1.0607173329999995,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0548",
+            "score": 27.678305372105125
+          },
+          {
+            "doc_id": "D0135",
+            "score": 10.814741270646374
+          },
+          {
+            "doc_id": "D0200",
+            "score": 9.01572851760034
+          },
+          {
+            "doc_id": "D0505",
+            "score": 8.22102843767481
+          },
+          {
+            "doc_id": "D0504",
+            "score": 7.324181819128976
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"South Pass City Wyoming neighboring city border\"}",
+      "usage": {
+        "prompt_tokens": 1725,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1864
+      },
+      "seconds": 1.4688696250000106,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0548",
+            "score": 17.248867280832858
+          },
+          {
+            "doc_id": "D0237",
+            "score": 11.63987020711386
+          },
+          {
+            "doc_id": "D0128",
+            "score": 11.489399168396496
+          },
+          {
+            "doc_id": "D0204",
+            "score": 9.238393143397666
+          },
+          {
+            "doc_id": "D0200",
+            "score": 9.01572851760034
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic City Wyoming shares border city\"}\n\n{\"action\":\"search\",\"query\":\"Atlantic City Wyoming adjacent city border\"}\n\n{\"action\":\"read_doc\",\"doc_id\":\"D0237\"}\n\n{\"action\":\"read_doc\",\"doc_id\":\"D0128\"}\n\n{\"action\":\"submit\",\"answer\":\"South Pass City\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1871,
+        "completion_tokens": 76,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1987
+      },
+      "seconds": 1.6759157500000015,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0237\"}",
+      "usage": {
+        "prompt_tokens": 2024,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2136
+      },
+      "seconds": 1.5120027080000114,
+      "result": {
+        "ok": true,
+        "doc_id": "D0237",
+        "text": "Chelyabinsk () is a city and the administrative center of Chelyabinsk Oblast, Russia, located in the northeast of the oblast, south of Yekaterinburg, just to the east of the Ural Mountains, on the Miass River, on the border of Europe and Asia. Population:",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"South Pass City Wyoming border town\"}",
+      "usage": {
+        "prompt_tokens": 2147,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2256
+      },
+      "seconds": 1.6178699160000036,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0548",
+            "score": 19.858913867082357
+          },
+          {
+            "doc_id": "D0237",
+            "score": 9.312901762602323
+          },
+          {
+            "doc_id": "D0293",
+            "score": 9.289246532063757
+          },
+          {
+            "doc_id": "D0200",
+            "score": 9.01572851760034
+          },
+          {
+            "doc_id": "D0388",
+            "score": 7.631362526251129
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0200\"}",
+      "usage": {
+        "prompt_tokens": 2292,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2375
+      },
+      "seconds": 1.4378759159999959,
+      "result": {
+        "ok": true,
+        "doc_id": "D0200",
+        "text": "Pakistan is bordered by India to the east, Afghanistan to the west and Iran to the southwest while China borders the country in the northeast. The nation is geopolitically placed within some of the most controversial regional boundaries which share disputes and have many - a-times escalated military tensions between the nations, e.g., that of Kashmir with India and the Durand Line with Afghanistan. Its western borders include the Khyber Pass and Bolan Pass that have served as traditional migration routes between Central Eurasia and South Asia.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0293\"}",
+      "usage": {
+        "prompt_tokens": 2454,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2579
+      },
+      "seconds": 1.5303632080000114,
+      "result": {
+        "ok": true,
+        "doc_id": "D0293",
+        "text": "Gmina Włodawa is a rural gmina (administrative district) in Włodawa County, Lublin Voivodeship, in eastern Poland, on the border with Belarus and Ukraine. Its seat is the town of Włodawa, although the town is not part of the territory of the gmina.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fremont County Wyoming South Pass City border\"}\n\n{\"action\":\"search\",\"query\":\"Fremont County Wyoming South Pass City border\"}",
+      "usage": {
+        "prompt_tokens": 2578,
+        "completion_tokens": 36,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2697
+      },
+      "seconds": 1.364556958999998,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"South Pass City Wyoming adjacent town\"}",
+      "usage": {
+        "prompt_tokens": 2671,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2796
+      },
+      "seconds": 1.301461207999992,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0548",
+            "score": 19.858913867082357
+          },
+          {
+            "doc_id": "D0337",
+            "score": 10.248224199548883
+          },
+          {
+            "doc_id": "D0200",
+            "score": 9.01572851760034
+          },
+          {
+            "doc_id": "D0409",
+            "score": 7.969164755339337
+          },
+          {
+            "doc_id": "D0187",
+            "score": 6.343163256127494
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0337\"}",
+      "usage": {
+        "prompt_tokens": 2816,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2915
+      },
+      "seconds": 1.032656541999998,
+      "result": {
+        "ok": true,
+        "doc_id": "D0337",
+        "text": "Jumeira Beach is a white sand beach that is located and named after the Jumeirah district of Dubai, on the coast of the Persian Gulf. It stretches along the coast south of the city's historic district to the junction with The Palm Jumeirah and terminates between the southern end of the Jumeirah Beach Residence (adjacent to the Dubai Marina district) and the port facilities at Jebel Ali.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0467\"}",
+      "usage": {
+        "prompt_tokens": 2962,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3074
+      },
+      "seconds": 1.2189709999999963,
+      "result": {
+        "ok": true,
+        "doc_id": "D0467",
+        "text": "State Capacity (MW) Share of U.S total California 2,732.2 80.7% Nevada 517.5 15.3% Utah 48.1 1.4% Hawaii 38.0 1.1% Oregon 33.3 1.0% Idaho 15.8 0.5% New Mexico 4.0 0.1% Alaska 0.7 < 0.1% Wyoming 0.3 < 0.1% Total 3,389.9 100%",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"South Pass City\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 3137,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3185
+      },
+      "seconds": 1.0816881249999994,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 1
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0548",
+    "D0237",
+    "D0200",
+    "D0293",
+    "D0337",
+    "D0467"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 31947,
+    "experiment_input_tokens": 33794,
+    "completion_tokens": 314,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 19.978657583,
+  "status": "submitted",
+  "violations": 2,
+  "soft_limit_hits": 0,
+  "answer": "South Pass City",
+  "compliant": false,
+  "identity": "8b37df7e9e7246db36d2088f630c06a7db6760b0eb17ba44d264a837f604a56f",
+  "complete": true,
+  "qid": "4hop1__93316_53706_795904_580996",
+  "parent": "62bf765c6b186da1b786ace31f0823ceaeb20640aabdf29f40cc02bf34f273c5",
+  "sha256": "c3adafeb7f81d2746a2c1193fc394187232f7ae05799fd46cf19c5d5377c077e"
+}

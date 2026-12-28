@@ -1,0 +1,157 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson 1900 7531 Pima County veterans\"}",
+      "usage": {
+        "prompt_tokens": 16569,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1630
+      },
+      "seconds": 13.859469208999144,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0319",
+            "score": 28.195503982762844
+          },
+          {
+            "doc_id": "D0244",
+            "score": 15.275585900112873
+          },
+          {
+            "doc_id": "D0322",
+            "score": 10.886981179266249
+          },
+          {
+            "doc_id": "D0060",
+            "score": 8.28527703706223
+          },
+          {
+            "doc_id": "D0082",
+            "score": 7.058104642623434
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson 1900 population respiratory therapy hospital\"}",
+      "usage": {
+        "prompt_tokens": 16714,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1750
+      },
+      "seconds": 14.111051875000157,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0319",
+            "score": 33.30205194018181
+          },
+          {
+            "doc_id": "D0244",
+            "score": 12.318338949678758
+          },
+          {
+            "doc_id": "D0060",
+            "score": 11.931765639148445
+          },
+          {
+            "doc_id": "D0082",
+            "score": 7.058104642623434
+          },
+          {
+            "doc_id": "D0322",
+            "score": 6.349699536774635
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0319\"}",
+      "usage": {
+        "prompt_tokens": 16857,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1874
+      },
+      "seconds": 12.894438500000433,
+      "result": {
+        "ok": true,
+        "doc_id": "D0319",
+        "text": "By 1900, 7,531 people lived in the city. The population increased gradually to 13,913 in 1910. At about this time, the U.S. Veterans Administration had begun construction on the present Veterans Hospital. Many veterans who had been gassed in World War I and were in need of respiratory therapy began coming to Tucson after the war, due to the clean dry air. Over the following years the city continued to grow, with the population increasing to 20,292 in 1920 and 36,818 in 1940. In 2006 the population of Pima County, in which Tucson is located, passed one million while the City of Tucson's population was 535,000.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"7,531\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 17058,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2097
+      },
+      "seconds": 14.71365487499952,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 12
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0319"
+  ],
+  "counts": {
+    "search": 2,
+    "read_doc": 1,
+    "followups": 2,
+    "new_read": false,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 67198,
+    "experiment_input_tokens": 7351,
+    "completion_tokens": 83,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 55.58132116699926,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "7,531",
+  "compliant": true,
+  "identity": "473518070f89387e757aec81ff7a983f5d9773bee02a611fee6c841fcca6f897",
+  "complete": true,
+  "qid": "4hop1__726391_153080_33952_33939",
+  "parent": "606159463b2e205f88160e904f926e5e5d63f957b61ea323b519bbb67b525f41",
+  "sha256": "934b3436e7f701ee04e83d9110265732b1042373a74d94f299aabafab1c7bc92"
+}

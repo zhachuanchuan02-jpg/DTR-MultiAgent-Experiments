@@ -1,0 +1,435 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Timor Leste president 2008 Ramos Horta\"}",
+      "usage": {
+        "prompt_tokens": 2082,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2179
+      },
+      "seconds": 1.5321700000001783,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 19.345515258866218
+          },
+          {
+            "doc_id": "D0415",
+            "score": 15.531535414284516
+          },
+          {
+            "doc_id": "D0108",
+            "score": 11.36152253677437
+          },
+          {
+            "doc_id": "D0094",
+            "score": 6.125716973954382
+          },
+          {
+            "doc_id": "D0273",
+            "score": 5.231196261959548
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0415\"}",
+      "usage": {
+        "prompt_tokens": 2231,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2299
+      },
+      "seconds": 1.2673027079999883,
+      "result": {
+        "ok": true,
+        "doc_id": "D0415",
+        "text": "United Nations Security Council resolution 1264, adopted unanimously on 15 September 1999, after recalling previous resolutions on East Timor (Timor-Leste), the Council authorised the establishment of the multinational International Force for East Timor (INTERFET) to restore peace and security in the territory, facilitate humanitarian assistance and protect the United Nations Mission in East Timor (UNAMET).",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Timor Leste president 2008 Ramos Horta\"}",
+      "usage": {
+        "prompt_tokens": 2366,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2464
+      },
+      "seconds": 1.3914655000000948,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 19.345515258866218
+          },
+          {
+            "doc_id": "D0415",
+            "score": 15.531535414284516
+          },
+          {
+            "doc_id": "D0108",
+            "score": 11.36152253677437
+          },
+          {
+            "doc_id": "D0094",
+            "score": 6.125716973954382
+          },
+          {
+            "doc_id": "D0273",
+            "score": 5.231196261959548
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"East Timor independence president 2002 Xanana Gusmao\"}",
+      "usage": {
+        "prompt_tokens": 2516,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2584
+      },
+      "seconds": 1.207865042000094,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 18.096734378590735
+          },
+          {
+            "doc_id": "D0415",
+            "score": 14.115785426690916
+          },
+          {
+            "doc_id": "D0094",
+            "score": 12.133644767939646
+          },
+          {
+            "doc_id": "D0108",
+            "score": 11.76683763034487
+          },
+          {
+            "doc_id": "D0540",
+            "score": 9.278142048473914
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"East Timor first president independence 2002\"}",
+      "usage": {
+        "prompt_tokens": 2668,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2708
+      },
+      "seconds": 1.8007140419999814,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 20.254686742884232
+          },
+          {
+            "doc_id": "D0094",
+            "score": 14.198468134404571
+          },
+          {
+            "doc_id": "D0415",
+            "score": 14.115785426690916
+          },
+          {
+            "doc_id": "D0108",
+            "score": 11.76683763034487
+          },
+          {
+            "doc_id": "D0049",
+            "score": 9.394838503127477
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"East Timor president 2002 independence Xanana Gusmao\"}",
+      "usage": {
+        "prompt_tokens": 2815,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2830
+      },
+      "seconds": 1.2482809579998957,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 18.096734378590735
+          },
+          {
+            "doc_id": "D0415",
+            "score": 14.115785426690916
+          },
+          {
+            "doc_id": "D0094",
+            "score": 12.133644767939646
+          },
+          {
+            "doc_id": "D0108",
+            "score": 11.76683763034487
+          },
+          {
+            "doc_id": "D0540",
+            "score": 9.278142048473914
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0094\"}",
+      "usage": {
+        "prompt_tokens": 2967,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2954
+      },
+      "seconds": 1.4247141250000368,
+      "result": {
+        "ok": true,
+        "doc_id": "D0094",
+        "text": "Johan Henri Eliza Ferrier (12 May 1910 – 4 January 2010) was a Surinamese politician who served as the 1st President of Suriname from 25 November 1975 to 13 August 1980. He was that country's last governor before independence, from 1968 to 1975, and first president after it gained independence from the Netherlands.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Suriname president independence 1975 Johan Ferrier\"}",
+      "usage": {
+        "prompt_tokens": 3108,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3092
+      },
+      "seconds": 1.4901062090000323,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0094",
+            "score": 41.040250765061586
+          },
+          {
+            "doc_id": "D0540",
+            "score": 9.278142048473914
+          },
+          {
+            "doc_id": "D0049",
+            "score": 7.557212079195469
+          },
+          {
+            "doc_id": "D0286",
+            "score": 6.636373259324806
+          },
+          {
+            "doc_id": "D0024",
+            "score": 6.3651313755548475
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0540\"}",
+      "usage": {
+        "prompt_tokens": 3259,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3215
+      },
+      "seconds": 1.7336452500001087,
+      "result": {
+        "ok": true,
+        "doc_id": "D0540",
+        "text": "He left his country on a French steamer in 1911 and traveled extensively around the world participating actively in the Communist International before returning to Vietnam in 1941. He then organized and led the Viet Minh to fight for Vietnamese Independence. He became more popular for his declaration of Vietnam independence from France, which paraphrased a part of the U.S declaration of independence that says ``All men are created equal... ''Since 1945, he became a prime minister and president of the Democratic Republic of Vietnam (North Vietnam). In the late 1950s, Ho Chi Minh organized another communist guerrilla movement widely known as Viet Cong in South Vietnam.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0108\"}",
+      "usage": {
+        "prompt_tokens": 3449,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3455
+      },
+      "seconds": 1.2384371250000186,
+      "result": {
+        "ok": true,
+        "doc_id": "D0108",
+        "text": "Democratic Republic of Timor - Leste Repúblika Demokrátika Timór Lorosa'e (Tetum) República Democrática de Timor - Leste (Portuguese) Flag Coat of arms Motto: Unidade, Acção, Progresso (Portuguese) Unidade, Asaun, Progresu (Tetum) (English: ``Unity, Action, Progress '') Anthem: Pátria (Portuguese) (English:`` Fatherland'') Capital and largest city Dili 8 ° 20 ′ S 125 ° 20 ′ E ﻿ / ﻿ 8.34 ° S 125.34 ° E ﻿ / - 8.34; 125.34 Coordinates: 8 ° 20 ′ S 125 ° 20 ′ E ﻿ / ﻿ 8.34 ° S 125.34 ° E ﻿ / - 8.34; 125.34 Official languages Tetum Portuguese National languages 15 languages (show) Atauru Baikeno Bekais Bunak Fataluku Galoli Habun Idalaka Kawaimina Kemak Makalero Makasae Makuva Mambai Tokodede Religion (2010) 96.9% Roman Catholic 3.1% other religions Demonym East Timorese Timorese Maubere (informal) Government Unitary semi-presidential constitutional republic President Francisco Guterres Prime Minister Mari Alkatiri Legislature National Parliament Formation Portuguese Timor 16th century Independence declared 28 November 1975 Annexation by Indonesia 17 July 1976 Administered by UNTAET 25 October 1999 Independence restored 20 May 2002 Area Total 15,410 km (5,950 sq mi) (154th) Water (%) negligible Population 2015 census 1,167,242 Density 78 / km (202.0 / sq mi) GDP (PPP) 2017 estimate Total $4.567 billion Per capita $5,479 (148th) GDP (nominal) 2014 estimate Total $2.498 billion Per capita $3,330 HDI (2015) 0.605 medium 133rd Currency United States Dollar (USD) Time zone (UTC + 9) Drives on the left Calling code + 670 ISO 3166 code TL Internet TLD. tl Website timor-leste.gov.tl Fifteen further ``national languages ''are recognised by the Constitution. Centavo coins also used.. tp has been phased out.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0024\"}",
+      "usage": {
+        "prompt_tokens": 4027,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3994
+      },
+      "seconds": 1.5736213749999024,
+      "result": {
+        "ok": true,
+        "doc_id": "D0024",
+        "text": "The Indonesia–Timor Leste Commission on Truth and Friendship was a truth commission established jointly by the governments of Indonesia and East Timor in August 2005. The commission was officially created to investigate acts of violence that occurred around the independence referendum held in East Timor in 1999 and sought to find the \"conclusive truth\" behind the events. After holding private hearings and document reviews, the commission handed in the final report on July 15, 2008 to the presidents of both nations, and was fully endorsed by Indonesian President Susilo Bambang Yudhoyono, providing the first acknowledgement by the government of Indonesia of the human rights violations committed by state institutions in Timor. The commission is notable for being the first modern truth commission to be bilateral.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0273\"}",
+      "usage": {
+        "prompt_tokens": 4240,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4276
+      },
+      "seconds": 1.4094124589998955,
+      "result": {
+        "ok": true,
+        "doc_id": "D0273",
+        "text": "In 1973, Dr. Billy Mac Jones became president. Also that year, the Memphis State Tiger men's basketball team reached the finals of the NCAA tournament, only to fall at the hands of a UCLA team led by future NBA superstar and Hall of Famer Bill Walton in The NCAA Basketball Championship Game in St. Louis, Missouri. In 1980, Thomas Carpenter became president of MSU; he was succeeded by V. Lane Rawlins in 1991. On July 1, 1994, Memphis State University changed its name again, to the University of Memphis.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Johan Ferrier\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 4419,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4468
+      },
+      "seconds": 1.4802999169999111,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0415",
+    "D0094",
+    "D0540",
+    "D0108",
+    "D0024",
+    "D0273"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 40147,
+    "experiment_input_tokens": 40518,
+    "completion_tokens": 228,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 18.821843917000024,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Johan Ferrier",
+  "compliant": true,
+  "identity": "6dcaf729cfbcd9dfe532bb0811fc8dff4bbcd4e7865035ccb3e01a81ab4011cc",
+  "complete": true,
+  "qid": "4hop1__93963_170667_443779_52195",
+  "parent": "9e122a22109f233261df0922078ba1068d1bf24d04412d9bb9607b642030c8e8",
+  "sha256": "eac29ba8b16ff0d0dd23712f19d0318f96969e5f72479774c20d6f024b5f74a7"
+}

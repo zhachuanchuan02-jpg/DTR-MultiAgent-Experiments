@@ -1,0 +1,435 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sebastian Cabot explorer son John Cabot\"}",
+      "usage": {
+        "prompt_tokens": 2067,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2069
+      },
+      "seconds": 1.1875336660000357,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0160",
+            "score": 42.69452207481474
+          },
+          {
+            "doc_id": "D0318",
+            "score": 22.2425141966683
+          },
+          {
+            "doc_id": "D0266",
+            "score": 17.67799297532435
+          },
+          {
+            "doc_id": "D0380",
+            "score": 17.325282491046096
+          },
+          {
+            "doc_id": "D0001",
+            "score": 11.163403626924016
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0380\"}",
+      "usage": {
+        "prompt_tokens": 2215,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2188
+      },
+      "seconds": 1.3677919999998949,
+      "result": {
+        "ok": true,
+        "doc_id": "D0380",
+        "text": "Italian navigator and explorer Giovanni Caboto (known in English as John Cabot) is credited with the discovery of continental North America on June 24, 1497, under the commission of Henry VII of England. Though the exact location of his discovery remains disputed, the Canadian and United Kingdom governments' official position is that he landed on the island of Newfoundland. The English presence through Giovanni Caboto was signaled in Juan de la Cosa's map of 1500.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sebastian Cabot son explorer Venetian\"}",
+      "usage": {
+        "prompt_tokens": 2370,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2370
+      },
+      "seconds": 1.1668387500000108,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0160",
+            "score": 38.586856609659215
+          },
+          {
+            "doc_id": "D0318",
+            "score": 16.659841274360687
+          },
+          {
+            "doc_id": "D0380",
+            "score": 9.197738379064765
+          },
+          {
+            "doc_id": "D0001",
+            "score": 8.859721857940917
+          },
+          {
+            "doc_id": "D0266",
+            "score": 7.439436631440699
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0160\"}",
+      "usage": {
+        "prompt_tokens": 2517,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2490
+      },
+      "seconds": 1.1434887499999604,
+      "result": {
+        "ok": true,
+        "doc_id": "D0160",
+        "text": "Sebastian Cabot (Italian and , ; , \"Gaboto\" or \"Cabot\"; 1474 – December 1557) was an Italian explorer, likely born in the Venetian Republic. He was the son of Italian explorer John Cabot (Giovanni Caboto) and his Venetian wife Mattea.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cabot Venetian Mattea son explorer\"}",
+      "usage": {
+        "prompt_tokens": 2643,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2605
+      },
+      "seconds": 1.283178375000034,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0160",
+            "score": 38.586856609659215
+          },
+          {
+            "doc_id": "D0318",
+            "score": 16.659841274360687
+          },
+          {
+            "doc_id": "D0380",
+            "score": 9.197738379064765
+          },
+          {
+            "doc_id": "D0001",
+            "score": 8.859721857940917
+          },
+          {
+            "doc_id": "D0266",
+            "score": 7.439436631440699
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sebastian Cabot Mattea Venetian son\"}",
+      "usage": {
+        "prompt_tokens": 2789,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2724
+      },
+      "seconds": 1.3069902920000231,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0160",
+            "score": 39.61028687152963
+          },
+          {
+            "doc_id": "D0318",
+            "score": 12.711414861410262
+          },
+          {
+            "doc_id": "D0001",
+            "score": 8.859721857940917
+          },
+          {
+            "doc_id": "D0266",
+            "score": 7.439436631440699
+          },
+          {
+            "doc_id": "D0380",
+            "score": 4.945387318991996
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sebastian Cabot 1474 1557 Venetian explorer son\"}",
+      "usage": {
+        "prompt_tokens": 2937,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2843
+      },
+      "seconds": 2.067934292000018,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0160",
+            "score": 54.536588209037184
+          },
+          {
+            "doc_id": "D0318",
+            "score": 16.659841274360687
+          },
+          {
+            "doc_id": "D0380",
+            "score": 9.197738379064765
+          },
+          {
+            "doc_id": "D0001",
+            "score": 8.859721857940917
+          },
+          {
+            "doc_id": "D0266",
+            "score": 7.439436631440699
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Caboto Mattea Venetian wife Sebastian\"}",
+      "usage": {
+        "prompt_tokens": 3090,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2965
+      },
+      "seconds": 1.8129504580000457,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0160",
+            "score": 38.151499735180664
+          },
+          {
+            "doc_id": "D0318",
+            "score": 10.083463163688862
+          },
+          {
+            "doc_id": "D0380",
+            "score": 7.601007792840669
+          },
+          {
+            "doc_id": "D0474",
+            "score": 6.290215039898334
+          },
+          {
+            "doc_id": "D0180",
+            "score": 5.031366210449088
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0474\"}",
+      "usage": {
+        "prompt_tokens": 3236,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3084
+      },
+      "seconds": 1.3497125420000202,
+      "result": {
+        "ok": true,
+        "doc_id": "D0474",
+        "text": "Anne-Antoinette Diderot (born Anne-Antoinette Champion 22 February 1710 – 10 April 1796) was the wife of the pioneer encyclopedist Denis Diderot and the mother of his only surviving child, Marie-Angélique Diderot (1753–1824).",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0160\"}",
+      "usage": {
+        "prompt_tokens": 3364,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3196
+      },
+      "seconds": 1.786958792000064,
+      "result": {
+        "ok": true,
+        "doc_id": "D0160",
+        "text": "Sebastian Cabot (Italian and , ; , \"Gaboto\" or \"Cabot\"; 1474 – December 1557) was an Italian explorer, likely born in the Venetian Republic. He was the son of Italian explorer John Cabot (Giovanni Caboto) and his Venetian wife Mattea.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0318\"}",
+      "usage": {
+        "prompt_tokens": 3490,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3312
+      },
+      "seconds": 1.3400534580000567,
+      "result": {
+        "ok": true,
+        "doc_id": "D0318",
+        "text": "John Cabot (Italian: Giovanni Caboto; c. 1450 -- c. 1500) was a Venetian navigator and explorer whose 1497 discovery of the coast of North America under the commission of Henry VII of England was the first European exploration of coastal North America since the Norse visits to Vinland in the eleventh century. To mark the celebration of the 500th anniversary of Cabot's expedition, both the Canadian and British governments elected Cape Bonavista, Newfoundland, as representing Cabot's first landing site. However, alternative locations have also been proposed.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0001\"}",
+      "usage": {
+        "prompt_tokens": 3667,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3520
+      },
+      "seconds": 1.5385466249999808,
+      "result": {
+        "ok": true,
+        "doc_id": "D0001",
+        "text": "The recorded history of Maryland dates back to when Europeans began exploring the area, starting with the Italian / Venetian John Cabot (c. 1450 -- c. 1500), exploring the coast of the continent of North America for England in 1498. The first European settlements were made in 1634, when the English arrived in significant numbers and created a permanent colony. Maryland was notable for having been established with religious freedom for Roman Catholics. Like other colonies of the Chesapeake Bay, its economy was based on tobacco as a commodity crop, cultivated primarily by African slave labor, although many young people came from Britain as indentured servants in the early years.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Sebastian Cabot\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 3860,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3763
+      },
+      "seconds": 1.836235874999943,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0380",
+    "D0160",
+    "D0474",
+    "D0160",
+    "D0318",
+    "D0001"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 38245,
+    "experiment_input_tokens": 37129,
+    "completion_tokens": 217,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 19.209228790999987,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Sebastian Cabot",
+  "compliant": true,
+  "identity": "038260bdf9b3c501f45b17391bb165d1e69a9531934d6b7f5f9269d9092a0c0a",
+  "complete": true,
+  "qid": "4hop1__341777_508773_85832_745702",
+  "parent": "958dec699a56b86c03e7dbd4fb7b4dbe8a882556ac856874545de06284dfcfac",
+  "sha256": "9ef64c061a82b891f5c6b0fc28e58461229de3f4f0028f08ab02e539fdfee947"
+}

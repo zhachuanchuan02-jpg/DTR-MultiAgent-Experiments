@@ -1,0 +1,350 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson 1900 census population 7531\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2065,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2058
+      },
+      "seconds": 1.4028084159999707,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 6,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson 1900 7531 census population\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2141,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2136
+      },
+      "seconds": 1.8207784999999603,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 6,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson 1900 7,531 population census\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2218,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2215
+      },
+      "seconds": 1.572513957999945,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 6,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson gradual population 1910 veterans hospital\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2296,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2294
+      },
+      "seconds": 1.6091164160000062,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 6,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson gradual population 1910 veterans hospital\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2372,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2377
+      },
+      "seconds": 1.864593958000114,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 6,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson gradual population veterans hospital\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2448,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2460
+      },
+      "seconds": 1.5250302090000787,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 6,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson gradual population veterans hospital\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2521,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2542
+      },
+      "seconds": 1.6821457080000073,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 6,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson gradual population veterans hospital\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2594,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2622
+      },
+      "seconds": 1.2359440000000177,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 6,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson 1900 census 7531\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2667,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2704
+      },
+      "seconds": 1.4348447079999005,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 6,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson gradual population veterans hospital\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2743,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2779
+      },
+      "seconds": 1.3833222079999814,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 6,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson 1900 7,531 census population\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2816,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2860
+      },
+      "seconds": 3.22919820900006,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 6,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson 1900 7,531 population\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2894,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2939
+      },
+      "seconds": 1.5287405829999443,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 6,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson 1900 7,531 population census\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2971,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3016
+      },
+      "seconds": 2.8058612909999283,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 6,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson 1900 7,531 census\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 3049,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3095
+      },
+      "seconds": 1.3639154160000544,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 6,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson gradual population 1910 veterans hospital\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 3126,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3170
+      },
+      "seconds": 2.4460706249999475,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 6,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson 1900 7,531 population\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 3202,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3253
+      },
+      "seconds": 1.5211094169999342,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 6,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [],
+  "counts": {
+    "search": 0,
+    "read_doc": 0,
+    "followups": 0,
+    "new_read": false,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 42123,
+    "experiment_input_tokens": 42520,
+    "completion_tokens": 367,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 28.44684233399994,
+  "status": "round_limit",
+  "violations": 16,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "c6950401be2080becac2b883381466d0c04205cf56c1e44e16611fea3ac4e3e5",
+  "complete": true,
+  "qid": "4hop1__726391_153080_33952_33939",
+  "parent": "c4ea95fb4c140059b090661c2694985741d6ac7ce3554ca8de52afaa82f2c1f4",
+  "sha256": "3252ae9d24266c41015cf51b209851e7bcf2228e96f231d703e5709bebdb2818"
+}

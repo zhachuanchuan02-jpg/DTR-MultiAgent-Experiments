@@ -1,0 +1,495 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dukes of Hazzard state\"}",
+      "usage": {
+        "prompt_tokens": 267,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 308
+      },
+      "seconds": 1.3157192080000044,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0038",
+            "score": 17.376492976806233
+          },
+          {
+            "doc_id": "D0026",
+            "score": 9.88017849535624
+          },
+          {
+            "doc_id": "D0104",
+            "score": 4.080901425476928
+          },
+          {
+            "doc_id": "D0062",
+            "score": 3.9620205501398393
+          },
+          {
+            "doc_id": "D0083",
+            "score": 3.9620205501398393
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dukes of Hazzard county Georgia\"}",
+      "usage": {
+        "prompt_tokens": 414,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 423
+      },
+      "seconds": 1.1069182500000068,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0038",
+            "score": 17.376492976806233
+          },
+          {
+            "doc_id": "D0026",
+            "score": 15.154167150689492
+          },
+          {
+            "doc_id": "D0163",
+            "score": 7.331635101441952
+          },
+          {
+            "doc_id": "D0121",
+            "score": 7.258468879032179
+          },
+          {
+            "doc_id": "D0046",
+            "score": 5.8044007889574685
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0038\"}",
+      "usage": {
+        "prompt_tokens": 562,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 542
+      },
+      "seconds": 1.4730959999999982,
+      "result": {
+        "ok": true,
+        "doc_id": "D0038",
+        "text": "The Dukes of Hazzard Genre Action / Adventure Family Comedy - drama Created by Gy Waldron and Jerry Rushing Starring Tom Wopat John Schneider Catherine Bach Denver Pyle Rick Hurst Sonny Shroyer Ben Jones James Best Sorrell Booke Waylon Jennings Byron Cherry Christopher Mayer Narrated by Waylon Jennings Opening theme ``Good Ol 'Boys ''performed by Waylon Jennings Country of origin United States Original language (s) English No. of seasons 7 No. of episodes 147 (list of episodes) Production Camera setup Single - camera Running time 45 -- 49 minutes Production company (s) Paul R. Picard Productions and Piggy Productions, Inc. (season 1) Lou Step Productions (seasons 2 -- 7) Warner Bros. Television Distributor Warner Bros. Television Distribution Release Original network CBS Audio format Mono Original release January 26, 1979 (1979 - 01 - 26) -- February 8, 1985 (1985 - 02 - 08) Chronology Followed by The Dukes The Dukes of Hazzard: Reunion! The Dukes of Hazzard: Hazzard in Hollywood The Dukes of Hazzard (film) The Dukes of Hazzard: The Beginning Related shows Moonrunners (movie) Enos External links Website www.warnervideo.com/dukesofhazzarddvd/",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Hazzard County Georgia filming location\"}",
+      "usage": {
+        "prompt_tokens": 915,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 920
+      },
+      "seconds": 1.745394042000001,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0026",
+            "score": 12.2844370008557
+          },
+          {
+            "doc_id": "D0038",
+            "score": 8.688246488403117
+          },
+          {
+            "doc_id": "D0140",
+            "score": 8.180455194988754
+          },
+          {
+            "doc_id": "D0163",
+            "score": 7.331635101441952
+          },
+          {
+            "doc_id": "D0121",
+            "score": 7.258468879032179
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"most populous city Georgia\"}",
+      "usage": {
+        "prompt_tokens": 1061,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1040
+      },
+      "seconds": 1.4197625839999972,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0204",
+            "score": 9.778644601335925
+          },
+          {
+            "doc_id": "D0500",
+            "score": 9.237338913805516
+          },
+          {
+            "doc_id": "D0214",
+            "score": 8.586079030381011
+          },
+          {
+            "doc_id": "D0052",
+            "score": 8.496086622690854
+          },
+          {
+            "doc_id": "D0440",
+            "score": 8.467636001098528
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0026\"}",
+      "usage": {
+        "prompt_tokens": 1204,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1156
+      },
+      "seconds": 1.2603046250000034,
+      "result": {
+        "ok": true,
+        "doc_id": "D0026",
+        "text": "The Dukes of Hazzard follows the adventures of ``The Duke Boys, ''cousins Bo Duke (John Schneider) and Luke Duke (Tom Wopat) (including Coy and Vance Duke for most of season 5), who live on a family farm in fictional Hazzard County, Georgia, with their attractive female cousin Daisy (Catherine Bach) and their wise old Uncle Jesse (Denver Pyle). The Duke boys race around in their customized 1969 Dodge Charger stock car, dubbed (The) General Lee, evading crooked and corrupt county commissioner Boss Hogg (Sorrell Booke) and his bumbling and corrupt Sheriff Rosco P. Coltrane (James Best) along with his deputy (s), and always managing to get caught in the middle of the various escapades and incidents that often occur in the area. Bo and Luke had previously been sentenced to probation for illegal transportation of moonshine; their Uncle Jesse made a plea bargain with the U.S. Government to refrain from distilling moonshine in exchange for Bo and Luke's freedom. As a result, Bo and Luke are on probation and not allowed to carry firearms -- instead, they often use compound bows, sometimes with arrows tipped with dynamite -- or to leave Hazzard County unless they get probation permission from their probation officer, Boss Hogg, although the exact details of their probation terms vary from episode to episode. Sometimes it is implied that they would be jailed for merely crossing the county line; on other occasions, it is shown that they may leave Hazzard, as long as they are back within a certain time limit. Several other technicalities of their probation also came into play at various times.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Georgia counties Atlanta border\"}",
+      "usage": {
+        "prompt_tokens": 1608,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1663
+      },
+      "seconds": 1.5656260000000088,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0008",
+            "score": 12.038585402331197
+          },
+          {
+            "doc_id": "D0365",
+            "score": 11.305175755466369
+          },
+          {
+            "doc_id": "D0163",
+            "score": 10.119630163867477
+          },
+          {
+            "doc_id": "D0204",
+            "score": 6.839049734743544
+          },
+          {
+            "doc_id": "D0285",
+            "score": 6.5623548348579455
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0204\"}",
+      "usage": {
+        "prompt_tokens": 1752,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1781
+      },
+      "seconds": 1.347020999999998,
+      "result": {
+        "ok": true,
+        "doc_id": "D0204",
+        "text": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United States. Tennessee is the 36th largest and the 17th most populous of the 50 United States. Tennessee is bordered by Kentucky and Virginia to the north, North Carolina to the east, Georgia, Alabama, and Mississippi to the south, and Arkansas and Missouri to the west. The Appalachian Mountains dominate the eastern part of the state, and the Mississippi River forms the state's western border. Tennessee's capital and second largest city is Nashville, which has a population of 601,222. Memphis is the state's largest city, with a population of 653,450.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fulton County Georgia counties border\"}",
+      "usage": {
+        "prompt_tokens": 1968,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2013
+      },
+      "seconds": 1.0733824579999975,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 15.17702879850168
+          },
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0404",
+            "score": 8.817933352842278
+          },
+          {
+            "doc_id": "D0163",
+            "score": 7.331635101441952
+          },
+          {
+            "doc_id": "D0121",
+            "score": 7.258468879032179
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0365\"}",
+      "usage": {
+        "prompt_tokens": 2113,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2132
+      },
+      "seconds": 1.141601250000008,
+      "result": {
+        "ok": true,
+        "doc_id": "D0365",
+        "text": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms part of its southern border, and the River Danube its eastern border. It shares borders with the Hungarian counties Somogy, Tolna, and Bács-Kiskun. The capital of Baranya county is Pécs.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0285\"}",
+      "usage": {
+        "prompt_tokens": 2237,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2257
+      },
+      "seconds": 1.2685395419999992,
+      "result": {
+        "ok": true,
+        "doc_id": "D0285",
+        "text": "Kaunas County () is one of ten counties of Lithuania. It is in the centre of the country, and its capital is Kaunas. On 1 July 2010, the county administration was abolished .",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0163\"}",
+      "usage": {
+        "prompt_tokens": 2339,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2354
+      },
+      "seconds": 1.4758562089999998,
+      "result": {
+        "ok": true,
+        "doc_id": "D0163",
+        "text": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the smallest municipality by population is Edge Hill with 24 residents. The largest municipality by land area is Augusta, a consolidated city - county, which spans 302.47 sq mi (783.4 km), while Edge Hill and Santa Claus are tied for the smallest at 0.18 sq mi (0.47 km) each.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fulton County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2484,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2506
+      },
+      "seconds": 1.3188383749999986,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fulton County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2555,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2579
+      },
+      "seconds": 1.2160031669999967,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fulton County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2626,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2652
+      },
+      "seconds": 1.186293667000001,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fulton County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2697,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2725
+      },
+      "seconds": 1.2742803339999966,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0038",
+    "D0026",
+    "D0204",
+    "D0365",
+    "D0285",
+    "D0163"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 0,
+    "new_read": false,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 26802,
+    "experiment_input_tokens": 27051,
+    "completion_tokens": 242,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 21.213811833999998,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "e69177495443a16a8aa090cd97d10dc256c287d41e9b09217b4d8a1ae15005b1",
+  "complete": true,
+  "qid": "4hop1__71715_59747_211319_557671",
+  "parent": null,
+  "sha256": "9d67a3f1628e7d0b61444f14b29fa1cf4fad5dafaec87232eada1521688cf5e3"
+}

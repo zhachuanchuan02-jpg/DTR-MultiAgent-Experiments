@@ -1,0 +1,221 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eduardo Cuervo birthplace\"}",
+      "usage": {
+        "prompt_tokens": 15626,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 756
+      },
+      "seconds": 11.353446374999749,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0264",
+            "score": 15.45090334592546
+          },
+          {
+            "doc_id": "D0166",
+            "score": 5.741329639929991
+          },
+          {
+            "doc_id": "D0516",
+            "score": 5.132046176912318
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0002",
+            "score": 0.0
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"John Cabot North America England navigator\"}",
+      "usage": {
+        "prompt_tokens": 15759,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 863
+      },
+      "seconds": 11.402602041999671,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0318",
+            "score": 25.498839651271176
+          },
+          {
+            "doc_id": "D0380",
+            "score": 21.81109076124274
+          },
+          {
+            "doc_id": "D0266",
+            "score": 19.667683479546504
+          },
+          {
+            "doc_id": "D0001",
+            "score": 14.686035762997603
+          },
+          {
+            "doc_id": "D0160",
+            "score": 12.983928670979548
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sebastian Cabot son Mattea\"}",
+      "usage": {
+        "prompt_tokens": 15897,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 985
+      },
+      "seconds": 13.637672708000082,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0160",
+            "score": 30.734023665705614
+          },
+          {
+            "doc_id": "D0318",
+            "score": 7.66968327956583
+          },
+          {
+            "doc_id": "D0266",
+            "score": 7.439436631440699
+          },
+          {
+            "doc_id": "D0380",
+            "score": 4.945387318991996
+          },
+          {
+            "doc_id": "D0311",
+            "score": 4.573853803433588
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0318\"}",
+      "usage": {
+        "prompt_tokens": 16039,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1101
+      },
+      "seconds": 11.578389875000084,
+      "result": {
+        "ok": true,
+        "doc_id": "D0318",
+        "text": "John Cabot (Italian: Giovanni Caboto; c. 1450 -- c. 1500) was a Venetian navigator and explorer whose 1497 discovery of the coast of North America under the commission of Henry VII of England was the first European exploration of coastal North America since the Norse visits to Vinland in the eleventh century. To mark the celebration of the 500th anniversary of Cabot's expedition, both the Canadian and British governments elected Cape Bonavista, Newfoundland, as representing Cabot's first landing site. However, alternative locations have also been proposed.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0160\"}",
+      "usage": {
+        "prompt_tokens": 16209,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1309
+      },
+      "seconds": 10.209697249999863,
+      "result": {
+        "ok": true,
+        "doc_id": "D0160",
+        "text": "Sebastian Cabot (Italian and , ; , \"Gaboto\" or \"Cabot\"; 1474 – December 1557) was an Italian explorer, likely born in the Venetian Republic. He was the son of Italian explorer John Cabot (Giovanni Caboto) and his Venetian wife Mattea.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Sebastian Cabot\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16327,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1425
+      },
+      "seconds": 10.349997333999909,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0318",
+    "D0160"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 95857,
+    "experiment_input_tokens": 6439,
+    "completion_tokens": 109,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 68.53483041699974,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Sebastian Cabot",
+  "compliant": true,
+  "identity": "c045c58cf02d1abc2fa3751b4f041e2cf576ada68a7b20d4707b9fcfce30db49",
+  "complete": true,
+  "qid": "4hop1__341777_508773_85832_745702",
+  "parent": "868a683e0c48c3ac6c8652879db73be93de5fa58ae6b76ed05bfa902114f2994",
+  "sha256": "a3d768e566f35b4de0d491a16d4518610a4fc3787d2782d0d89ec150bf61f1c8"
+}

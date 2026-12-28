@@ -1,0 +1,347 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"author of The Book Thief citizen country\"}",
+      "usage": {
+        "prompt_tokens": 262,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 300
+      },
+      "seconds": 1.6374294590000318,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0491",
+            "score": 14.595115648019693
+          },
+          {
+            "doc_id": "D0036",
+            "score": 11.499959000992344
+          },
+          {
+            "doc_id": "D0547",
+            "score": 11.302086893842628
+          },
+          {
+            "doc_id": "D0451",
+            "score": 11.139037226763811
+          },
+          {
+            "doc_id": "D0478",
+            "score": 9.18408353897605
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Book Thief author citizen\"}",
+      "usage": {
+        "prompt_tokens": 408,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 421
+      },
+      "seconds": 1.4516086250000626,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0491",
+            "score": 14.595115648019693
+          },
+          {
+            "doc_id": "D0036",
+            "score": 11.499959000992344
+          },
+          {
+            "doc_id": "D0451",
+            "score": 11.139037226763811
+          },
+          {
+            "doc_id": "D0547",
+            "score": 9.804496433732723
+          },
+          {
+            "doc_id": "D0478",
+            "score": 7.344937631269084
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0491\"}",
+      "usage": {
+        "prompt_tokens": 553,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 539
+      },
+      "seconds": 1.4820425420000447,
+      "result": {
+        "ok": true,
+        "doc_id": "D0491",
+        "text": "Demon Thief is a book in Darren Shan's \"Demonata\" series. Though it is the second book in the series, it is a prequel to \"Lord Loss\", the first book in the series. The protagonist is also different from that of the first book. The narrator here is a new character called Kernel Fleck, as opposed to Grubbs Grady, the protagonist of the first book. Demon Thief takes place about thirty years before \"Lord Loss\" so most of the characters from the first book did not appear, though a few did. It was also actually the sixth book of the Demonata to be written, although it was the second released.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Markus Zusak Australian author\"}",
+      "usage": {
+        "prompt_tokens": 749,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 758
+      },
+      "seconds": 1.361074624999901,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0372",
+            "score": 15.129809453929091
+          },
+          {
+            "doc_id": "D0036",
+            "score": 9.41084956856428
+          },
+          {
+            "doc_id": "D0156",
+            "score": 7.63162429235718
+          },
+          {
+            "doc_id": "D0547",
+            "score": 7.606743168710905
+          },
+          {
+            "doc_id": "D0015",
+            "score": 5.759571707416476
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0372\"}",
+      "usage": {
+        "prompt_tokens": 895,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 874
+      },
+      "seconds": 2.064234082999974,
+      "result": {
+        "ok": true,
+        "doc_id": "D0372",
+        "text": "The Messenger is a 2002 Novel by Markus Zusak, and winner of the 2003 Children's Book Council of Australia Book of the Year Award.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dutch arrive Australia 1606 Willem Janszoon\"}",
+      "usage": {
+        "prompt_tokens": 988,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 959
+      },
+      "seconds": 1.8986626669998259,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0480",
+            "score": 28.8510385802808
+          },
+          {
+            "doc_id": "D0123",
+            "score": 13.955967755969848
+          },
+          {
+            "doc_id": "D0134",
+            "score": 9.974307831322683
+          },
+          {
+            "doc_id": "D0444",
+            "score": 8.042398245733905
+          },
+          {
+            "doc_id": "D0525",
+            "score": 6.3962227288464915
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0480\"}",
+      "usage": {
+        "prompt_tokens": 1138,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1080
+      },
+      "seconds": 1.4660640419999709,
+      "result": {
+        "ok": true,
+        "doc_id": "D0480",
+        "text": "The first known landing in Australia by Europeans was by Dutch navigator Willem Janszoon in 1606. Twenty - nine other Dutch navigators explored the western and southern coasts in the 17th century, and dubbed the continent New Holland. Macassan trepangers visited Australia's northern coasts after 1720, possibly earlier. Other European explorers followed until, in 1770, Lieutenant James Cook charted the east coast of Australia for Great Britain and returned with accounts favouring colonisation at Botany Bay (now in Sydney), New South Wales.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1606\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 1310,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1283
+      },
+      "seconds": 2.719704166999918,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Holland Dutch navigators 17th century Australia\"}",
+      "usage": {
+        "prompt_tokens": 1380,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1352
+      },
+      "seconds": 1.7389662079999653,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0480",
+            "score": 32.50006666198455
+          },
+          {
+            "doc_id": "D0527",
+            "score": 12.543251352535645
+          },
+          {
+            "doc_id": "D0134",
+            "score": 12.302439054743436
+          },
+          {
+            "doc_id": "D0059",
+            "score": 11.95554968653387
+          },
+          {
+            "doc_id": "D0432",
+            "score": 10.31196510609244
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1606\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 1529,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1476
+      },
+      "seconds": 2.397745374999886,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 0,
+          "rounds": 6
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0491",
+    "D0372",
+    "D0480"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 3,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 9212,
+    "experiment_input_tokens": 9042,
+    "completion_tokens": 161,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 18.232713958999966,
+  "status": "submitted",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "1606",
+  "compliant": false,
+  "identity": "336e5530cfb3c319957a6ad54f6d04fcb5349eaa05bf9b97616e048258728148",
+  "complete": true,
+  "qid": "4hop1__58323_375563_161848_84681",
+  "parent": "a91c4e084db9ee102ba7b27194020c0dc67208df958b72b843c41473e1d5320f",
+  "sha256": "fbe710fcf8430a780dc52487da029dcfeb60f7f41acdfc50e00c47945fe73348"
+}

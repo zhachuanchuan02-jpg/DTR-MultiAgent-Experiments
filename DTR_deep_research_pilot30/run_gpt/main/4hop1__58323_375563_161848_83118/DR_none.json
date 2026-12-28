@@ -1,0 +1,265 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Book Thief author\"}",
+      "usage": {
+        "prompt_tokens": 15252,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 300
+      },
+      "seconds": 14.073762708999311,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0491",
+            "score": 14.595115648019693
+          },
+          {
+            "doc_id": "D0036",
+            "score": 11.499959000992344
+          },
+          {
+            "doc_id": "D0547",
+            "score": 9.804496433732723
+          },
+          {
+            "doc_id": "D0478",
+            "score": 7.344937631269084
+          },
+          {
+            "doc_id": "D0372",
+            "score": 7.248063217149991
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0491\"}",
+      "usage": {
+        "prompt_tokens": 15391,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 414
+      },
+      "seconds": 13.226024541000697,
+      "result": {
+        "ok": true,
+        "doc_id": "D0491",
+        "text": "Demon Thief is a book in Darren Shan's \"Demonata\" series. Though it is the second book in the series, it is a prequel to \"Lord Loss\", the first book in the series. The protagonist is also different from that of the first book. The narrator here is a new character called Kernel Fleck, as opposed to Grubbs Grady, the protagonist of the first book. Demon Thief takes place about thirty years before \"Lord Loss\" so most of the characters from the first book did not appear, though a few did. It was also actually the sixth book of the Demonata to be written, although it was the second released.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Book Thief written by Markus Zusak\"}",
+      "usage": {
+        "prompt_tokens": 15584,
+        "completion_tokens": 63,
+        "reasoning_tokens": 40,
+        "experiment_input_tokens": 633
+      },
+      "seconds": 17.057021417000215,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0372",
+            "score": 22.377872671079082
+          },
+          {
+            "doc_id": "D0036",
+            "score": 20.910808569556625
+          },
+          {
+            "doc_id": "D0491",
+            "score": 18.251363446821625
+          },
+          {
+            "doc_id": "D0547",
+            "score": 17.41123960244363
+          },
+          {
+            "doc_id": "D0045",
+            "score": 10.789680896757705
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0372\"}",
+      "usage": {
+        "prompt_tokens": 15726,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 754
+      },
+      "seconds": 10.70392716599963,
+      "result": {
+        "ok": true,
+        "doc_id": "D0372",
+        "text": "The Messenger is a 2002 Novel by Markus Zusak, and winner of the 2003 Children's Book Council of Australia Book of the Year Award.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Australia New Zealand daylight saving time ends\"}",
+      "usage": {
+        "prompt_tokens": 15808,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 839
+      },
+      "seconds": 13.415931624999757,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0366",
+            "score": 27.052282848697004
+          },
+          {
+            "doc_id": "D0174",
+            "score": 23.419547539583846
+          },
+          {
+            "doc_id": "D0525",
+            "score": 21.26980785474506
+          },
+          {
+            "doc_id": "D0175",
+            "score": 19.14578262762916
+          },
+          {
+            "doc_id": "D0272",
+            "score": 18.936411427177678
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0366\"}",
+      "usage": {
+        "prompt_tokens": 15952,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 962
+      },
+      "seconds": 14.915663791000043,
+      "result": {
+        "ok": true,
+        "doc_id": "D0366",
+        "text": "The choice of whether to use daylight saving time (DST) in Australia is a matter for the individual states and territories. However, during World War I and World War II all states and territories had daylight saving. In 1968 Tasmania became the first state since the war to practise daylight saving. In 1971, New South Wales, Victoria, Queensland, South Australia, and the Australian Capital Territory followed Tasmania by observing daylight saving. Western Australia and the Northern Territory did not. Queensland abandoned daylight saving time in 1972. Queensland and Western Australia have observed daylight saving over the past 40 years from time to time on trial bases.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0174\"}",
+      "usage": {
+        "prompt_tokens": 16131,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1202
+      },
+      "seconds": 16.993444875000023,
+      "result": {
+        "ok": true,
+        "doc_id": "D0174",
+        "text": "During summer months -- from the last Sunday in September until the first Sunday in April -- daylight saving time is observed and clocks are advanced one hour. New Zealand Daylight Time (NZDT) is 13 hours ahead of UTC, and Chatham Daylight Time (CHADT) 13 hours 45 minutes ahead.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The first Sunday in April\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16252,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1329
+      },
+      "seconds": 12.951831667000079,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 0,
+          "rounds": 8
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0491",
+    "D0372",
+    "D0366",
+    "D0174"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 4,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 126096,
+    "experiment_input_tokens": 6433,
+    "completion_tokens": 188,
+    "reasoning_tokens": 40
+  },
+  "elapsed": 113.34134783299942,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "The first Sunday in April",
+  "compliant": true,
+  "identity": "90f0fb5344404aa87f3e92ddbee441817004958e81c45352abdf16c658c9fabc",
+  "complete": true,
+  "qid": "4hop1__58323_375563_161848_83118",
+  "parent": "2e8282e996aca73f6deca8819771d2c43b7ce6d81841fcc56e8c4047a5f0ea8f",
+  "sha256": "f297425fd710bd0fc977327b0ce00a75dc5333aa332ebd6d04d71cab79e88fa3"
+}

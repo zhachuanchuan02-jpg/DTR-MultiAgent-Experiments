@@ -1,0 +1,241 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Zealand Daylight Time NZDT September April\"}",
+      "usage": {
+        "prompt_tokens": 16824,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2000
+      },
+      "seconds": 19.754911749999337,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0174",
+            "score": 33.945929482155876
+          },
+          {
+            "doc_id": "D0288",
+            "score": 15.8563260252116
+          },
+          {
+            "doc_id": "D0525",
+            "score": 13.945635893531556
+          },
+          {
+            "doc_id": "D0366",
+            "score": 13.445145181737464
+          },
+          {
+            "doc_id": "D0348",
+            "score": 12.207927598951478
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Zealand Chatham Daylight Time CHADT first Sunday April\"}",
+      "usage": {
+        "prompt_tokens": 16969,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2122
+      },
+      "seconds": 12.980999291999979,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0174",
+            "score": 45.24216998742276
+          },
+          {
+            "doc_id": "D0525",
+            "score": 23.193016366234737
+          },
+          {
+            "doc_id": "D0496",
+            "score": 19.382637265207684
+          },
+          {
+            "doc_id": "D0109",
+            "score": 18.79926148437278
+          },
+          {
+            "doc_id": "D0520",
+            "score": 16.92776442502803
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Zealand clocks advanced summer months April\"}",
+      "usage": {
+        "prompt_tokens": 17118,
+        "completion_tokens": 42,
+        "reasoning_tokens": 21,
+        "experiment_input_tokens": 2248
+      },
+      "seconds": 15.263931624999714,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0174",
+            "score": 33.78500826376546
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0040",
+            "score": 9.469211612171227
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0286",
+            "score": 8.314752456305504
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Zealand daylight saving UTC ahead September April\"}",
+      "usage": {
+        "prompt_tokens": 17254,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2370
+      },
+      "seconds": 13.852844666999772,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0174",
+            "score": 43.592413334075935
+          },
+          {
+            "doc_id": "D0366",
+            "score": 17.198573681534054
+          },
+          {
+            "doc_id": "D0525",
+            "score": 16.036975121673972
+          },
+          {
+            "doc_id": "D0496",
+            "score": 14.539516851948427
+          },
+          {
+            "doc_id": "D0348",
+            "score": 14.10837856527407
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 2,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0174\"}",
+      "usage": {
+        "prompt_tokens": 17393,
+        "completion_tokens": 31,
+        "reasoning_tokens": 12,
+        "experiment_input_tokens": 2495
+      },
+      "seconds": 17.75293212500037,
+      "result": {
+        "ok": true,
+        "doc_id": "D0174",
+        "text": "During summer months -- from the last Sunday in September until the first Sunday in April -- daylight saving time is observed and clocks are advanced one hour. New Zealand Daylight Time (NZDT) is 13 hours ahead of UTC, and Chatham Daylight Time (CHADT) 13 hours 45 minutes ahead.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The first Sunday in April\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 17510,
+        "completion_tokens": 35,
+        "reasoning_tokens": 12,
+        "experiment_input_tokens": 2622
+      },
+      "seconds": 13.175274499999432,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0174"
+  ],
+  "counts": {
+    "search": 4,
+    "read_doc": 1,
+    "followups": 4,
+    "new_read": false,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 103068,
+    "experiment_input_tokens": 13857,
+    "completion_tokens": 173,
+    "reasoning_tokens": 45
+  },
+  "elapsed": 92.78572383400024,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "The first Sunday in April",
+  "compliant": true,
+  "identity": "83005536db283ba4c0ff2375a1ddeeb2fc6ee201f66c019069eaf2a5f6d201a3",
+  "complete": true,
+  "qid": "4hop1__58323_375563_161848_83118",
+  "parent": "2e8282e996aca73f6deca8819771d2c43b7ce6d81841fcc56e8c4047a5f0ea8f",
+  "sha256": "0ee0f4e8f9e4e6553655996e6a720f1739400ba71de3e0a6b8ee588e10496694"
+}

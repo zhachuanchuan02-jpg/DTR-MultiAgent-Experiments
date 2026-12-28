@@ -1,0 +1,221 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Minneapolis Mississippi River\"}",
+      "usage": {
+        "prompt_tokens": 15737,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 917
+      },
+      "seconds": 9.891298875000302,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0420",
+            "score": 16.57216473943208
+          },
+          {
+            "doc_id": "D0324",
+            "score": 13.389372269993405
+          },
+          {
+            "doc_id": "D0107",
+            "score": 11.602321060608318
+          },
+          {
+            "doc_id": "D0526",
+            "score": 9.053251309447624
+          },
+          {
+            "doc_id": "D0152",
+            "score": 7.983897502904039
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta Louisiana\"}",
+      "usage": {
+        "prompt_tokens": 15875,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1034
+      },
+      "seconds": 10.523340166999787,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 19.86482762582586
+          },
+          {
+            "doc_id": "D0152",
+            "score": 12.400460057135131
+          },
+          {
+            "doc_id": "D0420",
+            "score": 9.278393315833839
+          },
+          {
+            "doc_id": "D0526",
+            "score": 9.053251309447624
+          },
+          {
+            "doc_id": "D0139",
+            "score": 8.997206059586999
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Minneapolis Minnesota Mississippi River banks\"}",
+      "usage": {
+        "prompt_tokens": 16013,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1153
+      },
+      "seconds": 13.452809792000153,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0420",
+            "score": 24.297396378604102
+          },
+          {
+            "doc_id": "D0324",
+            "score": 20.183072744004402
+          },
+          {
+            "doc_id": "D0107",
+            "score": 16.94125409734649
+          },
+          {
+            "doc_id": "D0034",
+            "score": 11.21178531867696
+          },
+          {
+            "doc_id": "D0032",
+            "score": 10.499143450963592
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0420\"}",
+      "usage": {
+        "prompt_tokens": 16152,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1275
+      },
+      "seconds": 12.874160500000016,
+      "result": {
+        "ok": true,
+        "doc_id": "D0420",
+        "text": "Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence with the Minnesota River, and adjoins Saint Paul, the state's capital. The city is abundantly rich in water, with 13 lakes, wetlands, the Mississippi River, creeks and waterfalls; many connected by parkways in the Chain of Lakes and the Grand Rounds National Scenic Byway. It was once the world's flour milling capital and a hub for timber. The city and surrounding region is the primary business center between Chicago and Seattle. As of 2018, Minneapolis was home to 6 Fortune 500 companies, and the Twin Cities were the fifth-largest hub of major corporate headquarters in the United States. As an integral link to the global economy, Minneapolis is categorized as a global city.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0107\"}",
+      "usage": {
+        "prompt_tokens": 16367,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1544
+      },
+      "seconds": 12.290525000000343,
+      "result": {
+        "ok": true,
+        "doc_id": "D0107",
+        "text": "The Mississippi River is the chief river of the second - largest drainage system on the North American continent, second only to the Hudson Bay drainage system. Flowing entirely in the United States (although its drainage basin reaches into Canada), it rises in northern Minnesota and meanders slowly southwards for 2,320 miles (3,730 km) to the Mississippi River Delta at the Gulf of Mexico. With its many tributaries, the Mississippi's watershed drains all or parts of 31 U.S. states and 2 Canadian provinces between the Rocky and Appalachian Mountains. The Mississippi ranks as the fourth - longest and fifteenth - largest river in the world by discharge. The river either borders or passes through the states of Minnesota, Wisconsin, Iowa, Illinois, Missouri, Kentucky, Tennessee, Arkansas, Mississippi, and Louisiana.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Mississippi River Delta\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16583,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1827
+      },
+      "seconds": 18.89007758300022,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0420",
+    "D0107"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 96727,
+    "experiment_input_tokens": 7750,
+    "completion_tokens": 105,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 77.92543712499992,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Mississippi River Delta",
+  "compliant": true,
+  "identity": "c5270f4474efbdafaad5d482ab035c857dc928e1f98c21b116ec05c5271edcb4",
+  "complete": true,
+  "qid": "4hop1__525129_315334_131926_89261",
+  "parent": "d09523584c1fd668f6834a243ba63edeac049888d85df192dbc645a15c719275",
+  "sha256": "be0f12fd6aabd494f1b4238f64be580f8de1ac36c71891a05c131ca021fa140f"
+}

@@ -1,0 +1,42 @@
+{
+  "evidence": [
+    {
+      "doc_id": "D0452",
+      "quote": "In 2016 while total world energy came from 80% fossil fuels, 10% biofuels, 5% nuclear and 5% renewable (hydro, wind, solar, geothermal), only 18% of that total world energy was in the form of electricity. Most of the other 82% was used for heat and transportation."
+    },
+    {
+      "doc_id": "D0467",
+      "quote": "State Capacity (MW) Share of U.S total California 2,732.2 80.7% Nevada 517.5 15.3% Utah 48.1 1.4% Hawaii 38.0 1.1% Oregon 33.3 1.0% Idaho 15.8 0.5% New Mexico 4.0 0.1% Alaska 0.7 < 0.1% Wyoming 0.3 < 0.1% Total 3,389.9 100%"
+    },
+    {
+      "doc_id": "D0135",
+      "quote": "The Klondike Gold Rush was a migration by an estimated 100,000 prospectors to the Klondike region of the Yukon in north - western Canada between 1896 and 1899. Gold was discovered there by local miners on August 16, 1896, and, when news reached Seattle and San Francisco the following year, it triggered a stampede of prospectors. Some became wealthy, but the majority went in vain. It has been immortalized in photographs, books, films, and artifacts."
+    },
+    {
+      "doc_id": "D0548",
+      "quote": "Atlantic City is a census-designated place (CDP) in Fremont County, Wyoming, United States. The population was 37 at the 2010 census. The community is a small mining settlement in a gulch near South Pass in southwestern Wyoming. It was founded as a mining camp following the 1867 gold rush in the region. The town declined following the end of the placer gold rush in the early 1870s, but continued to exist as advances in mining technology allowed further extraction of gold. From the 1960s until 1983, it was the location of US Steel iron ore mine. The town is accessible by gravel roads from nearby Wyoming Highway 28."
+    },
+    {
+      "doc_id": "D0018",
+      "quote": "The centre of Southampton is located above a large hot water aquifer that provides geothermal power to some of the city's buildings. This energy is processed at a plant in the West Quay region in Southampton city centre, the only geothermal power station in the UK. The plant provides private electricity for the Port of Southampton and hot water to the Southampton District Energy Scheme used by many buildings including the WestQuay shopping centre. In a 2006 survey of carbon emissions in major UK cities conducted by British Gas, Southampton was ranked as being one of the lowest carbon emitting cities in the United Kingdom."
+    },
+    {
+      "doc_id": "D0488",
+      "quote": "The term kangaroo court is often erroneously believed to have its origin from Australia's courts while it was a penal colony. However, the first published instance of the term is from an American source in the year 1853. Some sources suggest that it may have been popularized during the California Gold Rush of 1849, along with mustang court, as a description of the hastily carried - out proceedings used to deal with the issue of claim jumping miners. Ostensibly the term comes from the notion of justice proceeding ``by leaps '', like a kangaroo -- in other words,`` jumping over'' (intentionally ignoring) evidence that would be in favour of the defendant. Another possibility is that the phrase could refer to the pouch of a kangaroo, meaning the court is in someone's pocket. The phrase is popular in the UK, US, Australia and New Zealand and is still in common use."
+    }
+  ],
+  "guess": {
+    "candidate_answer": "South Pass City",
+    "direction": "relation"
+  },
+  "zero_evidence": false,
+  "verification": {
+    "ok": true,
+    "valid": 6,
+    "total": 6,
+    "errors": []
+  },
+  "parent": "62bf765c6b186da1b786ace31f0823ceaeb20640aabdf29f40cc02bf34f273c5",
+  "stop": null,
+  "sha256": "45f30bb74d3323851c6431f004bb8881c8e63824776d88cf42c8de0263f88075"
+}

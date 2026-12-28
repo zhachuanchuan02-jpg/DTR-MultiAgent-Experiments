@@ -1,0 +1,157 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic hurricane tropical cyclone summer fall\"}",
+      "usage": {
+        "prompt_tokens": 16470,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1652
+      },
+      "seconds": 13.098625999999967,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0132",
+            "score": 43.08692453549621
+          },
+          {
+            "doc_id": "D0396",
+            "score": 23.338107455119854
+          },
+          {
+            "doc_id": "D0496",
+            "score": 8.534796831323408
+          },
+          {
+            "doc_id": "D0209",
+            "score": 6.2690723724792345
+          },
+          {
+            "doc_id": "D0456",
+            "score": 6.178313293825734
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic hurricane typhoon northeastern Pacific\"}",
+      "usage": {
+        "prompt_tokens": 16613,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1774
+      },
+      "seconds": 15.134543125000164,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0132",
+            "score": 36.95122554095438
+          },
+          {
+            "doc_id": "D0396",
+            "score": 36.68992162120365
+          },
+          {
+            "doc_id": "D0356",
+            "score": 9.38578236893844
+          },
+          {
+            "doc_id": "D0139",
+            "score": 8.691683549542086
+          },
+          {
+            "doc_id": "D0212",
+            "score": 5.057814231226406
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0132\"}",
+      "usage": {
+        "prompt_tokens": 16750,
+        "completion_tokens": 32,
+        "reasoning_tokens": 13,
+        "experiment_input_tokens": 1896
+      },
+      "seconds": 11.60105808299977,
+      "result": {
+        "ok": true,
+        "doc_id": "D0132",
+        "text": "An Atlantic hurricane or tropical storm is a tropical cyclone that forms in the Atlantic Ocean, usually in the summer or fall. A hurricane differs from a cyclone or typhoon only on the basis of location. A hurricane is a storm that occurs in the Atlantic Ocean and northeastern Pacific Ocean, a typhoon occurs in the northwestern Pacific Ocean, and a cyclone occurs in the south Pacific or Indian Ocean.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Usually in the summer or fall.\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 16884,
+        "completion_tokens": 37,
+        "reasoning_tokens": 13,
+        "experiment_input_tokens": 2059
+      },
+      "seconds": 15.512276667000151,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 12
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0132"
+  ],
+  "counts": {
+    "search": 2,
+    "read_doc": 1,
+    "followups": 2,
+    "new_read": false,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 66717,
+    "experiment_input_tokens": 7381,
+    "completion_tokens": 105,
+    "reasoning_tokens": 26
+  },
+  "elapsed": 55.34894558299948,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Usually in the summer or fall.",
+  "compliant": true,
+  "identity": "30185f9e2b74691639c1863720d6e1a929383805e5d4c937156e5c9c68f4f601",
+  "complete": true,
+  "qid": "4hop1__39871_314549_131976_56103",
+  "parent": "520a99ea1bab9dcba3d2f2915d5a3f5fc098aa31b93a3e6d369d1efc1f8b1bff",
+  "sha256": "5db0cf183966225b8c6ca8fa62bf00531e0d644e264f573a15891c89f1525251"
+}

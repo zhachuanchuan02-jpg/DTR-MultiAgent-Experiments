@@ -1,0 +1,435 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Taiwan Beer SBL championship series MVP Lin Chih-chieh team wins\"}",
+      "usage": {
+        "prompt_tokens": 2149,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2117
+      },
+      "seconds": 1.6676681250000058,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0542",
+            "score": 53.97660497220067
+          },
+          {
+            "doc_id": "D0253",
+            "score": 11.535008431995607
+          },
+          {
+            "doc_id": "D0110",
+            "score": 10.736963409017934
+          },
+          {
+            "doc_id": "D0247",
+            "score": 10.63282745526153
+          },
+          {
+            "doc_id": "D0465",
+            "score": 10.208094349369755
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0253\"}",
+      "usage": {
+        "prompt_tokens": 2303,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2244
+      },
+      "seconds": 1.1615017500000135,
+      "result": {
+        "ok": true,
+        "doc_id": "D0253",
+        "text": "The Dodgers as a franchise have won six World Series titles and 22 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 18 Rookie of the Year Award winners, twice as many as the next closest team, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dodgers franchise World Series titles hits leader\"}",
+      "usage": {
+        "prompt_tokens": 2470,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2426
+      },
+      "seconds": 1.4141789579999795,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0110",
+            "score": 20.513250976690948
+          },
+          {
+            "doc_id": "D0253",
+            "score": 19.82375149255415
+          },
+          {
+            "doc_id": "D0067",
+            "score": 12.41315989590062
+          },
+          {
+            "doc_id": "D0065",
+            "score": 12.357389094776789
+          },
+          {
+            "doc_id": "D0428",
+            "score": 11.519987297614591
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dodgers franchise hits leader career\"}",
+      "usage": {
+        "prompt_tokens": 2618,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2550
+      },
+      "seconds": 1.1883372499999894,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0065",
+            "score": 18.11446782106413
+          },
+          {
+            "doc_id": "D0110",
+            "score": 11.120544245400293
+          },
+          {
+            "doc_id": "D0253",
+            "score": 10.803998587734139
+          },
+          {
+            "doc_id": "D0315",
+            "score": 9.892926647121211
+          },
+          {
+            "doc_id": "D0153",
+            "score": 9.701509631897153
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0065\"}",
+      "usage": {
+        "prompt_tokens": 2764,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2669
+      },
+      "seconds": 1.3842231669999876,
+      "result": {
+        "ok": true,
+        "doc_id": "D0065",
+        "text": "Pete Rose holds the Major League record for most career hits, with 4,256. Rose and Ty Cobb are the only players with 4,000 career hits. George Davis was the first switch hitter to collect 2,000 hits, doing so during the 1902 season. Ichiro Suzuki is the current active leader.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dodgers franchise career hits leader all-time\"}",
+      "usage": {
+        "prompt_tokens": 2892,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2796
+      },
+      "seconds": 1.6728602089999924,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0065",
+            "score": 18.11446782106413
+          },
+          {
+            "doc_id": "D0110",
+            "score": 11.120544245400293
+          },
+          {
+            "doc_id": "D0253",
+            "score": 10.803998587734139
+          },
+          {
+            "doc_id": "D0315",
+            "score": 9.892926647121211
+          },
+          {
+            "doc_id": "D0153",
+            "score": 9.701509631897153
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dodgers franchise all-time hits leader record\"}",
+      "usage": {
+        "prompt_tokens": 3040,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2918
+      },
+      "seconds": 1.3568627909999975,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0065",
+            "score": 15.704984432459952
+          },
+          {
+            "doc_id": "D0428",
+            "score": 11.136085139458817
+          },
+          {
+            "doc_id": "D0110",
+            "score": 11.120544245400293
+          },
+          {
+            "doc_id": "D0253",
+            "score": 10.803998587734139
+          },
+          {
+            "doc_id": "D0236",
+            "score": 8.935805272022746
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dodgers franchise all-time hits leader career record\"}",
+      "usage": {
+        "prompt_tokens": 3188,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3040
+      },
+      "seconds": 1.7050732079999875,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0065",
+            "score": 21.462063158747295
+          },
+          {
+            "doc_id": "D0315",
+            "score": 11.726362867995139
+          },
+          {
+            "doc_id": "D0428",
+            "score": 11.136085139458817
+          },
+          {
+            "doc_id": "D0110",
+            "score": 11.120544245400293
+          },
+          {
+            "doc_id": "D0253",
+            "score": 10.803998587734139
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0428\"}",
+      "usage": {
+        "prompt_tokens": 3337,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3164
+      },
+      "seconds": 1.4342236669999977,
+      "result": {
+        "ok": true,
+        "doc_id": "D0428",
+        "text": "Immediately after the minor league Triple - A Montreal Royals folded in 1960, political leaders in Montreal sought an MLB franchise, and when the National League evaluated expansion candidates for the 1969 season, it awarded a team to Montreal. Named after the Expo 67 World's Fair, the Expos originally played at Jarry Park Stadium before moving to Olympic Stadium in 1977. The Expos failed to post a winning record in any of their first ten seasons. The team won its only division title in the strike - shortened 1981 season, but lost the 1981 National League Championship Series (NLCS) to the Los Angeles Dodgers. The team was sold in 1991 by its majority, founding owner, Charles Bronfman, to a consortium headed by Claude Brochu. Felipe Alou was promoted to the team's field manager in 1992, becoming MLB's first Dominican - born manager. He led the team to four winning seasons, including 1994, where the Expos had the best record in baseball before a players' strike ended the season. Alou became the Expos leader in games managed (1409).",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0315\"}",
+      "usage": {
+        "prompt_tokens": 3630,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3510
+      },
+      "seconds": 1.5715288750000127,
+      "result": {
+        "ok": true,
+        "doc_id": "D0315",
+        "text": "Ichiro Suzuki / ˈiːtʃɪroʊ suːˈzuːki / (鈴木一朗, Suzuki Ichirō, born October 22, 1973), often referred to mononymously as Ichiro (イチロー, Ichirō), is a Japanese professional baseball outfielder. With 27 seasons combined in top - level professional leagues, he spent the bulk of his career with two teams: nine seasons with the Orix Blue Wave of Nippon Professional Baseball (NPB) in Japan, where he began his career, and 12 with the Seattle Mariners of Major League Baseball (MLB) in the United States. After playing for the Mariners, he played two and a half seasons in MLB with the New York Yankees before signing with the Miami Marlins. Ichiro played three seasons with the Marlins before returning to the Mariners in 2018. Ichiro established a number of batting records, including MLB's single - season record for hits with 262. He achieved 10 consecutive 200 - hit seasons, the longest streak by any player in history. Between his major league career in both Japan and the United States, Ichiro has the most hits by any player in top - tier professional leagues. He also has recorded the most hits of all Japanese born players in MLB history.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0110\"}",
+      "usage": {
+        "prompt_tokens": 3962,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3884
+      },
+      "seconds": 1.571183375000004,
+      "result": {
+        "ok": true,
+        "doc_id": "D0110",
+        "text": "The Dodgers as a franchise have won six World Series titles and 21 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 17 Rookie of the Year Award winners, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0165\"}",
+      "usage": {
+        "prompt_tokens": 4120,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4054
+      },
+      "seconds": 1.2146525420000103,
+      "result": {
+        "ok": true,
+        "doc_id": "D0165",
+        "text": "The Franchise is an American reality-documentary television show that debuted on July 13, 2011, on the Showtime television network. The series follows Major League Baseball (MLB) teams before and during the baseball season.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Pete Rose\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 4228,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4165
+      },
+      "seconds": 1.4008023330000015,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0253",
+    "D0065",
+    "D0428",
+    "D0315",
+    "D0110",
+    "D0165"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 40701,
+    "experiment_input_tokens": 39537,
+    "completion_tokens": 219,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 18.76985745799999,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Pete Rose",
+  "compliant": true,
+  "identity": "cab8babc6b1d77a413af82218af0d7dfe3fd5619b0df2c9499c34d6265eff146",
+  "complete": true,
+  "qid": "4hop1__88342_49853_128008_80286",
+  "parent": "3a1332f78661720a70d00af4474d60cb5c8186365502425ea66386a826a5042d",
+  "sha256": "becda9ffb242cfa825cf9a1cc2add600dbeb6d99a18287200391aa62521975a3"
+}

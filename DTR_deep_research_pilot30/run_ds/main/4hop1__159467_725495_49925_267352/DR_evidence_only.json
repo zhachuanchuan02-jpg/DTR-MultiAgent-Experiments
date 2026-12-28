@@ -1,0 +1,369 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lesotho church active New Zealand Christians\"}",
+      "usage": {
+        "prompt_tokens": 1366,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1886
+      },
+      "seconds": 1.7872088749999762,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0497",
+            "score": 11.714138815419643
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0040",
+            "score": 9.281323889562618
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0411",
+            "score": 8.62998368875828
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lesotho church New Zealand Christians percentage\"}",
+      "usage": {
+        "prompt_tokens": 1511,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2007
+      },
+      "seconds": 1.572140499999989,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0497",
+            "score": 11.714138815419643
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0411",
+            "score": 8.62998368875828
+          },
+          {
+            "doc_id": "D0286",
+            "score": 8.314752456305504
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"church active in Lesotho New Zealand Anglican\"}",
+      "usage": {
+        "prompt_tokens": 1657,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2130
+      },
+      "seconds": 2.8249809999999798,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0497",
+            "score": 11.159895057661299
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0040",
+            "score": 9.281323889562618
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0286",
+            "score": 8.314752456305504
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0497\"}",
+      "usage": {
+        "prompt_tokens": 1804,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2252
+      },
+      "seconds": 1.2108225420000167,
+      "result": {
+        "ok": true,
+        "doc_id": "D0497",
+        "text": "During the Protestant Reformation, the Church of England (Anglicans) separated from the Roman Catholic Church. There were some Christians who were not content with the achievements of the mainstream Protestant Reformation. There also were Christians who were disappointed that the Church of England had not made corrections of what some considered to be errors and abuses. Of those most critical of the Church's direction, some chose to stay and try to make constructive changes from within the Anglican Church. They became known as \"Puritans\" and are described by Gourley as cousins of the English Separatists. Others decided they must leave the Church because of their dissatisfaction and became known as the Separatists.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lesotho Anglican Church New Zealand percentage Christians\"}",
+      "usage": {
+        "prompt_tokens": 1997,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2506
+      },
+      "seconds": 1.7297790420000183,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0497",
+            "score": 17.177489981326087
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0411",
+            "score": 8.62998368875828
+          },
+          {
+            "doc_id": "D0286",
+            "score": 8.314752456305504
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lesotho church Anglican active New Zealand percentage Christians\"}",
+      "usage": {
+        "prompt_tokens": 2144,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2632
+      },
+      "seconds": 1.1913352910000299,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0497",
+            "score": 17.177489981326087
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0040",
+            "score": 9.281323889562618
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0411",
+            "score": 8.62998368875828
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Puritans Separatists Church of England movement challenged\"}",
+      "usage": {
+        "prompt_tokens": 2292,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2759
+      },
+      "seconds": 1.4275607499999978,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0497",
+            "score": 25.089572734667012
+          },
+          {
+            "doc_id": "D0252",
+            "score": 9.787439252667024
+          },
+          {
+            "doc_id": "D0263",
+            "score": 9.721077754012297
+          },
+          {
+            "doc_id": "D0061",
+            "score": 8.993227805657401
+          },
+          {
+            "doc_id": "D0057",
+            "score": 8.86868928770185
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0059\"}",
+      "usage": {
+        "prompt_tokens": 2441,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2883
+      },
+      "seconds": 1.1207920829999694,
+      "result": {
+        "ok": true,
+        "doc_id": "D0059",
+        "text": "The history of New Zealand dates back at least 700 years to when it was discovered and settled by Polynesians, who developed a distinct Māori culture centred on kinship links and land. The first European explorer to sight New Zealand was Dutch navigator Abel Tasman on 13 December 1642. The Dutch were also the first non-natives to explore and chart New Zealand's coastline. Captain James Cook, who reached New Zealand in October 1769 on the first of his three voyages, was the first European explorer to circumnavigate and map New Zealand. From the late 18th century, the country was regularly visited by explorers and other sailors, missionaries, traders and adventurers. In 1840 the Treaty of Waitangi was signed between the British Crown and various Māori chiefs, bringing New Zealand into the British Empire and giving Māori the same rights as British subjects. There was extensive British settlement throughout the rest of the century and into the early part of the next century. War and the imposition of a European economic and legal system led to most of New Zealand's land passing from Māori to Pākehā (European) ownership, and most Māori subsequently became impoverished.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0288\"}",
+      "usage": {
+        "prompt_tokens": 2737,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3268
+      },
+      "seconds": 1.3151999579999938,
+      "result": {
+        "ok": true,
+        "doc_id": "D0288",
+        "text": "There was also a strong sentimental link between the former British colony and the United Kingdom, with many seeing Britain as the ``mother country ''or`` Home''. The New Zealand Prime Minister of the time Michael Joseph Savage summed this up at the outbreak of war with a broadcast on 5 September (largely written by the Solicitor - General Henry Cornish) that became a popular cry in New Zealand during the war:",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Puritanism\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2881,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3434
+      },
+      "seconds": 1.3358555830000114,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 0,
+          "rounds": 6
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0497",
+    "D0059",
+    "D0288"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 3,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 20830,
+    "experiment_input_tokens": 25757,
+    "completion_tokens": 164,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 15.530169833000002,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Puritanism",
+  "compliant": true,
+  "identity": "45ac8e6b902fd7180db2778bd21b7ad65e5ef6c681b4b72d734a4a03e8aa795e",
+  "complete": true,
+  "qid": "4hop1__159467_725495_49925_267352",
+  "parent": "987424e07a30792fb87bd42acb8fdc35c76ea0346c27a05099fbb4b648f00b5b",
+  "sha256": "22d4bf836a827c15f4b7acf72ddd80d6b4a953252350715a593b8a671fe0a630"
+}

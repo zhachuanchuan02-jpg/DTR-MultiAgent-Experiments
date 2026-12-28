@@ -1,0 +1,435 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dukes of Hazzard Hazzard County Georgia\"}",
+      "usage": {
+        "prompt_tokens": 1336,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1598
+      },
+      "seconds": 1.3383029999999962,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0038",
+            "score": 26.06473946520935
+          },
+          {
+            "doc_id": "D0026",
+            "score": 22.16461549621194
+          },
+          {
+            "doc_id": "D0163",
+            "score": 7.331635101441952
+          },
+          {
+            "doc_id": "D0121",
+            "score": 7.258468879032179
+          },
+          {
+            "doc_id": "D0046",
+            "score": 5.8044007889574685
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlanta Fulton County Georgia counties bordering\"}",
+      "usage": {
+        "prompt_tokens": 1486,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1718
+      },
+      "seconds": 1.6601122499999974,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0163",
+            "score": 12.674890880882476
+          },
+          {
+            "doc_id": "D0008",
+            "score": 12.038585402331197
+          },
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0365",
+            "score": 9.505477492146165
+          },
+          {
+            "doc_id": "D0404",
+            "score": 8.817933352842278
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fulton County Georgia neighboring counties border\"}",
+      "usage": {
+        "prompt_tokens": 1632,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1841
+      },
+      "seconds": 1.1722857499999861,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 15.17702879850168
+          },
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0404",
+            "score": 8.817933352842278
+          },
+          {
+            "doc_id": "D0128",
+            "score": 7.34271247982008
+          },
+          {
+            "doc_id": "D0163",
+            "score": 7.331635101441952
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0163\"}",
+      "usage": {
+        "prompt_tokens": 1778,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1964
+      },
+      "seconds": 1.0897199999999998,
+      "result": {
+        "ok": true,
+        "doc_id": "D0163",
+        "text": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the smallest municipality by population is Edge Hill with 24 residents. The largest municipality by land area is Augusta, a consolidated city - county, which spans 302.47 sq mi (783.4 km), while Edge Hill and Santa Claus are tied for the smallest at 0.18 sq mi (0.47 km) each.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fulton County Georgia adjacent counties Cobb DeKalb Clayton\"}",
+      "usage": {
+        "prompt_tokens": 1923,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2116
+      },
+      "seconds": 1.6030254590000084,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0365",
+            "score": 9.505477492146165
+          },
+          {
+            "doc_id": "D0404",
+            "score": 8.817933352842278
+          },
+          {
+            "doc_id": "D0163",
+            "score": 7.331635101441952
+          },
+          {
+            "doc_id": "D0121",
+            "score": 7.258468879032179
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fulton County Georgia border counties list\"}",
+      "usage": {
+        "prompt_tokens": 2073,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2242
+      },
+      "seconds": 1.8673712920000014,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 15.17702879850168
+          },
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0404",
+            "score": 8.817933352842278
+          },
+          {
+            "doc_id": "D0163",
+            "score": 7.331635101441952
+          },
+          {
+            "doc_id": "D0121",
+            "score": 7.258468879032179
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fulton County Georgia counties border Cobb DeKalb Clayton Gwinnett\"}",
+      "usage": {
+        "prompt_tokens": 2219,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2362
+      },
+      "seconds": 1.5130804580000188,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 15.17702879850168
+          },
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0404",
+            "score": 8.817933352842278
+          },
+          {
+            "doc_id": "D0163",
+            "score": 7.331635101441952
+          },
+          {
+            "doc_id": "D0121",
+            "score": 7.258468879032179
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0365\"}",
+      "usage": {
+        "prompt_tokens": 2372,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2490
+      },
+      "seconds": 1.078669208000008,
+      "result": {
+        "ok": true,
+        "doc_id": "D0365",
+        "text": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms part of its southern border, and the River Danube its eastern border. It shares borders with the Hungarian counties Somogy, Tolna, and Bács-Kiskun. The capital of Baranya county is Pécs.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0285\"}",
+      "usage": {
+        "prompt_tokens": 2496,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2615
+      },
+      "seconds": 1.0617710830000249,
+      "result": {
+        "ok": true,
+        "doc_id": "D0285",
+        "text": "Kaunas County () is one of ten counties of Lithuania. It is in the centre of the country, and its capital is Kaunas. On 1 July 2010, the county administration was abolished .",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0404\"}",
+      "usage": {
+        "prompt_tokens": 2598,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2712
+      },
+      "seconds": 1.1620351660000097,
+      "result": {
+        "ok": true,
+        "doc_id": "D0404",
+        "text": "Pulaski High School is a public high school in Pulaski, Wisconsin, in Brown County, Wisconsin (school district also serves parts of Shawano, Outagamie and Oconto counties), that serves students in grades 9 through 12. Its mascot is the Red Raider.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0121\"}",
+      "usage": {
+        "prompt_tokens": 2718,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2830
+      },
+      "seconds": 1.557824917000005,
+      "result": {
+        "ok": true,
+        "doc_id": "D0121",
+        "text": "Tallahassee / ˌtæləˈhæsi / is the capital of the U.S. state of Florida. It is the county seat and only incorporated municipality in Leon County. Tallahassee became the capital of Florida, then the Florida Territory, in 1824. In 2016, the population was 190,894, making it the 7th - largest city in the U.S state of Florida, and the 126th - largest city in the United States. The population of the Tallahassee metropolitan area was 379,627 as of 2016. Tallahassee is the largest city in the Florida Panhandle region, and the main center for trade and agriculture in the Florida Big Bend and Southwest Georgia regions.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0008\"}",
+      "usage": {
+        "prompt_tokens": 2931,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3054
+      },
+      "seconds": 1.240014374999987,
+      "result": {
+        "ok": true,
+        "doc_id": "D0008",
+        "text": "The newest Major League Baseball (MLB) ballpark is SunTrust Park in Cumberland, Georgia, home of the Atlanta Braves, which opened for the 2017 season. Fenway Park in Boston, home of the Boston Red Sox, is the oldest, having opened in 1912.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Cobb, DeKalb, Clayton, Gwinnett, Douglas, Fayette, Coweta, Carroll, Forsyth, and Cherokee counties\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 3050,
+        "completion_tokens": 42,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3169
+      },
+      "seconds": 1.5655135000000087,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0163",
+    "D0365",
+    "D0285",
+    "D0404",
+    "D0121",
+    "D0008"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 28612,
+    "experiment_input_tokens": 30711,
+    "completion_tokens": 242,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 17.930583208,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Cobb, DeKalb, Clayton, Gwinnett, Douglas, Fayette, Coweta, Carroll, Forsyth, and Cherokee counties",
+  "compliant": true,
+  "identity": "7bdd6325126aa755fa4c74ec781f1e3a411adb720c0a51719982d680339dffba",
+  "complete": true,
+  "qid": "4hop1__71715_59747_211319_557671",
+  "parent": "9d67a3f1628e7d0b61444f14b29fa1cf4fad5dafaec87232eada1521688cf5e3",
+  "sha256": "fde9f582a73a6d4687bf88efdd7e463635d417a561f7e023ba2a13a3f25d511d"
+}

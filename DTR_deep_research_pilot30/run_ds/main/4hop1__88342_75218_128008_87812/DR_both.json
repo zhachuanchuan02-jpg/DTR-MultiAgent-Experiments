@@ -1,0 +1,495 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series MVP award series games\"}",
+      "usage": {
+        "prompt_tokens": 942,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1136
+      },
+      "seconds": 1.2874785000001339,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 24.915900937850054
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.50427405810793
+          },
+          {
+            "doc_id": "D0253",
+            "score": 17.92502092689452
+          },
+          {
+            "doc_id": "D0067",
+            "score": 16.918359159156655
+          },
+          {
+            "doc_id": "D0042",
+            "score": 13.242019928487698
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series MVP award series games most\"}",
+      "usage": {
+        "prompt_tokens": 1086,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1256
+      },
+      "seconds": 1.3032932500000243,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 24.915900937850054
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.50427405810793
+          },
+          {
+            "doc_id": "D0253",
+            "score": 17.92502092689452
+          },
+          {
+            "doc_id": "D0067",
+            "score": 16.918359159156655
+          },
+          {
+            "doc_id": "D0042",
+            "score": 13.242019928487698
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0247\"}",
+      "usage": {
+        "prompt_tokens": 1232,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1376
+      },
+      "seconds": 1.152731041999914,
+      "result": {
+        "ok": true,
+        "doc_id": "D0247",
+        "text": "Willie Mays World Series MVP Award George Springer, 2017 World Series MVP Given for Annual Most Valuable Player of the World Series Country United States Presented by Major League Baseball History First award 1955 Most recent George Springer, 2017 Houston Astros",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series MVP award series games most\"}",
+      "usage": {
+        "prompt_tokens": 1345,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1499
+      },
+      "seconds": 1.6093961669998862,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 24.915900937850054
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.50427405810793
+          },
+          {
+            "doc_id": "D0253",
+            "score": 17.92502092689452
+          },
+          {
+            "doc_id": "D0067",
+            "score": 16.918359159156655
+          },
+          {
+            "doc_id": "D0042",
+            "score": 13.242019928487698
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series MVP award series games most\"}",
+      "usage": {
+        "prompt_tokens": 1491,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1620
+      },
+      "seconds": 1.7221157500000572,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 24.915900937850054
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.50427405810793
+          },
+          {
+            "doc_id": "D0253",
+            "score": 17.92502092689452
+          },
+          {
+            "doc_id": "D0067",
+            "score": 16.918359159156655
+          },
+          {
+            "doc_id": "D0042",
+            "score": 13.242019928487698
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series MVP award most games series\"}",
+      "usage": {
+        "prompt_tokens": 1637,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1741
+      },
+      "seconds": 1.3823512920000667,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 24.915900937850054
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.50427405810793
+          },
+          {
+            "doc_id": "D0253",
+            "score": 17.92502092689452
+          },
+          {
+            "doc_id": "D0067",
+            "score": 16.918359159156655
+          },
+          {
+            "doc_id": "D0042",
+            "score": 13.242019928487698
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series MVP award series games most\"}",
+      "usage": {
+        "prompt_tokens": 1783,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1862
+      },
+      "seconds": 1.4477295829999548,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 24.915900937850054
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.50427405810793
+          },
+          {
+            "doc_id": "D0253",
+            "score": 17.92502092689452
+          },
+          {
+            "doc_id": "D0067",
+            "score": 16.918359159156655
+          },
+          {
+            "doc_id": "D0042",
+            "score": 13.242019928487698
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 0,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0110\"}",
+      "usage": {
+        "prompt_tokens": 1929,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1982
+      },
+      "seconds": 1.289304291999997,
+      "result": {
+        "ok": true,
+        "doc_id": "D0110",
+        "text": "The Dodgers as a franchise have won six World Series titles and 21 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 17 Rookie of the Year Award winners, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0253\"}",
+      "usage": {
+        "prompt_tokens": 2087,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2152
+      },
+      "seconds": 1.4409605000000738,
+      "result": {
+        "ok": true,
+        "doc_id": "D0253",
+        "text": "The Dodgers as a franchise have won six World Series titles and 22 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 18 Rookie of the Year Award winners, twice as many as the next closest team, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0067\"}",
+      "usage": {
+        "prompt_tokens": 2254,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2334
+      },
+      "seconds": 1.7118232920001901,
+      "result": {
+        "ok": true,
+        "doc_id": "D0067",
+        "text": "Robinson had an exceptional 10 - year MLB career. He was the recipient of the inaugural MLB Rookie of the Year Award in 1947, was an All - Star for six consecutive seasons from 1949 through 1954, and won the National League Most Valuable Player Award in 1949 -- the first black player so honored. Robinson played in six World Series and contributed to the Dodgers' 1955 World Series championship.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0042\"}",
+      "usage": {
+        "prompt_tokens": 2404,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2494
+      },
+      "seconds": 1.0225506250001217,
+      "result": {
+        "ok": true,
+        "doc_id": "D0042",
+        "text": "Roberto Clemente Clemente in the U.S. Marine Corps Reserve, 1958 Right fielder Born: (1934 - 08 - 18) August 18, 1934 Barrio San Antón, Carolina, Puerto Rico Died: December 31, 1972 (1972 - 12 - 31) (aged 38) San Juan, Puerto Rico Batted: Right Threw: Right MLB debut April 17, 1955, for the Pittsburgh Pirates Last MLB appearance October 3, 1972, for the Pittsburgh Pirates MLB statistics Batting average. 317 Hits 3,000 Home runs 240 Runs batted in 1,305 Teams Pittsburgh Pirates (1955 -- 1972) Career highlights and awards 15 × All - Star (1960 -- 1967, 1969 -- 1972) 2 × World Series champion (1960, 1971) NL MVP (1966) World Series MVP (1971) 12 × Gold Glove Award (1961 -- 1972) 4 × NL batting champion (1961, 1964, 1965, 1967) Pittsburgh Pirates # 21 retired Member of the National Baseball Hall of Fame Induction 1973 Vote 92.7% (first ballot)",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The World Series MVP is awarded after the World Series; the team with the most games in a World Series played 7 games. The league is MLB, whose opening day is typically late March/early April (e.g., 2017 Opening Day was April 2, 2017).\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2735,
+        "completion_tokens": 72,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2785
+      },
+      "seconds": 2.1756381669999882,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0281\"}",
+      "usage": {
+        "prompt_tokens": 2862,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2921
+      },
+      "seconds": 1.3704629579999619,
+      "result": {
+        "ok": true,
+        "doc_id": "D0281",
+        "text": "Lacrosse was a demonstration sport at the 1932 Summer Olympics in Los Angeles. Teams from Canada and the United States played three games, with the team from the United States winning the series 2 games to 1. Games were played in the new Los Angeles Memorial Coliseum in front of large crowds.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The World Series MVP is awarded after the World Series, and the team with the most games in a World Series plays 7 games. That league is MLB, whose opening day is typically late March or early April (e.g., 2017 Opening Day was April 2, 2017).\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2986,
+        "completion_tokens": 73,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3052
+      },
+      "seconds": 1.475836000000072,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The World Series MVP is awarded after the World Series; the team with the most games in a World Series plays 7 games. That league is MLB, whose opening day is typically late March or early April (e.g., 2017 Opening Day was April 2, 2017).\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 3114,
+        "completion_tokens": 72,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3191
+      },
+      "seconds": 1.5957577500000752,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The World Series MVP is awarded after the World Series; the team with the most games in a World Series plays 7 games. That league is MLB, whose opening day is typically late March or early April (e.g., 2017 Opening Day was April 2, 2017).\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 3241,
+        "completion_tokens": 72,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3328
+      },
+      "seconds": 1.2041465419999895,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0247",
+    "D0110",
+    "D0253",
+    "D0067",
+    "D0042",
+    "D0281"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 0,
+    "new_read": false,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 33128,
+    "experiment_input_tokens": 34729,
+    "completion_tokens": 474,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 23.22196033399996,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "c579882faa84d196076a93449c1b9924bd9f45f9ebc7350075ea224a5383717f",
+  "complete": true,
+  "qid": "4hop1__88342_75218_128008_87812",
+  "parent": "bb35709038e9458a823bbc4505863afe923358713cef1c87794312aa6bca0ee3",
+  "sha256": "1f6fed708712d7cac45beec03bc84d0c16e80a077d570b07a52869a22d17c54e"
+}

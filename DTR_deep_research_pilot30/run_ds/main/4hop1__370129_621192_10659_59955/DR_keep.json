@@ -1,0 +1,393 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Poland Hungary Lithuania between\"}",
+      "usage": {
+        "prompt_tokens": 2503,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2675
+      },
+      "seconds": 2.205613458000016,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0230",
+            "score": 12.343160618336809
+          },
+          {
+            "doc_id": "D0053",
+            "score": 9.691181715105861
+          },
+          {
+            "doc_id": "D0231",
+            "score": 9.59702235030532
+          },
+          {
+            "doc_id": "D0354",
+            "score": 9.541883578572993
+          },
+          {
+            "doc_id": "D0240",
+            "score": 7.861661449051854
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Poland Hungary Lithuania between\"}",
+      "usage": {
+        "prompt_tokens": 2646,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2792
+      },
+      "seconds": 1.5129812079999283,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0230",
+            "score": 12.343160618336809
+          },
+          {
+            "doc_id": "D0053",
+            "score": 9.691181715105861
+          },
+          {
+            "doc_id": "D0231",
+            "score": 9.59702235030532
+          },
+          {
+            "doc_id": "D0354",
+            "score": 9.541883578572993
+          },
+          {
+            "doc_id": "D0240",
+            "score": 7.861661449051854
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0230\"}",
+      "usage": {
+        "prompt_tokens": 2790,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2910
+      },
+      "seconds": 1.26249608299986,
+      "result": {
+        "ok": true,
+        "doc_id": "D0230",
+        "text": "Szelment is a settlement in the administrative district of Gmina Szypliszki, within Suwałki County, Podlaskie Voivodeship, in north-eastern Poland, close to the border with Lithuania. Szelment is located 15 km north of Suwałki. It is also home to a 1000m cable car line, the second-longest in Poland. It is located 6.0 km from the nearest city in Lithuania, Salaperaugis.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0053\"}",
+      "usage": {
+        "prompt_tokens": 2954,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3064
+      },
+      "seconds": 1.4479730420000578,
+      "result": {
+        "ok": true,
+        "doc_id": "D0053",
+        "text": "Kaliningrad (Russian: Калининград, IPA: (kəljɪnjɪnˈɡrat); former German name: Königsberg; Yiddish: קעניגסבערג, Kenigsberg; Russian: Кёнигсберг, tr. Kyonigsberg; Old Prussian: Twangste, Kunnegsgarbs, Knigsberg) is the administrative center of Kaliningrad Oblast, a Russian exclave between Poland and Lithuania on the Baltic Sea.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0231\"}",
+      "usage": {
+        "prompt_tokens": 3120,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3205
+      },
+      "seconds": 1.4251817500000925,
+      "result": {
+        "ok": true,
+        "doc_id": "D0231",
+        "text": "After the end of World War I, Renault FTs were exported to many countries (Belgium, Brazil, Czechoslovakia, Estonia, Finland, Iran, Japan, Lithuania, the Netherlands, Poland, Romania, Spain, Switzerland, Turkey, and Yugoslavia). Renault FT tanks were used by most nations having armoured forces, generally as their prominent tank type.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0354\"}",
+      "usage": {
+        "prompt_tokens": 3250,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3348
+      },
+      "seconds": 1.1232426669998858,
+      "result": {
+        "ok": true,
+        "doc_id": "D0354",
+        "text": "A 2006 study found Ashkenazi Jews to be a clear, homogeneous genetic subgroup. Strikingly, regardless of the place of origin, Ashkenazi Jews can be grouped in the same genetic cohort – that is, regardless of whether an Ashkenazi Jew's ancestors came from Poland, Russia, Hungary, Lithuania, or any other place with a historical Jewish population, they belong to the same ethnic group. The research demonstrates the endogamy of the Jewish population in Europe and lends further credence to the idea of Ashkenazi Jews as an ethnic group. Moreover, though intermarriage among Jews of Ashkenazi descent has become increasingly common, many Haredi Jews, particularly members of Hasidic or Hareidi sects, continue to marry exclusively fellow Ashkenazi Jews. This trend keeps Ashkenazi genes prevalent and also helps researchers further study the genes of Ashkenazi Jews with relative ease. It is noteworthy that these Haredi Jews often have extremely large families.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Kaliningrad exclave Poland Lithuania border\"}",
+      "usage": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3670
+      },
+      "seconds": 1.554817666999952,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0053",
+            "score": 26.08129668115343
+          },
+          {
+            "doc_id": "D0230",
+            "score": 15.76867921771529
+          },
+          {
+            "doc_id": "D0231",
+            "score": 9.59702235030532
+          },
+          {
+            "doc_id": "D0293",
+            "score": 8.690570310347978
+          },
+          {
+            "doc_id": "D0434",
+            "score": 7.701671654027718
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0293\"}",
+      "usage": {
+        "prompt_tokens": 3657,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3790
+      },
+      "seconds": 1.3484172500000113,
+      "result": {
+        "ok": true,
+        "doc_id": "D0293",
+        "text": "Gmina Włodawa is a rural gmina (administrative district) in Włodawa County, Lublin Voivodeship, in eastern Poland, on the border with Belarus and Ukraine. Its seat is the town of Włodawa, although the town is not part of the territory of the gmina.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Kaliningrad Oblast Russia exclave Poland Lithuania\"}",
+      "usage": {
+        "prompt_tokens": 3781,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3908
+      },
+      "seconds": 1.8880245830000604,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0053",
+            "score": 31.54910141651644
+          },
+          {
+            "doc_id": "D0237",
+            "score": 13.244750404184757
+          },
+          {
+            "doc_id": "D0230",
+            "score": 12.343160618336809
+          },
+          {
+            "doc_id": "D0343",
+            "score": 11.90106375866925
+          },
+          {
+            "doc_id": "D0403",
+            "score": 11.719089223346398
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0237\"}",
+      "usage": {
+        "prompt_tokens": 3929,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4032
+      },
+      "seconds": 1.5544509579999612,
+      "result": {
+        "ok": true,
+        "doc_id": "D0237",
+        "text": "Chelyabinsk () is a city and the administrative center of Chelyabinsk Oblast, Russia, located in the northeast of the oblast, south of Yekaterinburg, just to the east of the Ural Mountains, on the Miass River, on the border of Europe and Asia. Population:",
+        "remaining": {
+          "search": 2,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Kaliningrad exclave between Poland Lithuania\"}",
+      "usage": {
+        "prompt_tokens": 4052,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4152
+      },
+      "seconds": 1.561453833999849,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0053",
+            "score": 26.08129668115343
+          },
+          {
+            "doc_id": "D0230",
+            "score": 12.343160618336809
+          },
+          {
+            "doc_id": "D0231",
+            "score": 9.59702235030532
+          },
+          {
+            "doc_id": "D0363",
+            "score": 7.544546877933299
+          },
+          {
+            "doc_id": "D0494",
+            "score": 6.357964406557652
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 1,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Kaliningrad Oblast (Russia)\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 4199,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4273
+      },
+      "seconds": 1.1602629169999545,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 4
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0230",
+    "D0053",
+    "D0231",
+    "D0354",
+    "D0293",
+    "D0237"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 40391,
+    "experiment_input_tokens": 41819,
+    "completion_tokens": 190,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 18.064622166999925,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Kaliningrad Oblast (Russia)",
+  "compliant": true,
+  "identity": "23a05c785f13edd38eeb363db17c3565b00d0a3ceb0893229dd8c2f12e009fd0",
+  "complete": true,
+  "qid": "4hop1__370129_621192_10659_59955",
+  "parent": "e1d66a32a17522f49e5a12c3c60179d04a97363107912215875d3308c8dddd9b",
+  "sha256": "43001deaff69b239fc15a1ec74aebfd399fdbb03e8ce15e0d9b372e8d25c1ac7"
+}

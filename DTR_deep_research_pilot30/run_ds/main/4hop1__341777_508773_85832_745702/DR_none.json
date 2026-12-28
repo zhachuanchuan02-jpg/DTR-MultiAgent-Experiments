@@ -1,0 +1,455 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Italian navigator sailed for England explored eastern coast\"}",
+      "usage": {
+        "prompt_tokens": 271,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 316
+      },
+      "seconds": 1.3615596250000408,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0413",
+            "score": 16.764429093531987
+          },
+          {
+            "doc_id": "D0318",
+            "score": 14.763159723508803
+          },
+          {
+            "doc_id": "D0380",
+            "score": 12.510628115585877
+          },
+          {
+            "doc_id": "D0480",
+            "score": 11.833941220652214
+          },
+          {
+            "doc_id": "D0344",
+            "score": 11.742150584016915
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Italian navigator sailed for England explored eastern coast\"}",
+      "usage": {
+        "prompt_tokens": 418,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 442
+      },
+      "seconds": 1.2554042909999907,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0413",
+            "score": 16.764429093531987
+          },
+          {
+            "doc_id": "D0318",
+            "score": 14.763159723508803
+          },
+          {
+            "doc_id": "D0380",
+            "score": 12.510628115585877
+          },
+          {
+            "doc_id": "D0480",
+            "score": 11.833941220652214
+          },
+          {
+            "doc_id": "D0344",
+            "score": 11.742150584016915
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0413\"}",
+      "usage": {
+        "prompt_tokens": 566,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 569
+      },
+      "seconds": 1.0586289589999751,
+      "result": {
+        "ok": true,
+        "doc_id": "D0413",
+        "text": "Portugal spearheaded European exploration of the world and the Age of Discovery. Prince Henry the Navigator, son of King João I, became the main sponsor and patron of this endeavour. During this period, Portugal explored the Atlantic Ocean, discovering several Atlantic archipelagos like the Azores, Madeira, and Cape Verde, explored the African coast, colonized selected areas of Africa, discovered an eastern route to India via the Cape of Good Hope, discovered Brazil, explored the Indian Ocean, established trading routes throughout most of southern Asia, and sent the first direct European maritime trade and diplomatic missions to China and Japan.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eduardo Cuervo birthplace\"}",
+      "usage": {
+        "prompt_tokens": 748,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 804
+      },
+      "seconds": 1.1949654999999666,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0264",
+            "score": 15.45090334592546
+          },
+          {
+            "doc_id": "D0166",
+            "score": 5.741329639929991
+          },
+          {
+            "doc_id": "D0516",
+            "score": 5.132046176912318
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0002",
+            "score": 0.0
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0264\"}",
+      "usage": {
+        "prompt_tokens": 886,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 911
+      },
+      "seconds": 1.0400172499998916,
+      "result": {
+        "ok": true,
+        "doc_id": "D0264",
+        "text": "Eduardo Cuervo (born August 2, 1977 in Guadalajara, Jalisco) is a Mexican actor. Best known for his participation in various telenovelas produced by Televisa, such as Abrázame muy fuerte, Amigas y Rivales, and Mujer de Madera.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"John Cabot son Sebastian Cabot\"}",
+      "usage": {
+        "prompt_tokens": 1016,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1024
+      },
+      "seconds": 1.419820750000099,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0160",
+            "score": 35.743086536996174
+          },
+          {
+            "doc_id": "D0318",
+            "score": 18.294087783717874
+          },
+          {
+            "doc_id": "D0266",
+            "score": 17.67799297532435
+          },
+          {
+            "doc_id": "D0380",
+            "score": 13.072931430973325
+          },
+          {
+            "doc_id": "D0001",
+            "score": 11.163403626924016
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0160\"}",
+      "usage": {
+        "prompt_tokens": 1162,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1142
+      },
+      "seconds": 1.1323664169999574,
+      "result": {
+        "ok": true,
+        "doc_id": "D0160",
+        "text": "Sebastian Cabot (Italian and , ; , \"Gaboto\" or \"Cabot\"; 1474 – December 1557) was an Italian explorer, likely born in the Venetian Republic. He was the son of Italian explorer John Cabot (Giovanni Caboto) and his Venetian wife Mattea.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Sebastian Cabot\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1288,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1257
+      },
+      "seconds": 1.4857708329999468,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cabot explored eastern coast North America Newfoundland\"}",
+      "usage": {
+        "prompt_tokens": 1361,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1330
+      },
+      "seconds": 1.2329368329999397,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0318",
+            "score": 23.064502741162755
+          },
+          {
+            "doc_id": "D0266",
+            "score": 19.96887087944727
+          },
+          {
+            "doc_id": "D0189",
+            "score": 18.04560630294765
+          },
+          {
+            "doc_id": "D0380",
+            "score": 15.800468790793829
+          },
+          {
+            "doc_id": "D0413",
+            "score": 12.853821836523576
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0318\"}",
+      "usage": {
+        "prompt_tokens": 1508,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1455
+      },
+      "seconds": 1.5821286659999032,
+      "result": {
+        "ok": true,
+        "doc_id": "D0318",
+        "text": "John Cabot (Italian: Giovanni Caboto; c. 1450 -- c. 1500) was a Venetian navigator and explorer whose 1497 discovery of the coast of North America under the commission of Henry VII of England was the first European exploration of coastal North America since the Norse visits to Vinland in the eleventh century. To mark the celebration of the 500th anniversary of Cabot's expedition, both the Canadian and British governments elected Cape Bonavista, Newfoundland, as representing Cabot's first landing site. However, alternative locations have also been proposed.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Newfoundland birthplace Guadalajara Mexico continent\"}",
+      "usage": {
+        "prompt_tokens": 1685,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1663
+      },
+      "seconds": 1.4997582089999923,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0535",
+            "score": 11.742009199420721
+          },
+          {
+            "doc_id": "D0139",
+            "score": 8.787418977703238
+          },
+          {
+            "doc_id": "D0084",
+            "score": 6.688259552566987
+          },
+          {
+            "doc_id": "D0264",
+            "score": 6.618534391144329
+          },
+          {
+            "doc_id": "D0107",
+            "score": 5.929047464383995
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0266\"}",
+      "usage": {
+        "prompt_tokens": 1833,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1787
+      },
+      "seconds": 1.4467876669999669,
+      "result": {
+        "ok": true,
+        "doc_id": "D0266",
+        "text": "The foundations of the British Empire were laid when England and Scotland were separate kingdoms. In 1496 King Henry VII of England, following the successes of Spain and Portugal in overseas exploration, commissioned John Cabot to lead a voyage to discover a route to Asia via the North Atlantic. Cabot sailed in 1497, five years after the European discovery of America, and although he successfully made landfall on the coast of Newfoundland (mistakenly believing, like Christopher Columbus, that he had reached Asia), there was no attempt to found a colony. Cabot led another voyage to the Americas the following year but nothing was heard of his ships again.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0380\"}",
+      "usage": {
+        "prompt_tokens": 2023,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2023
+      },
+      "seconds": 1.3361931250000225,
+      "result": {
+        "ok": true,
+        "doc_id": "D0380",
+        "text": "Italian navigator and explorer Giovanni Caboto (known in English as John Cabot) is credited with the discovery of continental North America on June 24, 1497, under the commission of Henry VII of England. Though the exact location of his discovery remains disputed, the Canadian and United Kingdom governments' official position is that he landed on the island of Newfoundland. The English presence through Giovanni Caboto was signaled in Juan de la Cosa's map of 1500.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Sebastian Cabot\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2178,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2204
+      },
+      "seconds": 1.311922791000029,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 2
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0413",
+    "D0264",
+    "D0160",
+    "D0318",
+    "D0266",
+    "D0380"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 16943,
+    "experiment_input_tokens": 16927,
+    "completion_tokens": 229,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 18.378596291999997,
+  "status": "submitted",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "Sebastian Cabot",
+  "compliant": false,
+  "identity": "bc589cb12729862abe675135cc8b604bf14aeadac126f1eae6e69347c3b86646",
+  "complete": true,
+  "qid": "4hop1__341777_508773_85832_745702",
+  "parent": "958dec699a56b86c03e7dbd4fb7b4dbe8a882556ac856874545de06284dfcfac",
+  "sha256": "46751539ce3feb2f8a441ea42f390d95ce63d8b043af652e2f6d5ccd7fd123df"
+}

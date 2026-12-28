@@ -1,0 +1,157 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"challenged Roman Catholic Church led Protestant Reformation theology\"}",
+      "usage": {
+        "prompt_tokens": 16654,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1840
+      },
+      "seconds": 17.90385133299992,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0252",
+            "score": 27.6770452839174
+          },
+          {
+            "doc_id": "D0497",
+            "score": 24.291597918107424
+          },
+          {
+            "doc_id": "D0455",
+            "score": 22.46688587353237
+          },
+          {
+            "doc_id": "D0263",
+            "score": 20.67642554925001
+          },
+          {
+            "doc_id": "D0239",
+            "score": 16.579900936048354
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Roman Catholic Church challenged Protestant churches Martin Luther movement\"}",
+      "usage": {
+        "prompt_tokens": 16796,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1968
+      },
+      "seconds": 17.138171332999946,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0252",
+            "score": 26.662078857771462
+          },
+          {
+            "doc_id": "D0239",
+            "score": 22.023950494760857
+          },
+          {
+            "doc_id": "D0455",
+            "score": 21.732796366889946
+          },
+          {
+            "doc_id": "D0197",
+            "score": 19.614686497889487
+          },
+          {
+            "doc_id": "D0490",
+            "score": 19.09444686138653
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0497\"}",
+      "usage": {
+        "prompt_tokens": 16938,
+        "completion_tokens": 34,
+        "reasoning_tokens": 15,
+        "experiment_input_tokens": 2099
+      },
+      "seconds": 17.509620541999993,
+      "result": {
+        "ok": true,
+        "doc_id": "D0497",
+        "text": "During the Protestant Reformation, the Church of England (Anglicans) separated from the Roman Catholic Church. There were some Christians who were not content with the achievements of the mainstream Protestant Reformation. There also were Christians who were disappointed that the Church of England had not made corrections of what some considered to be errors and abuses. Of those most critical of the Church's direction, some chose to stay and try to make constructive changes from within the Anglican Church. They became known as \"Puritans\" and are described by Gourley as cousins of the English Separatists. Others decided they must leave the Church because of their dissatisfaction and became known as the Separatists.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The Protestant Reformation\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 17125,
+        "completion_tokens": 39,
+        "reasoning_tokens": 17,
+        "experiment_input_tokens": 2354
+      },
+      "seconds": 17.09671570799992,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 12
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0497"
+  ],
+  "counts": {
+    "search": 2,
+    "read_doc": 1,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 67513,
+    "experiment_input_tokens": 8261,
+    "completion_tokens": 116,
+    "reasoning_tokens": 32
+  },
+  "elapsed": 69.65120308400014,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "The Protestant Reformation",
+  "compliant": true,
+  "identity": "999842037486e8b099ddf01fe7955ea74927c2715f936478e9605cb9a4f901f5",
+  "complete": true,
+  "qid": "4hop1__159467_725495_49925_267352",
+  "parent": "eec161fc4f4b5ca127c6b390d7fa90cb77ecf92046ab4794d309515b2ee5a9b7",
+  "sha256": "af3e2a45b2ea5f39143fd7fb13f0d04ead14cff4ad662c4b3f8238f1aaa797bd"
+}

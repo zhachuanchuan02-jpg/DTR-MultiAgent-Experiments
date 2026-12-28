@@ -1,0 +1,157 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sebastian Cabot Mattea Venetian explorer son\"}",
+      "usage": {
+        "prompt_tokens": 16420,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1470
+      },
+      "seconds": 10.667636582999876,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0160",
+            "score": 46.56172240934819
+          },
+          {
+            "doc_id": "D0318",
+            "score": 16.659841274360687
+          },
+          {
+            "doc_id": "D0380",
+            "score": 9.197738379064765
+          },
+          {
+            "doc_id": "D0001",
+            "score": 8.859721857940917
+          },
+          {
+            "doc_id": "D0266",
+            "score": 7.439436631440699
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cabot Gaboto son John explorer\"}",
+      "usage": {
+        "prompt_tokens": 16565,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1591
+      },
+      "seconds": 15.580164749999767,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0160",
+            "score": 33.71463079744456
+          },
+          {
+            "doc_id": "D0318",
+            "score": 14.572830917102468
+          },
+          {
+            "doc_id": "D0380",
+            "score": 12.379895172054098
+          },
+          {
+            "doc_id": "D0266",
+            "score": 10.238556343883651
+          },
+          {
+            "doc_id": "D0360",
+            "score": 7.10347596761561
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0160\"}",
+      "usage": {
+        "prompt_tokens": 16705,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1708
+      },
+      "seconds": 12.05265020800016,
+      "result": {
+        "ok": true,
+        "doc_id": "D0160",
+        "text": "Sebastian Cabot (Italian and , ; , \"Gaboto\" or \"Cabot\"; 1474 – December 1557) was an Italian explorer, likely born in the Venetian Republic. He was the son of Italian explorer John Cabot (Giovanni Caboto) and his Venetian wife Mattea.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Sebastian Cabot\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16821,
+        "completion_tokens": 43,
+        "reasoning_tokens": 21,
+        "experiment_input_tokens": 1824
+      },
+      "seconds": 13.267046916000254,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 12
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0160"
+  ],
+  "counts": {
+    "search": 2,
+    "read_doc": 1,
+    "followups": 2,
+    "new_read": false,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 66511,
+    "experiment_input_tokens": 6593,
+    "completion_tokens": 100,
+    "reasoning_tokens": 21
+  },
+  "elapsed": 51.57083770899999,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Sebastian Cabot",
+  "compliant": true,
+  "identity": "c4c74abea5b2527291a7b1598f511a8149f06bb977a867b7bc0593e0b7a83c08",
+  "complete": true,
+  "qid": "4hop1__341777_508773_85832_745702",
+  "parent": "868a683e0c48c3ac6c8652879db73be93de5fa58ae6b76ed05bfa902114f2994",
+  "sha256": "1d87b2bae662d1125e3c70cb64c826edc32d31b0ee053e17de939da923cda61e"
+}

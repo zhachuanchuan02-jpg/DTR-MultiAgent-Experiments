@@ -1,0 +1,137 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Duyfken Janszoon Pennefather River Cape York Queensland Weipa\"}",
+      "usage": {
+        "prompt_tokens": 1871,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1801
+      },
+      "seconds": 1.6998125420000179,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0123",
+            "score": 37.87899287787812
+          },
+          {
+            "doc_id": "D0116",
+            "score": 8.340383855180795
+          },
+          {
+            "doc_id": "D0366",
+            "score": 7.930100881215749
+          },
+          {
+            "doc_id": "D0220",
+            "score": 7.564904726964546
+          },
+          {
+            "doc_id": "D0314",
+            "score": 7.096951280331389
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0116\"}",
+      "usage": {
+        "prompt_tokens": 2025,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1926
+      },
+      "seconds": 1.3056404579999707,
+      "result": {
+        "ok": true,
+        "doc_id": "D0116",
+        "text": "The Mamaroneck River is a freshwater stream located in Southern Westchester County, New York. The river forms in White Plains and Harrison and flows south through Mamaroneck Town and Village, where it empties into Mamaroneck Harbor and Long Island Sound. The name of the river comes from a local native American word meaning, \"where the fresh water meets the salt water.\" The river flows into Long Island Sound.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0366\"}",
+      "usage": {
+        "prompt_tokens": 2173,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2092
+      },
+      "seconds": 1.521364833000007,
+      "result": {
+        "ok": true,
+        "doc_id": "D0366",
+        "text": "The choice of whether to use daylight saving time (DST) in Australia is a matter for the individual states and territories. However, during World War I and World War II all states and territories had daylight saving. In 1968 Tasmania became the first state since the war to practise daylight saving. In 1971, New South Wales, Victoria, Queensland, South Australia, and the Australian Capital Territory followed Tasmania by observing daylight saving. Western Australia and the Northern Territory did not. Queensland abandoned daylight saving time in 1972. Queensland and Western Australia have observed daylight saving over the past 40 years from time to time on trial bases.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1606\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2361,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2332
+      },
+      "seconds": 1.5755725000001348,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 5,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 12
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0116",
+    "D0366"
+  ],
+  "counts": {
+    "search": 1,
+    "read_doc": 2,
+    "followups": 1,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 8430,
+    "experiment_input_tokens": 8151,
+    "completion_tokens": 70,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 6.107659333000129,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "1606",
+  "compliant": true,
+  "identity": "9c018d0f1d641e75a054d0d4956e024a2db490095851059899604658e1dcc5a5",
+  "complete": true,
+  "qid": "4hop1__58323_375563_161848_84681",
+  "parent": "a91c4e084db9ee102ba7b27194020c0dc67208df958b72b843c41473e1d5320f",
+  "sha256": "8acb9dc557d030f6e916ed53a10d7906c6d2dda3b37b1f997e2c1ec3ac761db8"
+}

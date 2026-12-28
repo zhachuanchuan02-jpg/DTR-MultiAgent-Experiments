@@ -1,0 +1,287 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"championship series MVP award\"}",
+      "usage": {
+        "prompt_tokens": 15265,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 321
+      },
+      "seconds": 15.246785958000146,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 15.921893753309961
+          },
+          {
+            "doc_id": "D0542",
+            "score": 14.23155650321021
+          },
+          {
+            "doc_id": "D0067",
+            "score": 13.792384978411881
+          },
+          {
+            "doc_id": "D0110",
+            "score": 13.442238932570095
+          },
+          {
+            "doc_id": "D0253",
+            "score": 13.063982747583996
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0247\"}",
+      "usage": {
+        "prompt_tokens": 15404,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 439
+      },
+      "seconds": 19.866047708000224,
+      "result": {
+        "ok": true,
+        "doc_id": "D0247",
+        "text": "Willie Mays World Series MVP Award George Springer, 2017 World Series MVP Given for Annual Most Valuable Player of the World Series Country United States Presented by Major League Baseball History First award 1955 Most recent George Springer, 2017 Houston Astros",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series most wins team\"}",
+      "usage": {
+        "prompt_tokens": 15511,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 562
+      },
+      "seconds": 15.726618791999954,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 8.994007184540092
+          },
+          {
+            "doc_id": "D0253",
+            "score": 8.7356834727725
+          },
+          {
+            "doc_id": "D0110",
+            "score": 7.882536267756951
+          },
+          {
+            "doc_id": "D0428",
+            "score": 7.764119011993157
+          },
+          {
+            "doc_id": "D0067",
+            "score": 7.649118499244114
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0253\"}",
+      "usage": {
+        "prompt_tokens": 15647,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 677
+      },
+      "seconds": 15.204190041999937,
+      "result": {
+        "ok": true,
+        "doc_id": "D0253",
+        "text": "The Dodgers as a franchise have won six World Series titles and 22 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 18 Rookie of the Year Award winners, twice as many as the next closest team, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Major League Baseball most hits career World Series titles Yankees\"}",
+      "usage": {
+        "prompt_tokens": 15806,
+        "completion_tokens": 38,
+        "reasoning_tokens": 14,
+        "experiment_input_tokens": 859
+      },
+      "seconds": 22.621643166000013,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0315",
+            "score": 22.186068569404725
+          },
+          {
+            "doc_id": "D0065",
+            "score": 19.17134639443846
+          },
+          {
+            "doc_id": "D0247",
+            "score": 18.637835423696586
+          },
+          {
+            "doc_id": "D0138",
+            "score": 18.445726877126482
+          },
+          {
+            "doc_id": "D0550",
+            "score": 16.31907379751925
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0315\"}",
+      "usage": {
+        "prompt_tokens": 15953,
+        "completion_tokens": 33,
+        "reasoning_tokens": 14,
+        "experiment_input_tokens": 988
+      },
+      "seconds": 31.639787083999863,
+      "result": {
+        "ok": true,
+        "doc_id": "D0315",
+        "text": "Ichiro Suzuki / ˈiːtʃɪroʊ suːˈzuːki / (鈴木一朗, Suzuki Ichirō, born October 22, 1973), often referred to mononymously as Ichiro (イチロー, Ichirō), is a Japanese professional baseball outfielder. With 27 seasons combined in top - level professional leagues, he spent the bulk of his career with two teams: nine seasons with the Orix Blue Wave of Nippon Professional Baseball (NPB) in Japan, where he began his career, and 12 with the Seattle Mariners of Major League Baseball (MLB) in the United States. After playing for the Mariners, he played two and a half seasons in MLB with the New York Yankees before signing with the Miami Marlins. Ichiro played three seasons with the Marlins before returning to the Mariners in 2018. Ichiro established a number of batting records, including MLB's single - season record for hits with 262. He achieved 10 consecutive 200 - hit seasons, the longest streak by any player in history. Between his major league career in both Japan and the United States, Ichiro has the most hits by any player in top - tier professional leagues. He also has recorded the most hits of all Japanese born players in MLB history.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"MLB all time hits leaders Pete Rose Ty Cobb American League\"}",
+      "usage": {
+        "prompt_tokens": 16279,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1361
+      },
+      "seconds": 20.70839312499993,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0065",
+            "score": 39.05393240623748
+          },
+          {
+            "doc_id": "D0394",
+            "score": 14.206606294966512
+          },
+          {
+            "doc_id": "D0315",
+            "score": 12.579799926817284
+          },
+          {
+            "doc_id": "D0282",
+            "score": 10.910444831731068
+          },
+          {
+            "doc_id": "D0148",
+            "score": 10.614934405813967
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0065\"}",
+      "usage": {
+        "prompt_tokens": 16426,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1487
+      },
+      "seconds": 27.843843249999964,
+      "result": {
+        "ok": true,
+        "doc_id": "D0065",
+        "text": "Pete Rose holds the Major League record for most career hits, with 4,256. Rose and Ty Cobb are the only players with 4,000 career hits. George Davis was the first switch hitter to collect 2,000 hits, doing so during the 1902 season. Ichiro Suzuki is the current active leader.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0247",
+    "D0253",
+    "D0315",
+    "D0065"
+  ],
+  "counts": {
+    "search": 4,
+    "read_doc": 4,
+    "followups": 3,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 126291,
+    "experiment_input_tokens": 8308,
+    "completion_tokens": 180,
+    "reasoning_tokens": 28
+  },
+  "elapsed": 180.01907766700015,
+  "status": "timeout",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "7f5f3ce019ccb183f4ea32dd0cf46832a19e9d34f55d700b2ad6647c88573b5c",
+  "complete": true,
+  "qid": "4hop1__88342_49853_128008_80286",
+  "parent": "8f1b700cb305a4ad935ba135c386af289dee5cfecf50af3319dd3cd99da13826",
+  "sha256": "669bd81b16afc94d3b5a5de80e37727dbd31957befcda405dc96420e3aef94e4"
+}

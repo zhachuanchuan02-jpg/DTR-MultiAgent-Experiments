@@ -1,0 +1,307 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lots More Blues, Rags and Hollers performer\"}",
+      "usage": {
+        "prompt_tokens": 267,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 306
+      },
+      "seconds": 1.7039351250000436,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0405",
+            "score": 36.68076223601312
+          },
+          {
+            "doc_id": "D0034",
+            "score": 7.936611414273247
+          },
+          {
+            "doc_id": "D0476",
+            "score": 4.98975825731859
+          },
+          {
+            "doc_id": "D0276",
+            "score": 2.5254035545037996
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0405\"}",
+      "usage": {
+        "prompt_tokens": 413,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 423
+      },
+      "seconds": 1.3929527500000631,
+      "result": {
+        "ok": true,
+        "doc_id": "D0405",
+        "text": "Lots More Blues, Rags and Hollers is an album by the blues trio Koerner, Ray & Glover, released in 1964.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Koerner Ray Glover formed city\"}",
+      "usage": {
+        "prompt_tokens": 504,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 500
+      },
+      "seconds": 1.5077284999999847,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0034",
+            "score": 24.90556923276672
+          },
+          {
+            "doc_id": "D0405",
+            "score": 23.397931796429354
+          },
+          {
+            "doc_id": "D0183",
+            "score": 8.428084769557012
+          },
+          {
+            "doc_id": "D0245",
+            "score": 6.62217733647825
+          },
+          {
+            "doc_id": "D0056",
+            "score": 5.508025584564777
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0034\"}",
+      "usage": {
+        "prompt_tokens": 650,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 618
+      },
+      "seconds": 1.1759740840000177,
+      "result": {
+        "ok": true,
+        "doc_id": "D0034",
+        "text": "Koerner, Ray & Glover was a loose-knit group of three blues musicians from Minneapolis, Minnesota: \"Spider\" John Koerner on guitar and vocals, Dave \"Snaker\" Ray on guitar and vocals, and Tony \"Little Sun\" Glover on harmonica. They were notable figures of the revival of folk music and blues in the 1960s.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Minneapolis body of water Ohio River confluence\"}",
+      "usage": {
+        "prompt_tokens": 786,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 754
+      },
+      "seconds": 1.149377166000022,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0420",
+            "score": 18.12046032255781
+          },
+          {
+            "doc_id": "D0466",
+            "score": 14.346930042199544
+          },
+          {
+            "doc_id": "D0324",
+            "score": 14.29662018674313
+          },
+          {
+            "doc_id": "D0146",
+            "score": 14.09115837972448
+          },
+          {
+            "doc_id": "D0130",
+            "score": 13.930809488287636
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0420\"}",
+      "usage": {
+        "prompt_tokens": 933,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 876
+      },
+      "seconds": 1.4015518749999956,
+      "result": {
+        "ok": true,
+        "doc_id": "D0420",
+        "text": "Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence with the Minnesota River, and adjoins Saint Paul, the state's capital. The city is abundantly rich in water, with 13 lakes, wetlands, the Mississippi River, creeks and waterfalls; many connected by parkways in the Chain of Lakes and the Grand Rounds National Scenic Byway. It was once the world's flour milling capital and a hub for timber. The city and surrounding region is the primary business center between Chicago and Seattle. As of 2018, Minneapolis was home to 6 Fortune 500 companies, and the Twin Cities were the fifth-largest hub of major corporate headquarters in the United States. As an integral link to the global economy, Minneapolis is categorized as a global city.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Ohio River confluence Cairo\"}",
+      "usage": {
+        "prompt_tokens": 1155,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1146
+      },
+      "seconds": 1.58107870799995,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0526",
+            "score": 24.3170669051891
+          },
+          {
+            "doc_id": "D0420",
+            "score": 17.701067240503953
+          },
+          {
+            "doc_id": "D0254",
+            "score": 17.322444611876506
+          },
+          {
+            "doc_id": "D0107",
+            "score": 15.97278442472734
+          },
+          {
+            "doc_id": "D0324",
+            "score": 14.851528694918834
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0526\"}",
+      "usage": {
+        "prompt_tokens": 1301,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1267
+      },
+      "seconds": 1.0592128749999574,
+      "result": {
+        "ok": true,
+        "doc_id": "D0526",
+        "text": "The river then follows a roughly southwest and then west - northwest course until Cincinnati, before bending to a west - southwest course for most of its length. The course forms the northern borders of West Virginia and Kentucky; and the southern borders of Ohio, Indiana and Illinois, until it joins the Mississippi River at the city of Cairo, Illinois.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Cairo, Illinois\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1428,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1416
+      },
+      "seconds": 1.1191470420000087,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 0,
+          "rounds": 7
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0405",
+    "D0034",
+    "D0420",
+    "D0526"
+  ],
+  "counts": {
+    "search": 4,
+    "read_doc": 4,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 7437,
+    "experiment_input_tokens": 7306,
+    "completion_tokens": 146,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 12.107755917000077,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Cairo, Illinois",
+  "compliant": true,
+  "identity": "ba0672c30b11443bb4ef651e342c9567bed6a5dc0345e7e96189003e4ed355e5",
+  "complete": true,
+  "qid": "4hop1__525129_315334_131926_90707",
+  "parent": "8e3d184eb88bfa4b77ee669fdaf0640fa1e2abe379c6c86509b97ff496e9b34c",
+  "sha256": "da0c6ac19e738947fdf9864b441eb0be53a30f15658cc1dd0bbb9378d48c74e7"
+}

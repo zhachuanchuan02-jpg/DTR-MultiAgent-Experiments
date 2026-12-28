@@ -1,0 +1,371 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Basketball Tournament\"}",
+      "usage": {
+        "prompt_tokens": 15273,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 327
+      },
+      "seconds": 11.864585749999605,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0164",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0512",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0051",
+            "score": 17.522032490393322
+          },
+          {
+            "doc_id": "D0402",
+            "score": 17.44131875949667
+          },
+          {
+            "doc_id": "D0485",
+            "score": 16.860077136810403
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0164\"}",
+      "usage": {
+        "prompt_tokens": 15414,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 444
+      },
+      "seconds": 10.87428995900018,
+      "result": {
+        "ok": true,
+        "doc_id": "D0164",
+        "text": "The 2017 -- 18 NCAA Division I men's basketball season began on November 10, 2017. The first tournament was the 2K Sports Classic and the season ended with the Final Four in San Antonio on April 2, 2018. Practices officially began on September 29, 2017.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA men's basketball national champion\"}",
+      "usage": {
+        "prompt_tokens": 15528,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 564
+      },
+      "seconds": 9.542490917000123,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0164",
+            "score": 20.20068768800854
+          },
+          {
+            "doc_id": "D0512",
+            "score": 20.20068768800854
+          },
+          {
+            "doc_id": "D0485",
+            "score": 19.373325398082805
+          },
+          {
+            "doc_id": "D0386",
+            "score": 18.718146952495182
+          },
+          {
+            "doc_id": "D0402",
+            "score": 18.62730767064267
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0512\"}",
+      "usage": {
+        "prompt_tokens": 15670,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 686
+      },
+      "seconds": 10.780332041999827,
+      "result": {
+        "ok": true,
+        "doc_id": "D0512",
+        "text": "The 2017 -- 18 NCAA Division I men's basketball season will begin on November 10, 2017 The first tournament will be the 2K Sports Classic and the season will end with the Final Four in San Antonio on April 2, 2018. Practices officially began on September 29, 2017.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Division I basketball April North Carolina Gonzaga\"}",
+      "usage": {
+        "prompt_tokens": 15792,
+        "completion_tokens": 77,
+        "reasoning_tokens": 52,
+        "experiment_input_tokens": 809
+      },
+      "seconds": 18.62744283400025,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0520",
+            "score": 23.32832132836906
+          },
+          {
+            "doc_id": "D0164",
+            "score": 22.574121721290236
+          },
+          {
+            "doc_id": "D0512",
+            "score": 22.574121721290236
+          },
+          {
+            "doc_id": "D0402",
+            "score": 21.923176272712848
+          },
+          {
+            "doc_id": "D0485",
+            "score": 15.767601672879945
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0520\"}",
+      "usage": {
+        "prompt_tokens": 15934,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 936
+      },
+      "seconds": 15.158098291999977,
+      "result": {
+        "ok": true,
+        "doc_id": "D0520",
+        "text": "The 2017 NCAA Women's Division I Basketball Tournament was played from Friday, March 17 to Sunday, April 2, 2017, with the Final Four played at the American Airlines Center in Dallas, Texas on March 31 and April 2. This was the first time that the women's Final Four was played in Dallas and the first time since 2002 that the Final Four games were played on Friday and Sunday, rather than Sunday and Tuesday. South Carolina defeated Mississippi State to win the championship.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"South Carolina Columbia shares border city county\"}",
+      "usage": {
+        "prompt_tokens": 16091,
+        "completion_tokens": 34,
+        "reasoning_tokens": 13,
+        "experiment_input_tokens": 1120
+      },
+      "seconds": 10.374515666000207,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0025",
+            "score": 21.32027855170828
+          },
+          {
+            "doc_id": "D0227",
+            "score": 15.020043458022407
+          },
+          {
+            "doc_id": "D0365",
+            "score": 14.45426839117178
+          },
+          {
+            "doc_id": "D0392",
+            "score": 11.613414277809728
+          },
+          {
+            "doc_id": "D0129",
+            "score": 11.329778013371694
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0025\"}",
+      "usage": {
+        "prompt_tokens": 16231,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1243
+      },
+      "seconds": 12.558537208999951,
+      "result": {
+        "ok": true,
+        "doc_id": "D0025",
+        "text": "Forest Acres is a city in Richland County, South Carolina, United States. The population was 10,361 at the 2010 census. It is part of the Columbia, South Carolina, Metropolitan Statistical Area.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Forest Acres borders Columbia capital South Carolina\"}",
+      "usage": {
+        "prompt_tokens": 16326,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1346
+      },
+      "seconds": 9.601230750000013,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0025",
+            "score": 30.373674332117222
+          },
+          {
+            "doc_id": "D0227",
+            "score": 28.69668249179017
+          },
+          {
+            "doc_id": "D0129",
+            "score": 11.52874825089932
+          },
+          {
+            "doc_id": "D0321",
+            "score": 10.305096829359242
+          },
+          {
+            "doc_id": "D0356",
+            "score": 8.5537552662785
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0227\"}",
+      "usage": {
+        "prompt_tokens": 16464,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1469
+      },
+      "seconds": 8.394892750000054,
+      "result": {
+        "ok": true,
+        "doc_id": "D0227",
+        "text": "WWNQ is a radio station licensed to Forest Acres, South Carolina, serving the Columbia, South Carolina market. Owned by Midlands Media Group LLC, the station broadcasts a country music format branded as 94.3 The Dude.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Richland County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16561,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1578
+      },
+      "seconds": 9.464676958999917,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 0,
+          "rounds": 5
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0164",
+    "D0512",
+    "D0520",
+    "D0025",
+    "D0227"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 5,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 175284,
+    "experiment_input_tokens": 10522,
+    "completion_tokens": 270,
+    "reasoning_tokens": 65
+  },
+  "elapsed": 127.24676995899972,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Richland County",
+  "compliant": true,
+  "identity": "ffdc5d6d1269938ff80d4bbffdd0d935d2ce68127a0809ca048f0a4e7563e422",
+  "complete": true,
+  "qid": "4hop1__73810_32392_823060_610794",
+  "parent": "976d43dee2813a31b1171319a77c67f31048f4b688076368f6a9970472efcc77",
+  "sha256": "abc436fe073a9f9f80272d0e9c8b1a1c5669c5d0a8a38d69e14bf74f97c5afb1"
+}

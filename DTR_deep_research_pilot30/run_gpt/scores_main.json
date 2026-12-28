@@ -1,0 +1,2512 @@
+{
+  "backend": "gpt",
+  "mode": "main",
+  "freeze": "61e63e024da53aeebf44045036cf545743580721490f5532dd2e7e1ebaea7803",
+  "n": 30,
+  "senior": {
+    "n": 30,
+    "correct": 14,
+    "em": 0.4666666666666667,
+    "f1": 0.5502070393374742,
+    "unsubmitted": 4,
+    "missing": 0,
+    "soft_limit_hits": 0,
+    "compliant": 26,
+    "compliance_rate": 0.8666666666666667,
+    "support_hits": 73,
+    "support_total": 120,
+    "support_recall": 0.6083333333333333,
+    "combined_support_recall": 0.6083333333333333,
+    "evidence_valid": 132,
+    "evidence_total": 132,
+    "evidence_pass_rate": 1.0
+  },
+  "senior_by_hop": {
+    "3": {
+      "n": 0,
+      "correct": 0,
+      "em": null,
+      "f1": null,
+      "unsubmitted": 0,
+      "missing": 0,
+      "soft_limit_hits": 0,
+      "compliant": 0,
+      "compliance_rate": null,
+      "support_hits": 0,
+      "support_total": 0,
+      "support_recall": null,
+      "combined_support_recall": null,
+      "evidence_valid": 0,
+      "evidence_total": 0,
+      "evidence_pass_rate": null
+    },
+    "4": {
+      "n": 30,
+      "correct": 14,
+      "em": 0.4666666666666667,
+      "f1": 0.5502070393374742,
+      "unsubmitted": 4,
+      "missing": 0,
+      "soft_limit_hits": 0,
+      "compliant": 26,
+      "compliance_rate": 0.8666666666666667,
+      "support_hits": 73,
+      "support_total": 120,
+      "support_recall": 0.6083333333333333,
+      "combined_support_recall": 0.6083333333333333,
+      "evidence_valid": 132,
+      "evidence_total": 132,
+      "evidence_pass_rate": 1.0
+    }
+  },
+  "arms": {
+    "DR_keep": {
+      "n": 30,
+      "correct": 15,
+      "em": 0.5,
+      "f1": 0.6002070393374742,
+      "unsubmitted": 0,
+      "missing": 0,
+      "soft_limit_hits": 0,
+      "compliant": 30,
+      "compliance_rate": 1.0,
+      "support_hits": 21,
+      "support_total": 120,
+      "support_recall": 0.175,
+      "combined_support_recall": 0.6583333333333333,
+      "rescued": 1,
+      "harmed": 0,
+      "evidence_valid": 132,
+      "evidence_total": 132,
+      "evidence_pass_rate": 1.0
+    },
+    "DR_none": {
+      "n": 30,
+      "correct": 11,
+      "em": 0.36666666666666664,
+      "f1": 0.45806722689075635,
+      "unsubmitted": 6,
+      "missing": 0,
+      "soft_limit_hits": 0,
+      "compliant": 24,
+      "compliance_rate": 0.8,
+      "support_hits": 63,
+      "support_total": 120,
+      "support_recall": 0.525,
+      "combined_support_recall": 0.525,
+      "rescued": 0,
+      "harmed": 3,
+      "evidence_valid": 0,
+      "evidence_total": 0,
+      "evidence_pass_rate": null
+    },
+    "DR_evidence_only": {
+      "n": 30,
+      "correct": 16,
+      "em": 0.5333333333333333,
+      "f1": 0.6375324675324676,
+      "unsubmitted": 1,
+      "missing": 0,
+      "soft_limit_hits": 0,
+      "compliant": 29,
+      "compliance_rate": 0.9666666666666667,
+      "support_hits": 36,
+      "support_total": 120,
+      "support_recall": 0.3,
+      "combined_support_recall": 0.6916666666666667,
+      "rescued": 2,
+      "harmed": 0,
+      "evidence_valid": 132,
+      "evidence_total": 132,
+      "evidence_pass_rate": 1.0
+    },
+    "DR_guess_only": {
+      "n": 30,
+      "correct": 14,
+      "em": 0.4666666666666667,
+      "f1": 0.5614005602240897,
+      "unsubmitted": 6,
+      "missing": 0,
+      "soft_limit_hits": 0,
+      "compliant": 24,
+      "compliance_rate": 0.8,
+      "support_hits": 70,
+      "support_total": 120,
+      "support_recall": 0.5833333333333334,
+      "combined_support_recall": 0.5833333333333334,
+      "rescued": 1,
+      "harmed": 1,
+      "evidence_valid": 0,
+      "evidence_total": 0,
+      "evidence_pass_rate": null
+    },
+    "DR_both": {
+      "n": 30,
+      "correct": 16,
+      "em": 0.5333333333333333,
+      "f1": 0.6423809523809524,
+      "unsubmitted": 1,
+      "missing": 0,
+      "soft_limit_hits": 0,
+      "compliant": 29,
+      "compliance_rate": 0.9666666666666667,
+      "support_hits": 38,
+      "support_total": 120,
+      "support_recall": 0.31666666666666665,
+      "combined_support_recall": 0.6833333333333333,
+      "rescued": 2,
+      "harmed": 0,
+      "evidence_valid": 132,
+      "evidence_total": 132,
+      "evidence_pass_rate": 1.0
+    }
+  },
+  "zero_evidence": 0,
+  "verification_failures": 0,
+  "comparisons": [
+    {
+      "left": "DR_evidence_only",
+      "right": "DR_none",
+      "paired": 30,
+      "wins": 5,
+      "losses": 0,
+      "p_value": 0.0625
+    },
+    {
+      "left": "DR_both",
+      "right": "DR_evidence_only",
+      "paired": 30,
+      "wins": 0,
+      "losses": 0,
+      "p_value": 1.0
+    },
+    {
+      "left": "DR_guess_only",
+      "right": "DR_none",
+      "paired": 30,
+      "wins": 4,
+      "losses": 1,
+      "p_value": 0.375
+    },
+    {
+      "left": "DR_keep",
+      "right": "DR_none",
+      "paired": 30,
+      "wins": 4,
+      "losses": 0,
+      "p_value": 0.125
+    }
+  ],
+  "details": [
+    {
+      "qid": "4hop1__93316_53706_795904_580996",
+      "hop": 4,
+      "senior": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "verification": {
+        "ok": true,
+        "valid": 6,
+        "total": 6,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": false,
+        "compliant": false,
+        "soft_limit_hits": 0,
+        "status": "timeout",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "DR_evidence_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": false,
+        "compliant": false,
+        "soft_limit_hits": 0,
+        "status": "timeout",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_guess_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": false,
+        "compliant": false,
+        "soft_limit_hits": 0,
+        "status": "timeout",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "DR_both": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": false,
+        "compliant": false,
+        "soft_limit_hits": 0,
+        "status": "timeout",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 1
+      }
+    },
+    {
+      "qid": "4hop1__726391_153080_33952_34053",
+      "hop": 4,
+      "senior": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 4,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "verification": {
+        "ok": true,
+        "valid": 4,
+        "total": 4,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_none": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 4,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_evidence_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_guess_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 4,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_both": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 4
+      }
+    },
+    {
+      "qid": "4hop1__71715_59747_211319_557671",
+      "hop": 4,
+      "senior": {
+        "em": 0,
+        "f1": 0.4,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "verification": {
+        "ok": true,
+        "valid": 6,
+        "total": 6,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 0,
+        "f1": 0.4,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.4,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_evidence_only": {
+        "em": 0,
+        "f1": 0.4,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_guess_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": false,
+        "compliant": false,
+        "soft_limit_hits": 0,
+        "status": "timeout",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_both": {
+        "em": 0,
+        "f1": 0.4,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      }
+    },
+    {
+      "qid": "4hop1__9007_698949_157828_162309",
+      "hop": 4,
+      "senior": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": false,
+        "compliant": false,
+        "soft_limit_hits": 0,
+        "status": "timeout",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "verification": {
+        "ok": true,
+        "valid": 5,
+        "total": 5,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 0,
+        "f1": 0.5,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": false,
+        "compliant": false,
+        "soft_limit_hits": 0,
+        "status": "timeout",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_evidence_only": {
+        "em": 0,
+        "f1": 0.5,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_guess_only": {
+        "em": 0,
+        "f1": 0.5,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_both": {
+        "em": 0,
+        "f1": 0.5,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 4
+      }
+    },
+    {
+      "qid": "4hop1__88342_49853_128008_80286",
+      "hop": 4,
+      "senior": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": false,
+        "compliant": false,
+        "soft_limit_hits": 0,
+        "status": "timeout",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "verification": {
+        "ok": true,
+        "valid": 5,
+        "total": 5,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": false,
+        "compliant": false,
+        "soft_limit_hits": 0,
+        "status": "timeout",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_evidence_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_guess_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": false,
+        "compliant": false,
+        "soft_limit_hits": 0,
+        "status": "timeout",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "DR_both": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      }
+    },
+    {
+      "qid": "4hop1__159467_725495_49925_267352",
+      "hop": 4,
+      "senior": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": false,
+        "compliant": false,
+        "soft_limit_hits": 0,
+        "status": "timeout",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "verification": {
+        "ok": true,
+        "valid": 4,
+        "total": 4,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "DR_evidence_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_guess_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": false,
+        "compliant": false,
+        "soft_limit_hits": 0,
+        "status": "timeout",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "DR_both": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 2
+      }
+    },
+    {
+      "qid": "4hop1__151903_5274_458768_33677",
+      "hop": 4,
+      "senior": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 4,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "verification": {
+        "ok": true,
+        "valid": 6,
+        "total": 6,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": false,
+        "compliant": false,
+        "soft_limit_hits": 0,
+        "status": "timeout",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_evidence_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_guess_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 4,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_both": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 4
+      }
+    },
+    {
+      "qid": "4hop1__88342_49853_128008_92225",
+      "hop": 4,
+      "senior": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 0
+      },
+      "verification": {
+        "ok": true,
+        "valid": 3,
+        "total": 3,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 0
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": false,
+        "compliant": false,
+        "soft_limit_hits": 0,
+        "status": "timeout",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 0
+      },
+      "DR_evidence_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 0
+      },
+      "DR_guess_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": false,
+        "compliant": false,
+        "soft_limit_hits": 0,
+        "status": "timeout",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "DR_both": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 0
+      }
+    },
+    {
+      "qid": "4hop1__341156_49925_13759_736921",
+      "hop": 4,
+      "senior": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "verification": {
+        "ok": true,
+        "valid": 3,
+        "total": 3,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_none": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_evidence_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_guess_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_both": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 3
+      }
+    },
+    {
+      "qid": "4hop1__343844_17130_70784_79935",
+      "hop": 4,
+      "senior": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "verification": {
+        "ok": true,
+        "valid": 6,
+        "total": 6,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "DR_evidence_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "DR_guess_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "DR_both": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 1
+      }
+    },
+    {
+      "qid": "4hop1__525129_315334_131926_89261",
+      "hop": 4,
+      "senior": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "verification": {
+        "ok": true,
+        "valid": 4,
+        "total": 4,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_none": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_evidence_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_guess_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_both": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 4
+      }
+    },
+    {
+      "qid": "4hop1__625463_229349_66759_54221",
+      "hop": 4,
+      "senior": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "verification": {
+        "ok": true,
+        "valid": 3,
+        "total": 3,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_evidence_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_guess_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_both": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      }
+    },
+    {
+      "qid": "4hop1__341777_508773_85832_745702",
+      "hop": 4,
+      "senior": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 4,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "verification": {
+        "ok": true,
+        "valid": 4,
+        "total": 4,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_none": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_evidence_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_guess_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_both": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 4
+      }
+    },
+    {
+      "qid": "4hop1__17192_17130_70784_61381",
+      "hop": 4,
+      "senior": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "verification": {
+        "ok": true,
+        "valid": 6,
+        "total": 6,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_evidence_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_guess_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_both": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      }
+    },
+    {
+      "qid": "4hop1__525129_315334_131926_90707",
+      "hop": 4,
+      "senior": {
+        "em": 0,
+        "f1": 0.5714285714285714,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 4,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "verification": {
+        "ok": true,
+        "valid": 5,
+        "total": 5,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 0,
+        "f1": 0.5714285714285714,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.5714285714285714,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_evidence_only": {
+        "em": 0,
+        "f1": 0.5714285714285714,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_guess_only": {
+        "em": 0,
+        "f1": 0.5714285714285714,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 4,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_both": {
+        "em": 0,
+        "f1": 0.5714285714285714,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 4
+      }
+    },
+    {
+      "qid": "4hop1__73810_32392_823060_610794",
+      "hop": 4,
+      "senior": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "verification": {
+        "ok": true,
+        "valid": 5,
+        "total": 5,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_none": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "DR_evidence_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_guess_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_both": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 2
+      }
+    },
+    {
+      "qid": "4hop1__58323_375563_161848_44231",
+      "hop": 4,
+      "senior": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "verification": {
+        "ok": true,
+        "valid": 5,
+        "total": 5,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "DR_evidence_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_guess_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_both": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 3
+      }
+    },
+    {
+      "qid": "4hop1__39871_314549_131976_44892",
+      "hop": 4,
+      "senior": {
+        "em": 0,
+        "f1": 0.6,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "verification": {
+        "ok": true,
+        "valid": 4,
+        "total": 4,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 0,
+        "f1": 0.6,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.8,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_evidence_only": {
+        "em": 0,
+        "f1": 0.8,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_guess_only": {
+        "em": 0,
+        "f1": 0.8,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_both": {
+        "em": 0,
+        "f1": 0.8,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      }
+    },
+    {
+      "qid": "4hop1__767417_624859_355213_203322",
+      "hop": 4,
+      "senior": {
+        "em": 0,
+        "f1": 0.5,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "verification": {
+        "ok": true,
+        "valid": 6,
+        "total": 6,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 0,
+        "f1": 0.5,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.5,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_evidence_only": {
+        "em": 0,
+        "f1": 0.4,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_guess_only": {
+        "em": 0,
+        "f1": 0.5,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_both": {
+        "em": 0,
+        "f1": 0.5,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 3
+      }
+    },
+    {
+      "qid": "4hop1__342858_131850_33952_34109",
+      "hop": 4,
+      "senior": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "verification": {
+        "ok": true,
+        "valid": 3,
+        "total": 3,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_none": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_evidence_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_guess_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_both": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 3
+      }
+    },
+    {
+      "qid": "4hop1__40316_497223_15840_36002",
+      "hop": 4,
+      "senior": {
+        "em": 0,
+        "f1": 0.43478260869565216,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "verification": {
+        "ok": true,
+        "valid": 2,
+        "total": 2,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 0,
+        "f1": 0.43478260869565216,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.47058823529411764,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_evidence_only": {
+        "em": 0,
+        "f1": 0.45454545454545453,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_guess_only": {
+        "em": 0,
+        "f1": 0.47058823529411764,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_both": {
+        "em": 0,
+        "f1": 0.5,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      }
+    },
+    {
+      "qid": "4hop1__159467_725495_49925_349426",
+      "hop": 4,
+      "senior": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "verification": {
+        "ok": true,
+        "valid": 3,
+        "total": 3,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_none": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_evidence_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_guess_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_both": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 3
+      }
+    },
+    {
+      "qid": "4hop1__39871_314549_131976_56103",
+      "hop": 4,
+      "senior": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "verification": {
+        "ok": true,
+        "valid": 4,
+        "total": 4,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_none": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 4,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_evidence_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_guess_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 4,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_both": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 3
+      }
+    },
+    {
+      "qid": "4hop1__88342_75218_128008_87812",
+      "hop": 4,
+      "senior": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 0
+      },
+      "verification": {
+        "ok": true,
+        "valid": 4,
+        "total": 4,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 0
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 0
+      },
+      "DR_evidence_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 0
+      },
+      "DR_guess_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 0
+      },
+      "DR_both": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 0
+      }
+    },
+    {
+      "qid": "4hop1__107309_457883_650651_7262",
+      "hop": 4,
+      "senior": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "verification": {
+        "ok": true,
+        "valid": 5,
+        "total": 5,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": false,
+        "compliant": false,
+        "soft_limit_hits": 0,
+        "status": "timeout",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_evidence_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_guess_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_both": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      }
+    },
+    {
+      "qid": "4hop1__370129_621192_10659_59955",
+      "hop": 4,
+      "senior": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "verification": {
+        "ok": true,
+        "valid": 3,
+        "total": 3,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 0
+      },
+      "DR_evidence_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "DR_guess_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "DR_both": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 1
+      }
+    },
+    {
+      "qid": "4hop1__93963_170667_443779_52195",
+      "hop": 4,
+      "senior": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "verification": {
+        "ok": true,
+        "valid": 5,
+        "total": 5,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_none": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_evidence_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_guess_only": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": false,
+        "compliant": false,
+        "soft_limit_hits": 0,
+        "status": "raw_input_limit",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 1
+      },
+      "DR_both": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 4
+      }
+    },
+    {
+      "qid": "4hop1__58323_375563_161848_84681",
+      "hop": 4,
+      "senior": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": false,
+        "compliant": false,
+        "soft_limit_hits": 0,
+        "status": "raw_input_limit",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "verification": {
+        "ok": true,
+        "valid": 3,
+        "total": 3,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 0,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_none": {
+        "em": 0,
+        "f1": 0.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_evidence_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_guess_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_both": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 3
+      }
+    },
+    {
+      "qid": "4hop1__726391_153080_33952_33939",
+      "hop": 4,
+      "senior": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 4,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "verification": {
+        "ok": true,
+        "valid": 4,
+        "total": 4,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_none": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 4,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_evidence_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_guess_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 4,
+        "support_total": 4,
+        "combined_hits": 4
+      },
+      "DR_both": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 4
+      }
+    },
+    {
+      "qid": "4hop1__58323_375563_161848_83118",
+      "hop": 4,
+      "senior": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "verification": {
+        "ok": true,
+        "valid": 6,
+        "total": 6,
+        "errors": []
+      },
+      "zero_evidence": false,
+      "DR_keep": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 1,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_none": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 2
+      },
+      "DR_evidence_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_guess_only": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 3,
+        "support_total": 4,
+        "combined_hits": 3
+      },
+      "DR_both": {
+        "em": 1,
+        "f1": 1.0,
+        "submitted": true,
+        "compliant": true,
+        "soft_limit_hits": 0,
+        "status": "submitted",
+        "support_hits": 2,
+        "support_total": 4,
+        "combined_hits": 3
+      }
+    }
+  ]
+}

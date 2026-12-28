@@ -1,0 +1,243 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"expelled French Jews\"}",
+      "usage": {
+        "prompt_tokens": 15263,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 314
+      },
+      "seconds": 11.7733880830001,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0389",
+            "score": 15.015782586902267
+          },
+          {
+            "doc_id": "D0076",
+            "score": 13.309188819315489
+          },
+          {
+            "doc_id": "D0240",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0479",
+            "score": 10.773899495301734
+          },
+          {
+            "doc_id": "D0354",
+            "score": 7.578685081627274
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0389\"}",
+      "usage": {
+        "prompt_tokens": 15397,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 429
+      },
+      "seconds": 14.081852291999894,
+      "result": {
+        "ok": true,
+        "doc_id": "D0389",
+        "text": "By the Middle Ages, large numbers of Jews lived in the Holy Roman Empire and had assimilated into German culture, including many Jews who had previously assimilated into French culture and had spoken a mixed Judeo-French language. Upon assimilating into German culture, the Jewish German peoples incorporated major parts of the German language and elements of other European languages into a mixed language known as Yiddish. However tolerance and assimilation of Jews in German society suddenly ended during the Crusades with many Jews being forcefully expelled from Germany and Western Yiddish disappeared as a language in Germany over the centuries, with German Jewish people fully adopting the German language.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lithuania Germany borders\"}",
+      "usage": {
+        "prompt_tokens": 15576,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 680
+      },
+      "seconds": 23.40971908300071,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0363",
+            "score": 8.013124524936414
+          },
+          {
+            "doc_id": "D0230",
+            "score": 6.739972685724599
+          },
+          {
+            "doc_id": "D0285",
+            "score": 6.3511914722864375
+          },
+          {
+            "doc_id": "D0356",
+            "score": 5.6785230586978654
+          },
+          {
+            "doc_id": "D0526",
+            "score": 5.606354027175615
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0363\"}",
+      "usage": {
+        "prompt_tokens": 15716,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 797
+      },
+      "seconds": 15.725336040999537,
+      "result": {
+        "ok": true,
+        "doc_id": "D0363",
+        "text": "Country # France 702 Belgium 471 Italy 268 Netherlands 171 Spain 127 Germany 87 Luxembourg 70 United Kingdom 67 Country # Switzerland 60 Australia 30 Denmark 18 United States 18 Norway 17 Colombia 16 Portugal 12 Ireland 11 Country # Russia 11 Slovakia 9 Uzbekistan 9 Kazakhstan 5 Poland 5 Austria Estonia Ukraine Country # Czech Republic Mexico Latvia Brazil Canada South Africa Sweden Lithuania Slovenia",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Marie Antoinette mother Maria Theresa Austria citizenship\"}",
+      "usage": {
+        "prompt_tokens": 15857,
+        "completion_tokens": 44,
+        "reasoning_tokens": 21,
+        "experiment_input_tokens": 960
+      },
+      "seconds": 15.838794207999854,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0093",
+            "score": 25.51447490223028
+          },
+          {
+            "doc_id": "D0474",
+            "score": 19.187469890064058
+          },
+          {
+            "doc_id": "D0331",
+            "score": 15.448157960161277
+          },
+          {
+            "doc_id": "D0089",
+            "score": 14.451450731120199
+          },
+          {
+            "doc_id": "D0055",
+            "score": 12.31645527978884
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0093\"}",
+      "usage": {
+        "prompt_tokens": 32066,
+        "completion_tokens": 58,
+        "reasoning_tokens": 28,
+        "experiment_input_tokens": 1086
+      },
+      "seconds": 21.658942041000046,
+      "result": {
+        "ok": true,
+        "doc_id": "D0093",
+        "text": "He was born in Liège, Belgium, to Antoine, comte de Mercy-Argenteau, and entered the diplomatic service of Austria in Paris in the train of Reichsfürst Kaunitz. He became Austrian minister in Turin at the court of King Charles Emmanuel III of Sardinia, in St. Petersburg at the court of Catherine the Great, and then Paris at the court of King Louis XV of France in 1766. In Paris, his first work was to strengthen the alliance between France and Austria, which was cemented in 1770 by the marriage of the dauphin, afterwards Louis XVI, with Archduchess Maria Antonia of Austria, youngest daughter of Empress Maria Theresa, afterwards known as Queen Marie Antoinette. When Louis and Marie Antoinette ascended the throne of France in 1774, Mercy-Argenteau became one of the most powerful personages at the French court due to his influence over Marie-Antoinette, which made her unpopular with the French nobility and French people. He was in Paris during the turbulent years that led up to the French Revolution, and gave powerful aid to the finance ministers Loménie de Brienne and Necker. In 1792, he became governor-general of the Austrian Netherlands, which had just been reduced to obedience by Austria. There, his ability and experience made him a very successful ruler. Although at first in favor of moderate courses, Mercy-Argenteau supported the action of Austria in making war upon its former ally after the outbreak of the French Revolution, and in July 1794, he was appointed Austrian ambassador to Britain, but he died a few days after his arrival in London.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Poland and Austria\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16399,
+        "completion_tokens": 90,
+        "reasoning_tokens": 68,
+        "experiment_input_tokens": 1582
+      },
+      "seconds": 13.386536541999703,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 0,
+          "rounds": 9
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0389",
+    "D0363",
+    "D0093"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 3,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 126274,
+    "experiment_input_tokens": 5848,
+    "completion_tokens": 259,
+    "reasoning_tokens": 117
+  },
+  "elapsed": 115.87895095900058,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Poland and Austria",
+  "compliant": true,
+  "identity": "819a235ee2b4e14b6db7accbd4b97478bd1d9bcf6dc26990985d82cafeb3bf98",
+  "complete": true,
+  "qid": "4hop1__370129_621192_10659_59955",
+  "parent": null,
+  "sha256": "1374b67243a88d1c772929a9782df96c35fb07658c2d62baa576510b65370ded"
+}

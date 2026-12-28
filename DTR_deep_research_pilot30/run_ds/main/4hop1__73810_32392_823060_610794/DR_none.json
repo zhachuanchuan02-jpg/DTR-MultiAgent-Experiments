@@ -1,0 +1,495 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Basketball Tournament winner\"}",
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 307
+      },
+      "seconds": 1.1901484579999533,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0164",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0512",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0051",
+            "score": 17.522032490393322
+          },
+          {
+            "doc_id": "D0402",
+            "score": 17.44131875949667
+          },
+          {
+            "doc_id": "D0485",
+            "score": 16.860077136810403
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Basketball Tournament winner\"}",
+      "usage": {
+        "prompt_tokens": 409,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 426
+      },
+      "seconds": 1.3375692909999088,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0164",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0512",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0051",
+            "score": 17.522032490393322
+          },
+          {
+            "doc_id": "D0402",
+            "score": 17.44131875949667
+          },
+          {
+            "doc_id": "D0485",
+            "score": 16.860077136810403
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0164\"}",
+      "usage": {
+        "prompt_tokens": 554,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 546
+      },
+      "seconds": 1.230803208999987,
+      "result": {
+        "ok": true,
+        "doc_id": "D0164",
+        "text": "The 2017 -- 18 NCAA Division I men's basketball season began on November 10, 2017. The first tournament was the 2K Sports Classic and the season ended with the Final Four in San Antonio on April 2, 2018. Practices officially began on September 29, 2017.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Division I men's basketball champion North Carolina\"}",
+      "usage": {
+        "prompt_tokens": 680,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 666
+      },
+      "seconds": 1.1314754579999544,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0402",
+            "score": 28.18173685592234
+          },
+          {
+            "doc_id": "D0164",
+            "score": 24.180852793006366
+          },
+          {
+            "doc_id": "D0512",
+            "score": 24.180852793006366
+          },
+          {
+            "doc_id": "D0485",
+            "score": 20.141115686814043
+          },
+          {
+            "doc_id": "D0520",
+            "score": 20.12920694224895
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0402\"}",
+      "usage": {
+        "prompt_tokens": 830,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 793
+      },
+      "seconds": 0.9564753330000713,
+      "result": {
+        "ok": true,
+        "doc_id": "D0402",
+        "text": "NCAA Division I Women's Basketball Tournament Current season, competition or edition: 2018 NCAA Division I Women's Basketball Tournament Sport Women's Basketball Founded 1982 No. of teams 64 Country NCAA Division I (USA) Most recent champion (s) South Carolina (1st) Most titles Connecticut (11) TV partner (s) ESPN, ESPN2, ESPNU, WatchESPN Official website NCAA.com",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA men's basketball champion North Carolina Tar Heels\"}",
+      "usage": {
+        "prompt_tokens": 974,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 946
+      },
+      "seconds": 1.3893265409999458,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0402",
+            "score": 22.658316124027415
+          },
+          {
+            "doc_id": "D0164",
+            "score": 20.20068768800854
+          },
+          {
+            "doc_id": "D0512",
+            "score": 20.20068768800854
+          },
+          {
+            "doc_id": "D0520",
+            "score": 16.887755883986564
+          },
+          {
+            "doc_id": "D0003",
+            "score": 16.509609973344737
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"North Carolina Tar Heels 2017 national championship roster\"}",
+      "usage": {
+        "prompt_tokens": 1125,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1072
+      },
+      "seconds": 1.7704057910000301,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0520",
+            "score": 12.529288215983716
+          },
+          {
+            "doc_id": "D0168",
+            "score": 9.410590513816533
+          },
+          {
+            "doc_id": "D0329",
+            "score": 8.727149366771362
+          },
+          {
+            "doc_id": "D0386",
+            "score": 7.669205077072382
+          },
+          {
+            "doc_id": "D0485",
+            "score": 7.5756927426475436
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0520\"}",
+      "usage": {
+        "prompt_tokens": 1276,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1197
+      },
+      "seconds": 1.3928240419999156,
+      "result": {
+        "ok": true,
+        "doc_id": "D0520",
+        "text": "The 2017 NCAA Women's Division I Basketball Tournament was played from Friday, March 17 to Sunday, April 2, 2017, with the Final Four played at the American Airlines Center in Dallas, Texas on March 31 and April 2. This was the first time that the women's Final Four was played in Dallas and the first time since 2002 that the Final Four games were played on Friday and Sunday, rather than Sunday and Tuesday. South Carolina defeated Mississippi State to win the championship.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"North Carolina capital Raleigh border city county\"}",
+      "usage": {
+        "prompt_tokens": 1440,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1381
+      },
+      "seconds": 1.2869900419999567,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0204",
+            "score": 13.80625156841193
+          },
+          {
+            "doc_id": "D0365",
+            "score": 12.891108510341919
+          },
+          {
+            "doc_id": "D0025",
+            "score": 12.324120546244423
+          },
+          {
+            "doc_id": "D0329",
+            "score": 12.206853851671871
+          },
+          {
+            "doc_id": "D0230",
+            "score": 11.05732235180488
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0204\"}",
+      "usage": {
+        "prompt_tokens": 1586,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1504
+      },
+      "seconds": 1.0283767500000067,
+      "result": {
+        "ok": true,
+        "doc_id": "D0204",
+        "text": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United States. Tennessee is the 36th largest and the 17th most populous of the 50 United States. Tennessee is bordered by Kentucky and Virginia to the north, North Carolina to the east, Georgia, Alabama, and Mississippi to the south, and Arkansas and Missouri to the west. The Appalachian Mountains dominate the eastern part of the state, and the Mississippi River forms the state's western border. Tennessee's capital and second largest city is Nashville, which has a population of 601,222. Memphis is the state's largest city, with a population of 653,450.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0329\"}",
+      "usage": {
+        "prompt_tokens": 1802,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1736
+      },
+      "seconds": 1.3809454999999389,
+      "result": {
+        "ok": true,
+        "doc_id": "D0329",
+        "text": "Cleveland is a town in the Cleveland Township of Rowan County, North Carolina, United States. The population was 871 at the 2010 census.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0365\"}",
+      "usage": {
+        "prompt_tokens": 1894,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1822
+      },
+      "seconds": 1.2221258330000637,
+      "result": {
+        "ok": true,
+        "doc_id": "D0365",
+        "text": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms part of its southern border, and the River Danube its eastern border. It shares borders with the Hungarian counties Somogy, Tolna, and Bács-Kiskun. The capital of Baranya county is Pécs.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Rowan County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2018,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1947
+      },
+      "seconds": 1.5144203329999755,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Rowan County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2089,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2020
+      },
+      "seconds": 1.1314004590000195,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Rowan County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2160,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2092
+      },
+      "seconds": 1.6873397919999888,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Rowan County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2231,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2165
+      },
+      "seconds": 2.5859226659999877,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0164",
+    "D0402",
+    "D0520",
+    "D0204",
+    "D0329",
+    "D0365"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 21333,
+    "experiment_input_tokens": 20620,
+    "completion_tokens": 261,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 22.26320045800003,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "21325aab70821c1c134215175722a49c230774788222f2600045a28201b1c025",
+  "complete": true,
+  "qid": "4hop1__73810_32392_823060_610794",
+  "parent": "5e0b5fb8b84240031bf8e9712879d913fb21dc91cf5753887ff6be70acb4d8ee",
+  "sha256": "8450e8599cb718398154228cd775f767c0247259e93b0d3d9681c5c0cf4c4120"
+}

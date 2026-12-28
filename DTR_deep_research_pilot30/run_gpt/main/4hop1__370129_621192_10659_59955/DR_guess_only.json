@@ -1,0 +1,221 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lithuania expelled French Jews\"}",
+      "usage": {
+        "prompt_tokens": 15278,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 335
+      },
+      "seconds": 12.76418908300002,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0389",
+            "score": 15.015782586902267
+          },
+          {
+            "doc_id": "D0076",
+            "score": 13.309188819315489
+          },
+          {
+            "doc_id": "D0240",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0354",
+            "score": 10.909668276671585
+          },
+          {
+            "doc_id": "D0479",
+            "score": 10.773899495301734
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0389\"}",
+      "usage": {
+        "prompt_tokens": 15418,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 453
+      },
+      "seconds": 14.305451374999393,
+      "result": {
+        "ok": true,
+        "doc_id": "D0389",
+        "text": "By the Middle Ages, large numbers of Jews lived in the Holy Roman Empire and had assimilated into German culture, including many Jews who had previously assimilated into French culture and had spoken a mixed Judeo-French language. Upon assimilating into German culture, the Jewish German peoples incorporated major parts of the German language and elements of other European languages into a mixed language known as Yiddish. However tolerance and assimilation of Jews in German society suddenly ended during the Crusades with many Jews being forcefully expelled from Germany and Western Yiddish disappeared as a language in Germany over the centuries, with German Jewish people fully adopting the German language.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"French Jews expelled Germany relocated\"}",
+      "usage": {
+        "prompt_tokens": 15595,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 704
+      },
+      "seconds": 15.353470833999381,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0389",
+            "score": 20.408458613984276
+          },
+          {
+            "doc_id": "D0076",
+            "score": 13.309188819315489
+          },
+          {
+            "doc_id": "D0240",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0479",
+            "score": 10.773899495301734
+          },
+          {
+            "doc_id": "D0357",
+            "score": 10.66510545078659
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lithuania German Holy Roman Empire Poland\"}",
+      "usage": {
+        "prompt_tokens": 15733,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 825
+      },
+      "seconds": 12.11813258300026,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0389",
+            "score": 18.59518524673227
+          },
+          {
+            "doc_id": "D0053",
+            "score": 14.26035792232736
+          },
+          {
+            "doc_id": "D0230",
+            "score": 12.343160618336809
+          },
+          {
+            "doc_id": "D0122",
+            "score": 9.779578128831513
+          },
+          {
+            "doc_id": "D0231",
+            "score": 9.59702235030532
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0053\"}",
+      "usage": {
+        "prompt_tokens": 15872,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 945
+      },
+      "seconds": 16.758498207999764,
+      "result": {
+        "ok": true,
+        "doc_id": "D0053",
+        "text": "Kaliningrad (Russian: Калининград, IPA: (kəljɪnjɪnˈɡrat); former German name: Königsberg; Yiddish: קעניגסבערג, Kenigsberg; Russian: Кёнигсберг, tr. Kyonigsberg; Old Prussian: Twangste, Kunnegsgarbs, Knigsberg) is the administrative center of Kaliningrad Oblast, a Russian exclave between Poland and Lithuania on the Baltic Sea.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Poland and Austria\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16033,
+        "completion_tokens": 35,
+        "reasoning_tokens": 13,
+        "experiment_input_tokens": 1086
+      },
+      "seconds": 15.918268542000078,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0389",
+    "D0053"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 93929,
+    "experiment_input_tokens": 4348,
+    "completion_tokens": 124,
+    "reasoning_tokens": 13
+  },
+  "elapsed": 87.22121058300036,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Poland and Austria",
+  "compliant": true,
+  "identity": "01cc287849129f57a97ded135646ba3c098216f351bbb94a66e716f63816e17a",
+  "complete": true,
+  "qid": "4hop1__370129_621192_10659_59955",
+  "parent": "1374b67243a88d1c772929a9782df96c35fb07658c2d62baa576510b65370ded",
+  "sha256": "8340bf7a1182df664932d3852c5e01103a36d968a4a0aa2dc1b3fb38d49173b9"
+}

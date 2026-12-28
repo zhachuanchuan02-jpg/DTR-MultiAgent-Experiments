@@ -1,0 +1,435 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Timor Leste Commission of Truth and Friendship\"}",
+      "usage": {
+        "prompt_tokens": 293,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 348
+      },
+      "seconds": 2.114215791000106,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 35.302882365034
+          },
+          {
+            "doc_id": "D0415",
+            "score": 15.531535414284516
+          },
+          {
+            "doc_id": "D0108",
+            "score": 9.91038091355435
+          },
+          {
+            "doc_id": "D0259",
+            "score": 9.465780615418414
+          },
+          {
+            "doc_id": "D0341",
+            "score": 5.357796255077791
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Timor Leste Commission of Truth and Friendship president\"}",
+      "usage": {
+        "prompt_tokens": 439,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 469
+      },
+      "seconds": 1.5419888750000155,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 38.51634328748581
+          },
+          {
+            "doc_id": "D0415",
+            "score": 15.531535414284516
+          },
+          {
+            "doc_id": "D0108",
+            "score": 11.36152253677437
+          },
+          {
+            "doc_id": "D0259",
+            "score": 9.465780615418414
+          },
+          {
+            "doc_id": "D0040",
+            "score": 6.151108310992084
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0024\"}",
+      "usage": {
+        "prompt_tokens": 588,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 594
+      },
+      "seconds": 1.0572938339998927,
+      "result": {
+        "ok": true,
+        "doc_id": "D0024",
+        "text": "The Indonesia–Timor Leste Commission on Truth and Friendship was a truth commission established jointly by the governments of Indonesia and East Timor in August 2005. The commission was officially created to investigate acts of violence that occurred around the independence referendum held in East Timor in 1999 and sought to find the \"conclusive truth\" behind the events. After holding private hearings and document reviews, the commission handed in the final report on July 15, 2008 to the presidents of both nations, and was fully endorsed by Indonesian President Susilo Bambang Yudhoyono, providing the first acknowledgement by the government of Indonesia of the human rights violations committed by state institutions in Timor. The commission is notable for being the first modern truth commission to be bilateral.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lion Air airport Indonesia\"}",
+      "usage": {
+        "prompt_tokens": 801,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 876
+      },
+      "seconds": 1.2573182500000257,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0172",
+            "score": 14.012109628072947
+          },
+          {
+            "doc_id": "D0469",
+            "score": 11.383352918393797
+          },
+          {
+            "doc_id": "D0390",
+            "score": 10.313930786584692
+          },
+          {
+            "doc_id": "D0297",
+            "score": 9.878573485239919
+          },
+          {
+            "doc_id": "D0449",
+            "score": 9.595914613371853
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lion Air hub airport Soekarno Hatta\"}",
+      "usage": {
+        "prompt_tokens": 945,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 993
+      },
+      "seconds": 1.8501285410000037,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0172",
+            "score": 14.012109628072947
+          },
+          {
+            "doc_id": "D0449",
+            "score": 13.847351478985468
+          },
+          {
+            "doc_id": "D0469",
+            "score": 11.383352918393797
+          },
+          {
+            "doc_id": "D0267",
+            "score": 10.50872703088622
+          },
+          {
+            "doc_id": "D0297",
+            "score": 9.878573485239919
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0415\"}",
+      "usage": {
+        "prompt_tokens": 1094,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1112
+      },
+      "seconds": 1.9928224999998747,
+      "result": {
+        "ok": true,
+        "doc_id": "D0415",
+        "text": "United Nations Security Council resolution 1264, adopted unanimously on 15 September 1999, after recalling previous resolutions on East Timor (Timor-Leste), the Council authorised the establishment of the multinational International Force for East Timor (INTERFET) to restore peace and security in the territory, facilitate humanitarian assistance and protect the United Nations Mission in East Timor (UNAMET).",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Susilo Bambang Yudhoyono president Indonesia\"}",
+      "usage": {
+        "prompt_tokens": 1229,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1277
+      },
+      "seconds": 1.460370333000128,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0024",
+            "score": 25.628971317866373
+          },
+          {
+            "doc_id": "D0094",
+            "score": 6.125716973954382
+          },
+          {
+            "doc_id": "D0134",
+            "score": 5.56401765829276
+          },
+          {
+            "doc_id": "D0273",
+            "score": 5.231196261959548
+          },
+          {
+            "doc_id": "D0049",
+            "score": 5.004439949161915
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0172\"}",
+      "usage": {
+        "prompt_tokens": 1379,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1398
+      },
+      "seconds": 1.2094207499999357,
+      "result": {
+        "ok": true,
+        "doc_id": "D0172",
+        "text": "BULLET::::- On 4 March 2006, Lion Air Flight 8987, a McDonnell Douglas MD-82, crashed after landing at Juanda International Airport. Reverse thrust was used during landing, although the left thrust reverser was stated to be out of service. This caused the aircraft to veer to the right and skid off the runway, coming to rest about from the approach end of the runway. There were no fatalities, but the aircraft was badly damaged and later written off.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Juanda International Airport Surabaya Indonesia\"}",
+      "usage": {
+        "prompt_tokens": 1542,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1574
+      },
+      "seconds": 1.4822488750000957,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0390",
+            "score": 25.847159260590146
+          },
+          {
+            "doc_id": "D0172",
+            "score": 13.685509921025178
+          },
+          {
+            "doc_id": "D0469",
+            "score": 12.880247495108666
+          },
+          {
+            "doc_id": "D0361",
+            "score": 12.094317898718085
+          },
+          {
+            "doc_id": "D0449",
+            "score": 11.096267286737564
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0390\"}",
+      "usage": {
+        "prompt_tokens": 1689,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1698
+      },
+      "seconds": 1.6938152919999538,
+      "result": {
+        "ok": true,
+        "doc_id": "D0390",
+        "text": "Cathay Pacific Flight 780 was a flight from Surabaya Juanda International Airport in Indonesia to Hong Kong International Airport on 13 April 2010. There were 309 passengers and a crew of 13 on board. As Flight 780 neared Hong Kong the crew were unable to change the thrust output of the engines. The aircraft, an Airbus A330-342, landed at almost twice the speed of a normal landing, suffering minor damage. The 57 passengers who sustained injuries were hurt in the ensuing slide evacuation; one of them received serious injuries.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0469\"}",
+      "usage": {
+        "prompt_tokens": 1864,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1897
+      },
+      "seconds": 1.379727457999934,
+      "result": {
+        "ok": true,
+        "doc_id": "D0469",
+        "text": "Stockholm Arlanda Airport (IATA: ARN, ICAO: ESSA), is an international airport located in the Sigtuna Municipality of Sweden, near the town of Märsta, 37 kilometres (23 mi) north of Stockholm and nearly 40 kilometres (25 mi) south - east of Uppsala. The airport is located within Stockholm County and the province of Uppland. It is the largest airport in Sweden and the third - largest airport in the Nordic countries. The airport is the major gateway to international air travel for large parts of Sweden. Arlanda Airport was used by close to 27 million passengers in 2017, with 21.2 million international passengers and 5.5 million domestic.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0449\"}",
+      "usage": {
+        "prompt_tokens": 2072,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2128
+      },
+      "seconds": 1.193735874999902,
+      "result": {
+        "ok": true,
+        "doc_id": "D0449",
+        "text": "Israel is served by two international airports, Ben Gurion International Airport, the country's main hub for international air travel near Tel Aviv-Yafo, Ovda Airport in the south, as well as several small domestic airports. Ben Gurion, Israel's largest airport, handled over 12.1 million passengers in 2010. On the Mediterranean coast, Haifa Port is the country's oldest and largest port, while Ashdod Port is one of the few deep water ports in the world built on the open sea. In addition to these, the smaller Port of Eilat is situated on the Red Sea, and is used mainly for trading with Far East countries.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Susilo Bambang Yudhoyono\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2268,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2350
+      },
+      "seconds": 1.1615697080001155,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0024",
+    "D0415",
+    "D0172",
+    "D0390",
+    "D0469",
+    "D0449"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 16203,
+    "experiment_input_tokens": 16714,
+    "completion_tokens": 218,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 19.411814249999907,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Susilo Bambang Yudhoyono",
+  "compliant": true,
+  "identity": "5ca44f5fb472c6c98c472c0ad2da7339841d42a078dae2a44a48650320d84768",
+  "complete": true,
+  "qid": "4hop1__93963_170667_443779_52195",
+  "parent": "9e122a22109f233261df0922078ba1068d1bf24d04412d9bb9607b642030c8e8",
+  "sha256": "99065dbfade27825af475eb3466a1954a64639b6819d73a38c39f53a9d3de584"
+}

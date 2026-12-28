@@ -1,0 +1,435 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fort Snelling confluence Minnesota Mississippi\"}",
+      "usage": {
+        "prompt_tokens": 2107,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2176
+      },
+      "seconds": 1.4202779159999182,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0324",
+            "score": 15.092604498501142
+          },
+          {
+            "doc_id": "D0420",
+            "score": 13.085750845851067
+          },
+          {
+            "doc_id": "D0107",
+            "score": 12.570790733227469
+          },
+          {
+            "doc_id": "D0340",
+            "score": 6.688259552566987
+          },
+          {
+            "doc_id": "D0095",
+            "score": 6.381143560429978
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fort Snelling confluence Minnesota Mississippi state park\"}",
+      "usage": {
+        "prompt_tokens": 2251,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2298
+      },
+      "seconds": 1.1328110000000606,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0324",
+            "score": 17.96116944308969
+          },
+          {
+            "doc_id": "D0420",
+            "score": 14.90909978279085
+          },
+          {
+            "doc_id": "D0107",
+            "score": 12.570790733227469
+          },
+          {
+            "doc_id": "D0500",
+            "score": 9.607319379630605
+          },
+          {
+            "doc_id": "D0204",
+            "score": 9.33396551193232
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fort Snelling State Park confluence Mississippi Minnesota River\"}",
+      "usage": {
+        "prompt_tokens": 2398,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2423
+      },
+      "seconds": 1.4232227920000469,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0324",
+            "score": 21.237481778304037
+          },
+          {
+            "doc_id": "D0420",
+            "score": 19.039877892485915
+          },
+          {
+            "doc_id": "D0107",
+            "score": 16.94125409734649
+          },
+          {
+            "doc_id": "D0254",
+            "score": 11.86327836478757
+          },
+          {
+            "doc_id": "D0204",
+            "score": 11.634193472741469
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fort Snelling State Park Pike Island confluence rivers\"}",
+      "usage": {
+        "prompt_tokens": 2546,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2550
+      },
+      "seconds": 1.3032079170000088,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0340",
+            "score": 12.55928119621956
+          },
+          {
+            "doc_id": "D0371",
+            "score": 10.540820727849525
+          },
+          {
+            "doc_id": "D0500",
+            "score": 9.607319379630605
+          },
+          {
+            "doc_id": "D0381",
+            "score": 9.367887832860367
+          },
+          {
+            "doc_id": "D0104",
+            "score": 8.720574532837205
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0500\"}",
+      "usage": {
+        "prompt_tokens": 2694,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2674
+      },
+      "seconds": 1.3166233749999492,
+      "result": {
+        "ok": true,
+        "doc_id": "D0500",
+        "text": "According to the U.S. Census Bureau's estimate, the city had a population of 396,394 in 2017, making it the second-largest city in the county (after Fort Worth) and the third-largest in the metropolitan area. Arlington is the forty-eighth-most populous city in the United States, the seventh-most populous city in the state of Texas, and the largest city in the state that is not a county seat.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Pike Island Fort Snelling State Park Minnesota River Mississippi confluence\"}",
+      "usage": {
+        "prompt_tokens": 2842,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2835
+      },
+      "seconds": 1.3163301250000359,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0324",
+            "score": 21.237481778304033
+          },
+          {
+            "doc_id": "D0420",
+            "score": 19.03987789248591
+          },
+          {
+            "doc_id": "D0107",
+            "score": 16.94125409734649
+          },
+          {
+            "doc_id": "D0254",
+            "score": 11.86327836478757
+          },
+          {
+            "doc_id": "D0204",
+            "score": 11.634193472741469
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0254\"}",
+      "usage": {
+        "prompt_tokens": 2993,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2965
+      },
+      "seconds": 1.3003117499999917,
+      "result": {
+        "ok": true,
+        "doc_id": "D0254",
+        "text": "The Allegheny River (/ ˌæləˈɡeɪni / AL - ə - GAY - nee) is a principal tributary of the Ohio River; it is located in the Eastern United States. The Allegheny River joins with the Monongahela River to form the Ohio River at the ``Point ''of Point State Park in Downtown Pittsburgh, Pennsylvania. The Allegheny River is, by volume, the main headstream of the Ohio River.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Pike Island confluence rivers Fort Snelling State Park\"}",
+      "usage": {
+        "prompt_tokens": 3147,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3118
+      },
+      "seconds": 1.3531322909999517,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0340",
+            "score": 12.55928119621956
+          },
+          {
+            "doc_id": "D0371",
+            "score": 10.540820727849525
+          },
+          {
+            "doc_id": "D0500",
+            "score": 9.607319379630605
+          },
+          {
+            "doc_id": "D0381",
+            "score": 9.367887832860367
+          },
+          {
+            "doc_id": "D0104",
+            "score": 8.720574532837205
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0340\"}",
+      "usage": {
+        "prompt_tokens": 3296,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3242
+      },
+      "seconds": 1.3180187499999647,
+      "result": {
+        "ok": true,
+        "doc_id": "D0340",
+        "text": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus Sutter, Jr. in 1848 around an embarcadero that his father, John Sutter, Sr. constructed at the confluence of the American and Sacramento Rivers a few years prior.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0371\"}",
+      "usage": {
+        "prompt_tokens": 3414,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3364
+      },
+      "seconds": 0.9957335000000285,
+      "result": {
+        "ok": true,
+        "doc_id": "D0371",
+        "text": "Montana contains thousands of named rivers and creeks, 450 miles (720 km) of which are known for \"blue-ribbon\" trout fishing. Montana's water resources provide for recreation, hydropower, crop and forage irrigation, mining, and water for human consumption. Montana is one of few geographic areas in the world whose rivers form parts of three major watersheds (i.e. where two continental divides intersect). Its rivers feed the Pacific Ocean, the Gulf of Mexico, and Hudson Bay. The watersheds divide at Triple Divide Peak in Glacier National Park.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0204\"}",
+      "usage": {
+        "prompt_tokens": 3588,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3568
+      },
+      "seconds": 1.2370792919999758,
+      "result": {
+        "ok": true,
+        "doc_id": "D0204",
+        "text": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United States. Tennessee is the 36th largest and the 17th most populous of the 50 United States. Tennessee is bordered by Kentucky and Virginia to the north, North Carolina to the east, Georgia, Alabama, and Mississippi to the south, and Arkansas and Missouri to the west. The Appalachian Mountains dominate the eastern part of the state, and the Mississippi River forms the state's western border. Tennessee's capital and second largest city is Nashville, which has a population of 601,222. Memphis is the state's largest city, with a population of 653,450.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0324\"}",
+      "usage": {
+        "prompt_tokens": 3804,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3800
+      },
+      "seconds": 1.384135624999999,
+      "result": {
+        "ok": true,
+        "doc_id": "D0324",
+        "text": "Saint Paul (abbreviated St. Paul) is the capital and second-most populous city of the U.S. state of Minnesota. As of 2017, the city's estimated population was 309,180. Saint Paul is the county seat of Ramsey County, the smallest and most densely populated county in Minnesota. The city lies mostly on the east bank of the Mississippi River in the area surrounding its point of confluence with the Minnesota River, and adjoins Minneapolis, the state's largest city. Known as the ``Twin Cities '', the two form the core of Minneapolis -- Saint Paul, the 16th - largest metropolitan area in the United States, with about 3.6 million residents.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fort Snelling\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 4006,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4030
+      },
+      "seconds": 1.2564189160000296,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0500",
+    "D0254",
+    "D0340",
+    "D0371",
+    "D0204",
+    "D0324"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 39086,
+    "experiment_input_tokens": 39043,
+    "completion_tokens": 214,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 16.782997457999954,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Fort Snelling",
+  "compliant": true,
+  "identity": "1d94934f6f5d4b2c5f14ac1117eaef7f9a748a9747c7da62eeca2f0dbaef71bd",
+  "complete": true,
+  "qid": "4hop1__525129_315334_131926_90707",
+  "parent": "8e3d184eb88bfa4b77ee669fdaf0640fa1e2abe379c6c86509b97ff496e9b34c",
+  "sha256": "1908fe296a09f9e191b943bb26cf1a686b2ee12002ec42d917b96fb3004c1e7c"
+}

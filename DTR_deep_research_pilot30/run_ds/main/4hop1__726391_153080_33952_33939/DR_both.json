@@ -1,0 +1,411 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Oh Yeah performer Charles Mingus born state\"}",
+      "usage": {
+        "prompt_tokens": 1015,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1203
+      },
+      "seconds": 1.3785144169999057,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0081",
+            "score": 26.292893203752715
+          },
+          {
+            "doc_id": "D0471",
+            "score": 19.041199017114888
+          },
+          {
+            "doc_id": "D0406",
+            "score": 12.52057089078344
+          },
+          {
+            "doc_id": "D0312",
+            "score": 8.693935599802176
+          },
+          {
+            "doc_id": "D0475",
+            "score": 7.9921647954521085
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0319\"}",
+      "usage": {
+        "prompt_tokens": 1162,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1325
+      },
+      "seconds": 0.9896685829999115,
+      "result": {
+        "ok": true,
+        "doc_id": "D0319",
+        "text": "By 1900, 7,531 people lived in the city. The population increased gradually to 13,913 in 1910. At about this time, the U.S. Veterans Administration had begun construction on the present Veterans Hospital. Many veterans who had been gassed in World War I and were in need of respiratory therapy began coming to Tucson after the war, due to the clean dry air. Over the following years the city continued to grow, with the population increasing to 20,292 in 1920 and 36,818 in 1940. In 2006 the population of Pima County, in which Tucson is located, passed one million while the City of Tucson's population was 535,000.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"7,531\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1370,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1548
+      },
+      "seconds": 1.0539867499999218,
+      "result": {
+        "ok": false,
+        "error": "Need 2 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson second largest city Arizona population 1900\"}",
+      "usage": {
+        "prompt_tokens": 1441,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1619
+      },
+      "seconds": 1.206334833000028,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0060",
+            "score": 26.883456013449734
+          },
+          {
+            "doc_id": "D0244",
+            "score": 26.276115887006014
+          },
+          {
+            "doc_id": "D0319",
+            "score": 19.49416778990165
+          },
+          {
+            "doc_id": "D0322",
+            "score": 14.1847103284309
+          },
+          {
+            "doc_id": "D0359",
+            "score": 13.432964675487172
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson 1900 census population 7531\"}",
+      "usage": {
+        "prompt_tokens": 1591,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1743
+      },
+      "seconds": 1.1700057079999624,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0319",
+            "score": 16.824900221953303
+          },
+          {
+            "doc_id": "D0244",
+            "score": 15.906884189317154
+          },
+          {
+            "doc_id": "D0060",
+            "score": 14.82261749692097
+          },
+          {
+            "doc_id": "D0503",
+            "score": 9.548686291481143
+          },
+          {
+            "doc_id": "D0359",
+            "score": 8.83055716803
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0244\"}",
+      "usage": {
+        "prompt_tokens": 1740,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1860
+      },
+      "seconds": 1.2752962919998936,
+      "result": {
+        "ok": true,
+        "doc_id": "D0244",
+        "text": "Tucson (/ˈtuːsɒn/ /tuːˈsɒn/) is a city and the county seat of Pima County, Arizona, United States, and home to the University of Arizona. The 2010 United States Census put the population at 520,116, while the 2013 estimated population of the entire Tucson metropolitan statistical area (MSA) was 996,544. The Tucson MSA forms part of the larger Tucson-Nogales combined statistical area (CSA), with a total population of 980,263 as of the 2010 Census. Tucson is the second-largest populated city in Arizona behind Phoenix, both of which anchor the Arizona Sun Corridor. The city is  located 108 miles (174 km) southeast of Phoenix and 60 mi (97 km) north of the U.S.-Mexico border. Tucson is the 33rd largest city and the 59th largest metropolitan area in the United States. Roughly 150 Tucson companies are involved in the design and manufacture of optics and optoelectronics systems, earning Tucson the nickname Optics Valley.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tucson population 1900 census city\"}",
+      "usage": {
+        "prompt_tokens": 2023,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2173
+      },
+      "seconds": 1.179864207999799,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0319",
+            "score": 19.49416778990165
+          },
+          {
+            "doc_id": "D0244",
+            "score": 18.46414354745074
+          },
+          {
+            "doc_id": "D0060",
+            "score": 17.88693895418417
+          },
+          {
+            "doc_id": "D0359",
+            "score": 12.155893357838838
+          },
+          {
+            "doc_id": "D0503",
+            "score": 11.825026193332999
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nogales Arizona population 1900 census\"}",
+      "usage": {
+        "prompt_tokens": 2171,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2291
+      },
+      "seconds": 1.550795042000118,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0244",
+            "score": 17.398950697026134
+          },
+          {
+            "doc_id": "D0060",
+            "score": 12.371400536555164
+          },
+          {
+            "doc_id": "D0471",
+            "score": 10.12384929718236
+          },
+          {
+            "doc_id": "D0503",
+            "score": 9.548686291481143
+          },
+          {
+            "doc_id": "D0319",
+            "score": 9.127943969532888
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Arizona second largest city 1900 Phoenix Tucson population census\"}",
+      "usage": {
+        "prompt_tokens": 2319,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2411
+      },
+      "seconds": 1.386544583999921,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0060",
+            "score": 36.861865400774256
+          },
+          {
+            "doc_id": "D0244",
+            "score": 35.828443980029306
+          },
+          {
+            "doc_id": "D0319",
+            "score": 19.49416778990165
+          },
+          {
+            "doc_id": "D0359",
+            "score": 18.03494191727546
+          },
+          {
+            "doc_id": "D0438",
+            "score": 17.722181648851866
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0060\"}",
+      "usage": {
+        "prompt_tokens": 2470,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2539
+      },
+      "seconds": 1.2314182499999333,
+      "result": {
+        "ok": true,
+        "doc_id": "D0060",
+        "text": "Tucson is located 118 mi (190 km) southeast of Phoenix and 60 mi (97 km) north of the United States - Mexico border. The 2010 United States Census puts the city's population at 520,116 with a metropolitan area population at 980,263. In 2009, Tucson ranked as the 32nd largest city and 52nd largest metropolitan area in the United States. A major city in the Arizona Sun Corridor, Tucson is the largest city in southern Arizona, the second largest in the state after Phoenix. It is also the largest city in the area of the Gadsden Purchase. As of 2015, The Greater Tucson Metro area has exceeded a population of 1 million.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0471\"}",
+      "usage": {
+        "prompt_tokens": 2680,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2764
+      },
+      "seconds": 1.3834281250001368,
+      "result": {
+        "ok": true,
+        "doc_id": "D0471",
+        "text": "Charles Mingus was born in Nogales, Arizona. His father, Charles Mingus Sr., was a sergeant in the U.S. Army. Mingus was largely raised in the Watts area of Los Angeles. His maternal grandfather was a Chinese British subject from Hong Kong, and his maternal grandmother was an African-American from the southern United States. Mingus was the third great-grandson of the family's founding patriarch who was, by most accounts, a German immigrant. His ancestors included German American, African American, and Native American.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"7,531\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2846,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2960
+      },
+      "seconds": 1.3785321249999924,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 0,
+          "rounds": 4
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0319",
+    "D0244",
+    "D0060",
+    "D0471"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 4,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 22828,
+    "experiment_input_tokens": 24436,
+    "completion_tokens": 206,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 15.206119791999981,
+  "status": "submitted",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "7,531",
+  "compliant": false,
+  "identity": "188c18e70c00a3b8310ac1ef863bf428a61eff3d915c89dea4734aedcca618fc",
+  "complete": true,
+  "qid": "4hop1__726391_153080_33952_33939",
+  "parent": "c4ea95fb4c140059b090661c2694985741d6ac7ce3554ca8de52afaa82f2c1f4",
+  "sha256": "eeb09bc20b4ca1a7cf0e9627dfb495ebd30132f20eb6a65baa8364d7b7190dda"
+}

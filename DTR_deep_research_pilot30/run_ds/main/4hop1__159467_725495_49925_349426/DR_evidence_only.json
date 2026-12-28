@@ -1,0 +1,221 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Roman Catholicism New Zealand 12.6% denomination\"}",
+      "usage": {
+        "prompt_tokens": 1236,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1647
+      },
+      "seconds": 1.5498260000001665,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0410",
+            "score": 19.674269018082278
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0218",
+            "score": 8.404367675685233
+          },
+          {
+            "doc_id": "D0517",
+            "score": 8.404367675685233
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Martin Luther reform Catholic Church wife Katharina von Bora\"}",
+      "usage": {
+        "prompt_tokens": 1384,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1769
+      },
+      "seconds": 1.3988510000001497,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0180",
+            "score": 40.73999743083013
+          },
+          {
+            "doc_id": "D0239",
+            "score": 20.07522002143898
+          },
+          {
+            "doc_id": "D0155",
+            "score": 16.078205752858857
+          },
+          {
+            "doc_id": "D0176",
+            "score": 12.848317717781068
+          },
+          {
+            "doc_id": "D0408",
+            "score": 11.182447801283207
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0410\"}",
+      "usage": {
+        "prompt_tokens": 1534,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1896
+      },
+      "seconds": 1.5392498339999747,
+      "result": {
+        "ok": true,
+        "doc_id": "D0410",
+        "text": "Christianity is the predominant religion in New Zealand, although its society is among the most secular in the world. In the 2013 census, 55.0% of the population identified with one or more religions, including 49.0% identifying as Christians. Another 41.9% indicated that they had no religion. The main Christian denominations are, by number of adherents, Roman Catholicism (12.6%), Anglicanism (11.8%), Presbyterianism (8.5%) and \"Christian not further defined\" (i.e. people identifying as Christian but not stating the denomination, 5.5%). The Māori-based Ringatū and Rātana religions (1.4%) are also Christian in origin. Immigration and demographic change in recent decades has contributed to the growth of minority religions, such as Hinduism (2.1%), Buddhism (1.5%), Islam (1.2%) and Sikhism (0.5%). The Auckland Region exhibited the greatest religious diversity.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Martin Luther reformer Catholic Church married Katharina von Bora\"}",
+      "usage": {
+        "prompt_tokens": 1795,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2192
+      },
+      "seconds": 1.2582219160001387,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0180",
+            "score": 41.00261085177327
+          },
+          {
+            "doc_id": "D0155",
+            "score": 18.803872150175586
+          },
+          {
+            "doc_id": "D0239",
+            "score": 16.59029152109069
+          },
+          {
+            "doc_id": "D0176",
+            "score": 12.848317717781068
+          },
+          {
+            "doc_id": "D0408",
+            "score": 11.182447801283207
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0180\"}",
+      "usage": {
+        "prompt_tokens": 1946,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2320
+      },
+      "seconds": 0.9799997910001821,
+      "result": {
+        "ok": true,
+        "doc_id": "D0180",
+        "text": "Katharina von Bora (; 29 January 1499 – 20 December 1552), after her wedding Katharina Luther, also referred to as \"die Lutherin\" (\"the Lutheress\"), was the wife of Martin Luther, German reformer and a seminal figure of the Protestant Reformation. Beyond what is found in the writings of Luther and some of his contemporaries, little is known about her. Despite this, Katharina is often considered one of the most important participants in the Reformation because of her role in helping to define Protestant family life and setting the tone for clergy marriages.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Katharina von Bora\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2127,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2530
+      },
+      "seconds": 1.40773354199996,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0410",
+    "D0180"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 10022,
+    "experiment_input_tokens": 12354,
+    "completion_tokens": 108,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 8.143994042000031,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Katharina von Bora",
+  "compliant": true,
+  "identity": "29ec04c6c3924e556ecb341da2f6a9f404a052416d55036d5ff276bf0425349c",
+  "complete": true,
+  "qid": "4hop1__159467_725495_49925_349426",
+  "parent": "28aeb44c16e73773ebf7289739b5fa6ada3e9e86df779295f9f04e26d58e102b",
+  "sha256": "1a4e1d2e05e237f33fb3b11fad6136322b78d074f6fbb9036ad20694e484883a"
+}

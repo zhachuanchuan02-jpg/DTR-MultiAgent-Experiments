@@ -1,0 +1,435 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Urim Persian Gulf\"}",
+      "usage": {
+        "prompt_tokens": 15267,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 317
+      },
+      "seconds": 9.411235083000065,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 16.154762812848546
+          },
+          {
+            "doc_id": "D0424",
+            "score": 9.379282485689757
+          },
+          {
+            "doc_id": "D0355",
+            "score": 9.287052408811753
+          },
+          {
+            "doc_id": "D0103",
+            "score": 8.665045076938522
+          },
+          {
+            "doc_id": "D0334",
+            "score": 8.379257882121431
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0009\"}",
+      "usage": {
+        "prompt_tokens": 15405,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 431
+      },
+      "seconds": 10.36871258300016,
+      "result": {
+        "ok": true,
+        "doc_id": "D0009",
+        "text": "Ur (Sumerian: Urim; Sumerian Cuneiform: 𒋀𒀕𒆠 URIM or 𒋀𒀊𒆠 URIM; Akkadian: Uru; Arabic: أور ‎ ‎) was an important Sumerian city - state in ancient Mesopotamia, located at the site of modern Tell el - Muqayyar (Arabic: تل المقير ‎ ‎) in south Iraq's Dhi Qar Governorate. Although Ur was once a coastal city near the mouth of the Euphrates on the Persian Gulf, the coastline has shifted and the city is now well inland, on the south bank of the Euphrates, 16 kilometres (9.9 mi) from Nasiriyah in modern - day Iraq.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Iraq region immediately north Persian Gulf created\"}",
+      "usage": {
+        "prompt_tokens": 15627,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 624
+      },
+      "seconds": 10.715309582999907,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0033",
+            "score": 15.838560738797902
+          },
+          {
+            "doc_id": "D0355",
+            "score": 13.681247815803964
+          },
+          {
+            "doc_id": "D0382",
+            "score": 13.381400036291815
+          },
+          {
+            "doc_id": "D0009",
+            "score": 12.894398394012061
+          },
+          {
+            "doc_id": "D0072",
+            "score": 11.408563743124827
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0033\"}",
+      "usage": {
+        "prompt_tokens": 15770,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 748
+      },
+      "seconds": 11.006048540999927,
+      "result": {
+        "ok": true,
+        "doc_id": "D0033",
+        "text": "The Persian Gulf War was a conflict between Iraq and a coalition force of 34 nations led by the United States. The lead up to the war began with the Iraqi invasion of Kuwait in August 1990 which was met with immediate economic sanctions by the United Nations against Iraq. The coalition commenced hostilities in January 1991, resulting in a decisive victory for the U.S. led coalition forces, which drove Iraqi forces out of Kuwait with minimal coalition deaths. Despite the low death toll, over 180,000 US veterans would later be classified as \"permanently disabled\" according to the US Department of Veterans Affairs (see Gulf War Syndrome). The main battles were aerial and ground combat within Iraq, Kuwait and bordering areas of Saudi Arabia. Land combat did not expand outside of the immediate Iraq/Kuwait/Saudi border region, although the coalition bombed cities and strategic targets across Iraq, and Iraq fired missiles on Israeli and Saudi cities.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mesopotamia immediately north Persian Gulf region Middle East\"}",
+      "usage": {
+        "prompt_tokens": 16011,
+        "completion_tokens": 63,
+        "reasoning_tokens": 39,
+        "experiment_input_tokens": 1070
+      },
+      "seconds": 13.304858417000105,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0004",
+            "score": 16.43691201977791
+          },
+          {
+            "doc_id": "D0355",
+            "score": 15.945076924194183
+          },
+          {
+            "doc_id": "D0072",
+            "score": 13.47561641595301
+          },
+          {
+            "doc_id": "D0382",
+            "score": 12.567678575466733
+          },
+          {
+            "doc_id": "D0009",
+            "score": 12.21036833948561
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0004\"}",
+      "usage": {
+        "prompt_tokens": 16154,
+        "completion_tokens": 52,
+        "reasoning_tokens": 33,
+        "experiment_input_tokens": 1197
+      },
+      "seconds": 11.579210958999738,
+      "result": {
+        "ok": true,
+        "doc_id": "D0004",
+        "text": "Alghanim Industries is one of the largest privately owned companies in the Persian Gulf region, predominantly in Kuwait. A multinational company in outlook with operations in 40 countries, Alghanim Industries is a multibillion-dollar conglomerate with more than 30 businesses. They also fund projects and provide loans for non-UAE/Middle East countries. Alghanim Industries claimed that it collected revenues of $2.5 billion in 2009, although has not disclosed its financial standing since.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0355\"}",
+      "usage": {
+        "prompt_tokens": 16305,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1384
+      },
+      "seconds": 9.46326183300016,
+      "result": {
+        "ok": true,
+        "doc_id": "D0355",
+        "text": "The Arabian Sea is a region of the northern Indian Ocean bounded on the northeast and east by the Indian Peninsula on the west by Somalia and the Arabian Peninsula, on the north by Pakistan and Iran and on the South by the Maldives. Historically the sea has been known by other names including the Erythraean Sea and the Persian Sea. Its total area is 3,862,000 km (1,491,000 sq mi) and its maximum depth is 4,652 metres (15,262 ft). The Gulf of Aden is in the southwest, connecting the Arabian Sea to the Red Sea through the strait of Bab - el - Mandeb, and the Gulf of Oman is in the northwest, connecting it to the Persian Gulf.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Persian Gulf\\\" Arabian Peninsula created\"}",
+      "usage": {
+        "prompt_tokens": 16506,
+        "completion_tokens": 117,
+        "reasoning_tokens": 90,
+        "experiment_input_tokens": 1612
+      },
+      "seconds": 12.83063404099994,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 25.59359212276112
+          },
+          {
+            "doc_id": "D0334",
+            "score": 17.07015656516733
+          },
+          {
+            "doc_id": "D0198",
+            "score": 13.24685860128361
+          },
+          {
+            "doc_id": "D0215",
+            "score": 12.64204778847926
+          },
+          {
+            "doc_id": "D0103",
+            "score": 11.366579686671031
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0334\"}",
+      "usage": {
+        "prompt_tokens": 16656,
+        "completion_tokens": 54,
+        "reasoning_tokens": 35,
+        "experiment_input_tokens": 1741
+      },
+      "seconds": 11.94945266700006,
+      "result": {
+        "ok": true,
+        "doc_id": "D0334",
+        "text": "The Kingdom of Saudi Arabia is a country situated in Southwest Asia, the largest country of Arabia, bordering the Persian Gulf and the Red Sea, north of Yemen. Its extensive coastlines on the Persian Gulf and Red Sea provide great leverage on shipping (especially crude oil) through the Persian Gulf and Suez Canal. The kingdom occupies 80% of the Arabian Peninsula. Most of the country's boundaries with the United Arab Emirates (UAE), Oman, and the Republic of Yemen (formerly two separate countries: the Yemen Arab Republic or North Yemen; and the People's Democratic Republic of Yemen or South Yemen) are undefined, so the exact size of the country remains unknown. The Saudi government estimate is at 2,217,949 square kilometres, while other reputable estimates vary between 2,149,690 and 2,240,000 sq. kilometres. Less than 1% of the total area is suitable for cultivation, and in the early 1990s, population distribution varied greatly among the towns of the eastern and western coastal areas, the densely populated interior oases, and the vast, almost empty deserts.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Southwest Asia\\\" \\\"Persian Gulf\\\" created\"}",
+      "usage": {
+        "prompt_tokens": 16936,
+        "completion_tokens": 65,
+        "reasoning_tokens": 35,
+        "experiment_input_tokens": 2095
+      },
+      "seconds": 11.720405791000303,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0334",
+            "score": 15.637691611848265
+          },
+          {
+            "doc_id": "D0355",
+            "score": 14.579238903059462
+          },
+          {
+            "doc_id": "D0072",
+            "score": 12.417161611388412
+          },
+          {
+            "doc_id": "D0551",
+            "score": 12.157729557850391
+          },
+          {
+            "doc_id": "D0139",
+            "score": 11.94157222574519
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Middle East\\\" \\\"Persian Gulf\\\" created bordering\"}",
+      "usage": {
+        "prompt_tokens": 17093,
+        "completion_tokens": 69,
+        "reasoning_tokens": 39,
+        "experiment_input_tokens": 2227
+      },
+      "seconds": 12.02337683299993,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0334",
+            "score": 13.755148636440762
+          },
+          {
+            "doc_id": "D0004",
+            "score": 13.490146806252966
+          },
+          {
+            "doc_id": "D0072",
+            "score": 13.47561641595301
+          },
+          {
+            "doc_id": "D0355",
+            "score": 13.391437427911804
+          },
+          {
+            "doc_id": "D0382",
+            "score": 12.567678575466733
+          }
+        ],
+        "followups": 5,
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0072\"}",
+      "usage": {
+        "prompt_tokens": 17246,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2360
+      },
+      "seconds": 11.356858416999785,
+      "result": {
+        "ok": true,
+        "doc_id": "D0072",
+        "text": "Iran (/aɪˈræn/ or i/ɪˈrɑːn/; Persian: Irān – ایران‎‎ [ʔiːˈɾɒːn] ( listen)), also known as Persia (/ˈpɜːrʒə/ or /ˈpɜːrʃə/), officially the Islamic Republic of Iran (جمهوری اسلامی ایران – Jomhuri ye Eslāmi ye Irān [d͡ʒomhuːˌɾije eslɒːˌmije ʔiːˈɾɒːn]), is a sovereign state in Western Asia. It is bordered to the northwest by Armenia, the de facto Nagorno-Karabakh Republic, and Azerbaijan; to the north by Kazakhstan and Russia across the Caspian Sea; to the northeast by Turkmenistan; to the east by Afghanistan and Pakistan; to the south by the Persian Gulf and the Gulf of Oman; and to the west by Turkey and Iraq. Comprising a land area of 1,648,195 km2 (636,372 sq mi), it is the second-largest country in the Middle East and the 18th-largest in the world. With 78.4 million inhabitants, Iran is the world's 17th-most-populous country. It is the only country that has both a Caspian Sea and an Indian Ocean coastline. Iran has long been of geostrategic importance because of its central location in Eurasia and Western Asia, and its proximity to the Strait of Hormuz.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1902\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 17641,
+        "completion_tokens": 120,
+        "reasoning_tokens": 100,
+        "experiment_input_tokens": 2713
+      },
+      "seconds": 13.24097704199994,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0009",
+    "D0033",
+    "D0004",
+    "D0355",
+    "D0334",
+    "D0072"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 5,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 212617,
+    "experiment_input_tokens": 18519,
+    "completion_tokens": 644,
+    "reasoning_tokens": 371
+  },
+  "elapsed": 148.97764358299992,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "1902",
+  "compliant": true,
+  "identity": "b42958cffd14998e089aa466a1a4669cfd435c430b1956919f74d8f2ce59e1cb",
+  "complete": true,
+  "qid": "4hop1__343844_17130_70784_79935",
+  "parent": "0d89f9d7fe0b3a0f198ff425078af3a442ae3deaad4cec153cfe56f1fd89fab6",
+  "sha256": "35222a8b61fd72ebfb511c72282666cd2f55bf36f45dd0be3a1bef92279787a0"
+}

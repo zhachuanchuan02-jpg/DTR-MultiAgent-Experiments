@@ -1,0 +1,307 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eduardo Cuervo\"}",
+      "usage": {
+        "prompt_tokens": 15261,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 316
+      },
+      "seconds": 11.695256875000268,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0264",
+            "score": 15.45090334592546
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0002",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0003",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0004",
+            "score": 0.0
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0264\"}",
+      "usage": {
+        "prompt_tokens": 15387,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 412
+      },
+      "seconds": 11.120758708999801,
+      "result": {
+        "ok": true,
+        "doc_id": "D0264",
+        "text": "Eduardo Cuervo (born August 2, 1977 in Guadalajara, Jalisco) is a Mexican actor. Best known for his participation in various telenovelas produced by Televisa, such as Abrázame muy fuerte, Amigas y Rivales, and Mujer de Madera.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Guadalajara Jalisco North America\"}",
+      "usage": {
+        "prompt_tokens": 15500,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 524
+      },
+      "seconds": 12.637939459000336,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0264",
+            "score": 14.343986064107058
+          },
+          {
+            "doc_id": "D0084",
+            "score": 13.370924072179378
+          },
+          {
+            "doc_id": "D0535",
+            "score": 10.407539665641321
+          },
+          {
+            "doc_id": "D0189",
+            "score": 7.552844680658913
+          },
+          {
+            "doc_id": "D0215",
+            "score": 7.345959867025305
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0084\"}",
+      "usage": {
+        "prompt_tokens": 15640,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 643
+      },
+      "seconds": 10.437245833000361,
+      "result": {
+        "ok": true,
+        "doc_id": "D0084",
+        "text": "Paula Santiago (born 1969 in Guadalajara) is a Mexican mixed media artist whose works have been displayed at the Monterrey Museum of Modern Art and several galleries in Europe and North America. Most of her work stands out by being made with her own blood and hair.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Italian navigator sailed for England eastern coast North America John Cabot Mexican\"}",
+      "usage": {
+        "prompt_tokens": 15746,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 767
+      },
+      "seconds": 12.807142957999986,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0318",
+            "score": 32.593959085817474
+          },
+          {
+            "doc_id": "D0266",
+            "score": 26.706372897542387
+          },
+          {
+            "doc_id": "D0380",
+            "score": 26.063441821315507
+          },
+          {
+            "doc_id": "D0001",
+            "score": 21.211154479061634
+          },
+          {
+            "doc_id": "D0160",
+            "score": 20.70539672384917
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0318\"}",
+      "usage": {
+        "prompt_tokens": 15894,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 900
+      },
+      "seconds": 14.739052333000018,
+      "result": {
+        "ok": true,
+        "doc_id": "D0318",
+        "text": "John Cabot (Italian: Giovanni Caboto; c. 1450 -- c. 1500) was a Venetian navigator and explorer whose 1497 discovery of the coast of North America under the commission of Henry VII of England was the first European exploration of coastal North America since the Norse visits to Vinland in the eleventh century. To mark the celebration of the 500th anniversary of Cabot's expedition, both the Canadian and British governments elected Cape Bonavista, Newfoundland, as representing Cabot's first landing site. However, alternative locations have also been proposed.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Giovanni Caboto son Sebastian Cabot\"}",
+      "usage": {
+        "prompt_tokens": 16060,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1108
+      },
+      "seconds": 14.909188415999779,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0160",
+            "score": 36.42358184907684
+          },
+          {
+            "doc_id": "D0380",
+            "score": 20.147402904673335
+          },
+          {
+            "doc_id": "D0318",
+            "score": 17.753146443254693
+          },
+          {
+            "doc_id": "D0266",
+            "score": 7.439436631440699
+          },
+          {
+            "doc_id": "D0311",
+            "score": 4.573853803433588
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0160\"}",
+      "usage": {
+        "prompt_tokens": 16202,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1227
+      },
+      "seconds": 11.422303750000083,
+      "result": {
+        "ok": true,
+        "doc_id": "D0160",
+        "text": "Sebastian Cabot (Italian and , ; , \"Gaboto\" or \"Cabot\"; 1474 – December 1557) was an Italian explorer, likely born in the Venetian Republic. He was the son of Italian explorer John Cabot (Giovanni Caboto) and his Venetian wife Mattea.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Sebastian Cabot\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16320,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1342
+      },
+      "seconds": 10.96244416699983,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 0,
+          "rounds": 7
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0264",
+    "D0084",
+    "D0318",
+    "D0160"
+  ],
+  "counts": {
+    "search": 4,
+    "read_doc": 4,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 142010,
+    "experiment_input_tokens": 7239,
+    "completion_tokens": 169,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 110.73530445799997,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Sebastian Cabot",
+  "compliant": true,
+  "identity": "63452212f05cd4f0c9025b5556956c3757d71efd8580d6a79f6362385c1a7ab4",
+  "complete": true,
+  "qid": "4hop1__341777_508773_85832_745702",
+  "parent": null,
+  "sha256": "868a683e0c48c3ac6c8652879db73be93de5fa58ae6b76ed05bfa902114f2994"
+}

@@ -1,0 +1,367 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Williamsburg Main Street Station track\"}",
+      "usage": {
+        "prompt_tokens": 1026,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1292
+      },
+      "seconds": 1.55505054199989,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0050",
+            "score": 20.950955433716796
+          },
+          {
+            "doc_id": "D0448",
+            "score": 14.827663239907025
+          },
+          {
+            "doc_id": "D0515",
+            "score": 14.481385440519572
+          },
+          {
+            "doc_id": "D0364",
+            "score": 13.447035392473225
+          },
+          {
+            "doc_id": "D0077",
+            "score": 10.738965751769545
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Main Street Station Williamsburg track\"}",
+      "usage": {
+        "prompt_tokens": 1170,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1413
+      },
+      "seconds": 1.5295880839998972,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0050",
+            "score": 20.9509554337168
+          },
+          {
+            "doc_id": "D0448",
+            "score": 14.827663239907025
+          },
+          {
+            "doc_id": "D0515",
+            "score": 14.481385440519572
+          },
+          {
+            "doc_id": "D0364",
+            "score": 13.447035392473225
+          },
+          {
+            "doc_id": "D0077",
+            "score": 10.738965751769545
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0050\"}",
+      "usage": {
+        "prompt_tokens": 1315,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1533
+      },
+      "seconds": 1.09904712499997,
+      "result": {
+        "ok": true,
+        "doc_id": "D0050",
+        "text": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular service from north of Richmond including Washington, D.C., Philadelphia, and New York. The suburban Staples Mill Road Station is located on a major north-south freight line and receives all service to and from all points south including, Raleigh, Durham, Savannah, Newport News, Williamsburg and Florida. Richmond's only railway station located within the city limits, the historic Main Street Station, was renovated in 2004. As of 2010, the station only receives trains headed to and from Newport News and Williamsburg due to track layout. As a result, the Staples Mill Road station receives more trains and serves more passengers overall.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic hurricane season summer fall\"}",
+      "usage": {
+        "prompt_tokens": 1520,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1792
+      },
+      "seconds": 1.3730651250000392,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0132",
+            "score": 25.09874443492857
+          },
+          {
+            "doc_id": "D0396",
+            "score": 13.938039004134339
+          },
+          {
+            "doc_id": "D0400",
+            "score": 9.178036249867585
+          },
+          {
+            "doc_id": "D0209",
+            "score": 6.2690723724792345
+          },
+          {
+            "doc_id": "D0207",
+            "score": 6.219323547377467
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0132\"}",
+      "usage": {
+        "prompt_tokens": 1665,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1911
+      },
+      "seconds": 1.116589915999839,
+      "result": {
+        "ok": true,
+        "doc_id": "D0132",
+        "text": "An Atlantic hurricane or tropical storm is a tropical cyclone that forms in the Atlantic Ocean, usually in the summer or fall. A hurricane differs from a cyclone or typhoon only on the basis of location. A hurricane is a storm that occurs in the Atlantic Ocean and northeastern Pacific Ocean, a typhoon occurs in the northwestern Pacific Ocean, and a cyclone occurs in the south Pacific or Indian Ocean.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"summer or fall\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 1803,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2074
+      },
+      "seconds": 1.2791991660001258,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Richmond Staples Mill Road Amtrak station Virginia\"}",
+      "usage": {
+        "prompt_tokens": 1875,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2146
+      },
+      "seconds": 1.298465958999941,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0050",
+            "score": 35.39772490740603
+          },
+          {
+            "doc_id": "D0098",
+            "score": 9.860802922048695
+          },
+          {
+            "doc_id": "D0113",
+            "score": 9.075113079635962
+          },
+          {
+            "doc_id": "D0017",
+            "score": 8.888316043573344
+          },
+          {
+            "doc_id": "D0463",
+            "score": 8.69586919475374
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic Ocean hurricane season June November\"}",
+      "usage": {
+        "prompt_tokens": 2024,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2268
+      },
+      "seconds": 1.7595947909999268,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0132",
+            "score": 22.51871214724359
+          },
+          {
+            "doc_id": "D0396",
+            "score": 20.42579857325483
+          },
+          {
+            "doc_id": "D0139",
+            "score": 9.61667818106136
+          },
+          {
+            "doc_id": "D0356",
+            "score": 9.499887918641093
+          },
+          {
+            "doc_id": "D0523",
+            "score": 9.032253862076049
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"hurricane season Atlantic June November\"}",
+      "usage": {
+        "prompt_tokens": 2169,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2389
+      },
+      "seconds": 1.5065661660000842,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0132",
+            "score": 16.05319812688147
+          },
+          {
+            "doc_id": "D0396",
+            "score": 13.938039004134339
+          },
+          {
+            "doc_id": "D0164",
+            "score": 8.088160223895507
+          },
+          {
+            "doc_id": "D0512",
+            "score": 8.088160223895507
+          },
+          {
+            "doc_id": "D0274",
+            "score": 7.486875476307065
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"summer or fall\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2314,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2509
+      },
+      "seconds": 1.562043790999951,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 6
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0050",
+    "D0132"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 2,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 16881,
+    "experiment_input_tokens": 19327,
+    "completion_tokens": 157,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 14.097705500000075,
+  "status": "submitted",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "summer or fall",
+  "compliant": false,
+  "identity": "f3e5ec9b49fa4897f829cac481e808e75dc05353f9097f6e42f622076d0e18c8",
+  "complete": true,
+  "qid": "4hop1__39871_314549_131976_56103",
+  "parent": "108deaa729bdc954dd0711d62d7431ce2accbb5cf5b2febd0fccd0ede0ee624a",
+  "sha256": "5cf9b259c7afce7264dbf0790174b80442cf630acf9aca5294efa317bbd720a6"
+}

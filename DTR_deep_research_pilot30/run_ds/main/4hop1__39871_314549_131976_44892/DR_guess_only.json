@@ -1,0 +1,475 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Williamsburg Main Street station line\"}",
+      "usage": {
+        "prompt_tokens": 281,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 322
+      },
+      "seconds": 1.4848556659999304,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0050",
+            "score": 19.9811094120415
+          },
+          {
+            "doc_id": "D0515",
+            "score": 19.66585293588672
+          },
+          {
+            "doc_id": "D0422",
+            "score": 14.426165479503052
+          },
+          {
+            "doc_id": "D0077",
+            "score": 14.175449632923907
+          },
+          {
+            "doc_id": "D0220",
+            "score": 13.812848331099659
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Williamsburg Main Street station line\"}",
+      "usage": {
+        "prompt_tokens": 425,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 442
+      },
+      "seconds": 1.0255827500000123,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0050",
+            "score": 19.9811094120415
+          },
+          {
+            "doc_id": "D0515",
+            "score": 19.66585293588672
+          },
+          {
+            "doc_id": "D0422",
+            "score": 14.426165479503052
+          },
+          {
+            "doc_id": "D0077",
+            "score": 14.175449632923907
+          },
+          {
+            "doc_id": "D0220",
+            "score": 13.812848331099659
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0050\"}",
+      "usage": {
+        "prompt_tokens": 570,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 562
+      },
+      "seconds": 1.3610550419999754,
+      "result": {
+        "ok": true,
+        "doc_id": "D0050",
+        "text": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular service from north of Richmond including Washington, D.C., Philadelphia, and New York. The suburban Staples Mill Road Station is located on a major north-south freight line and receives all service to and from all points south including, Raleigh, Durham, Savannah, Newport News, Williamsburg and Florida. Richmond's only railway station located within the city limits, the historic Main Street Station, was renovated in 2004. As of 2010, the station only receives trains headed to and from Newport News and Williamsburg due to track layout. As a result, the Staples Mill Road station receives more trains and serves more passengers overall.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Richmond Virginia Atlantic Ocean coast\"}",
+      "usage": {
+        "prompt_tokens": 775,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 820
+      },
+      "seconds": 1.1043298750000758,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0139",
+            "score": 14.249751610506909
+          },
+          {
+            "doc_id": "D0398",
+            "score": 12.770675887335274
+          },
+          {
+            "doc_id": "D0132",
+            "score": 12.667339569108698
+          },
+          {
+            "doc_id": "D0413",
+            "score": 11.620227315793446
+          },
+          {
+            "doc_id": "D0396",
+            "score": 11.025730122269316
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0139\"}",
+      "usage": {
+        "prompt_tokens": 920,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 941
+      },
+      "seconds": 1.1403476669999009,
+      "result": {
+        "ok": true,
+        "doc_id": "D0139",
+        "text": "The Gulf of Mexico (Spanish: Golfo de México) is an ocean basin and a marginal sea of the Atlantic Ocean,  largely surrounded by the North American continent. It is bounded on the northeast, north and northwest by the Gulf Coast of the United States, on the southwest and south by Mexico, and on the southeast by Cuba. The U.S. states of Texas, Louisiana, Mississippi, Alabama, and Florida border the Gulf on the north, which are often referred to as the \"Third Coast\", in comparison with the U.S. Atlantic and Pacific coasts.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic Ocean formed opening rifting Pangaea\"}",
+      "usage": {
+        "prompt_tokens": 1094,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1139
+      },
+      "seconds": 1.4192597500000375,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0132",
+            "score": 12.667339569108698
+          },
+          {
+            "doc_id": "D0396",
+            "score": 11.025730122269316
+          },
+          {
+            "doc_id": "D0139",
+            "score": 9.61667818106136
+          },
+          {
+            "doc_id": "D0356",
+            "score": 9.499887918641093
+          },
+          {
+            "doc_id": "D0523",
+            "score": 9.032253862076049
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0132\"}",
+      "usage": {
+        "prompt_tokens": 1241,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1261
+      },
+      "seconds": 1.7043082909999612,
+      "result": {
+        "ok": true,
+        "doc_id": "D0132",
+        "text": "An Atlantic hurricane or tropical storm is a tropical cyclone that forms in the Atlantic Ocean, usually in the summer or fall. A hurricane differs from a cyclone or typhoon only on the basis of location. A hurricane is a storm that occurs in the Atlantic Ocean and northeastern Pacific Ocean, a typhoon occurs in the northwestern Pacific Ocean, and a cyclone occurs in the south Pacific or Indian Ocean.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic Ocean opening rifting Pangaea age million years\"}",
+      "usage": {
+        "prompt_tokens": 1379,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1423
+      },
+      "seconds": 1.6541207499999473,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0523",
+            "score": 15.34993295828688
+          },
+          {
+            "doc_id": "D0413",
+            "score": 12.93972141578196
+          },
+          {
+            "doc_id": "D0132",
+            "score": 12.667339569108698
+          },
+          {
+            "doc_id": "D0399",
+            "score": 12.259459133813086
+          },
+          {
+            "doc_id": "D0149",
+            "score": 11.354992804468013
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0523\"}",
+      "usage": {
+        "prompt_tokens": 1528,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1548
+      },
+      "seconds": 1.3586954170000354,
+      "result": {
+        "ok": true,
+        "doc_id": "D0523",
+        "text": "Rocks from the North Atlantic Igneous Province have been found in Greenland, the Irminger Basin, Faroe Islands, Vøring Plateau (off Norway), Faroe - Shetland Basin, Hebrides, Outer Moray Firth and Denmark. The supercontinent known as Pangea existed during the late Paleozoic and early Mesozoic eras and began to rift around 200 million years ago. Pangea had three major phases of breakup. The first major phase began in the Early - Middle Jurassic, taking place between North America and Africa. The second major phase of breakup began in the Early Cretaceous. The South Atlantic Ocean opened around 140 million years ago as Africa separated from South America, and about the same time, India separated from Antarctica and Australia, forming the central Indian Ocean. The final major phase of breakup occurred in the early Cenozoic, as Laurentia separated from Eurasia. As the two plates broke free from each other, the Atlantic Ocean continued to expand.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0413\"}",
+      "usage": {
+        "prompt_tokens": 1789,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1869
+      },
+      "seconds": 1.789231459000007,
+      "result": {
+        "ok": true,
+        "doc_id": "D0413",
+        "text": "Portugal spearheaded European exploration of the world and the Age of Discovery. Prince Henry the Navigator, son of King João I, became the main sponsor and patron of this endeavour. During this period, Portugal explored the Atlantic Ocean, discovering several Atlantic archipelagos like the Azores, Madeira, and Cape Verde, explored the African coast, colonized selected areas of Africa, discovered an eastern route to India via the Cape of Good Hope, discovered Brazil, explored the Indian Ocean, established trading routes throughout most of southern Asia, and sent the first direct European maritime trade and diplomatic missions to China and Japan.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Around 200 million years ago, when Pangaea began to rift; the Atlantic continued to expand afterward.\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 1971,
+        "completion_tokens": 34,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2103
+      },
+      "seconds": 1.7202795410000817,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Pangea breakup Jurassic North America Africa Atlantic\"}\n\n{\"action\":\"search\",\"query\":\"Pangea breakup Jurassic North America Africa Atlantic\"}",
+      "usage": {
+        "prompt_tokens": 2060,
+        "completion_tokens": 36,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2200
+      },
+      "seconds": 1.7325040419999596,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Pangea breakup Jurassic North America Africa Atlantic\"}",
+      "usage": {
+        "prompt_tokens": 2153,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2303
+      },
+      "seconds": 1.411667833000024,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0523",
+            "score": 32.626893553247164
+          },
+          {
+            "doc_id": "D0139",
+            "score": 8.351981342421649
+          },
+          {
+            "doc_id": "D0413",
+            "score": 8.055315603672035
+          },
+          {
+            "doc_id": "D0266",
+            "score": 7.978746883092452
+          },
+          {
+            "doc_id": "D0189",
+            "score": 7.552844680658913
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0396\"}",
+      "usage": {
+        "prompt_tokens": 2301,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2427
+      },
+      "seconds": 1.5108934579999413,
+      "result": {
+        "ok": true,
+        "doc_id": "D0396",
+        "text": "A typhoon differs from a cyclone or hurricane only on the basis of location. A hurricane is a storm that occurs in the Atlantic Ocean and northeastern Pacific Ocean, a typhoon occurs in the northwestern Pacific Ocean, and a cyclone occurs in the south Pacific or Indian Ocean.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Around 200 million years ago, when Pangaea began to rift; the Atlantic continued to expand afterward.\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2415,
+        "completion_tokens": 34,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2553
+      },
+      "seconds": 1.3428869159999977,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 1
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0050",
+    "D0139",
+    "D0132",
+    "D0523",
+    "D0413",
+    "D0396"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 20902,
+    "experiment_input_tokens": 21913,
+    "completion_tokens": 293,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 21.785408166000025,
+  "status": "submitted",
+  "violations": 2,
+  "soft_limit_hits": 0,
+  "answer": "Around 200 million years ago, when Pangaea began to rift; the Atlantic continued to expand afterward.",
+  "compliant": false,
+  "identity": "4dce40f7424c138dfbc8a8d2bd85cb612c9134f7f24532aa9085fe2e85aea6de",
+  "complete": true,
+  "qid": "4hop1__39871_314549_131976_44892",
+  "parent": "a5df94cd9c2261e5b302cc2ed7a2c411c841703daea10dd4ee7db48c2cdad7f3",
+  "sha256": "9fd24cda67a6815ebd24fdce3be762b4d3ca9d2987d03b8a78fe7064d29e74ef"
+}

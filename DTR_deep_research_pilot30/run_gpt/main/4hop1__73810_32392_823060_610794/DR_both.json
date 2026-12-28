@@ -1,0 +1,305 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Basketball Tournament South Carolina\"}",
+      "usage": {
+        "prompt_tokens": 15637,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 758
+      },
+      "seconds": 10.133658458000355,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0402",
+            "score": 23.606372857278057
+          },
+          {
+            "doc_id": "D0520",
+            "score": 20.941151825999373
+          },
+          {
+            "doc_id": "D0164",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0512",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0051",
+            "score": 17.522032490393322
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Forest Acres shares border Columbia capital\"}",
+      "usage": {
+        "prompt_tokens": 15776,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 881
+      },
+      "seconds": 13.078987042000335,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0025",
+            "score": 19.991563782407482
+          },
+          {
+            "doc_id": "D0227",
+            "score": 18.74109047090024
+          },
+          {
+            "doc_id": "D0365",
+            "score": 13.93011950908756
+          },
+          {
+            "doc_id": "D0186",
+            "score": 9.697608412781218
+          },
+          {
+            "doc_id": "D0232",
+            "score": 9.445488651323338
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0025\"}",
+      "usage": {
+        "prompt_tokens": 15915,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1002
+      },
+      "seconds": 12.384334208999917,
+      "result": {
+        "ok": true,
+        "doc_id": "D0025",
+        "text": "Forest Acres is a city in Richland County, South Carolina, United States. The population was 10,361 at the 2010 census. It is part of the Columbia, South Carolina, Metropolitan Statistical Area.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Division I men's basketball tournament champion North Carolina Raleigh shares border\"}",
+      "usage": {
+        "prompt_tokens": 16016,
+        "completion_tokens": 61,
+        "reasoning_tokens": 33,
+        "experiment_input_tokens": 1105
+      },
+      "seconds": 12.85750837500018,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0402",
+            "score": 33.254308527985835
+          },
+          {
+            "doc_id": "D0164",
+            "score": 28.404071152217554
+          },
+          {
+            "doc_id": "D0512",
+            "score": 28.404071152217554
+          },
+          {
+            "doc_id": "D0485",
+            "score": 25.720526349789733
+          },
+          {
+            "doc_id": "D0386",
+            "score": 25.132411040299957
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0485\"}",
+      "usage": {
+        "prompt_tokens": 16161,
+        "completion_tokens": 54,
+        "reasoning_tokens": 35,
+        "experiment_input_tokens": 1242
+      },
+      "seconds": 12.700637875000211,
+      "result": {
+        "ok": true,
+        "doc_id": "D0485",
+        "text": "The NCAA Division I Men's Basketball Tournament, also informally known and branded as NCAA March Madness, is a single - elimination tournament played each spring in the United States, currently featuring 68 college basketball teams from the Division I level of the National Collegiate Athletic Association (NCAA), to determine the national championship. The tournament was created in 1939 by the National Association of Basketball Coaches, and was the idea of The Ohio State University coach Harold Olsen. Played mostly during March, it has become one of the most famous annual sporting events in the United States.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"shares a border\\\" Raleigh Columbia city county United States\"}",
+      "usage": {
+        "prompt_tokens": 16324,
+        "completion_tokens": 59,
+        "reasoning_tokens": 34,
+        "experiment_input_tokens": 1465
+      },
+      "seconds": 11.877183166999657,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0025",
+            "score": 15.733834115018803
+          },
+          {
+            "doc_id": "D0365",
+            "score": 14.45426839117178
+          },
+          {
+            "doc_id": "D0440",
+            "score": 14.108948123684677
+          },
+          {
+            "doc_id": "D0244",
+            "score": 11.894810254670677
+          },
+          {
+            "doc_id": "D0212",
+            "score": 11.78465149765405
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Richland County Forest Acres borders Columbia South Carolina capital\"}",
+      "usage": {
+        "prompt_tokens": 16470,
+        "completion_tokens": 42,
+        "reasoning_tokens": 18,
+        "experiment_input_tokens": 1594
+      },
+      "seconds": 15.423410040999897,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0025",
+            "score": 41.823425681571884
+          },
+          {
+            "doc_id": "D0227",
+            "score": 28.69668249179017
+          },
+          {
+            "doc_id": "D0129",
+            "score": 11.528748250899318
+          },
+          {
+            "doc_id": "D0365",
+            "score": 11.528159355939845
+          },
+          {
+            "doc_id": "D0321",
+            "score": 10.305096829359242
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Richland County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16611,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1722
+      },
+      "seconds": 8.967756167000061,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 8
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0025",
+    "D0485"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 2,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 128910,
+    "experiment_input_tokens": 9769,
+    "completion_tokens": 289,
+    "reasoning_tokens": 120
+  },
+  "elapsed": 97.42880925000009,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Richland County",
+  "compliant": true,
+  "identity": "f1b8792e8c94506f1b2384d5351f542ae1068f85651575012c084682f2d10f02",
+  "complete": true,
+  "qid": "4hop1__73810_32392_823060_610794",
+  "parent": "976d43dee2813a31b1171319a77c67f31048f4b688076368f6a9970472efcc77",
+  "sha256": "cef9452851249349cf4b376a0669458a000ff8cd7fad4be9de278144e2e23d6e"
+}

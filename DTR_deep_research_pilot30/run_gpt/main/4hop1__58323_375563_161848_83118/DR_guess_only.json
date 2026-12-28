@@ -1,0 +1,307 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Book Thief author\"}",
+      "usage": {
+        "prompt_tokens": 15264,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 314
+      },
+      "seconds": 10.761006749999979,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0491",
+            "score": 14.595115648019693
+          },
+          {
+            "doc_id": "D0036",
+            "score": 11.499959000992344
+          },
+          {
+            "doc_id": "D0547",
+            "score": 9.804496433732723
+          },
+          {
+            "doc_id": "D0478",
+            "score": 7.344937631269084
+          },
+          {
+            "doc_id": "D0372",
+            "score": 7.248063217149991
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0491\"}",
+      "usage": {
+        "prompt_tokens": 15403,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 429
+      },
+      "seconds": 10.201473082999655,
+      "result": {
+        "ok": true,
+        "doc_id": "D0491",
+        "text": "Demon Thief is a book in Darren Shan's \"Demonata\" series. Though it is the second book in the series, it is a prequel to \"Lord Loss\", the first book in the series. The protagonist is also different from that of the first book. The narrator here is a new character called Kernel Fleck, as opposed to Grubbs Grady, the protagonist of the first book. Demon Thief takes place about thirty years before \"Lord Loss\" so most of the characters from the first book did not appear, though a few did. It was also actually the sixth book of the Demonata to be written, although it was the second released.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Book Thief novel narrator\"}",
+      "usage": {
+        "prompt_tokens": 15592,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 648
+      },
+      "seconds": 9.963616166000065,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0491",
+            "score": 20.527160447283265
+          },
+          {
+            "doc_id": "D0036",
+            "score": 15.100513731502136
+          },
+          {
+            "doc_id": "D0372",
+            "score": 13.03666993157726
+          },
+          {
+            "doc_id": "D0028",
+            "score": 13.00480895662155
+          },
+          {
+            "doc_id": "D0547",
+            "score": 12.714807017313062
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0036\"}",
+      "usage": {
+        "prompt_tokens": 15731,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 766
+      },
+      "seconds": 13.882826499999283,
+      "result": {
+        "ok": true,
+        "doc_id": "D0036",
+        "text": "The Book Thief is a 2013 World War II war drama film directed by Brian Percival and starring Geoffrey Rush, Emily Watson, and Sophie Nélisse. The film is based on the 2005 novel The Book Thief by Markus Zusak and adapted by Michael Petroni. The film is about a young girl living with her adoptive German family during the Nazi era. Taught to read by her kind - hearted foster father, the girl begins ``borrowing ''books and sharing them with the Jewish refugee being sheltered by her foster parents in their home. The film features a musical score by Oscar - winning composer John Williams.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Markus Zusak Australian author birthplace\"}",
+      "usage": {
+        "prompt_tokens": 15917,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 982
+      },
+      "seconds": 12.595719082999494,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0372",
+            "score": 15.129809453929091
+          },
+          {
+            "doc_id": "D0036",
+            "score": 9.41084956856428
+          },
+          {
+            "doc_id": "D0156",
+            "score": 7.63162429235718
+          },
+          {
+            "doc_id": "D0547",
+            "score": 7.606743168710905
+          },
+          {
+            "doc_id": "D0015",
+            "score": 5.759571707416476
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0372\"}",
+      "usage": {
+        "prompt_tokens": 16055,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1102
+      },
+      "seconds": 9.209892625000066,
+      "result": {
+        "ok": true,
+        "doc_id": "D0372",
+        "text": "The Messenger is a 2002 Novel by Markus Zusak, and winner of the 2003 Children's Book Council of Australia Book of the Year Award.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Australia New Zealand daylight saving time ends April\"}",
+      "usage": {
+        "prompt_tokens": 16139,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1187
+      },
+      "seconds": 10.166684625000016,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0174",
+            "score": 27.28481532571638
+          },
+          {
+            "doc_id": "D0366",
+            "score": 27.052282848697004
+          },
+          {
+            "doc_id": "D0525",
+            "score": 25.172630520171516
+          },
+          {
+            "doc_id": "D0496",
+            "score": 21.974047449718096
+          },
+          {
+            "doc_id": "D0109",
+            "score": 19.18081245095716
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0174\"}",
+      "usage": {
+        "prompt_tokens": 16282,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1311
+      },
+      "seconds": 13.54163520900056,
+      "result": {
+        "ok": true,
+        "doc_id": "D0174",
+        "text": "During summer months -- from the last Sunday in September until the first Sunday in April -- daylight saving time is observed and clocks are advanced one hour. New Zealand Daylight Time (NZDT) is 13 hours ahead of UTC, and Chatham Daylight Time (CHADT) 13 hours 45 minutes ahead.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The first Sunday in April\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 16397,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1438
+      },
+      "seconds": 10.852277500000127,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 0,
+          "rounds": 7
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0491",
+    "D0036",
+    "D0372",
+    "D0174"
+  ],
+  "counts": {
+    "search": 4,
+    "read_doc": 4,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 142780,
+    "experiment_input_tokens": 8177,
+    "completion_tokens": 163,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 101.18221766700026,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "The first Sunday in April",
+  "compliant": true,
+  "identity": "86a25e26588f07ee76247053583cee01737a2246544f4030f10c2dd08b982cd0",
+  "complete": true,
+  "qid": "4hop1__58323_375563_161848_83118",
+  "parent": "2e8282e996aca73f6deca8819771d2c43b7ce6d81841fcc56e8c4047a5f0ea8f",
+  "sha256": "b2ebf16f3bc3952e49e0338b15aaa97e9d1d21f3a71160c171db8f5bca3e5c9d"
+}

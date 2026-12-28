@@ -1,0 +1,157 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlanta Georgia residents bordering counties Fulton DeKalb\"}",
+      "usage": {
+        "prompt_tokens": 17251,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2386
+      },
+      "seconds": 13.577465416000024,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0163",
+            "score": 16.955558049046495
+          },
+          {
+            "doc_id": "D0008",
+            "score": 12.038585402331197
+          },
+          {
+            "doc_id": "D0285",
+            "score": 6.5623548348579455
+          },
+          {
+            "doc_id": "D0209",
+            "score": 6.493292938448563
+          },
+          {
+            "doc_id": "D0404",
+            "score": 5.809816194222536
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Georgia Atlanta Augusta consolidated city county Fulton neighboring counties\"}",
+      "usage": {
+        "prompt_tokens": 17397,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2512
+      },
+      "seconds": 13.656307541000018,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0163",
+            "score": 26.712479730091736
+          },
+          {
+            "doc_id": "D0008",
+            "score": 12.038585402331197
+          },
+          {
+            "doc_id": "D0214",
+            "score": 11.586871578328527
+          },
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0121",
+            "score": 9.962226808091742
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0214\"}",
+      "usage": {
+        "prompt_tokens": 17539,
+        "completion_tokens": 34,
+        "reasoning_tokens": 15,
+        "experiment_input_tokens": 2644
+      },
+      "seconds": 15.70910279200001,
+      "result": {
+        "ok": true,
+        "doc_id": "D0214",
+        "text": "Jacksonville is the largest city by population in the U.S. state of Florida, and the largest city by area in the contiguous United States. It is the county seat of Duval County, with which the city government consolidated in 1968. Consolidation gave Jacksonville its great size and placed most of its metropolitan population within the city limits; with an estimated population of 853,382 in 2014, it is the most populous city proper in Florida and the Southeast, and the 12th most populous in the United States. Jacksonville is the principal city in the Jacksonville metropolitan area, with a population of 1,345,596 in 2010.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Cobb County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 17724,
+        "completion_tokens": 37,
+        "reasoning_tokens": 16,
+        "experiment_input_tokens": 2870
+      },
+      "seconds": 14.913478916000003,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 12
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0214"
+  ],
+  "counts": {
+    "search": 2,
+    "read_doc": 1,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 69911,
+    "experiment_input_tokens": 10412,
+    "completion_tokens": 113,
+    "reasoning_tokens": 31
+  },
+  "elapsed": 57.858586582999976,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Cobb County",
+  "compliant": true,
+  "identity": "731899c5431758c4c6986eb2d169e4b080f412befd4583a765e7ccc39852312e",
+  "complete": true,
+  "qid": "4hop1__71715_59747_211319_557671",
+  "parent": "990576e1aaece9c3d2955a157b0995c45bd6a4732a3414e3fafd53a79963e9fa",
+  "sha256": "36635d6fe8ba36bb881e34c081f8cf07deeb004120908a6b079e77dce7aa1737"
+}

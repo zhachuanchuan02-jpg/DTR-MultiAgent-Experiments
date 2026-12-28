@@ -1,0 +1,351 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dukes Hazzard\"}",
+      "usage": {
+        "prompt_tokens": 15261,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 308
+      },
+      "seconds": 13.398258499999997,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0038",
+            "score": 17.376492976806233
+          },
+          {
+            "doc_id": "D0026",
+            "score": 9.88017849535624
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0002",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0003",
+            "score": 0.0
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0038\"}",
+      "usage": {
+        "prompt_tokens": 15387,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 408
+      },
+      "seconds": 12.609536792,
+      "result": {
+        "ok": true,
+        "doc_id": "D0038",
+        "text": "The Dukes of Hazzard Genre Action / Adventure Family Comedy - drama Created by Gy Waldron and Jerry Rushing Starring Tom Wopat John Schneider Catherine Bach Denver Pyle Rick Hurst Sonny Shroyer Ben Jones James Best Sorrell Booke Waylon Jennings Byron Cherry Christopher Mayer Narrated by Waylon Jennings Opening theme ``Good Ol 'Boys ''performed by Waylon Jennings Country of origin United States Original language (s) English No. of seasons 7 No. of episodes 147 (list of episodes) Production Camera setup Single - camera Running time 45 -- 49 minutes Production company (s) Paul R. Picard Productions and Piggy Productions, Inc. (season 1) Lou Step Productions (seasons 2 -- 7) Warner Bros. Television Distributor Warner Bros. Television Distribution Release Original network CBS Audio format Mono Original release January 26, 1979 (1979 - 01 - 26) -- February 8, 1985 (1985 - 02 - 08) Chronology Followed by The Dukes The Dukes of Hazzard: Reunion! The Dukes of Hazzard: Hazzard in Hollywood The Dukes of Hazzard (film) The Dukes of Hazzard: The Beginning Related shows Moonrunners (movie) Enos External links Website www.warnervideo.com/dukesofhazzarddvd/",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Hazzard County Georgia Moonrunners\"}",
+      "usage": {
+        "prompt_tokens": 15731,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 787
+      },
+      "seconds": 16.221543249999996,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0026",
+            "score": 12.2844370008557
+          },
+          {
+            "doc_id": "D0038",
+            "score": 12.104432405458555
+          },
+          {
+            "doc_id": "D0163",
+            "score": 7.331635101441952
+          },
+          {
+            "doc_id": "D0121",
+            "score": 7.258468879032179
+          },
+          {
+            "doc_id": "D0046",
+            "score": 5.8044007889574685
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0026\"}",
+      "usage": {
+        "prompt_tokens": 15871,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 906
+      },
+      "seconds": 11.574789416999977,
+      "result": {
+        "ok": true,
+        "doc_id": "D0026",
+        "text": "The Dukes of Hazzard follows the adventures of ``The Duke Boys, ''cousins Bo Duke (John Schneider) and Luke Duke (Tom Wopat) (including Coy and Vance Duke for most of season 5), who live on a family farm in fictional Hazzard County, Georgia, with their attractive female cousin Daisy (Catherine Bach) and their wise old Uncle Jesse (Denver Pyle). The Duke boys race around in their customized 1969 Dodge Charger stock car, dubbed (The) General Lee, evading crooked and corrupt county commissioner Boss Hogg (Sorrell Booke) and his bumbling and corrupt Sheriff Rosco P. Coltrane (James Best) along with his deputy (s), and always managing to get caught in the middle of the various escapades and incidents that often occur in the area. Bo and Luke had previously been sentenced to probation for illegal transportation of moonshine; their Uncle Jesse made a plea bargain with the U.S. Government to refrain from distilling moonshine in exchange for Bo and Luke's freedom. As a result, Bo and Luke are on probation and not allowed to carry firearms -- instead, they often use compound bows, sometimes with arrows tipped with dynamite -- or to leave Hazzard County unless they get probation permission from their probation officer, Boss Hogg, although the exact details of their probation terms vary from episode to episode. Sometimes it is implied that they would be jailed for merely crossing the county line; on other occasions, it is shown that they may leave Hazzard, as long as they are back within a certain time limit. Several other technicalities of their probation also came into play at various times.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlanta Georgia most populous city Fulton County line bordering counties\"}",
+      "usage": {
+        "prompt_tokens": 16270,
+        "completion_tokens": 39,
+        "reasoning_tokens": 15,
+        "experiment_input_tokens": 1413
+      },
+      "seconds": 14.377172665999979,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0163",
+            "score": 14.527906396571304
+          },
+          {
+            "doc_id": "D0500",
+            "score": 12.865754419120117
+          },
+          {
+            "doc_id": "D0008",
+            "score": 12.038585402331197
+          },
+          {
+            "doc_id": "D0052",
+            "score": 11.854297549540739
+          },
+          {
+            "doc_id": "D0214",
+            "score": 11.845605536932661
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0163\"}",
+      "usage": {
+        "prompt_tokens": 16413,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1543
+      },
+      "seconds": 12.875732749999997,
+      "result": {
+        "ok": true,
+        "doc_id": "D0163",
+        "text": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the smallest municipality by population is Edge Hill with 24 residents. The largest municipality by land area is Augusta, a consolidated city - county, which spans 302.47 sq mi (783.4 km), while Edge Hill and Santa Claus are tied for the smallest at 0.18 sq mi (0.47 km) each.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0500\"}",
+      "usage": {
+        "prompt_tokens": 16551,
+        "completion_tokens": 52,
+        "reasoning_tokens": 33,
+        "experiment_input_tokens": 1695
+      },
+      "seconds": 13.956943749999994,
+      "result": {
+        "ok": true,
+        "doc_id": "D0500",
+        "text": "According to the U.S. Census Bureau's estimate, the city had a population of 396,394 in 2017, making it the second-largest city in the county (after Fort Worth) and the third-largest in the metropolitan area. Arlington is the forty-eighth-most populous city in the United States, the seventh-most populous city in the state of Texas, and the largest city in the state that is not a county seat.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlanta municipality Fulton County DeKalb County adjacent counties Georgia\"}",
+      "usage": {
+        "prompt_tokens": 16690,
+        "completion_tokens": 32,
+        "reasoning_tokens": 7,
+        "experiment_input_tokens": 1855
+      },
+      "seconds": 25.857359916999997,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0163",
+            "score": 22.066761510461397
+          },
+          {
+            "doc_id": "D0285",
+            "score": 15.108819732598601
+          },
+          {
+            "doc_id": "D0121",
+            "score": 14.110905291736257
+          },
+          {
+            "doc_id": "D0365",
+            "score": 13.377330535181478
+          },
+          {
+            "doc_id": "D0052",
+            "score": 12.370289458538235
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0285\"}",
+      "usage": {
+        "prompt_tokens": 16836,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1986
+      },
+      "seconds": 13.401985374999981,
+      "result": {
+        "ok": true,
+        "doc_id": "D0285",
+        "text": "Kaunas County () is one of ten counties of Lithuania. It is in the centre of the country, and its capital is Kaunas. On 1 July 2010, the county administration was abolished .",
+        "remaining": {
+          "search": 2,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0121\"}",
+      "usage": {
+        "prompt_tokens": 16934,
+        "completion_tokens": 29,
+        "reasoning_tokens": 10,
+        "experiment_input_tokens": 2083
+      },
+      "seconds": 13.53617112500001,
+      "result": {
+        "ok": true,
+        "doc_id": "D0121",
+        "text": "Tallahassee / ˌtæləˈhæsi / is the capital of the U.S. state of Florida. It is the county seat and only incorporated municipality in Leon County. Tallahassee became the capital of Florida, then the Florida Territory, in 1824. In 2016, the population was 190,894, making it the 7th - largest city in the U.S state of Florida, and the 126th - largest city in the United States. The population of the Tallahassee metropolitan area was 379,627 as of 2016. Tallahassee is the largest city in the Florida Panhandle region, and the main center for trade and agriculture in the Florida Big Bend and Southwest Georgia regions.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"DeKalb County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 17136,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2306
+      },
+      "seconds": 12.903686917000016,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 2,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 5
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0038",
+    "D0026",
+    "D0163",
+    "D0500",
+    "D0285",
+    "D0121"
+  ],
+  "counts": {
+    "search": 4,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 179080,
+    "experiment_input_tokens": 15290,
+    "completion_tokens": 278,
+    "reasoning_tokens": 65
+  },
+  "elapsed": 160.721029291,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "DeKalb County",
+  "compliant": true,
+  "identity": "4eccf60aa96d2b4113845e9a3bb3ba32a97018c7778ab17125c59e5d7c957823",
+  "complete": true,
+  "qid": "4hop1__71715_59747_211319_557671",
+  "parent": "990576e1aaece9c3d2955a157b0995c45bd6a4732a3414e3fafd53a79963e9fa",
+  "sha256": "762af827df97b53043b17e80c1ec0f2ca6311fea9a5fd07e2bfcba4bf613f7db"
+}

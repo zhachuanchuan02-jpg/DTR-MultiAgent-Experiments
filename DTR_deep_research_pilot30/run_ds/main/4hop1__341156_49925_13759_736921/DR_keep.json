@@ -1,0 +1,435 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Wittenberg district Saxony-Anhalt Luther\"}",
+      "usage": {
+        "prompt_tokens": 2517,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2667
+      },
+      "seconds": 1.2441584590000048,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0128",
+            "score": 31.270970964633605
+          },
+          {
+            "doc_id": "D0155",
+            "score": 10.820892897354497
+          },
+          {
+            "doc_id": "D0180",
+            "score": 8.22133139246824
+          },
+          {
+            "doc_id": "D0239",
+            "score": 6.800532610379005
+          },
+          {
+            "doc_id": "D0176",
+            "score": 6.424158858890534
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0239\"}",
+      "usage": {
+        "prompt_tokens": 2664,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2787
+      },
+      "seconds": 1.1681757919999995,
+      "result": {
+        "ok": true,
+        "doc_id": "D0239",
+        "text": "Although there had been significant earlier attempts to reform the Catholic Church before Luther -- such as those of Jan Hus, Peter Waldo, and John Wycliffe -- Martin Luther is widely acknowledged to have started the Reformation with the Ninety - five Theses. Luther began by criticising the sale of indulgences, insisting that the Pope had no authority over purgatory and that the Catholic doctrine of the merits of the saints had no foundation in the Bible. The Protestant Reformation, however, would come to incorporate doctrinal changes such as a complete reliance on Scripture as a source of proper belief (sola scriptura) and the belief that faith in Jesus, and not good works, is the only way to obtain God's pardon for sin (sola fide). The core motivation behind these changes was theological, though many other factors played a part, including the rise of nationalism, the Western Schism that eroded loyalty to the Papacy, the perceived corruption of the Roman Curia, the impact of humanism, and the new learning of the Renaissance that questioned much traditional thought.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Saxony-Anhalt\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2938,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3144
+      },
+      "seconds": 1.5276919579999912,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Wittenberg district Saxony-Anhalt Luther\"}",
+      "usage": {
+        "prompt_tokens": 3011,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3217
+      },
+      "seconds": 1.2870487499999967,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0128",
+            "score": 31.270970964633605
+          },
+          {
+            "doc_id": "D0155",
+            "score": 10.820892897354497
+          },
+          {
+            "doc_id": "D0180",
+            "score": 8.22133139246824
+          },
+          {
+            "doc_id": "D0239",
+            "score": 6.800532610379005
+          },
+          {
+            "doc_id": "D0176",
+            "score": 6.424158858890534
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Wittenberg district Saxony-Anhalt\"}",
+      "usage": {
+        "prompt_tokens": 3159,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3337
+      },
+      "seconds": 1.3817063749999647,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0128",
+            "score": 31.270970964633605
+          },
+          {
+            "doc_id": "D0343",
+            "score": 5.6200729095568205
+          },
+          {
+            "doc_id": "D0403",
+            "score": 5.421353753072569
+          },
+          {
+            "doc_id": "D0187",
+            "score": 5.420325621267645
+          },
+          {
+            "doc_id": "D0131",
+            "score": 5.279639680029122
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Wittenberg district east Saxony-Anhalt neighboring\"}",
+      "usage": {
+        "prompt_tokens": 3307,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3456
+      },
+      "seconds": 1.4723897499999907,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0128",
+            "score": 41.64017367722263
+          },
+          {
+            "doc_id": "D0187",
+            "score": 7.826844442958516
+          },
+          {
+            "doc_id": "D0079",
+            "score": 7.677088040077146
+          },
+          {
+            "doc_id": "D0446",
+            "score": 6.706565858792015
+          },
+          {
+            "doc_id": "D0078",
+            "score": 6.568176558760616
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Wittenberg district Anhalt-Bitterfeld Dessau-Roßlau\"}",
+      "usage": {
+        "prompt_tokens": 3456,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3578
+      },
+      "seconds": 1.3352219590000232,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0128",
+            "score": 50.195498106678386
+          },
+          {
+            "doc_id": "D0343",
+            "score": 5.6200729095568205
+          },
+          {
+            "doc_id": "D0403",
+            "score": 5.421353753072569
+          },
+          {
+            "doc_id": "D0187",
+            "score": 5.420325621267645
+          },
+          {
+            "doc_id": "D0131",
+            "score": 5.279639680029122
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0128\"}",
+      "usage": {
+        "prompt_tokens": 3611,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3702
+      },
+      "seconds": 1.0527243329999578,
+      "result": {
+        "ok": true,
+        "doc_id": "D0128",
+        "text": "Wittenberg is a district () in the east of Saxony-Anhalt, Germany. Neighboring districts are (from west clockwise) Anhalt-Bitterfeld, the district-free city of Dessau-Roßlau, the districts of Potsdam-Mittelmark, Teltow-Fläming and Elbe-Elster in Brandenburg, and the district of Nordsachsen in the Free State of Saxony.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Wittenberg district east Saxony-Anhalt Germany\"}",
+      "usage": {
+        "prompt_tokens": 3757,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3840
+      },
+      "seconds": 1.2065349580000202,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0128",
+            "score": 39.34823695832952
+          },
+          {
+            "doc_id": "D0187",
+            "score": 7.826844442958516
+          },
+          {
+            "doc_id": "D0079",
+            "score": 7.677088040077146
+          },
+          {
+            "doc_id": "D0446",
+            "score": 6.706565858792015
+          },
+          {
+            "doc_id": "D0078",
+            "score": 6.568176558760616
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0155\"}",
+      "usage": {
+        "prompt_tokens": 3906,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3962
+      },
+      "seconds": 1.6230059170000004,
+      "result": {
+        "ok": true,
+        "doc_id": "D0155",
+        "text": "Despite Martin Luther's harsh polemics against his Roman Catholic opponents over issues concerning Mary and the saints, theologians appear to agree that Luther adhered to the Marian decrees of the ecumenical councils and dogmas of the church. He held fast to the belief that Mary was a perpetual virgin and the Theotokos or Mother of God. Special attention is given to the assertion that Luther, some three-hundred years before the dogmatization of the Immaculate Conception by Pope Pius IX in 1854, was a firm adherent of that view. Others maintain that Luther in later years changed his position on the Immaculate Conception, which, at that time was undefined in the Church, maintaining however the sinlessness of Mary throughout her life. For Luther, early in his life, the Assumption of Mary was an understood fact, although he later stated that the Bible did not say anything about it and stopped celebrating its feast. Important to him was the belief that Mary and the saints do live on after death. \"Throughout his career as a priest-professor-reformer, Luther preached, taught, and argued about the veneration of Mary with a verbosity that ranged from childlike piety to sophisticated polemics. His views are intimately linked to his Christocentric theology and its consequences for liturgy and piety.\" Luther, while revering Mary, came to criticize the \"Papists\" for blurring the line, between high admiration of the grace of God wherever it is seen in a human being, and religious service given to another creature. He considered the Roman Catholic practice of celebrating saints' days and making intercessory requests addressed especially to Mary and other departed saints to be idolatry. His final thoughts on Marian devotion and veneration are preserved in a sermon preached at Wittenberg only a month before his death:",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0343\"}",
+      "usage": {
+        "prompt_tokens": 4332,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4534
+      },
+      "seconds": 1.3764916249999715,
+      "result": {
+        "ok": true,
+        "doc_id": "D0343",
+        "text": "Irkutsky District () is an administrative district, one of the thirty-three in Irkutsk Oblast, Russia. Municipally, it is incorporated as Irkutsky Municipal District. It is located in the south of the oblast. The area of the district is . Its administrative center is the city of Irkutsk (which is not administratively a part of the district). As of the 2010 Census, the total population of the district was 84,322.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0128\"}",
+      "usage": {
+        "prompt_tokens": 4492,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4700
+      },
+      "seconds": 1.2201009999999997,
+      "result": {
+        "ok": true,
+        "doc_id": "D0128",
+        "text": "Wittenberg is a district () in the east of Saxony-Anhalt, Germany. Neighboring districts are (from west clockwise) Anhalt-Bitterfeld, the district-free city of Dessau-Roßlau, the districts of Potsdam-Mittelmark, Teltow-Fläming and Elbe-Elster in Brandenburg, and the district of Nordsachsen in the Free State of Saxony.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0128\"}",
+      "usage": {
+        "prompt_tokens": 4638,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4838
+      },
+      "seconds": 1.4183649580000406,
+      "result": {
+        "ok": true,
+        "doc_id": "D0128",
+        "text": "Wittenberg is a district () in the east of Saxony-Anhalt, Germany. Neighboring districts are (from west clockwise) Anhalt-Bitterfeld, the district-free city of Dessau-Roßlau, the districts of Potsdam-Mittelmark, Teltow-Fläming and Elbe-Elster in Brandenburg, and the district of Nordsachsen in the Free State of Saxony.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0239",
+    "D0128",
+    "D0155",
+    "D0343",
+    "D0128",
+    "D0128"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 45788,
+    "experiment_input_tokens": 47762,
+    "completion_tokens": 223,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 17.33865995900004,
+  "status": "input_limit",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "b166d8bc2469e0245f6e6ee311b02a41ff7eceb0160f688028f8c0d8e19ff272",
+  "complete": true,
+  "qid": "4hop1__341156_49925_13759_736921",
+  "parent": "bc0a98ae9ffc07b51035b044f9024e291212ab2765d545d1c68d80bde0fed80d",
+  "sha256": "6aeb2fddb88f147b52d56c67b923d8c32f12c148c408480dfffab8b1ee11776d"
+}

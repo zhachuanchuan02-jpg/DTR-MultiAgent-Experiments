@@ -1,0 +1,435 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"South Pass City Wyoming border Atlantic City\"}",
+      "usage": {
+        "prompt_tokens": 2355,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2340
+      },
+      "seconds": 1.1346604159999991,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0548",
+            "score": 20.384613751699064
+          },
+          {
+            "doc_id": "D0237",
+            "score": 11.639870207113859
+          },
+          {
+            "doc_id": "D0139",
+            "score": 10.178616560253449
+          },
+          {
+            "doc_id": "D0398",
+            "score": 9.54522679655248
+          },
+          {
+            "doc_id": "D0356",
+            "score": 9.301297652373357
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0237\"}",
+      "usage": {
+        "prompt_tokens": 2500,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2462
+      },
+      "seconds": 1.0720446250000002,
+      "result": {
+        "ok": true,
+        "doc_id": "D0237",
+        "text": "Chelyabinsk () is a city and the administrative center of Chelyabinsk Oblast, Russia, located in the northeast of the oblast, south of Yekaterinburg, just to the east of the Ural Mountains, on the Miass River, on the border of Europe and Asia. Population:",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"South Pass City Wyoming Atlantic City border\"}",
+      "usage": {
+        "prompt_tokens": 2623,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2582
+      },
+      "seconds": 1.3598322080000003,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0548",
+            "score": 20.384613751699064
+          },
+          {
+            "doc_id": "D0237",
+            "score": 11.63987020711386
+          },
+          {
+            "doc_id": "D0139",
+            "score": 10.178616560253449
+          },
+          {
+            "doc_id": "D0398",
+            "score": 9.54522679655248
+          },
+          {
+            "doc_id": "D0356",
+            "score": 9.301297652373357
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"South Pass City Wyoming gold rush mining camp\"}",
+      "usage": {
+        "prompt_tokens": 2769,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2704
+      },
+      "seconds": 1.6847950839999974,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0548",
+            "score": 41.73028913039594
+          },
+          {
+            "doc_id": "D0135",
+            "score": 10.814741270646374
+          },
+          {
+            "doc_id": "D0200",
+            "score": 9.01572851760034
+          },
+          {
+            "doc_id": "D0505",
+            "score": 8.22102843767481
+          },
+          {
+            "doc_id": "D0504",
+            "score": 7.324181819128976
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"South Pass City Wyoming ghost town gold mining camp\"}",
+      "usage": {
+        "prompt_tokens": 2916,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2825
+      },
+      "seconds": 1.1318476250000025,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0548",
+            "score": 40.08172171005524
+          },
+          {
+            "doc_id": "D0091",
+            "score": 10.0213974408889
+          },
+          {
+            "doc_id": "D0200",
+            "score": 9.01572851760034
+          },
+          {
+            "doc_id": "D0505",
+            "score": 8.22102843767481
+          },
+          {
+            "doc_id": "D0187",
+            "score": 6.343163256127494
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0548\"}",
+      "usage": {
+        "prompt_tokens": 3064,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2947
+      },
+      "seconds": 1.5720327080000018,
+      "result": {
+        "ok": true,
+        "doc_id": "D0548",
+        "text": "Atlantic City is a census-designated place (CDP) in Fremont County, Wyoming, United States. The population was 37 at the 2010 census. The community is a small mining settlement in a gulch near South Pass in southwestern Wyoming. It was founded as a mining camp following the 1867 gold rush in the region. The town declined following the end of the placer gold rush in the early 1870s, but continued to exist as advances in mining technology allowed further extraction of gold. From the 1960s until 1983, it was the location of US Steel iron ore mine. The town is accessible by gravel roads from nearby Wyoming Highway 28.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"South Pass City Wyoming ghost town gold mining camp\"}",
+      "usage": {
+        "prompt_tokens": 3265,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3172
+      },
+      "seconds": 1.4328080419999978,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0548",
+            "score": 40.08172171005524
+          },
+          {
+            "doc_id": "D0091",
+            "score": 10.0213974408889
+          },
+          {
+            "doc_id": "D0200",
+            "score": 9.01572851760034
+          },
+          {
+            "doc_id": "D0505",
+            "score": 8.22102843767481
+          },
+          {
+            "doc_id": "D0187",
+            "score": 6.343163256127494
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"South Pass City Wyoming ghost town gold mining camp\"}",
+      "usage": {
+        "prompt_tokens": 3413,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3294
+      },
+      "seconds": 2.480188499999997,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0548",
+            "score": 40.08172171005524
+          },
+          {
+            "doc_id": "D0091",
+            "score": 10.0213974408889
+          },
+          {
+            "doc_id": "D0200",
+            "score": 9.01572851760034
+          },
+          {
+            "doc_id": "D0505",
+            "score": 8.22102843767481
+          },
+          {
+            "doc_id": "D0187",
+            "score": 6.343163256127494
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0091\"}",
+      "usage": {
+        "prompt_tokens": 3561,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3416
+      },
+      "seconds": 1.2607489170000008,
+      "result": {
+        "ok": true,
+        "doc_id": "D0091",
+        "text": "Gold Hill is a small unincorporated community in southeastern Rowan County, North Carolina near the Cabarrus County line. It is situated near the Yadkin River and is served by U.S. Highway 52 and Old Beatty Ford Road. Gold was found in this small town outside Salisbury in the 19th century.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0200\"}",
+      "usage": {
+        "prompt_tokens": 3686,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3546
+      },
+      "seconds": 1.442728916,
+      "result": {
+        "ok": true,
+        "doc_id": "D0200",
+        "text": "Pakistan is bordered by India to the east, Afghanistan to the west and Iran to the southwest while China borders the country in the northeast. The nation is geopolitically placed within some of the most controversial regional boundaries which share disputes and have many - a-times escalated military tensions between the nations, e.g., that of Kashmir with India and the Durand Line with Afghanistan. Its western borders include the Khyber Pass and Bolan Pass that have served as traditional migration routes between Central Eurasia and South Asia.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0139\"}",
+      "usage": {
+        "prompt_tokens": 3848,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3751
+      },
+      "seconds": 1.833740665999997,
+      "result": {
+        "ok": true,
+        "doc_id": "D0139",
+        "text": "The Gulf of Mexico (Spanish: Golfo de México) is an ocean basin and a marginal sea of the Atlantic Ocean,  largely surrounded by the North American continent. It is bounded on the northeast, north and northwest by the Gulf Coast of the United States, on the southwest and south by Mexico, and on the southeast by Cuba. The U.S. states of Texas, Louisiana, Mississippi, Alabama, and Florida border the Gulf on the north, which are often referred to as the \"Third Coast\", in comparison with the U.S. Atlantic and Pacific coasts.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0505\"}",
+      "usage": {
+        "prompt_tokens": 4022,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3949
+      },
+      "seconds": 1.228775834000004,
+      "result": {
+        "ok": true,
+        "doc_id": "D0505",
+        "text": "Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper publisher and merchant Samuel Brannan. Brannan hurriedly set up a store to sell gold prospecting supplies, and walked through the streets of San Francisco, holding aloft a vial of gold, shouting ``Gold! Gold! Gold from the American River! ''",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"South Pass City\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 4153,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4090
+      },
+      "seconds": 1.1955101659999983,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0237",
+    "D0548",
+    "D0091",
+    "D0200",
+    "D0139",
+    "D0505"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 42175,
+    "experiment_input_tokens": 41078,
+    "completion_tokens": 208,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 18.856229625000005,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "South Pass City",
+  "compliant": true,
+  "identity": "3489f7728079096cb4e55e4cfbc19c1fc16419c348ac9a0e99397d07db843faf",
+  "complete": true,
+  "qid": "4hop1__93316_53706_795904_580996",
+  "parent": "62bf765c6b186da1b786ace31f0823ceaeb20640aabdf29f40cc02bf34f273c5",
+  "sha256": "287fb43141cb458cc4fb1a9ab19612f5d7cdace4bebaba190b3644a6c88dc031"
+}

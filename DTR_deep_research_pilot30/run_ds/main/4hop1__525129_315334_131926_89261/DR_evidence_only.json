@@ -1,0 +1,453 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lots More Blues, Rags and Hollers performer formed city\"}",
+      "usage": {
+        "prompt_tokens": 903,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1125
+      },
+      "seconds": 2.103236167000091,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0405",
+            "score": 36.68076223601312
+          },
+          {
+            "doc_id": "D0183",
+            "score": 8.428084769557012
+          },
+          {
+            "doc_id": "D0034",
+            "score": 7.936611414273247
+          },
+          {
+            "doc_id": "D0245",
+            "score": 6.62217733647825
+          },
+          {
+            "doc_id": "D0476",
+            "score": 4.98975825731859
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta Gulf of Mexico outlet\"}",
+      "usage": {
+        "prompt_tokens": 1054,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1249
+      },
+      "seconds": 1.2882789999999886,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 20.924012931052008
+          },
+          {
+            "doc_id": "D0261",
+            "score": 14.077287543477414
+          },
+          {
+            "doc_id": "D0139",
+            "score": 13.509368122507553
+          },
+          {
+            "doc_id": "D0420",
+            "score": 9.278393315833839
+          },
+          {
+            "doc_id": "D0149",
+            "score": 9.104556845878534
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0107\"}",
+      "usage": {
+        "prompt_tokens": 1201,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1371
+      },
+      "seconds": 1.2908847910000532,
+      "result": {
+        "ok": true,
+        "doc_id": "D0107",
+        "text": "The Mississippi River is the chief river of the second - largest drainage system on the North American continent, second only to the Hudson Bay drainage system. Flowing entirely in the United States (although its drainage basin reaches into Canada), it rises in northern Minnesota and meanders slowly southwards for 2,320 miles (3,730 km) to the Mississippi River Delta at the Gulf of Mexico. With its many tributaries, the Mississippi's watershed drains all or parts of 31 U.S. states and 2 Canadian provinces between the Rocky and Appalachian Mountains. The Mississippi ranks as the fourth - longest and fifteenth - largest river in the world by discharge. The river either borders or passes through the states of Minnesota, Wisconsin, Iowa, Illinois, Missouri, Kentucky, Tennessee, Arkansas, Mississippi, and Louisiana.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Mississippi River Delta\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1423,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1654
+      },
+      "seconds": 1.4955881670000508,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Minneapolis Mississippi River confluence Minnesota River\"}",
+      "usage": {
+        "prompt_tokens": 1495,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1730
+      },
+      "seconds": 1.0744703340000115,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0420",
+            "score": 28.641078488839433
+          },
+          {
+            "doc_id": "D0324",
+            "score": 28.062461049838678
+          },
+          {
+            "doc_id": "D0107",
+            "score": 21.311717461465513
+          },
+          {
+            "doc_id": "D0526",
+            "score": 13.105281586512145
+          },
+          {
+            "doc_id": "D0034",
+            "score": 11.21178531867696
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta outlet Gulf of Mexico passes\"}\n\n{\"action\":\"search\",\"query\":\"Mississippi River Delta outlet Gulf of Mexico passes\"}",
+      "usage": {
+        "prompt_tokens": 1641,
+        "completion_tokens": 36,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1855
+      },
+      "seconds": 1.8372593750000306,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta distributaries passes Southwest Pass\"}",
+      "usage": {
+        "prompt_tokens": 1734,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1958
+      },
+      "seconds": 1.568433124999956,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 20.51519209039604
+          },
+          {
+            "doc_id": "D0526",
+            "score": 15.178968283402007
+          },
+          {
+            "doc_id": "D0200",
+            "score": 10.830906190189724
+          },
+          {
+            "doc_id": "D0420",
+            "score": 9.278393315833839
+          },
+          {
+            "doc_id": "D0139",
+            "score": 8.066652960323996
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0526\"}",
+      "usage": {
+        "prompt_tokens": 1883,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2084
+      },
+      "seconds": 1.2283528329999172,
+      "result": {
+        "ok": true,
+        "doc_id": "D0526",
+        "text": "The river then follows a roughly southwest and then west - northwest course until Cincinnati, before bending to a west - southwest course for most of its length. The course forms the northern borders of West Virginia and Kentucky; and the southern borders of Ohio, Indiana and Illinois, until it joins the Mississippi River at the city of Cairo, Illinois.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta passes outlet Gulf of Mexico Southwest Pass\"}",
+      "usage": {
+        "prompt_tokens": 2010,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2233
+      },
+      "seconds": 1.1419727500000363,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0107",
+            "score": 25.38044844594587
+          },
+          {
+            "doc_id": "D0139",
+            "score": 17.36061461264259
+          },
+          {
+            "doc_id": "D0526",
+            "score": 15.178968283402007
+          },
+          {
+            "doc_id": "D0261",
+            "score": 14.077287543477414
+          },
+          {
+            "doc_id": "D0519",
+            "score": 14.026096731264118
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0139\"}",
+      "usage": {
+        "prompt_tokens": 2160,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2361
+      },
+      "seconds": 1.5107480420000456,
+      "result": {
+        "ok": true,
+        "doc_id": "D0139",
+        "text": "The Gulf of Mexico (Spanish: Golfo de México) is an ocean basin and a marginal sea of the Atlantic Ocean,  largely surrounded by the North American continent. It is bounded on the northeast, north and northwest by the Gulf Coast of the United States, on the southwest and south by Mexico, and on the southeast by Cuba. The U.S. states of Texas, Louisiana, Mississippi, Alabama, and Florida border the Gulf on the north, which are often referred to as the \"Third Coast\", in comparison with the U.S. Atlantic and Pacific coasts.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Delta distributary channels Southwest Pass South Pass Gulf\"}",
+      "usage": {
+        "prompt_tokens": 2334,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2560
+      },
+      "seconds": 1.3980390409999472,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0200",
+            "score": 19.846634707790066
+          },
+          {
+            "doc_id": "D0107",
+            "score": 18.350216190078832
+          },
+          {
+            "doc_id": "D0519",
+            "score": 16.019332351763765
+          },
+          {
+            "doc_id": "D0526",
+            "score": 15.178968283402007
+          },
+          {
+            "doc_id": "D0139",
+            "score": 14.869703916317585
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0200\"}",
+      "usage": {
+        "prompt_tokens": 2486,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2691
+      },
+      "seconds": 1.3720154169999432,
+      "result": {
+        "ok": true,
+        "doc_id": "D0200",
+        "text": "Pakistan is bordered by India to the east, Afghanistan to the west and Iran to the southwest while China borders the country in the northeast. The nation is geopolitically placed within some of the most controversial regional boundaries which share disputes and have many - a-times escalated military tensions between the nations, e.g., that of Kashmir with India and the Durand Line with Afghanistan. Its western borders include the Khyber Pass and Bolan Pass that have served as traditional migration routes between Central Eurasia and South Asia.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0519\"}",
+      "usage": {
+        "prompt_tokens": 2648,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2895
+      },
+      "seconds": 1.3068136670000285,
+      "result": {
+        "ok": true,
+        "doc_id": "D0519",
+        "text": "Cedar Bayou is a salt water channel on the Texas coast that separates San Jose Island from Matagorda Island. The pass serves as a water exchange between the Gulf of Mexico and the San Antonio, Matagorda and Aransas Bay systems.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Mississippi River Delta\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2758,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3008
+      },
+      "seconds": 1.1821229169999015,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 0,
+          "rounds": 2
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0107",
+    "D0526",
+    "D0139",
+    "D0200",
+    "D0519"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 5,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 25730,
+    "experiment_input_tokens": 28774,
+    "completion_tokens": 260,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 19.818982000000005,
+  "status": "submitted",
+  "violations": 2,
+  "soft_limit_hits": 0,
+  "answer": "Mississippi River Delta",
+  "compliant": false,
+  "identity": "10eaa4e7efdabd355a2401867d80620c4f5da306eba9ee41f916bdd001b10793",
+  "complete": true,
+  "qid": "4hop1__525129_315334_131926_89261",
+  "parent": "f1b578fca51c768a5c2b1495b87833001cb16591e0c68fe29c59685bfd03f287",
+  "sha256": "bd385ad62313c71e81801cd8cbaafd78cf0d45dc666c09d16185174fe436c84e"
+}

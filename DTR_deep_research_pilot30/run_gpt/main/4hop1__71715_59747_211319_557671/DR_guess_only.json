@@ -1,0 +1,331 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dukes Hazzard\"}",
+      "usage": {
+        "prompt_tokens": 15277,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 327
+      },
+      "seconds": 14.324898292,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0038",
+            "score": 17.376492976806233
+          },
+          {
+            "doc_id": "D0026",
+            "score": 9.88017849535624
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0002",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0003",
+            "score": 0.0
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0038\"}",
+      "usage": {
+        "prompt_tokens": 15403,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 427
+      },
+      "seconds": 14.684588958999996,
+      "result": {
+        "ok": true,
+        "doc_id": "D0038",
+        "text": "The Dukes of Hazzard Genre Action / Adventure Family Comedy - drama Created by Gy Waldron and Jerry Rushing Starring Tom Wopat John Schneider Catherine Bach Denver Pyle Rick Hurst Sonny Shroyer Ben Jones James Best Sorrell Booke Waylon Jennings Byron Cherry Christopher Mayer Narrated by Waylon Jennings Opening theme ``Good Ol 'Boys ''performed by Waylon Jennings Country of origin United States Original language (s) English No. of seasons 7 No. of episodes 147 (list of episodes) Production Camera setup Single - camera Running time 45 -- 49 minutes Production company (s) Paul R. Picard Productions and Piggy Productions, Inc. (season 1) Lou Step Productions (seasons 2 -- 7) Warner Bros. Television Distributor Warner Bros. Television Distribution Release Original network CBS Audio format Mono Original release January 26, 1979 (1979 - 01 - 26) -- February 8, 1985 (1985 - 02 - 08) Chronology Followed by The Dukes The Dukes of Hazzard: Reunion! The Dukes of Hazzard: Hazzard in Hollywood The Dukes of Hazzard (film) The Dukes of Hazzard: The Beginning Related shows Moonrunners (movie) Enos External links Website www.warnervideo.com/dukesofhazzarddvd/",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0026\"}",
+      "usage": {
+        "prompt_tokens": 15747,
+        "completion_tokens": 36,
+        "reasoning_tokens": 17,
+        "experiment_input_tokens": 806
+      },
+      "seconds": 26.51133625,
+      "result": {
+        "ok": true,
+        "doc_id": "D0026",
+        "text": "The Dukes of Hazzard follows the adventures of ``The Duke Boys, ''cousins Bo Duke (John Schneider) and Luke Duke (Tom Wopat) (including Coy and Vance Duke for most of season 5), who live on a family farm in fictional Hazzard County, Georgia, with their attractive female cousin Daisy (Catherine Bach) and their wise old Uncle Jesse (Denver Pyle). The Duke boys race around in their customized 1969 Dodge Charger stock car, dubbed (The) General Lee, evading crooked and corrupt county commissioner Boss Hogg (Sorrell Booke) and his bumbling and corrupt Sheriff Rosco P. Coltrane (James Best) along with his deputy (s), and always managing to get caught in the middle of the various escapades and incidents that often occur in the area. Bo and Luke had previously been sentenced to probation for illegal transportation of moonshine; their Uncle Jesse made a plea bargain with the U.S. Government to refrain from distilling moonshine in exchange for Bo and Luke's freedom. As a result, Bo and Luke are on probation and not allowed to carry firearms -- instead, they often use compound bows, sometimes with arrows tipped with dynamite -- or to leave Hazzard County unless they get probation permission from their probation officer, Boss Hogg, although the exact details of their probation terms vary from episode to episode. Sometimes it is implied that they would be jailed for merely crossing the county line; on other occasions, it is shown that they may leave Hazzard, as long as they are back within a certain time limit. Several other technicalities of their probation also came into play at various times.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Georgia most populous city county\"}",
+      "usage": {
+        "prompt_tokens": 16144,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1313
+      },
+      "seconds": 13.630388916000015,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0500",
+            "score": 12.865754419120117
+          },
+          {
+            "doc_id": "D0052",
+            "score": 11.854297549540739
+          },
+          {
+            "doc_id": "D0214",
+            "score": 11.845605536932661
+          },
+          {
+            "doc_id": "D0440",
+            "score": 11.39632863073035
+          },
+          {
+            "doc_id": "D0359",
+            "score": 10.254050416415174
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0500\"}",
+      "usage": {
+        "prompt_tokens": 16280,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1432
+      },
+      "seconds": 17.260574542000086,
+      "result": {
+        "ok": true,
+        "doc_id": "D0500",
+        "text": "According to the U.S. Census Bureau's estimate, the city had a population of 396,394 in 2017, making it the second-largest city in the county (after Fort Worth) and the third-largest in the metropolitan area. Arlington is the forty-eighth-most populous city in the United States, the seventh-most populous city in the state of Texas, and the largest city in the state that is not a county seat.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlanta Georgia metropolitan Fulton County\"}",
+      "usage": {
+        "prompt_tokens": 16423,
+        "completion_tokens": 26,
+        "reasoning_tokens": 7,
+        "experiment_input_tokens": 1592
+      },
+      "seconds": 18.354825083000037,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0163",
+            "score": 12.674890880882476
+          },
+          {
+            "doc_id": "D0008",
+            "score": 12.038585402331197
+          },
+          {
+            "doc_id": "D0121",
+            "score": 10.439286598404461
+          },
+          {
+            "doc_id": "D0214",
+            "score": 7.999720216678526
+          },
+          {
+            "doc_id": "D0208",
+            "score": 7.9638598560986775
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0163\"}",
+      "usage": {
+        "prompt_tokens": 16560,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1714
+      },
+      "seconds": 14.276867333000041,
+      "result": {
+        "ok": true,
+        "doc_id": "D0163",
+        "text": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the smallest municipality by population is Edge Hill with 24 residents. The largest municipality by land area is Augusta, a consolidated city - county, which spans 302.47 sq mi (783.4 km), while Edge Hill and Santa Claus are tied for the smallest at 0.18 sq mi (0.47 km) each.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0008\"}",
+      "usage": {
+        "prompt_tokens": 16702,
+        "completion_tokens": 33,
+        "reasoning_tokens": 14,
+        "experiment_input_tokens": 1866
+      },
+      "seconds": 20.312954042,
+      "result": {
+        "ok": true,
+        "doc_id": "D0008",
+        "text": "The newest Major League Baseball (MLB) ballpark is SunTrust Park in Cumberland, Georgia, home of the Atlanta Braves, which opened for the 2017 season. Fenway Park in Boston, home of the Boston Red Sox, is the oldest, having opened in 1912.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cobb County Fulton County adjacent Atlanta municipality\"}",
+      "usage": {
+        "prompt_tokens": 16812,
+        "completion_tokens": 38,
+        "reasoning_tokens": 16,
+        "experiment_input_tokens": 1981
+      },
+      "seconds": 16.853761540999926,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0163",
+            "score": 17.29038712603445
+          },
+          {
+            "doc_id": "D0052",
+            "score": 12.370289458538235
+          },
+          {
+            "doc_id": "D0359",
+            "score": 10.346551606255208
+          },
+          {
+            "doc_id": "D0168",
+            "score": 10.183241757921595
+          },
+          {
+            "doc_id": "D0121",
+            "score": 10.022439657849848
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0121\"}",
+      "usage": {
+        "prompt_tokens": 16955,
+        "completion_tokens": 31,
+        "reasoning_tokens": 12,
+        "experiment_input_tokens": 2106
+      },
+      "seconds": 16.77129920899995,
+      "result": {
+        "ok": true,
+        "doc_id": "D0121",
+        "text": "Tallahassee / ˌtæləˈhæsi / is the capital of the U.S. state of Florida. It is the county seat and only incorporated municipality in Leon County. Tallahassee became the capital of Florida, then the Florida Territory, in 1824. In 2016, the population was 190,894, making it the 7th - largest city in the U.S state of Florida, and the 126th - largest city in the United States. The population of the Tallahassee metropolitan area was 379,627 as of 2016. Tallahassee is the largest city in the Florida Panhandle region, and the main center for trade and agriculture in the Florida Big Bend and Southwest Georgia regions.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0038",
+    "D0026",
+    "D0500",
+    "D0163",
+    "D0008",
+    "D0121"
+  ],
+  "counts": {
+    "search": 4,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 162303,
+    "experiment_input_tokens": 15894,
+    "completion_tokens": 250,
+    "reasoning_tokens": 66
+  },
+  "elapsed": 180.01065337499995,
+  "status": "timeout",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "9108bafc9f88fa445b580ee278eb8813a99f0f733d77cf2982c59f650b3fccfa",
+  "complete": true,
+  "qid": "4hop1__71715_59747_211319_557671",
+  "parent": "990576e1aaece9c3d2955a157b0995c45bd6a4732a3414e3fafd53a79963e9fa",
+  "sha256": "f2c1e4696c21c56180ed075b15f9effb2317b19613ce2909a66e7dece086b265"
+}

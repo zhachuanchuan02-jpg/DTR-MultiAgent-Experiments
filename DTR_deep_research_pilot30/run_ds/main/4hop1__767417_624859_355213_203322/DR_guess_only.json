@@ -1,0 +1,435 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Change of Heart performer born\"}",
+      "usage": {
+        "prompt_tokens": 272,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 315
+      },
+      "seconds": 2.244933291000052,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0325",
+            "score": 14.311754355291809
+          },
+          {
+            "doc_id": "D0387",
+            "score": 8.067328205748092
+          },
+          {
+            "doc_id": "D0539",
+            "score": 5.545286279562797
+          },
+          {
+            "doc_id": "D0283",
+            "score": 5.050775760926976
+          },
+          {
+            "doc_id": "D0424",
+            "score": 4.057139099338393
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0325\"}",
+      "usage": {
+        "prompt_tokens": 415,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 432
+      },
+      "seconds": 1.4206837499999665,
+      "result": {
+        "ok": true,
+        "doc_id": "D0325",
+        "text": "Change of Heart is a 1978 album by Eric Carmen. It was his third solo LP, and reached #137 on the \"Billboard\" album chart.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eric Carmen born\"}",
+      "usage": {
+        "prompt_tokens": 508,
+        "completion_tokens": 12,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 515
+      },
+      "seconds": 1.5086998750000475,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0345",
+            "score": 11.316536878402772
+          },
+          {
+            "doc_id": "D0461",
+            "score": 6.652200290814318
+          },
+          {
+            "doc_id": "D0424",
+            "score": 4.057139099338393
+          },
+          {
+            "doc_id": "D0346",
+            "score": 3.7894094260097932
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0345\"}",
+      "usage": {
+        "prompt_tokens": 651,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 629
+      },
+      "seconds": 2.3096171250000452,
+      "result": {
+        "ok": true,
+        "doc_id": "D0345",
+        "text": "The Definitive Collection is a 1997 greatest hits compilation album of all the singles released by Cleveland, Ohio singer-songwriter Eric Carmen. It features five hits by the Raspberries, a power pop group which he led in the early 1970s. It also contains his versions of two major hits which he wrote for Shaun Cassidy, two popular songs from the movie \"Dirty Dancing\", and his greatest hit, \"All By Myself\".",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eric Carmen birthplace Cleveland Ohio county\"}",
+      "usage": {
+        "prompt_tokens": 803,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 795
+      },
+      "seconds": 1.753963290999991,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0345",
+            "score": 21.238501259363815
+          },
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0329",
+            "score": 13.02310942248791
+          },
+          {
+            "doc_id": "D0208",
+            "score": 8.482075519996181
+          },
+          {
+            "doc_id": "D0183",
+            "score": 7.702498346887786
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0329\"}",
+      "usage": {
+        "prompt_tokens": 948,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 917
+      },
+      "seconds": 1.690842957999962,
+      "result": {
+        "ok": true,
+        "doc_id": "D0329",
+        "text": "Cleveland is a town in the Cleveland Township of Rowan County, North Carolina, United States. The population was 871 at the 2010 census.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cuyahoga County Ohio Eric Carmen born\"}",
+      "usage": {
+        "prompt_tokens": 1040,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1003
+      },
+      "seconds": 1.5266787500000873,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0345",
+            "score": 15.5149827834293
+          },
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0208",
+            "score": 8.482075519996181
+          },
+          {
+            "doc_id": "D0183",
+            "score": 7.702498346887786
+          },
+          {
+            "doc_id": "D0254",
+            "score": 6.743643614526066
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cuyahoga County adjacent counties\"}",
+      "usage": {
+        "prompt_tokens": 1188,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1122
+      },
+      "seconds": 1.4390692499999886,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0365",
+            "score": 9.505477492146165
+          },
+          {
+            "doc_id": "D0404",
+            "score": 8.817933352842278
+          },
+          {
+            "doc_id": "D0409",
+            "score": 5.993691549014682
+          },
+          {
+            "doc_id": "D0337",
+            "score": 5.937635497620177
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0285\"}",
+      "usage": {
+        "prompt_tokens": 1334,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1240
+      },
+      "seconds": 1.2045338330000277,
+      "result": {
+        "ok": true,
+        "doc_id": "D0285",
+        "text": "Kaunas County () is one of ten counties of Lithuania. It is in the centre of the country, and its capital is Kaunas. On 1 July 2010, the county administration was abolished .",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cuyahoga County borders Geauga Lake County Ohio\"}",
+      "usage": {
+        "prompt_tokens": 1436,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1337
+      },
+      "seconds": 1.3378462079999736,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0530",
+            "score": 12.7517974857453
+          },
+          {
+            "doc_id": "D0130",
+            "score": 12.166372921535729
+          },
+          {
+            "doc_id": "D0365",
+            "score": 12.052308238024066
+          },
+          {
+            "doc_id": "D0487",
+            "score": 11.962635524478877
+          },
+          {
+            "doc_id": "D0208",
+            "score": 11.726990541061024
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0365\"}",
+      "usage": {
+        "prompt_tokens": 1587,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1460
+      },
+      "seconds": 1.1996520000000146,
+      "result": {
+        "ok": true,
+        "doc_id": "D0365",
+        "text": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms part of its southern border, and the River Danube its eastern border. It shares borders with the Hungarian counties Somogy, Tolna, and Bács-Kiskun. The capital of Baranya county is Pécs.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0530\"}",
+      "usage": {
+        "prompt_tokens": 1711,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1585
+      },
+      "seconds": 1.1589756250000391,
+      "result": {
+        "ok": true,
+        "doc_id": "D0530",
+        "text": "Silver Lake is a water body located in Carroll County in eastern New Hampshire, United States, in the town of Madison. The village of Silver Lake within Madison lies at the north end of the lake. Water from Silver Lake flows via the West Branch, through the Ossipee Pine Barrens to Ossipee Lake and ultimately to the Saco River in Maine.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Geauga County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1844,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1729
+      },
+      "seconds": 1.2585062919999928,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0325",
+    "D0345",
+    "D0329",
+    "D0285",
+    "D0365",
+    "D0530"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 13737,
+    "experiment_input_tokens": 13079,
+    "completion_tokens": 203,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 20.073729916999923,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Geauga County",
+  "compliant": true,
+  "identity": "a3cacb143459da1c8264796c50197495fcbc587e135808aecf02ef7391462711",
+  "complete": true,
+  "qid": "4hop1__767417_624859_355213_203322",
+  "parent": "10f78a728c869c836417e93efd11242a8ab5ccb5a4a91a73b2078405bf526e81",
+  "sha256": "e7a5cb059d14eb222b710a2bdf40999a9826e0597be6d6b52f2ce4b144784f37"
+}

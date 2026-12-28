@@ -1,0 +1,495 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"palitaw country of origin\"}",
+      "usage": {
+        "prompt_tokens": 295,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 341
+      },
+      "seconds": 1.0837742500000331,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0012",
+            "score": 6.1793716528378475
+          },
+          {
+            "doc_id": "D0460",
+            "score": 5.719974823777081
+          },
+          {
+            "doc_id": "D0104",
+            "score": 5.120372057786605
+          },
+          {
+            "doc_id": "D0171",
+            "score": 5.051141908900439
+          },
+          {
+            "doc_id": "D0144",
+            "score": 3.646151600347223
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"palitaw Philippines Embassy Bandar Seri Begawan\"}",
+      "usage": {
+        "prompt_tokens": 440,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 456
+      },
+      "seconds": 1.6709235839998655,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0278",
+            "score": 40.96490922888574
+          },
+          {
+            "doc_id": "D0320",
+            "score": 18.819937828535906
+          },
+          {
+            "doc_id": "D0012",
+            "score": 11.001045096425775
+          },
+          {
+            "doc_id": "D0408",
+            "score": 7.0927138229873545
+          },
+          {
+            "doc_id": "D0296",
+            "score": 6.578069628764919
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0278\"}",
+      "usage": {
+        "prompt_tokens": 591,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 579
+      },
+      "seconds": 1.1254275409999082,
+      "result": {
+        "ok": true,
+        "doc_id": "D0278",
+        "text": "The Embassy of the Philippines in Bandar Seri Begawan is the diplomatic mission of the Republic of the Philippines to the Sultanate of Brunei. Opened in 1984 after Brunei gained independence from the United Kingdom, it is currently located in the Diplomatic Enclave of Bandar Seri Begawan, behind the offices of the country's Ministry of Culture, Youth and Sports.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Biggest Loser creator radio division Brunei\"}",
+      "usage": {
+        "prompt_tokens": 729,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 731
+      },
+      "seconds": 1.4714025000000674,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0147",
+            "score": 23.417028902028832
+          },
+          {
+            "doc_id": "D0376",
+            "score": 14.43239489334752
+          },
+          {
+            "doc_id": "D0260",
+            "score": 13.748616355115765
+          },
+          {
+            "doc_id": "D0196",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0484",
+            "score": 10.338086103240212
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0147\"}",
+      "usage": {
+        "prompt_tokens": 876,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 854
+      },
+      "seconds": 1.3862995839999712,
+      "result": {
+        "ok": true,
+        "doc_id": "D0147",
+        "text": "The Biggest Loser Brunei (season 3): Lose It All is the third season of The Biggest Loser Brunei, which is the Bruneian version of the NBC reality television series The Biggest Loser. This season called Lose It All because this is the biggest show of this Brunei's series and to prove to people for keep losing weight weather on the ranch or outside the ranch. This season premiered March 13, 2012. This season introduce the new trainer, Cristine Phoebe for replacing Juliana Mikael which not return for her third season.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Biggest Loser creator radio division prominent figure\"}",
+      "usage": {
+        "prompt_tokens": 1049,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1050
+      },
+      "seconds": 1.351054250000061,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0147",
+            "score": 14.88286546693211
+          },
+          {
+            "doc_id": "D0376",
+            "score": 14.43239489334752
+          },
+          {
+            "doc_id": "D0260",
+            "score": 13.748616355115765
+          },
+          {
+            "doc_id": "D0323",
+            "score": 13.52747918233882
+          },
+          {
+            "doc_id": "D0397",
+            "score": 12.16522906739118
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Biggest Loser creator radio division prominent figure Brunei\"}\n\n{\"action\":\"search\",\"query\":\"The Biggest Loser creator radio division prominent figure Brunei\"}",
+      "usage": {
+        "prompt_tokens": 1197,
+        "completion_tokens": 38,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1176
+      },
+      "seconds": 1.2511732499999653,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Biggest Loser creator radio division prominent figure Brunei\"}",
+      "usage": {
+        "prompt_tokens": 1292,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1285
+      },
+      "seconds": 1.2160548330000438,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0147",
+            "score": 23.417028902028832
+          },
+          {
+            "doc_id": "D0376",
+            "score": 14.43239489334752
+          },
+          {
+            "doc_id": "D0260",
+            "score": 13.748616355115765
+          },
+          {
+            "doc_id": "D0323",
+            "score": 13.52747918233882
+          },
+          {
+            "doc_id": "D0397",
+            "score": 12.16522906739118
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0376\"}",
+      "usage": {
+        "prompt_tokens": 1441,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1412
+      },
+      "seconds": 2.0816776669998944,
+      "result": {
+        "ok": true,
+        "doc_id": "D0376",
+        "text": "Alison \"Ali\" Vincent is the winner of the of the fitness reality television show \"The Biggest Loser\", which aired in early 2008. Vincent's in-competition weight loss of 112 pounds earned her a $250,000 prize, and the first win by a female of a United States \"The Biggest Loser\" season. Vincent is to be featured as a spokeswoman in print and television advertisements for fitness center chain 24 Hour Fitness, Biggest Loser ProteinG manufactured by Designer Whey and Infinity Insurance.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Biggest Loser creator radio division Brunei prominent figure\"}",
+      "usage": {
+        "prompt_tokens": 1608,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1600
+      },
+      "seconds": 1.2311241250001785,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0147",
+            "score": 23.417028902028832
+          },
+          {
+            "doc_id": "D0376",
+            "score": 14.43239489334752
+          },
+          {
+            "doc_id": "D0260",
+            "score": 13.748616355115765
+          },
+          {
+            "doc_id": "D0323",
+            "score": 13.52747918233882
+          },
+          {
+            "doc_id": "D0397",
+            "score": 12.16522906739118
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0260\"}",
+      "usage": {
+        "prompt_tokens": 1757,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1727
+      },
+      "seconds": 1.3738580829999592,
+      "result": {
+        "ok": true,
+        "doc_id": "D0260",
+        "text": "The Biggest Loser (season 1) is the first season of the NBC reality television series entitled \"The Biggest Loser\", which premiered on October 19, 2004. The show features overweight contestants competing to lose the largest percentage of their body weight and receive the title of 'Biggest Loser,' along with a $250,000 grand prize. The first season featured twelve contestants divided into two teams of six players. The teams were each led by a personal trainer, Bob Harper with the Blue Team and Jillian Michaels with the Red Team. The first season was hosted by Caroline Rhea.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0323\"}",
+      "usage": {
+        "prompt_tokens": 1941,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1941
+      },
+      "seconds": 1.223686958999906,
+      "result": {
+        "ok": true,
+        "doc_id": "D0323",
+        "text": "Johnny Dare (born John William Caprefoli) is an American radio personality. He is host of \"The Johnny Dare Morning Show\" the morning show for 98.9 The Rock in Kansas City, Missouri. He is one of the station's more prominent figures, and hosts the station's annual concert festival, Rockfest, which has grown to become the biggest one-day concert event in the country.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0397\"}",
+      "usage": {
+        "prompt_tokens": 2083,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2094
+      },
+      "seconds": 1.4480981660001362,
+      "result": {
+        "ok": true,
+        "doc_id": "D0397",
+        "text": "Randy Marsh and Sharon Marsh (née Kimble) are fictional characters in the animated television series \"South Park\". They are the most prominent set of parents on the show and a middle-class married couple who raise their 10-year-old son Stan and 13-year-old daughter Shelly in the fictional town of South Park, Colorado. Their first names are derived from the first names of series co-creator Trey Parker's parents, and Parker describes Randy as \"the biggest dingbat in the entire show\". According to the season 16 episode \"Reverse Cowgirl\", the Marsh home address is 260 Avenidas de los Mexicanos.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Johnny Dare\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2274,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2313
+      },
+      "seconds": 1.131681374999971,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Johnny Dare\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2345,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2386
+      },
+      "seconds": 1.2931531669999003,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Johnny Dare\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2416,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2458
+      },
+      "seconds": 1.6802716669999427,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0278",
+    "D0147",
+    "D0376",
+    "D0260",
+    "D0323",
+    "D0397"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 22334,
+    "experiment_input_tokens": 22403,
+    "completion_tokens": 283,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 22.04539420800006,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "23d590f8f2c07e9f35d8397c7c6265864392028a9a8ef80f0066e8d159f30b53",
+  "complete": true,
+  "qid": "4hop1__107309_457883_650651_7262",
+  "parent": "dada8bf76f7582d43251d46270540f251a094af789da29f8791c2f3d9fc744aa",
+  "sha256": "9be25b71963c75fe7a9ea4b27b0d2a1cfb111a7045a82dfb5c31fdd22484c914"
+}

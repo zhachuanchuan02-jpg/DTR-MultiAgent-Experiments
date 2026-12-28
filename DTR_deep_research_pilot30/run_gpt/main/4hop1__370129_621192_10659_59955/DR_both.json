@@ -1,0 +1,221 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"expelled French Jews relocated\"}",
+      "usage": {
+        "prompt_tokens": 15879,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1145
+      },
+      "seconds": 14.818500540999594,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0389",
+            "score": 15.015782586902267
+          },
+          {
+            "doc_id": "D0076",
+            "score": 13.309188819315489
+          },
+          {
+            "doc_id": "D0240",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0479",
+            "score": 10.773899495301734
+          },
+          {
+            "doc_id": "D0357",
+            "score": 10.66510545078659
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lithuania Germany Poland borders\"}",
+      "usage": {
+        "prompt_tokens": 16016,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1263
+      },
+      "seconds": 14.355631499999618,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0230",
+            "score": 12.343160618336809
+          },
+          {
+            "doc_id": "D0363",
+            "score": 11.437977796363677
+          },
+          {
+            "doc_id": "D0053",
+            "score": 9.691181715105861
+          },
+          {
+            "doc_id": "D0231",
+            "score": 9.59702235030532
+          },
+          {
+            "doc_id": "D0494",
+            "score": 6.357964406557652
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Maria Theresa Austria citizenship\"}",
+      "usage": {
+        "prompt_tokens": 16153,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1381
+      },
+      "seconds": 18.154872207999688,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0331",
+            "score": 15.448157960161277
+          },
+          {
+            "doc_id": "D0093",
+            "score": 14.907863023659313
+          },
+          {
+            "doc_id": "D0144",
+            "score": 9.398632897603528
+          },
+          {
+            "doc_id": "D0106",
+            "score": 6.815932217170094
+          },
+          {
+            "doc_id": "D0524",
+            "score": 6.785378425240478
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0076\"}",
+      "usage": {
+        "prompt_tokens": 16292,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1499
+      },
+      "seconds": 16.088197207999656,
+      "result": {
+        "ok": true,
+        "doc_id": "D0076",
+        "text": "France's blended Jewish community is typical of the cultural recombination that is going on among Jews throughout the world. Although France expelled its original Jewish population in the Middle Ages, by the time of the French Revolution, there were two distinct Jewish populations. One consisted of Sephardic Jews, originally refugees from the Inquisition and concentrated in the southwest, while the other community was Ashkenazi, concentrated in formerly German Alsace, and speaking mainly Yiddish. The two communities were so separate and different that the National Assembly emancipated them separately in 1790 and 1791.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0230\"}",
+      "usage": {
+        "prompt_tokens": 16461,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1726
+      },
+      "seconds": 14.312210750000304,
+      "result": {
+        "ok": true,
+        "doc_id": "D0230",
+        "text": "Szelment is a settlement in the administrative district of Gmina Szypliszki, within Suwałki County, Podlaskie Voivodeship, in north-eastern Poland, close to the border with Lithuania. Szelment is located 15 km north of Suwałki. It is also home to a 1000m cable car line, the second-longest in Poland. It is located 6.0 km from the nearest city in Lithuania, Salaperaugis.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Poland and Austria\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16620,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1879
+      },
+      "seconds": 13.269544374999896,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0076",
+    "D0230"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 97421,
+    "experiment_input_tokens": 8893,
+    "completion_tokens": 105,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 91.002655667,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Poland and Austria",
+  "compliant": true,
+  "identity": "c7d894a73c7521e2a741c239dde3f355a03136d57790270b78e9b89a12ceeb84",
+  "complete": true,
+  "qid": "4hop1__370129_621192_10659_59955",
+  "parent": "1374b67243a88d1c772929a9782df96c35fb07658c2d62baa576510b65370ded",
+  "sha256": "34de9600c98fb2ffe978841697ea7bf84b6a21d943fb5fb7869dcd4d3b590841"
+}

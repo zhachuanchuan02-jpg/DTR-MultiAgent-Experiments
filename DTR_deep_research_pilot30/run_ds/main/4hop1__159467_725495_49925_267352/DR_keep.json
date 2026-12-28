@@ -1,0 +1,415 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Puritans Separatists Anglican Church movement\"}",
+      "usage": {
+        "prompt_tokens": 2582,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2895
+      },
+      "seconds": 1.374627375000017,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0497",
+            "score": 25.65521911067119
+          },
+          {
+            "doc_id": "D0061",
+            "score": 10.838499674031315
+          },
+          {
+            "doc_id": "D0057",
+            "score": 8.86868928770185
+          },
+          {
+            "doc_id": "D0490",
+            "score": 8.461929149157148
+          },
+          {
+            "doc_id": "D0197",
+            "score": 7.778444373455626
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0490\"}",
+      "usage": {
+        "prompt_tokens": 2728,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3016
+      },
+      "seconds": 1.357838208000004,
+      "result": {
+        "ok": true,
+        "doc_id": "D0490",
+        "text": "The United Church of Canada (French: Église unie du Canada) is a mainline Reformed denomination and the largest Protestant Christian denomination in Canada, and the largest Canadian Christian denomination after the Catholic Church. In 2011, Statistics Canada reported approximately 2 million people identifying as adherents. The United Church was founded in 1925 as a merger of four Protestant denominations with a total combined membership of about 600,000 members: the Methodist Church, Canada, the Congregational Union of Ontario and Quebec, two - thirds of the congregations of the Presbyterian Church in Canada, and the Association of Local Union Churches, a movement predominantly of the Canadian Prairie provinces. The Canadian Conference of the Evangelical United Brethren Church joined the United Church of Canada on January 1, 1968.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lesotho Anglican Church New Zealand percentage Christians\"}",
+      "usage": {
+        "prompt_tokens": 2947,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3305
+      },
+      "seconds": 1.3926049579999926,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0497",
+            "score": 17.177489981326087
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0411",
+            "score": 8.62998368875828
+          },
+          {
+            "doc_id": "D0286",
+            "score": 8.314752456305504
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Anglican Church Lesotho diocese New Zealand percentage\"}",
+      "usage": {
+        "prompt_tokens": 3094,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3430
+      },
+      "seconds": 1.6201717920000078,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0454",
+            "score": 12.453036257763863
+          },
+          {
+            "doc_id": "D0408",
+            "score": 11.864447466399897
+          },
+          {
+            "doc_id": "D0497",
+            "score": 11.159895057661299
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0454\"}",
+      "usage": {
+        "prompt_tokens": 3243,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3555
+      },
+      "seconds": 1.045385333000013,
+      "result": {
+        "ok": true,
+        "doc_id": "D0454",
+        "text": "Gothenburg Cathedral () is a cathedral in Gothenburg, the second largest city in Sweden. It is the seat of the bishop of the diocese of Gothenburg in the Church of Sweden.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Anglican Church Lesotho diocese\"}",
+      "usage": {
+        "prompt_tokens": 3343,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3652
+      },
+      "seconds": 1.3929152079999767,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0454",
+            "score": 12.453036257763863
+          },
+          {
+            "doc_id": "D0408",
+            "score": 11.864447466399897
+          },
+          {
+            "doc_id": "D0497",
+            "score": 11.159895057661299
+          },
+          {
+            "doc_id": "D0061",
+            "score": 7.597272157910145
+          },
+          {
+            "doc_id": "D0429",
+            "score": 5.903228394074572
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0288\"}",
+      "usage": {
+        "prompt_tokens": 3489,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3770
+      },
+      "seconds": 1.224867541000009,
+      "result": {
+        "ok": true,
+        "doc_id": "D0288",
+        "text": "There was also a strong sentimental link between the former British colony and the United Kingdom, with many seeing Britain as the ``mother country ''or`` Home''. The New Zealand Prime Minister of the time Michael Joseph Savage summed this up at the outbreak of war with a broadcast on 5 September (largely written by the Solicitor - General Henry Cornish) that became a popular cry in New Zealand during the war:",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Anglican Church of Southern Africa Lesotho diocese\"}",
+      "usage": {
+        "prompt_tokens": 3633,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3935
+      },
+      "seconds": 1.1815877919999878,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0454",
+            "score": 12.453036257763863
+          },
+          {
+            "doc_id": "D0408",
+            "score": 11.864447466399897
+          },
+          {
+            "doc_id": "D0497",
+            "score": 11.159895057661299
+          },
+          {
+            "doc_id": "D0061",
+            "score": 7.597272157910145
+          },
+          {
+            "doc_id": "D0416",
+            "score": 6.359307783085521
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0408\"}",
+      "usage": {
+        "prompt_tokens": 3782,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4058
+      },
+      "seconds": 1.8997174159999872,
+      "result": {
+        "ok": true,
+        "doc_id": "D0408",
+        "text": "Nuestra Señora de la Porteria Parish Church (also \"Our Lady of the Gate Parish Church\"), commonly known as Daraga Church, is a Roman Catholic Church in the municipality of Daraga, Albay, Philippines under the jurisdiction of the Roman Catholic Diocese of Legazpi. The church was built by the Franciscans in 1772 under the patronage of the Our Lady of the Gate. Certain church sections were declared as a National Cultural Treasure of the Philippines in 2007.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Puritans challenged Church of England movement led by man\"}",
+      "usage": {
+        "prompt_tokens": 3941,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4237
+      },
+      "seconds": 0.9699107079999862,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0497",
+            "score": 16.574162205430962
+          },
+          {
+            "doc_id": "D0252",
+            "score": 9.787439252667024
+          },
+          {
+            "doc_id": "D0263",
+            "score": 9.721077754012297
+          },
+          {
+            "doc_id": "D0219",
+            "score": 9.352396851989742
+          },
+          {
+            "doc_id": "D0061",
+            "score": 8.993227805657401
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0061\"}",
+      "usage": {
+        "prompt_tokens": 4090,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4362
+      },
+      "seconds": 1.080469832999995,
+      "result": {
+        "ok": true,
+        "doc_id": "D0061",
+        "text": "The revival began with Jonathan Edwards in Northampton, Massachusetts. Edwards came from Puritan, Calvinist roots, but emphasized the importance and power of immediate, personal religious experience. Religious experience had to be immediate, he taught. He distrusted hierarchy and catechisms. His sermons were ``solemn, with a distinct and careful enunciation, and a slow cadence. ''His sermons were powerful and attracted a large following. Anglican preacher George Whitefield visited from England; he continued the movement, traveling throughout the colonies and preaching in a more dramatic and emotional style, accepting everyone into his audiences. Both Edwards and Whitefield were slave owners and believed that blacks would acquire absolute equality with whites in the Millennial church.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0197\"}",
+      "usage": {
+        "prompt_tokens": 4292,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4636
+      },
+      "seconds": 1.6528494580000483,
+      "result": {
+        "ok": true,
+        "doc_id": "D0197",
+        "text": "There are also Christian movements which cross denominational lines and even branches, and cannot be classified on the same level previously mentioned forms. Evangelicalism is a prominent example. Some of those movements are active exclusively within Protestantism, some are Christian-wide. Transdenominational movements are sometimes capable of affecting parts of the Roman Catholic Church, such as does it the Charismatic Movement, which aims to incorporate beliefs and practices similar to Pentecostals into the various branches of Christianity. Neo-charismatic churches are sometimes regarded as a subgroup of the Charismatic Movement. Nondenominational churches often adopt, or are akin to one of these movements.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0490",
+    "D0454",
+    "D0288",
+    "D0408",
+    "D0061",
+    "D0197"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 41164,
+    "experiment_input_tokens": 44851,
+    "completion_tokens": 197,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 16.211740333000023,
+  "status": "input_limit",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "31da0edaf15c1a86a3ca934b5bb11e350f53d0e50775c9220c0f21372bf5aced",
+  "complete": true,
+  "qid": "4hop1__159467_725495_49925_267352",
+  "parent": "987424e07a30792fb87bd42acb8fdc35c76ea0346c27a05099fbb4b648f00b5b",
+  "sha256": "2baed2179609606e373b168b9691b8689c7e12c5ae515e6ec8766a3002944e2b"
+}

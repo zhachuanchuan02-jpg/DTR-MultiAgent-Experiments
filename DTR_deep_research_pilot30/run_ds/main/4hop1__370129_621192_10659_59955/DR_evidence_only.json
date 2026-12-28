@@ -1,0 +1,435 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"expelled French Jews relocated\"}",
+      "usage": {
+        "prompt_tokens": 1296,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1666
+      },
+      "seconds": 1.2778554170001826,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0389",
+            "score": 15.015782586902267
+          },
+          {
+            "doc_id": "D0076",
+            "score": 13.309188819315489
+          },
+          {
+            "doc_id": "D0240",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0479",
+            "score": 10.773899495301734
+          },
+          {
+            "doc_id": "D0357",
+            "score": 10.66510545078659
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Marie Antoinette mother citizenship Austria\"}",
+      "usage": {
+        "prompt_tokens": 1439,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1783
+      },
+      "seconds": 1.5709408749999056,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0474",
+            "score": 19.187469890064058
+          },
+          {
+            "doc_id": "D0093",
+            "score": 17.765354279533483
+          },
+          {
+            "doc_id": "D0089",
+            "score": 14.451450731120199
+          },
+          {
+            "doc_id": "D0055",
+            "score": 12.31645527978884
+          },
+          {
+            "doc_id": "D0181",
+            "score": 11.962583325758008
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0240\"}",
+      "usage": {
+        "prompt_tokens": 1585,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1905
+      },
+      "seconds": 1.3635857499998565,
+      "result": {
+        "ok": true,
+        "doc_id": "D0240",
+        "text": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some were allowed back into France, most were not, and many Jews emigrated eastwards, settling in Poland and Hungary. The Jews were expelled from Spain in 1492, and dispersed to Turkey, France, Italy, and Holland. The rise of banking in Italy during the 13th century continued throughout the 14th century, fuelled partly by the increasing warfare of the period and the needs of the papacy to move money between kingdoms. Many banking firms loaned money to royalty, at great risk, as some were bankrupted when kings defaulted on their loans.[AE]",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Poland Lithuania between\"}",
+      "usage": {
+        "prompt_tokens": 1783,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2134
+      },
+      "seconds": 1.8427807079999639,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0230",
+            "score": 12.343160618336809
+          },
+          {
+            "doc_id": "D0053",
+            "score": 9.691181715105861
+          },
+          {
+            "doc_id": "D0231",
+            "score": 9.59702235030532
+          },
+          {
+            "doc_id": "D0363",
+            "score": 7.544546877933299
+          },
+          {
+            "doc_id": "D0494",
+            "score": 6.357964406557652
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Poland Hungary Jewish emigrated eastwards\"}",
+      "usage": {
+        "prompt_tokens": 1926,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2249
+      },
+      "seconds": 1.2776295829999071,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0240",
+            "score": 23.334214680135567
+          },
+          {
+            "doc_id": "D0354",
+            "score": 10.900364674627728
+          },
+          {
+            "doc_id": "D0076",
+            "score": 6.62415761140592
+          },
+          {
+            "doc_id": "D0331",
+            "score": 6.5623548348579455
+          },
+          {
+            "doc_id": "D0494",
+            "score": 6.357964406557652
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Poland Hungary Lithuania between country\"}",
+      "usage": {
+        "prompt_tokens": 2074,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2370
+      },
+      "seconds": 1.493297875000053,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0230",
+            "score": 12.343160618336809
+          },
+          {
+            "doc_id": "D0363",
+            "score": 11.099209408991882
+          },
+          {
+            "doc_id": "D0053",
+            "score": 9.691181715105861
+          },
+          {
+            "doc_id": "D0231",
+            "score": 9.59702235030532
+          },
+          {
+            "doc_id": "D0354",
+            "score": 9.541883578572993
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0230\"}",
+      "usage": {
+        "prompt_tokens": 2219,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2490
+      },
+      "seconds": 1.56633416700015,
+      "result": {
+        "ok": true,
+        "doc_id": "D0230",
+        "text": "Szelment is a settlement in the administrative district of Gmina Szypliszki, within Suwałki County, Podlaskie Voivodeship, in north-eastern Poland, close to the border with Lithuania. Szelment is located 15 km north of Suwałki. It is also home to a 1000m cable car line, the second-longest in Poland. It is located 6.0 km from the nearest city in Lithuania, Salaperaugis.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0389\"}",
+      "usage": {
+        "prompt_tokens": 2383,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2643
+      },
+      "seconds": 1.1995672919999834,
+      "result": {
+        "ok": true,
+        "doc_id": "D0389",
+        "text": "By the Middle Ages, large numbers of Jews lived in the Holy Roman Empire and had assimilated into German culture, including many Jews who had previously assimilated into French culture and had spoken a mixed Judeo-French language. Upon assimilating into German culture, the Jewish German peoples incorporated major parts of the German language and elements of other European languages into a mixed language known as Yiddish. However tolerance and assimilation of Jews in German society suddenly ended during the Crusades with many Jews being forcefully expelled from Germany and Western Yiddish disappeared as a language in Germany over the centuries, with German Jewish people fully adopting the German language.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0076\"}",
+      "usage": {
+        "prompt_tokens": 2568,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2894
+      },
+      "seconds": 1.3430585419998806,
+      "result": {
+        "ok": true,
+        "doc_id": "D0076",
+        "text": "France's blended Jewish community is typical of the cultural recombination that is going on among Jews throughout the world. Although France expelled its original Jewish population in the Middle Ages, by the time of the French Revolution, there were two distinct Jewish populations. One consisted of Sephardic Jews, originally refugees from the Inquisition and concentrated in the southwest, while the other community was Ashkenazi, concentrated in formerly German Alsace, and speaking mainly Yiddish. The two communities were so separate and different that the National Assembly emancipated them separately in 1790 and 1791.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Maria Theresa Austria citizenship\"}",
+      "usage": {
+        "prompt_tokens": 2744,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3120
+      },
+      "seconds": 1.4354439169999296,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0331",
+            "score": 15.448157960161277
+          },
+          {
+            "doc_id": "D0093",
+            "score": 14.907863023659313
+          },
+          {
+            "doc_id": "D0144",
+            "score": 9.398632897603528
+          },
+          {
+            "doc_id": "D0106",
+            "score": 6.815932217170094
+          },
+          {
+            "doc_id": "D0524",
+            "score": 6.785378425240478
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0331\"}",
+      "usage": {
+        "prompt_tokens": 2887,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3239
+      },
+      "seconds": 1.1662957089999964,
+      "result": {
+        "ok": true,
+        "doc_id": "D0331",
+        "text": "After having served in the Army, he was appointed in 1756 ambassador in Vienna, to emperor Francis I and to queen Maria Theresa of Hungary. In 1761, he was plenipotentiary to the Augsburg convention.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0093\"}",
+      "usage": {
+        "prompt_tokens": 2995,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3343
+      },
+      "seconds": 1.452725750000127,
+      "result": {
+        "ok": true,
+        "doc_id": "D0093",
+        "text": "He was born in Liège, Belgium, to Antoine, comte de Mercy-Argenteau, and entered the diplomatic service of Austria in Paris in the train of Reichsfürst Kaunitz. He became Austrian minister in Turin at the court of King Charles Emmanuel III of Sardinia, in St. Petersburg at the court of Catherine the Great, and then Paris at the court of King Louis XV of France in 1766. In Paris, his first work was to strengthen the alliance between France and Austria, which was cemented in 1770 by the marriage of the dauphin, afterwards Louis XVI, with Archduchess Maria Antonia of Austria, youngest daughter of Empress Maria Theresa, afterwards known as Queen Marie Antoinette. When Louis and Marie Antoinette ascended the throne of France in 1774, Mercy-Argenteau became one of the most powerful personages at the French court due to his influence over Marie-Antoinette, which made her unpopular with the French nobility and French people. He was in Paris during the turbulent years that led up to the French Revolution, and gave powerful aid to the finance ministers Loménie de Brienne and Necker. In 1792, he became governor-general of the Austrian Netherlands, which had just been reduced to obedience by Austria. There, his ability and experience made him a very successful ruler. Although at first in favor of moderate courses, Mercy-Argenteau supported the action of Austria in making war upon its former ally after the outbreak of the French Revolution, and in July 1794, he was appointed Austrian ambassador to Britain, but he died a few days after his arrival in London.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Poland\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 3394,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3839
+      },
+      "seconds": 1.2819292920000862,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0240",
+    "D0230",
+    "D0389",
+    "D0076",
+    "D0331",
+    "D0093"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 29293,
+    "experiment_input_tokens": 33675,
+    "completion_tokens": 193,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 18.29074908299981,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Poland",
+  "compliant": true,
+  "identity": "09dcd2bd2c198bad5c54b746feb4fae6a4bc5f1fa2173cdca1d21da745d0f343",
+  "complete": true,
+  "qid": "4hop1__370129_621192_10659_59955",
+  "parent": "e1d66a32a17522f49e5a12c3c60179d04a97363107912215875d3308c8dddd9b",
+  "sha256": "c62c917e9e8d19c2f10215305f15deee2c5ce867f597acb576f4f06afe4646b2"
+}

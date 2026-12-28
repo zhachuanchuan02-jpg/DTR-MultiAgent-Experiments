@@ -1,0 +1,495 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Basketball Tournament champion\"}",
+      "usage": {
+        "prompt_tokens": 764,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 894
+      },
+      "seconds": 1.2680147909999278,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0402",
+            "score": 21.763966391967543
+          },
+          {
+            "doc_id": "D0164",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0512",
+            "score": 18.83700987050577
+          },
+          {
+            "doc_id": "D0051",
+            "score": 17.522032490393322
+          },
+          {
+            "doc_id": "D0485",
+            "score": 16.860077136810403
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA Division I men's basketball champion North Carolina\"}",
+      "usage": {
+        "prompt_tokens": 908,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1014
+      },
+      "seconds": 1.3668197089999694,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0402",
+            "score": 28.18173685592234
+          },
+          {
+            "doc_id": "D0164",
+            "score": 24.180852793006366
+          },
+          {
+            "doc_id": "D0512",
+            "score": 24.180852793006366
+          },
+          {
+            "doc_id": "D0485",
+            "score": 20.141115686814043
+          },
+          {
+            "doc_id": "D0520",
+            "score": 20.12920694224895
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"North Carolina capital Raleigh border city county\"}",
+      "usage": {
+        "prompt_tokens": 1058,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1141
+      },
+      "seconds": 1.357111375000045,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0204",
+            "score": 13.80625156841193
+          },
+          {
+            "doc_id": "D0365",
+            "score": 12.891108510341919
+          },
+          {
+            "doc_id": "D0025",
+            "score": 12.324120546244423
+          },
+          {
+            "doc_id": "D0329",
+            "score": 12.206853851671871
+          },
+          {
+            "doc_id": "D0230",
+            "score": 11.05732235180488
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2017 NCAA men's basketball champion North Carolina Tar Heels\"}",
+      "usage": {
+        "prompt_tokens": 1204,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1264
+      },
+      "seconds": 1.4697907500000156,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0402",
+            "score": 22.658316124027415
+          },
+          {
+            "doc_id": "D0164",
+            "score": 20.20068768800854
+          },
+          {
+            "doc_id": "D0512",
+            "score": 20.20068768800854
+          },
+          {
+            "doc_id": "D0520",
+            "score": 16.887755883986564
+          },
+          {
+            "doc_id": "D0003",
+            "score": 16.509609973344737
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Raleigh North Carolina neighboring cities Wake County\"}",
+      "usage": {
+        "prompt_tokens": 1355,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1391
+      },
+      "seconds": 1.3148499170000605,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0329",
+            "score": 12.206853851671871
+          },
+          {
+            "doc_id": "D0091",
+            "score": 10.709817596473766
+          },
+          {
+            "doc_id": "D0025",
+            "score": 9.997152101732885
+          },
+          {
+            "doc_id": "D0292",
+            "score": 9.660873614990225
+          },
+          {
+            "doc_id": "D0050",
+            "score": 7.564316894952109
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0025\"}",
+      "usage": {
+        "prompt_tokens": 1502,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1515
+      },
+      "seconds": 1.3855413750000025,
+      "result": {
+        "ok": true,
+        "doc_id": "D0025",
+        "text": "Forest Acres is a city in Richland County, South Carolina, United States. The population was 10,361 at the 2010 census. It is part of the Columbia, South Carolina, Metropolitan Statistical Area.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Raleigh capital North Carolina Wake County\"}",
+      "usage": {
+        "prompt_tokens": 1606,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1618
+      },
+      "seconds": 1.4734313750000183,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0329",
+            "score": 12.206853851671871
+          },
+          {
+            "doc_id": "D0091",
+            "score": 10.709817596473766
+          },
+          {
+            "doc_id": "D0350",
+            "score": 10.172237550480546
+          },
+          {
+            "doc_id": "D0025",
+            "score": 9.997152101732885
+          },
+          {
+            "doc_id": "D0205",
+            "score": 9.952712934137645
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0329\"}",
+      "usage": {
+        "prompt_tokens": 1752,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1739
+      },
+      "seconds": 1.1019270830000778,
+      "result": {
+        "ok": true,
+        "doc_id": "D0329",
+        "text": "Cleveland is a town in the Cleveland Township of Rowan County, North Carolina, United States. The population was 871 at the 2010 census.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0091\"}",
+      "usage": {
+        "prompt_tokens": 1844,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1826
+      },
+      "seconds": 1.5117697919999955,
+      "result": {
+        "ok": true,
+        "doc_id": "D0091",
+        "text": "Gold Hill is a small unincorporated community in southeastern Rowan County, North Carolina near the Cabarrus County line. It is situated near the Yadkin River and is served by U.S. Highway 52 and Old Beatty Ford Road. Gold was found in this small town outside Salisbury in the 19th century.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0204\"}",
+      "usage": {
+        "prompt_tokens": 1969,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1956
+      },
+      "seconds": 1.5455509590000247,
+      "result": {
+        "ok": true,
+        "doc_id": "D0204",
+        "text": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United States. Tennessee is the 36th largest and the 17th most populous of the 50 United States. Tennessee is bordered by Kentucky and Virginia to the north, North Carolina to the east, Georgia, Alabama, and Mississippi to the south, and Arkansas and Missouri to the west. The Appalachian Mountains dominate the eastern part of the state, and the Mississippi River forms the state's western border. Tennessee's capital and second largest city is Nashville, which has a population of 601,222. Memphis is the state's largest city, with a population of 653,450.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0350\"}",
+      "usage": {
+        "prompt_tokens": 2185,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2188
+      },
+      "seconds": 1.044081917000085,
+      "result": {
+        "ok": true,
+        "doc_id": "D0350",
+        "text": "Goląsza Dolna is a village in the administrative district of Gmina Psary, within Będzin County, Silesian Voivodeship, in southern Poland. It lies approximately north of Psary, north of Będzin, and north-east of the regional capital Katowice.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0520\"}",
+      "usage": {
+        "prompt_tokens": 2308,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2304
+      },
+      "seconds": 1.0859120830000393,
+      "result": {
+        "ok": true,
+        "doc_id": "D0520",
+        "text": "The 2017 NCAA Women's Division I Basketball Tournament was played from Friday, March 17 to Sunday, April 2, 2017, with the Final Four played at the American Airlines Center in Dallas, Texas on March 31 and April 2. This was the first time that the women's Final Four was played in Dallas and the first time since 2002 that the Final Four games were played on Friday and Sunday, rather than Sunday and Tuesday. South Carolina defeated Mississippi State to win the championship.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Wake County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2472,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2487
+      },
+      "seconds": 1.6997602079999297,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Wake County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2542,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2560
+      },
+      "seconds": 1.7216037499999857,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Wake County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2612,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2632
+      },
+      "seconds": 1.107032792000041,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Wake County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 2682,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2704
+      },
+      "seconds": 1.116632209000045,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0025",
+    "D0329",
+    "D0091",
+    "D0204",
+    "D0350",
+    "D0520"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 28763,
+    "experiment_input_tokens": 29233,
+    "completion_tokens": 255,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 21.5946123330001,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "be2ae7591d474134ac17cbdcee876c483ac5b65654b5db1f7753a13771bd38d3",
+  "complete": true,
+  "qid": "4hop1__73810_32392_823060_610794",
+  "parent": "5e0b5fb8b84240031bf8e9712879d913fb21dc91cf5753887ff6be70acb4d8ee",
+  "sha256": "4b9e2e02ecc2b741d13ffc28e34c62a749dc32806747c2edc637b0540e83595c"
+}

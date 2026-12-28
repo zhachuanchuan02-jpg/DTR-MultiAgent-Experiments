@@ -1,0 +1,179 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dutch arrived year Indonesia New Zealand Australia\"}",
+      "usage": {
+        "prompt_tokens": 16312,
+        "completion_tokens": 29,
+        "reasoning_tokens": 8,
+        "experiment_input_tokens": 1346
+      },
+      "seconds": 16.226680124999803,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0134",
+            "score": 17.866456713036197
+          },
+          {
+            "doc_id": "D0059",
+            "score": 15.2017923711882
+          },
+          {
+            "doc_id": "D0480",
+            "score": 15.190824977243922
+          },
+          {
+            "doc_id": "D0300",
+            "score": 14.420327740891409
+          },
+          {
+            "doc_id": "D0488",
+            "score": 11.648272347978814
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0134\"}",
+      "usage": {
+        "prompt_tokens": 16453,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1470
+      },
+      "seconds": 15.86147662499934,
+      "result": {
+        "ok": true,
+        "doc_id": "D0134",
+        "text": "Frederick de Houtman (1571 – 21 October 1627), or Frederik de Houtman, was a Dutch explorer who sailed along the Western coast of Australia en route to Batavia, known today as Jakarta in Indonesia. He made observations of the southern stars and possibly contributed to the creation of 12 new southern constellations.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dutch arrival Houtman Batavia Indonesia 1596\"}",
+      "usage": {
+        "prompt_tokens": 16576,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1608
+      },
+      "seconds": 14.641335792000064,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0134",
+            "score": 28.12171450993952
+          },
+          {
+            "doc_id": "D0444",
+            "score": 8.042398245733905
+          },
+          {
+            "doc_id": "D0024",
+            "score": 7.075316281835557
+          },
+          {
+            "doc_id": "D0480",
+            "score": 6.7776510308099125
+          },
+          {
+            "doc_id": "D0498",
+            "score": 6.504821032995089
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0480\"}",
+      "usage": {
+        "prompt_tokens": 16721,
+        "completion_tokens": 35,
+        "reasoning_tokens": 16,
+        "experiment_input_tokens": 1729
+      },
+      "seconds": 13.007081916999596,
+      "result": {
+        "ok": true,
+        "doc_id": "D0480",
+        "text": "The first known landing in Australia by Europeans was by Dutch navigator Willem Janszoon in 1606. Twenty - nine other Dutch navigators explored the western and southern coasts in the 17th century, and dubbed the continent New Holland. Macassan trepangers visited Australia's northern coasts after 1720, possibly earlier. Other European explorers followed until, in 1770, Lieutenant James Cook charted the east coast of Australia for Great Britain and returned with accounts favouring colonisation at Botany Bay (now in Sydney), New South Wales.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1596\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 16888,
+        "completion_tokens": 83,
+        "reasoning_tokens": 63,
+        "experiment_input_tokens": 1932
+      },
+      "seconds": 16.475822624999637,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 11
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0134",
+    "D0480"
+  ],
+  "counts": {
+    "search": 2,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 82950,
+    "experiment_input_tokens": 8085,
+    "completion_tokens": 187,
+    "reasoning_tokens": 87
+  },
+  "elapsed": 76.21608599999945,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "1596",
+  "compliant": true,
+  "identity": "bd123c4c4af48ac536918dda1b0d58b9f8a6ff8ee1966bba65a187432c01b9b1",
+  "complete": true,
+  "qid": "4hop1__58323_375563_161848_84681",
+  "parent": "ae340d0c122ba2f11429db05b4726c5688f6c97f08c8010aa7fff931dea09fd8",
+  "sha256": "ab43631ace41a4db9efab60adea133b6e084ae6d391a6b8888cd3f61775f7815"
+}

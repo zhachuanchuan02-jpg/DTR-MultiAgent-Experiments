@@ -1,0 +1,393 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Biggest Loser Bandar Seri Begawan\"}",
+      "usage": {
+        "prompt_tokens": 15289,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 344
+      },
+      "seconds": 11.883537124999748,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0278",
+            "score": 26.716463673085585
+          },
+          {
+            "doc_id": "D0320",
+            "score": 18.819937828535906
+          },
+          {
+            "doc_id": "D0147",
+            "score": 14.88286546693211
+          },
+          {
+            "doc_id": "D0376",
+            "score": 14.43239489334752
+          },
+          {
+            "doc_id": "D0260",
+            "score": 13.748616355115765
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0278\"}",
+      "usage": {
+        "prompt_tokens": 15431,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 464
+      },
+      "seconds": 12.290313458000128,
+      "result": {
+        "ok": true,
+        "doc_id": "D0278",
+        "text": "The Embassy of the Philippines in Bandar Seri Begawan is the diplomatic mission of the Republic of the Philippines to the Sultanate of Brunei. Opened in 1984 after Brunei gained independence from the United Kingdom, it is currently located in the Diplomatic Enclave of Bandar Seri Begawan, behind the offices of the country's Ministry of Culture, Youth and Sports.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Biggest Loser Brunei radio division\"}",
+      "usage": {
+        "prompt_tokens": 15556,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 616
+      },
+      "seconds": 15.068540584000402,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0147",
+            "score": 23.417028902028832
+          },
+          {
+            "doc_id": "D0376",
+            "score": 14.43239489334752
+          },
+          {
+            "doc_id": "D0260",
+            "score": 13.748616355115765
+          },
+          {
+            "doc_id": "D0196",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0484",
+            "score": 10.338086103240212
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0147\"}",
+      "usage": {
+        "prompt_tokens": 15699,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 736
+      },
+      "seconds": 18.483022374999564,
+      "result": {
+        "ok": true,
+        "doc_id": "D0147",
+        "text": "The Biggest Loser Brunei (season 3): Lose It All is the third season of The Biggest Loser Brunei, which is the Bruneian version of the NBC reality television series The Biggest Loser. This season called Lose It All because this is the biggest show of this Brunei's series and to prove to people for keep losing weight weather on the ranch or outside the ranch. This season premiered March 13, 2012. This season introduce the new trainer, Cristine Phoebe for replacing Juliana Mikael which not return for her third season.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"NBC radio division prominent figure\"}",
+      "usage": {
+        "prompt_tokens": 15870,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 933
+      },
+      "seconds": 11.172578208000232,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0019",
+            "score": 10.665610098592257
+          },
+          {
+            "doc_id": "D0323",
+            "score": 9.147887016181144
+          },
+          {
+            "doc_id": "D0170",
+            "score": 6.3359158593437455
+          },
+          {
+            "doc_id": "D0217",
+            "score": 6.1315962495084255
+          },
+          {
+            "doc_id": "D0125",
+            "score": 6.100033986513527
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0019\"}",
+      "usage": {
+        "prompt_tokens": 16008,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1052
+      },
+      "seconds": 14.44682529200054,
+      "result": {
+        "ok": true,
+        "doc_id": "D0019",
+        "text": "Soft rock reached its commercial peak in the mid-to-late 1970s with acts such as Toto, England Dan & John Ford Coley, Air Supply, Seals and Crofts, America and the reformed Fleetwood Mac, whose Rumours (1977) was the best-selling album of the decade. By 1977, some radio stations, like New York's WTFM and NBC-owned WYNY, had switched to an all-soft rock format. By the 1980s, tastes had changed and radio formats reflected this change, including musical artists such as Journey. Walter Sabo and his team at NBC brought in major personalities from the AM Band to the FM Band taking the format from a background to a foreground listening experience. The addition of major radio stars such as Dan Daniel, Steve O'Brien, Dick Summers, Don Bleu and Tom Parker made it possible to fully monetize the format and provide the foundation for financial success enjoyed to this day",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Bruneian radio division prominent figure Radio Television Brunei\"}",
+      "usage": {
+        "prompt_tokens": 16252,
+        "completion_tokens": 43,
+        "reasoning_tokens": 18,
+        "experiment_input_tokens": 1348
+      },
+      "seconds": 13.110353125000074,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0147",
+            "score": 17.92544697869429
+          },
+          {
+            "doc_id": "D0217",
+            "score": 16.20280369715108
+          },
+          {
+            "doc_id": "D0243",
+            "score": 14.82272921948775
+          },
+          {
+            "doc_id": "D0173",
+            "score": 13.515777032448241
+          },
+          {
+            "doc_id": "D0323",
+            "score": 13.433279250509536
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0217\"}",
+      "usage": {
+        "prompt_tokens": 16398,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1475
+      },
+      "seconds": 11.542483417000767,
+      "result": {
+        "ok": true,
+        "doc_id": "D0217",
+        "text": "Ivan Levaï (born 18 March 1937 in Budapest) is a journalist in France. He has occupied many positions in radio, television and press journalism. For several years he presented the review of the press in the morning news show on France Inter radio. As of 2011 he presents a press review on France Inter on Saturday and Sunday mornings.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0323\"}",
+      "usage": {
+        "prompt_tokens": 16524,
+        "completion_tokens": 31,
+        "reasoning_tokens": 12,
+        "experiment_input_tokens": 1618
+      },
+      "seconds": 16.785814332999507,
+      "result": {
+        "ok": true,
+        "doc_id": "D0323",
+        "text": "Johnny Dare (born John William Caprefoli) is an American radio personality. He is host of \"The Johnny Dare Morning Show\" the morning show for 98.9 The Rock in Kansas City, Missouri. He is one of the station's more prominent figures, and hosts the station's annual concert festival, Rockfest, which has grown to become the biggest one-day concert event in the country.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"NBC radio division Walter Sabo prominent personality\"}",
+      "usage": {
+        "prompt_tokens": 16660,
+        "completion_tokens": 44,
+        "reasoning_tokens": 22,
+        "experiment_input_tokens": 1771
+      },
+      "seconds": 14.402696375000232,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0019",
+            "score": 19.544543600417736
+          },
+          {
+            "doc_id": "D0323",
+            "score": 15.828635769908846
+          },
+          {
+            "doc_id": "D0170",
+            "score": 6.3359158593437455
+          },
+          {
+            "doc_id": "D0217",
+            "score": 6.1315962495084255
+          },
+          {
+            "doc_id": "D0125",
+            "score": 6.100033986513527
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0170\"}",
+      "usage": {
+        "prompt_tokens": 16799,
+        "completion_tokens": 71,
+        "reasoning_tokens": 52,
+        "experiment_input_tokens": 1895
+      },
+      "seconds": 19.65450187500028,
+      "result": {
+        "ok": true,
+        "doc_id": "D0170",
+        "text": "KAGH-FM (104.9 FM, \"Today's Country 104.9\") is a radio station licensed to serve Crossett, Arkansas, United States. The station is owned by Crossett Radio and licensed to Peggy S. Medlin's Ashley County Broadcasters, Inc.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Walter Sabo\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16914,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2006
+      },
+      "seconds": 14.900464292000834,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 4
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0278",
+    "D0147",
+    "D0019",
+    "D0217",
+    "D0323",
+    "D0170"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 6,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 193400,
+    "experiment_input_tokens": 14258,
+    "completion_tokens": 333,
+    "reasoning_tokens": 104
+  },
+  "elapsed": 173.75535091599977,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Walter Sabo",
+  "compliant": true,
+  "identity": "028e91e623dd20ba2aeafdbe1335d753b01092709f31efd6fab5a02d2c8109f7",
+  "complete": true,
+  "qid": "4hop1__107309_457883_650651_7262",
+  "parent": "89d000c4409a3d7f48f15d118e7f3520be0cbe1d7cdb3f6381a0d1ffdf990482",
+  "sha256": "4299dcbed2d46937c4f5fe720dd1c10a53ae568b70384bc75f91eabac3961e50"
+}

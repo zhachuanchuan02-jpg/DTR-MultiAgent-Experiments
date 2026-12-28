@@ -1,0 +1,435 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series MVP award\"}",
+      "usage": {
+        "prompt_tokens": 930,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1121
+      },
+      "seconds": 1.226535917000092,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 20.002780505168005
+          },
+          {
+            "doc_id": "D0110",
+            "score": 15.739056319680483
+          },
+          {
+            "doc_id": "D0253",
+            "score": 15.269600988619327
+          },
+          {
+            "doc_id": "D0067",
+            "score": 12.739905704589596
+          },
+          {
+            "doc_id": "D0489",
+            "score": 10.749506682809484
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series MVP award series games\"}",
+      "usage": {
+        "prompt_tokens": 1072,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1237
+      },
+      "seconds": 1.616735542000015,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 24.915900937850054
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.50427405810793
+          },
+          {
+            "doc_id": "D0253",
+            "score": 17.92502092689452
+          },
+          {
+            "doc_id": "D0067",
+            "score": 16.918359159156655
+          },
+          {
+            "doc_id": "D0042",
+            "score": 13.242019928487698
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series MVP award series games most\"}",
+      "usage": {
+        "prompt_tokens": 1217,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1356
+      },
+      "seconds": 1.3888876670000627,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 24.915900937850054
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.50427405810793
+          },
+          {
+            "doc_id": "D0253",
+            "score": 17.92502092689452
+          },
+          {
+            "doc_id": "D0067",
+            "score": 16.918359159156655
+          },
+          {
+            "doc_id": "D0042",
+            "score": 13.242019928487698
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0247\"}",
+      "usage": {
+        "prompt_tokens": 1363,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1477
+      },
+      "seconds": 1.5862540000000536,
+      "result": {
+        "ok": true,
+        "doc_id": "D0247",
+        "text": "Willie Mays World Series MVP Award George Springer, 2017 World Series MVP Given for Annual Most Valuable Player of the World Series Country United States Presented by Major League Baseball History First award 1955 Most recent George Springer, 2017 Houston Astros",
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series most games six seven games\"}",
+      "usage": {
+        "prompt_tokens": 1476,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1600
+      },
+      "seconds": 1.5317791659999784,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0281",
+            "score": 14.194392421157616
+          },
+          {
+            "doc_id": "D0067",
+            "score": 13.356742129914005
+          },
+          {
+            "doc_id": "D0310",
+            "score": 13.20062213471602
+          },
+          {
+            "doc_id": "D0021",
+            "score": 12.309734126572781
+          },
+          {
+            "doc_id": "D0417",
+            "score": 11.548841058271556
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series seven games 1955 2017\"}",
+      "usage": {
+        "prompt_tokens": 1622,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1721
+      },
+      "seconds": 1.1982761659999142,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 19.47309347933824
+          },
+          {
+            "doc_id": "D0067",
+            "score": 12.555848669522796
+          },
+          {
+            "doc_id": "D0151",
+            "score": 11.273514164243876
+          },
+          {
+            "doc_id": "D0274",
+            "score": 9.442020585895268
+          },
+          {
+            "doc_id": "D0310",
+            "score": 9.289449972027704
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series Game 1 opening day date\"}",
+      "usage": {
+        "prompt_tokens": 1771,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1840
+      },
+      "seconds": 1.3798345830000471,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0070",
+            "score": 14.127275171129465
+          },
+          {
+            "doc_id": "D0391",
+            "score": 13.026308167518202
+          },
+          {
+            "doc_id": "D0028",
+            "score": 11.90696012062641
+          },
+          {
+            "doc_id": "D0550",
+            "score": 10.193353738274123
+          },
+          {
+            "doc_id": "D0358",
+            "score": 9.221646283677657
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 0,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0067\"}",
+      "usage": {
+        "prompt_tokens": 1918,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1959
+      },
+      "seconds": 1.106367500000033,
+      "result": {
+        "ok": true,
+        "doc_id": "D0067",
+        "text": "Robinson had an exceptional 10 - year MLB career. He was the recipient of the inaugural MLB Rookie of the Year Award in 1947, was an All - Star for six consecutive seasons from 1949 through 1954, and won the National League Most Valuable Player Award in 1949 -- the first black player so honored. Robinson played in six World Series and contributed to the Dodgers' 1955 World Series championship.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0110\"}",
+      "usage": {
+        "prompt_tokens": 2068,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2119
+      },
+      "seconds": 1.1906702500000392,
+      "result": {
+        "ok": true,
+        "doc_id": "D0110",
+        "text": "The Dodgers as a franchise have won six World Series titles and 21 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 17 Rookie of the Year Award winners, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0253\"}",
+      "usage": {
+        "prompt_tokens": 2226,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2290
+      },
+      "seconds": 1.5632474589999674,
+      "result": {
+        "ok": true,
+        "doc_id": "D0253",
+        "text": "The Dodgers as a franchise have won six World Series titles and 22 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 18 Rookie of the Year Award winners, twice as many as the next closest team, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0070\"}",
+      "usage": {
+        "prompt_tokens": 2393,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2471
+      },
+      "seconds": 1.3024625830000787,
+      "result": {
+        "ok": true,
+        "doc_id": "D0070",
+        "text": "Baltimore Orioles center fielder Brady Anderson is featured on the cover. \"Bottom of the 9th '99\" does not have a Major League Baseball license, but it is endorsed by the Major League Baseball Players Association. This game has the 1998 opening day rosters with over 700 players. This game has six playing modes: exhibition, season, training, trade, statistics, and scenario mode.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0281\"}",
+      "usage": {
+        "prompt_tokens": 2536,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2628
+      },
+      "seconds": 1.370616874999996,
+      "result": {
+        "ok": true,
+        "doc_id": "D0281",
+        "text": "Lacrosse was a demonstration sport at the 1932 Summer Olympics in Los Angeles. Teams from Canada and the United States played three games, with the team from the United States winning the series 2 games to 1. Games were played in the new Los Angeles Memorial Coliseum in front of large crowds.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The 1955 World Series opened on September 28, 1955.\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2660,
+        "completion_tokens": 29,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2759
+      },
+      "seconds": 1.513041874999999,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0247",
+    "D0067",
+    "D0110",
+    "D0253",
+    "D0070",
+    "D0281"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 23252,
+    "experiment_input_tokens": 24578,
+    "completion_tokens": 215,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 17.993112999999994,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "The 1955 World Series opened on September 28, 1955.",
+  "compliant": true,
+  "identity": "7bb8700cc2013d20f9be38cdae7452846a64556c7399cfd68308aeb9ccf054ac",
+  "complete": true,
+  "qid": "4hop1__88342_75218_128008_87812",
+  "parent": "bb35709038e9458a823bbc4505863afe923358713cef1c87794312aa6bca0ee3",
+  "sha256": "6d0c4dba0ec3933f795d8a4c50f8154c5ef700ec8f071c6e5455e6d45f4600de"
+}

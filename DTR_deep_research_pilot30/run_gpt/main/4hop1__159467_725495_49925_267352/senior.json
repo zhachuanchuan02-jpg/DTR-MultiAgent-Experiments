@@ -1,0 +1,287 @@
+{
+  "arm": "senior",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Zealand Christians 12.6%\"}",
+      "usage": {
+        "prompt_tokens": 15267,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 311
+      },
+      "seconds": 13.739450874999989,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0410",
+            "score": 12.565393625569481
+          },
+          {
+            "doc_id": "D0059",
+            "score": 10.277249755853969
+          },
+          {
+            "doc_id": "D0288",
+            "score": 9.151198609492537
+          },
+          {
+            "doc_id": "D0218",
+            "score": 8.404367675685233
+          },
+          {
+            "doc_id": "D0517",
+            "score": 8.404367675685233
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0410\"}",
+      "usage": {
+        "prompt_tokens": 15405,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 428
+      },
+      "seconds": 16.24822162499993,
+      "result": {
+        "ok": true,
+        "doc_id": "D0410",
+        "text": "Christianity is the predominant religion in New Zealand, although its society is among the most secular in the world. In the 2013 census, 55.0% of the population identified with one or more religions, including 49.0% identifying as Christians. Another 41.9% indicated that they had no religion. The main Christian denominations are, by number of adherents, Roman Catholicism (12.6%), Anglicanism (11.8%), Presbyterianism (8.5%) and \"Christian not further defined\" (i.e. people identifying as Christian but not stating the denomination, 5.5%). The Māori-based Ringatū and Rātana religions (1.4%) are also Christian in origin. Immigration and demographic change in recent decades has contributed to the growth of minority religions, such as Hinduism (2.1%), Buddhism (1.5%), Islam (1.2%) and Sikhism (0.5%). The Auckland Region exhibited the greatest religious diversity.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Roman Catholicism Lesotho church\"}",
+      "usage": {
+        "prompt_tokens": 15663,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 724
+      },
+      "seconds": 14.924619791000055,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0408",
+            "score": 11.097029019866222
+          },
+          {
+            "doc_id": "D0455",
+            "score": 9.30092094927764
+          },
+          {
+            "doc_id": "D0497",
+            "score": 9.13593780095444
+          },
+          {
+            "doc_id": "D0252",
+            "score": 8.782184621673975
+          },
+          {
+            "doc_id": "D0263",
+            "score": 7.065885429608457
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0408\"}",
+      "usage": {
+        "prompt_tokens": 15804,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 842
+      },
+      "seconds": 15.539363541000057,
+      "result": {
+        "ok": true,
+        "doc_id": "D0408",
+        "text": "Nuestra Señora de la Porteria Parish Church (also \"Our Lady of the Gate Parish Church\"), commonly known as Daraga Church, is a Roman Catholic Church in the municipality of Daraga, Albay, Philippines under the jurisdiction of the Roman Catholic Diocese of Legazpi. The church was built by the Franciscans in 1772 under the patronage of the Our Lady of the Gate. Certain church sections were declared as a National Cultural Treasure of the Philippines in 2007.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"challenged Roman Catholic Church movement Christian\"}",
+      "usage": {
+        "prompt_tokens": 15959,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1021
+      },
+      "seconds": 22.698957332999953,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0197",
+            "score": 19.709094432518356
+          },
+          {
+            "doc_id": "D0252",
+            "score": 19.441010573561115
+          },
+          {
+            "doc_id": "D0455",
+            "score": 17.964397952502544
+          },
+          {
+            "doc_id": "D0408",
+            "score": 16.410572938614546
+          },
+          {
+            "doc_id": "D0490",
+            "score": 15.917683939333276
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0197\"}",
+      "usage": {
+        "prompt_tokens": 16097,
+        "completion_tokens": 80,
+        "reasoning_tokens": 61,
+        "experiment_input_tokens": 1145
+      },
+      "seconds": 30.93829762500002,
+      "result": {
+        "ok": true,
+        "doc_id": "D0197",
+        "text": "There are also Christian movements which cross denominational lines and even branches, and cannot be classified on the same level previously mentioned forms. Evangelicalism is a prominent example. Some of those movements are active exclusively within Protestantism, some are Christian-wide. Transdenominational movements are sometimes capable of affecting parts of the Roman Catholic Church, such as does it the Charismatic Movement, which aims to incorporate beliefs and practices similar to Pentecostals into the various branches of Christianity. Neo-charismatic churches are sometimes regarded as a subgroup of the Charismatic Movement. Nondenominational churches often adopt, or are akin to one of these movements.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0252\"}",
+      "usage": {
+        "prompt_tokens": 16280,
+        "completion_tokens": 29,
+        "reasoning_tokens": 10,
+        "experiment_input_tokens": 1398
+      },
+      "seconds": 30.551309458000105,
+      "result": {
+        "ok": true,
+        "doc_id": "D0252",
+        "text": "Political and economic relations were drastically influenced by these theories as the concept of the guild was subordinated to the theory of free trade, and Roman Catholic dominance of theology was increasingly challenged by Protestant churches subordinate to each nation-state, which also (in a fashion the Roman Catholic Church often decried angrily) preached in the vulgar or native language of each region. However, the enlightenment was an outright attack on religion, particularly Christianity. The most outspoken critic of the church in France was François Marie Arouet de Voltaire, a representative figure of the enlightenment. After Voltaire, religion would never be the same again in France.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"challenged Catholic Church Protestant Reformation led movement\"}",
+      "usage": {
+        "prompt_tokens": 16453,
+        "completion_tokens": 45,
+        "reasoning_tokens": 22,
+        "experiment_input_tokens": 1646
+      },
+      "seconds": 23.48972774999993,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0497",
+            "score": 20.85220400890784
+          },
+          {
+            "doc_id": "D0455",
+            "score": 19.027491964332786
+          },
+          {
+            "doc_id": "D0252",
+            "score": 18.369233004987606
+          },
+          {
+            "doc_id": "D0263",
+            "score": 17.277906429402798
+          },
+          {
+            "doc_id": "D0490",
+            "score": 16.103630608268404
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0410",
+    "D0408",
+    "D0197",
+    "D0252"
+  ],
+  "counts": {
+    "search": 4,
+    "read_doc": 4,
+    "followups": 3,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 126928,
+    "experiment_input_tokens": 9288,
+    "completion_tokens": 245,
+    "reasoning_tokens": 93
+  },
+  "elapsed": 180.0166916249999,
+  "status": "timeout",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "657901678908b6f92c509c84255e011f865de095a93df57e467dca20d93b2d85",
+  "complete": true,
+  "qid": "4hop1__159467_725495_49925_267352",
+  "parent": null,
+  "sha256": "eec161fc4f4b5ca127c6b390d7fa90cb77ecf92046ab4794d309515b2ee5a9b7"
+}

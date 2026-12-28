@@ -1,0 +1,495 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Lost Trident Sessions record music group recording label\"}",
+      "usage": {
+        "prompt_tokens": 284,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 331
+      },
+      "seconds": 1.2981883329999846,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0294",
+            "score": 23.362979737535976
+          },
+          {
+            "doc_id": "D0507",
+            "score": 20.074845034989977
+          },
+          {
+            "doc_id": "D0035",
+            "score": 18.457441009529596
+          },
+          {
+            "doc_id": "D0100",
+            "score": 17.554634355209068
+          },
+          {
+            "doc_id": "D0414",
+            "score": 16.39445296232939
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Lost Trident Sessions Mahavishnu Orchestra recording label\"}",
+      "usage": {
+        "prompt_tokens": 432,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 457
+      },
+      "seconds": 1.2334505419999573,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0294",
+            "score": 35.94246317426341
+          },
+          {
+            "doc_id": "D0414",
+            "score": 12.609264210101372
+          },
+          {
+            "doc_id": "D0289",
+            "score": 10.486855827086686
+          },
+          {
+            "doc_id": "D0301",
+            "score": 8.623115974527945
+          },
+          {
+            "doc_id": "D0063",
+            "score": 7.639258607806899
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0294\"}",
+      "usage": {
+        "prompt_tokens": 583,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 584
+      },
+      "seconds": 1.5184028749999925,
+      "result": {
+        "ok": true,
+        "doc_id": "D0294",
+        "text": "The Lost Trident Sessions is a studio album by jazz fusion group the Mahavishnu Orchestra, released on 21 September 1999 through Sony Music Entertainment. It was originally recorded in June 1973 at Trident Studios but was not released until 26 years later. According to the album's detailed liner notes, in November 1998 Columbia Records producer Bob Belden stumbled upon two quarter-inch tapes in Columbia's Los Angeles vault whilst gathering material for a remastered reissue of the Mahavishnu Orchestra's 1973 album \"Birds of Fire\". The tapes were otherwise unlabelled besides the recording location, but upon further inspection, they were revealed to be the two-track mixes for what would have been the Mahavishnu Orchestra's third studio album at the time.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mahavishnu Orchestra band members count Columbia Records\"}\n\n{\"action\":\"search\",\"query\":\"BFC award city most recent\"}\n\n{\"action\":\"read_doc\",\"doc_id\":\"D0414\"}\n\n{\"action\":\"read_doc\",\"doc_id\":\"D0289\"}\n\n{\"action\":\"submit\",\"answer\":\"2017\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 805,
+        "completion_tokens": 79,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 850
+      },
+      "seconds": 1.4289672919999816,
+      "result": {
+        "ok": false,
+        "error": "Use exactly one valid JSON action with only the required string fields.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mahavishnu Orchestra members Columbia Records\"}",
+      "usage": {
+        "prompt_tokens": 961,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 995
+      },
+      "seconds": 1.2166149999999902,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0294",
+            "score": 24.889562687493004
+          },
+          {
+            "doc_id": "D0063",
+            "score": 12.533426071290378
+          },
+          {
+            "doc_id": "D0431",
+            "score": 9.539989265723051
+          },
+          {
+            "doc_id": "D0143",
+            "score": 6.432321554129788
+          },
+          {
+            "doc_id": "D0223",
+            "score": 6.311404631771547
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mahavishnu Orchestra personnel musicians number of members\"}",
+      "usage": {
+        "prompt_tokens": 1108,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1117
+      },
+      "seconds": 1.6019954590000225,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0294",
+            "score": 17.631795321011676
+          },
+          {
+            "doc_id": "D0034",
+            "score": 7.270670848804093
+          },
+          {
+            "doc_id": "D0538",
+            "score": 5.309708403675348
+          },
+          {
+            "doc_id": "D0194",
+            "score": 5.28482898134672
+          },
+          {
+            "doc_id": "D0407",
+            "score": 5.227955887876846
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mahavishnu Orchestra six members lineup\"}",
+      "usage": {
+        "prompt_tokens": 1257,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1242
+      },
+      "seconds": 1.4039635829999497,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0294",
+            "score": 17.631795321011676
+          },
+          {
+            "doc_id": "D0541",
+            "score": 7.711739022271624
+          },
+          {
+            "doc_id": "D0195",
+            "score": 6.7094594446580365
+          },
+          {
+            "doc_id": "D0067",
+            "score": 5.707623630669891
+          },
+          {
+            "doc_id": "D0538",
+            "score": 5.309708403675348
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0541\"}",
+      "usage": {
+        "prompt_tokens": 1405,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1362
+      },
+      "seconds": 1.45049216700005,
+      "result": {
+        "ok": true,
+        "doc_id": "D0541",
+        "text": "Jehovah's Witnesses are perhaps best known for their efforts to spread their beliefs, most notably by visiting people from house to house, distributing literature published by the Watch Tower Society in 700 languages. The objective is to start a regular \"Bible study\" with any person who is not already a member, with the intention that the student be baptized as a member of the group; Witnesses are advised to consider discontinuing Bible studies with students who show no interest in becoming members. Witnesses are taught they are under a biblical command to engage in public preaching. They are instructed to devote as much time as possible to their ministry and are required to submit an individual monthly \"Field Service Report\". Baptized members who fail to report a month of preaching are termed \"irregular\" and may be counseled by elders; those who do not submit reports for six consecutive months are termed \"inactive\".",
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"BFC award city most recent given\"}",
+      "usage": {
+        "prompt_tokens": 1648,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1678
+      },
+      "seconds": 1.2417548750000265,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 14.642814476003567
+          },
+          {
+            "doc_id": "D0041",
+            "score": 14.50468861516853
+          },
+          {
+            "doc_id": "D0199",
+            "score": 7.640042441096153
+          },
+          {
+            "doc_id": "D0054",
+            "score": 7.537035598659991
+          },
+          {
+            "doc_id": "D0114",
+            "score": 6.711714162656417
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0247\"}",
+      "usage": {
+        "prompt_tokens": 1794,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1795
+      },
+      "seconds": 1.0865730410000083,
+      "result": {
+        "ok": true,
+        "doc_id": "D0247",
+        "text": "Willie Mays World Series MVP Award George Springer, 2017 World Series MVP Given for Annual Most Valuable Player of the World Series Country United States Presented by Major League Baseball History First award 1955 Most recent George Springer, 2017 Houston Astros",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0041\"}",
+      "usage": {
+        "prompt_tokens": 1907,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1918
+      },
+      "seconds": 1.1305357499999786,
+      "result": {
+        "ok": true,
+        "doc_id": "D0041",
+        "text": "Since its inception, the award has been given to 21 different players. Dikembe Mutombo and Ben Wallace have each won the award a record four times. Dwight Howard is the only player to ever win the award in three consecutive seasons. Sidney Moncrief, Mark Eaton, Dennis Rodman, Hakeem Olajuwon, Alonzo Mourning, and Kawhi Leonard have each won it twice. The most recent award recipient is Draymond Green of the Golden State Warriors.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0199\"}",
+      "usage": {
+        "prompt_tokens": 2069,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2088
+      },
+      "seconds": 1.5724982919999775,
+      "result": {
+        "ok": true,
+        "doc_id": "D0199",
+        "text": "As of 2018, NL players have won the award 27 times (including one award shared by two players), and American League (AL) players have won 30 times. Baltimore Orioles players have won the most awards for a single franchise (with six); players from the Cincinnati Reds, Los Angeles Dodgers and San Francisco Giants are tied for the most in the NL with five each. Five players have won the award twice: Willie Mays (1963, 1968), Steve Garvey (1974, 1978), Gary Carter (1981, 1984), Cal Ripken, Jr. (1991, 2001), and Mike Trout (2014, 2015). The award has been shared by multiple players once; Bill Madlock and Jon Matlack shared the award in 1975. Two players have won the award for a game in which their league lost: Brooks Robinson in 1966 and Carl Yastrzemski in 1970. One pair of awardees were father and son (Ken Griffey Sr. and Ken Griffey Jr.), and another were brothers (Roberto Alomar and Sandy Alomar, Jr.). Mike Trout of the Los Angeles Angels of Anaheim became the first player ever to win the MVP award in back - to - back years in the 86 - year history of the MLB All - Star Game when he accomplished the feat in both 2014 and 2015. Alex Bregman of the Houston Astros is the most recent MLB All - Star Game MVP, winning the award in 2018. Only six players have won the MVP award in the only All - Star Game in which they appeared; LaMarr Hoyt, Bo Jackson, J.D. Drew, Melky Cabrera, Eric Hosmer, and Alex Bregman.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0054\"}",
+      "usage": {
+        "prompt_tokens": 2503,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2542
+      },
+      "seconds": 1.9511193330000083,
+      "result": {
+        "ok": true,
+        "doc_id": "D0054",
+        "text": "The Super Bowl MVP has been awarded annually since the game's inception in 1967. Through 1989, the award was presented by SPORT magazine. Bart Starr was the MVP of the first two Super Bowls. Since 1990, the award has been presented by the NFL. At Super Bowl XXV, the league first awarded the Pete Rozelle Trophy, named after former NFL commissioner Pete Rozelle, to the Super Bowl MVP. Ottis Anderson was the first to win the trophy. Most award winners have received cars from various sponsors. The most recent Super Bowl MVP, from Super Bowl LII held on February 4, 2018, is Philadelphia Eagles quarterback Nick Foles, who passed for 373 yards and three touchdowns and scored a fourth touchdown as a receiver, becoming the first player to both throw and catch a touchdown pass in a Super Bowl.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 3
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2017\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2739,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2817
+      },
+      "seconds": 1.5611528340000405,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2017\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2809,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2886
+      },
+      "seconds": 1.2393929589999857,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 1
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2017\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2879,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2955
+      },
+      "seconds": 1.8999899160000382,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 0
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0294",
+    "D0541",
+    "D0247",
+    "D0041",
+    "D0199",
+    "D0054"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 1,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 25183,
+    "experiment_input_tokens": 25617,
+    "completion_tokens": 322,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 22.862504166000008,
+  "status": "round_limit",
+  "violations": 4,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "b6228877abe8d4b220582578c2b0744c9b718c2935f5d9aaaab033463bd53853",
+  "complete": true,
+  "qid": "4hop1__151903_5274_458768_33677",
+  "parent": "eb89606d7ed7197783c17146083948928d56e1cd892940f84755b623a8c04918",
+  "sha256": "2101fbc83286b9108ad49dc6d8f2d348875aec53c70394878a7722bf97c28ed9"
+}

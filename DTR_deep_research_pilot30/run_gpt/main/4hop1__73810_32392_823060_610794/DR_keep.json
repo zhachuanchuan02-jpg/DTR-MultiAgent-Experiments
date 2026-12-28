@@ -1,0 +1,157 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Columbia metropolitan statistical area Forest Acres adjacent cities South Carolina\"}",
+      "usage": {
+        "prompt_tokens": 16623,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1651
+      },
+      "seconds": 14.15515804200004,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0025",
+            "score": 44.15003374930527
+          },
+          {
+            "doc_id": "D0227",
+            "score": 28.69668249179017
+          },
+          {
+            "doc_id": "D0292",
+            "score": 21.30669297054787
+          },
+          {
+            "doc_id": "D0208",
+            "score": 13.931283686150385
+          },
+          {
+            "doc_id": "D0183",
+            "score": 12.650876464095244
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"North Carolina Raleigh bordering city population census county\"}",
+      "usage": {
+        "prompt_tokens": 16768,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1783
+      },
+      "seconds": 10.683537459000036,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0329",
+            "score": 20.654858562561532
+          },
+          {
+            "doc_id": "D0025",
+            "score": 20.11449693769339
+          },
+          {
+            "doc_id": "D0359",
+            "score": 15.415419864390488
+          },
+          {
+            "doc_id": "D0503",
+            "score": 14.964040346494897
+          },
+          {
+            "doc_id": "D0052",
+            "score": 14.587325492598483
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0329\"}",
+      "usage": {
+        "prompt_tokens": 16911,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1911
+      },
+      "seconds": 10.538868791999903,
+      "result": {
+        "ok": true,
+        "doc_id": "D0329",
+        "text": "Cleveland is a town in the Cleveland Township of Rowan County, North Carolina, United States. The population was 871 at the 2010 census.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Richland County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16993,
+        "completion_tokens": 35,
+        "reasoning_tokens": 14,
+        "experiment_input_tokens": 1997
+      },
+      "seconds": 27.328359874999933,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 12
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0329"
+  ],
+  "counts": {
+    "search": 2,
+    "read_doc": 1,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 67295,
+    "experiment_input_tokens": 7342,
+    "completion_tokens": 95,
+    "reasoning_tokens": 14
+  },
+  "elapsed": 62.708446874999936,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Richland County",
+  "compliant": true,
+  "identity": "0e51e41f8d6298c20fcb185c0adfd39c411ef345c7e2636cccf6fe1c1fff1d92",
+  "complete": true,
+  "qid": "4hop1__73810_32392_823060_610794",
+  "parent": "976d43dee2813a31b1171319a77c67f31048f4b688076368f6a9970472efcc77",
+  "sha256": "29212c182ed1cd0962451bcf1792ec3b0e9739a93ed4b788d5d049472b726573"
+}

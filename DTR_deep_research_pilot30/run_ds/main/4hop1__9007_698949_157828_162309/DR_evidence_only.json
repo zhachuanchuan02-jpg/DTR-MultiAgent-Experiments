@@ -1,0 +1,435 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tito final resting place city\"}",
+      "usage": {
+        "prompt_tokens": 1116,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1271
+      },
+      "seconds": 1.2356997919999912,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0166",
+            "score": 21.127789545293957
+          },
+          {
+            "doc_id": "D0213",
+            "score": 9.498917932865062
+          },
+          {
+            "doc_id": "D0156",
+            "score": 8.959304519424775
+          },
+          {
+            "doc_id": "D0503",
+            "score": 8.3754177857519
+          },
+          {
+            "doc_id": "D0439",
+            "score": 7.139542953544033
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Belgrade film co-official language\"}",
+      "usage": {
+        "prompt_tokens": 1260,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1388
+      },
+      "seconds": 1.1857356659999994,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0351",
+            "score": 19.509905954963074
+          },
+          {
+            "doc_id": "D0367",
+            "score": 16.259629558757474
+          },
+          {
+            "doc_id": "D0173",
+            "score": 15.160178689617688
+          },
+          {
+            "doc_id": "D0167",
+            "score": 15.005872883118265
+          },
+          {
+            "doc_id": "D0352",
+            "score": 13.674671178562289
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Serbia Olympic Games first participation\"}",
+      "usage": {
+        "prompt_tokens": 1406,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1507
+      },
+      "seconds": 1.3401927079999894,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0522",
+            "score": 21.000329712733706
+          },
+          {
+            "doc_id": "D0417",
+            "score": 14.95901802859683
+          },
+          {
+            "doc_id": "D0269",
+            "score": 14.587382035217411
+          },
+          {
+            "doc_id": "D0456",
+            "score": 12.9652284197108
+          },
+          {
+            "doc_id": "D0300",
+            "score": 12.103071985156104
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Belgrade documentary film language Serbian co-official\"}",
+      "usage": {
+        "prompt_tokens": 1551,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1628
+      },
+      "seconds": 1.4699205000000006,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0173",
+            "score": 30.415258927243535
+          },
+          {
+            "doc_id": "D0351",
+            "score": 25.92772295927905
+          },
+          {
+            "doc_id": "D0167",
+            "score": 20.62802123776011
+          },
+          {
+            "doc_id": "D0367",
+            "score": 16.25962955875747
+          },
+          {
+            "doc_id": "D0352",
+            "score": 13.674671178562289
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0173\"}",
+      "usage": {
+        "prompt_tokens": 1699,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1752
+      },
+      "seconds": 1.5696755829999915,
+      "result": {
+        "ok": true,
+        "doc_id": "D0173",
+        "text": "Belgrade (also known as Belgrade with Boris Malagurski) is a 2013 Serbian documentary film directed by Boris Malagurski about Belgrade, the capital of Serbia. The documentary film had its world premiere on 19 October 2013 at Sava Centar in Belgrade and was aired on Radio Television Serbia on 20 October 2014.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Serbia first participated Olympic Games\"}",
+      "usage": {
+        "prompt_tokens": 1830,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1888
+      },
+      "seconds": 1.3424636249999935,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0417",
+            "score": 20.616284255416634
+          },
+          {
+            "doc_id": "D0522",
+            "score": 19.21427911828207
+          },
+          {
+            "doc_id": "D0269",
+            "score": 18.27445628456032
+          },
+          {
+            "doc_id": "D0532",
+            "score": 16.93238563312336
+          },
+          {
+            "doc_id": "D0456",
+            "score": 16.36244493913849
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Serbia Olympic Committee first Games 1912\"}",
+      "usage": {
+        "prompt_tokens": 1975,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2008
+      },
+      "seconds": 1.4287454159999982,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0269",
+            "score": 19.511794185687414
+          },
+          {
+            "doc_id": "D0522",
+            "score": 15.004786128868691
+          },
+          {
+            "doc_id": "D0417",
+            "score": 14.95901802859683
+          },
+          {
+            "doc_id": "D0305",
+            "score": 14.906480230323705
+          },
+          {
+            "doc_id": "D0456",
+            "score": 12.9652284197108
+          }
+        ],
+        "followups": 5,
+        "remaining": {
+          "search": 0,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0166\"}",
+      "usage": {
+        "prompt_tokens": 2123,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2129
+      },
+      "seconds": 1.2234517909999738,
+      "result": {
+        "ok": true,
+        "doc_id": "D0166",
+        "text": "Every year a \"Brotherhood and Unity\" relay race is organized in Montenegro, Macedonia and Serbia which ends at the \"House of Flowers\" in Belgrade on May 25 – the final resting place of Tito. At the same time, runners in Slovenia, Croatia and Bosnia and Herzegovina set off for Kumrovec, Tito's birthplace in northern Croatia. The relay is a left-over from Yugoslav times, when young people made a similar yearly trek on foot through Yugoslavia that ended in Belgrade with a massive celebration.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0351\"}",
+      "usage": {
+        "prompt_tokens": 2287,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2318
+      },
+      "seconds": 1.3105525830000033,
+      "result": {
+        "ok": true,
+        "doc_id": "D0351",
+        "text": "The White Suit () is a 1999 Serbian language film directed by Lazar Ristovski. It was a co-production between the United Kingdom and Federal Republic of Yugoslavia. It was Yugoslavia's official Best Foreign Language Film submission at the 72nd Academy Awards, but did not manage to receive a nomination.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0367\"}",
+      "usage": {
+        "prompt_tokens": 2410,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2452
+      },
+      "seconds": 1.0119322920000116,
+      "result": {
+        "ok": true,
+        "doc_id": "D0367",
+        "text": "Country Population 2014 / 2015 Speakers Notes (native) (second) Germany 81,083,600 74,430,000 (91.8%) 5,600,000 (6.9%) Sole nationwide official language Belgium 11,245,629 73,000 (0.6%) 2,472,746 (22%) De jure nationwide co-official language (majority language only in German speaking community) Austria 8,602,112 7,999,964 (93%) 516,000 (6%) De jure sole nationwide official language Switzerland 8,256,000 5,329,393 (64.6%) 395,000 (5%) Co-official language at federal level; de jure sole official language in 17, co-official in 4 cantons (out of 26) Luxembourg 562,958 11,000 (2%) 380,000 (67.5%) De jure nationwide co-official language Liechtenstein 37,370 32,075 (85.8%) 5,200 (13.9%) De jure sole nationwide official language Total 109,787,669 87,875,432 9,368,946 Total speakers: 97,244,378",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0522\"}",
+      "usage": {
+        "prompt_tokens": 2739,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2727
+      },
+      "seconds": 1.1352735410000037,
+      "result": {
+        "ok": true,
+        "doc_id": "D0522",
+        "text": "Zimbabwe participated for the first time at the Olympic Games under its current name in 1980, and has sent athletes to compete in every Summer Olympic Games since then. Previously, it competed at the Games under the name Rhodesia in 1928, 1960 and 1964. The 2014 Winter Olympics in Sochi marked Zimbabwe's first participation at the Winter Olympic Games, with Oskar Hauser, the Austrian born Zimbabwean, participating in the biathlon.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0417\"}",
+      "usage": {
+        "prompt_tokens": 2896,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2899
+      },
+      "seconds": 1.2175901249999868,
+      "result": {
+        "ok": true,
+        "doc_id": "D0417",
+        "text": "North Korea (Democratic People's Republic of Korea) first participated at the Olympic Games in 1964, appearing only in the Winter Olympic Games that year. Eight years later in 1972, the nation first participated at the Summer Olympic Games. Since then, the nation has appeared in every Summer Games, except when North Korea joined the Soviet - led boycott of the 1984 Summer Olympics, and when they boycotted the 1988 Games in Seoul, South Korea.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1912\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 3052,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3074
+      },
+      "seconds": 1.3308823749999874,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0173",
+    "D0166",
+    "D0351",
+    "D0367",
+    "D0522",
+    "D0417"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 5,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 26344,
+    "experiment_input_tokens": 27041,
+    "completion_tokens": 202,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 16.822455166999987,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "1912",
+  "compliant": true,
+  "identity": "473c93911c43432c655461a671b9a5e76898690d8b044c64af3ca25a6466922d",
+  "complete": true,
+  "qid": "4hop1__9007_698949_157828_162309",
+  "parent": "de996d4d1ebdc0a5dcd46b6da2f8ffab62525d36ff90f1cc7766ff4f66c4b63d",
+  "sha256": "b47a08e81f581ea5aec49367a2a83bc36b68bfe5109af559abeefaad5ab17498"
+}

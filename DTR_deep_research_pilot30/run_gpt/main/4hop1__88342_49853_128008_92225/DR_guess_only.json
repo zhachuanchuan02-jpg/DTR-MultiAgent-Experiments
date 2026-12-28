@@ -1,0 +1,331 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"MVP awards\"}",
+      "usage": {
+        "prompt_tokens": 15270,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 325
+      },
+      "seconds": 17.30324687500024,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0110",
+            "score": 10.70928898231318
+          },
+          {
+            "doc_id": "D0253",
+            "score": 10.405132735676414
+          },
+          {
+            "doc_id": "D0542",
+            "score": 8.44321792270162
+          },
+          {
+            "doc_id": "D0465",
+            "score": 8.212605815952712
+          },
+          {
+            "doc_id": "D0042",
+            "score": 5.953869083118047
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0110\"}",
+      "usage": {
+        "prompt_tokens": 15409,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 436
+      },
+      "seconds": 20.09571833300015,
+      "result": {
+        "ok": true,
+        "doc_id": "D0110",
+        "text": "The Dodgers as a franchise have won six World Series titles and 21 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 17 Rookie of the Year Award winners, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series MVP awards\"}",
+      "usage": {
+        "prompt_tokens": 15555,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 606
+      },
+      "seconds": 19.00877566700001,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0110",
+            "score": 15.771324107851017
+          },
+          {
+            "doc_id": "D0253",
+            "score": 15.266170914986937
+          },
+          {
+            "doc_id": "D0247",
+            "score": 14.713714207119574
+          },
+          {
+            "doc_id": "D0542",
+            "score": 10.97786667401993
+          },
+          {
+            "doc_id": "D0042",
+            "score": 10.889321917218808
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0253\"}",
+      "usage": {
+        "prompt_tokens": 15692,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 723
+      },
+      "seconds": 18.037378917000296,
+      "result": {
+        "ok": true,
+        "doc_id": "D0253",
+        "text": "The Dodgers as a franchise have won six World Series titles and 22 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 18 Rookie of the Year Award winners, twice as many as the next closest team, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"National League opening day season\"}",
+      "usage": {
+        "prompt_tokens": 15851,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 905
+      },
+      "seconds": 18.336889917000008,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0391",
+            "score": 20.111591234942313
+          },
+          {
+            "doc_id": "D0070",
+            "score": 15.994851766231967
+          },
+          {
+            "doc_id": "D0274",
+            "score": 10.887257036491459
+          },
+          {
+            "doc_id": "D0335",
+            "score": 9.618888168150372
+          },
+          {
+            "doc_id": "D0428",
+            "score": 9.079110273015083
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0391\"}",
+      "usage": {
+        "prompt_tokens": 15991,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1024
+      },
+      "seconds": 17.000280959000065,
+      "result": {
+        "ok": true,
+        "doc_id": "D0391",
+        "text": "Opening Day is the day on which professional baseball leagues begin their regular season. For Major League Baseball and most of the minor leagues, this day typically falls during the first week of April.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series most titles Major League Baseball\"}",
+      "usage": {
+        "prompt_tokens": 16081,
+        "completion_tokens": 38,
+        "reasoning_tokens": 17,
+        "experiment_input_tokens": 1130
+      },
+      "seconds": 15.07056962500019,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 18.637835423696583
+          },
+          {
+            "doc_id": "D0550",
+            "score": 16.31907379751925
+          },
+          {
+            "doc_id": "D0165",
+            "score": 15.96078832843891
+          },
+          {
+            "doc_id": "D0274",
+            "score": 13.013675344042774
+          },
+          {
+            "doc_id": "D0070",
+            "score": 12.682351333585185
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0247\"}",
+      "usage": {
+        "prompt_tokens": 16219,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1252
+      },
+      "seconds": 11.431561916999726,
+      "result": {
+        "ok": true,
+        "doc_id": "D0247",
+        "text": "Willie Mays World Series MVP Award George Springer, 2017 World Series MVP Given for Annual Most Valuable Player of the World Series Country United States Presented by Major League Baseball History First award 1955 Most recent George Springer, 2017 Houston Astros",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0550\"}",
+      "usage": {
+        "prompt_tokens": 16330,
+        "completion_tokens": 30,
+        "reasoning_tokens": 11,
+        "experiment_input_tokens": 1374
+      },
+      "seconds": 17.340628124999967,
+      "result": {
+        "ok": true,
+        "doc_id": "D0550",
+        "text": "The 2018 Major League Baseball season began on March 29, 2018, and is scheduled to end on September 30. The Postseason will begin on October 2. The 2018 World Series is set to begin on October 23, and a potential Game 7 is scheduled on October 31.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0165\"}",
+      "usage": {
+        "prompt_tokens": 16447,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1492
+      },
+      "seconds": 13.720596874999956,
+      "result": {
+        "ok": true,
+        "doc_id": "D0165",
+        "text": "The Franchise is an American reality-documentary television show that debuted on July 13, 2011, on the Showtime television network. The series follows Major League Baseball (MLB) teams before and during the baseball season.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0110",
+    "D0253",
+    "D0391",
+    "D0247",
+    "D0550",
+    "D0165"
+  ],
+  "counts": {
+    "search": 4,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 0
+  },
+  "usage": {
+    "prompt_tokens": 158845,
+    "experiment_input_tokens": 10870,
+    "completion_tokens": 201,
+    "reasoning_tokens": 28
+  },
+  "elapsed": 180.01620137500004,
+  "status": "timeout",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "",
+  "compliant": false,
+  "identity": "b7cf82352cf4939c16a871765fa0ec9b18535645e2829c0236af5fb0df5b4c6d",
+  "complete": true,
+  "qid": "4hop1__88342_49853_128008_92225",
+  "parent": "422f86a396cd05472324d548fc0783517f3cd7d3157256c964ec065a35eca384",
+  "sha256": "83f7e606b4767c9d3929311fd650e6fb6b75896dcec389c49b09717d371e6a56"
+}

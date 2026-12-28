@@ -1,0 +1,283 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Williamsburg Main Street Station track\"}",
+      "usage": {
+        "prompt_tokens": 1038,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1308
+      },
+      "seconds": 1.0725536659999761,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0050",
+            "score": 20.950955433716796
+          },
+          {
+            "doc_id": "D0448",
+            "score": 14.827663239907025
+          },
+          {
+            "doc_id": "D0515",
+            "score": 14.481385440519572
+          },
+          {
+            "doc_id": "D0364",
+            "score": 13.447035392473225
+          },
+          {
+            "doc_id": "D0077",
+            "score": 10.738965751769545
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0050\"}",
+      "usage": {
+        "prompt_tokens": 1182,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1428
+      },
+      "seconds": 1.0146759169999768,
+      "result": {
+        "ok": true,
+        "doc_id": "D0050",
+        "text": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular service from north of Richmond including Washington, D.C., Philadelphia, and New York. The suburban Staples Mill Road Station is located on a major north-south freight line and receives all service to and from all points south including, Raleigh, Durham, Savannah, Newport News, Williamsburg and Florida. Richmond's only railway station located within the city limits, the historic Main Street Station, was renovated in 2004. As of 2010, the station only receives trains headed to and from Newport News and Williamsburg due to track layout. As a result, the Staples Mill Road station receives more trains and serves more passengers overall.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic hurricane season summer fall\"}",
+      "usage": {
+        "prompt_tokens": 1387,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1687
+      },
+      "seconds": 1.217556125000101,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0132",
+            "score": 25.09874443492857
+          },
+          {
+            "doc_id": "D0396",
+            "score": 13.938039004134339
+          },
+          {
+            "doc_id": "D0400",
+            "score": 9.178036249867585
+          },
+          {
+            "doc_id": "D0209",
+            "score": 6.2690723724792345
+          },
+          {
+            "doc_id": "D0207",
+            "score": 6.219323547377467
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"summer or fall\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 1532,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1806
+      },
+      "seconds": 1.398164749999978,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic hurricane season June November\"}",
+      "usage": {
+        "prompt_tokens": 1604,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1879
+      },
+      "seconds": 1.278890833000105,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0132",
+            "score": 16.05319812688147
+          },
+          {
+            "doc_id": "D0396",
+            "score": 13.938039004134339
+          },
+          {
+            "doc_id": "D0164",
+            "score": 8.088160223895507
+          },
+          {
+            "doc_id": "D0512",
+            "score": 8.088160223895507
+          },
+          {
+            "doc_id": "D0274",
+            "score": 7.486875476307065
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0132\"}",
+      "usage": {
+        "prompt_tokens": 1748,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1999
+      },
+      "seconds": 2.1646156249998967,
+      "result": {
+        "ok": true,
+        "doc_id": "D0132",
+        "text": "An Atlantic hurricane or tropical storm is a tropical cyclone that forms in the Atlantic Ocean, usually in the summer or fall. A hurricane differs from a cyclone or typhoon only on the basis of location. A hurricane is a storm that occurs in the Atlantic Ocean and northeastern Pacific Ocean, a typhoon occurs in the northwestern Pacific Ocean, and a cyclone occurs in the south Pacific or Indian Ocean.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic hurricane tropical cyclone forms summer fall\"}",
+      "usage": {
+        "prompt_tokens": 1886,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2162
+      },
+      "seconds": 1.2970713750000868,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0132",
+            "score": 47.3201119960073
+          },
+          {
+            "doc_id": "D0396",
+            "score": 23.338107455119854
+          },
+          {
+            "doc_id": "D0496",
+            "score": 8.534796831323408
+          },
+          {
+            "doc_id": "D0399",
+            "score": 6.479700964763131
+          },
+          {
+            "doc_id": "D0209",
+            "score": 6.2690723724792345
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"usually in the summer or fall\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2033,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2285
+      },
+      "seconds": 1.5494865000000573,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 8
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0050",
+    "D0132"
+  ],
+  "counts": {
+    "search": 4,
+    "read_doc": 2,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 12410,
+    "experiment_input_tokens": 14554,
+    "completion_tokens": 125,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 11.012585375000072,
+  "status": "submitted",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "usually in the summer or fall",
+  "compliant": false,
+  "identity": "db91d39d66ab0ab3e11ea1744a3aed542e3e04e50480095d61909dfa526642e1",
+  "complete": true,
+  "qid": "4hop1__39871_314549_131976_56103",
+  "parent": "108deaa729bdc954dd0711d62d7431ce2accbb5cf5b2febd0fccd0ede0ee624a",
+  "sha256": "435792c734d399b575d08c82fd9620861f82a906b95f5367224a8bc98d8e9710"
+}

@@ -1,0 +1,283 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"Eric Carmen\\\" \\\"All By Myself\\\" Cleveland Ohio born\"}",
+      "usage": {
+        "prompt_tokens": 16672,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1681
+      },
+      "seconds": 11.405652292000013,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0345",
+            "score": 27.919250013091517
+          },
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0329",
+            "score": 9.5434049375874
+          },
+          {
+            "doc_id": "D0254",
+            "score": 6.743643614526066
+          },
+          {
+            "doc_id": "D0461",
+            "score": 6.652200290814318
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"Eric Carmen\\\" \\\"Shaun Cassidy\\\" Ohio county borders\"}",
+      "usage": {
+        "prompt_tokens": 16824,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1806
+      },
+      "seconds": 11.526587500000005,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0345",
+            "score": 28.876480290884704
+          },
+          {
+            "doc_id": "D0325",
+            "score": 15.137700198522383
+          },
+          {
+            "doc_id": "D0526",
+            "score": 10.175530234397115
+          },
+          {
+            "doc_id": "D0208",
+            "score": 8.482075519996181
+          },
+          {
+            "doc_id": "D0365",
+            "score": 8.180455194988754
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"Cuyahoga\\\" \\\"Ohio\\\" adjacent counties \\\"Dirty Dancing\\\"\"}",
+      "usage": {
+        "prompt_tokens": 16971,
+        "completion_tokens": 27,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1933
+      },
+      "seconds": 9.7082249580003,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0345",
+            "score": 16.98284086495757
+          },
+          {
+            "doc_id": "D0254",
+            "score": 6.743643614526066
+          },
+          {
+            "doc_id": "D0406",
+            "score": 6.615908025892838
+          },
+          {
+            "doc_id": "D0285",
+            "score": 6.5623548348579455
+          },
+          {
+            "doc_id": "D0308",
+            "score": 6.416855920404873
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 3,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"Cuyahoga County\\\" \\\"Ohio\\\" neighboring counties \\\"Definitive Collection\\\"\"}",
+      "usage": {
+        "prompt_tokens": 17122,
+        "completion_tokens": 30,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2062
+      },
+      "seconds": 14.176644625000336,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0345",
+            "score": 16.602713134688745
+          },
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0365",
+            "score": 9.505477492146165
+          },
+          {
+            "doc_id": "D0404",
+            "score": 8.817933352842278
+          },
+          {
+            "doc_id": "D0208",
+            "score": 8.482075519996181
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 2,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"power pop\\\" \\\"Cuyahoga\\\" \\\"Lorain\\\" Ohio\"}",
+      "usage": {
+        "prompt_tokens": 17281,
+        "completion_tokens": 27,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2196
+      },
+      "seconds": 12.078555542000231,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0345",
+            "score": 13.383075825074805
+          },
+          {
+            "doc_id": "D0254",
+            "score": 6.743643614526066
+          },
+          {
+            "doc_id": "D0406",
+            "score": 6.615908025892838
+          },
+          {
+            "doc_id": "D0308",
+            "score": 6.416855920404873
+          },
+          {
+            "doc_id": "D0245",
+            "score": 5.673198266469038
+          }
+        ],
+        "followups": 5,
+        "remaining": {
+          "search": 1,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0254\"}",
+      "usage": {
+        "prompt_tokens": 17435,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2320
+      },
+      "seconds": 9.962443082999926,
+      "result": {
+        "ok": true,
+        "doc_id": "D0254",
+        "text": "The Allegheny River (/ ˌæləˈɡeɪni / AL - ə - GAY - nee) is a principal tributary of the Ohio River; it is located in the Eastern United States. The Allegheny River joins with the Monongahela River to form the Ohio River at the ``Point ''of Point State Park in Downtown Pittsburgh, Pennsylvania. The Allegheny River is, by volume, the main headstream of the Ohio River.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Lorain County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 17588,
+        "completion_tokens": 33,
+        "reasoning_tokens": 12,
+        "experiment_input_tokens": 2473
+      },
+      "seconds": 9.92626937499972,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 9
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0254"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 1,
+    "followups": 5,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 119893,
+    "experiment_input_tokens": 14471,
+    "completion_tokens": 182,
+    "reasoning_tokens": 12
+  },
+  "elapsed": 78.78856429200005,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Lorain County",
+  "compliant": true,
+  "identity": "360e26f9f6bcb1a7679abd3959d54bf87311bea48f8834fb0715db3eef3eb002",
+  "complete": true,
+  "qid": "4hop1__767417_624859_355213_203322",
+  "parent": "c0128695f4bf9a4d53b33cc018f075aae6f5eee1c5c7c5d0f941742d8213d26e",
+  "sha256": "304b9dd0bc15fecc9d8c40daff87614bc1a5eaf5ad6a617e0e6cd1d1b34926d7"
+}

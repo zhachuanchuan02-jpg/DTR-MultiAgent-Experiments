@@ -1,0 +1,435 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cuyahoga County borders\"}",
+      "usage": {
+        "prompt_tokens": 1910,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1791
+      },
+      "seconds": 1.3168889999999465,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 8.180455194988754
+          },
+          {
+            "doc_id": "D0503",
+            "score": 7.77571867766318
+          },
+          {
+            "doc_id": "D0356",
+            "score": 5.6785230586978654
+          },
+          {
+            "doc_id": "D0526",
+            "score": 5.606354027175615
+          },
+          {
+            "doc_id": "D0271",
+            "score": 5.078699620759314
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0365\"}",
+      "usage": {
+        "prompt_tokens": 2055,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1906
+      },
+      "seconds": 1.4661151249999875,
+      "result": {
+        "ok": true,
+        "doc_id": "D0365",
+        "text": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms part of its southern border, and the River Danube its eastern border. It shares borders with the Hungarian counties Somogy, Tolna, and Bács-Kiskun. The capital of Baranya county is Pécs.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Baranya county borders Somogy Tolna Bács-Kiskun\"}",
+      "usage": {
+        "prompt_tokens": 2179,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2032
+      },
+      "seconds": 1.1602048750000904,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 53.24170688919366
+          },
+          {
+            "doc_id": "D0205",
+            "score": 10.068327088842041
+          },
+          {
+            "doc_id": "D0350",
+            "score": 9.910006811858528
+          },
+          {
+            "doc_id": "D0503",
+            "score": 7.77571867766318
+          },
+          {
+            "doc_id": "D0537",
+            "score": 7.381298236334095
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0503\"}",
+      "usage": {
+        "prompt_tokens": 2332,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2154
+      },
+      "seconds": 1.285074958999985,
+      "result": {
+        "ok": true,
+        "doc_id": "D0503",
+        "text": "Fairview is a census-designated place (CDP) in Alameda County, California, United States. It borders on the city of Hayward and the census-designated place of Castro Valley. The population was 10,003 at the 2010 census.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cuyahoga County borders Geauga Lakewood\"}",
+      "usage": {
+        "prompt_tokens": 2447,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2264
+      },
+      "seconds": 1.3442621670000108,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 8.180455194988754
+          },
+          {
+            "doc_id": "D0503",
+            "score": 7.77571867766318
+          },
+          {
+            "doc_id": "D0356",
+            "score": 5.6785230586978654
+          },
+          {
+            "doc_id": "D0526",
+            "score": 5.606354027175615
+          },
+          {
+            "doc_id": "D0271",
+            "score": 5.078699620759314
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cuyahoga County borders Lake Geauga Medina Summit\"}",
+      "usage": {
+        "prompt_tokens": 2598,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2384
+      },
+      "seconds": 1.8734476250000398,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0530",
+            "score": 10.078153461243502
+          },
+          {
+            "doc_id": "D0130",
+            "score": 9.18929185774894
+          },
+          {
+            "doc_id": "D0487",
+            "score": 9.045744214312768
+          },
+          {
+            "doc_id": "D0365",
+            "score": 8.180455194988754
+          },
+          {
+            "doc_id": "D0503",
+            "score": 7.77571867766318
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0530\"}",
+      "usage": {
+        "prompt_tokens": 2749,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2506
+      },
+      "seconds": 1.0680019999999786,
+      "result": {
+        "ok": true,
+        "doc_id": "D0530",
+        "text": "Silver Lake is a water body located in Carroll County in eastern New Hampshire, United States, in the town of Madison. The village of Silver Lake within Madison lies at the north end of the lake. Water from Silver Lake flows via the West Branch, through the Ossipee Pine Barrens to Ossipee Lake and ultimately to the Saco River in Maine.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cuyahoga County Ohio borders counties\"}",
+      "usage": {
+        "prompt_tokens": 2882,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2649
+      },
+      "seconds": 1.1225247499999114,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0365",
+            "score": 13.814079644099607
+          },
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0526",
+            "score": 10.175530234397115
+          },
+          {
+            "doc_id": "D0404",
+            "score": 8.817933352842278
+          },
+          {
+            "doc_id": "D0208",
+            "score": 8.482075519996181
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0285\"}",
+      "usage": {
+        "prompt_tokens": 3029,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2769
+      },
+      "seconds": 1.153727042000014,
+      "result": {
+        "ok": true,
+        "doc_id": "D0285",
+        "text": "Kaunas County () is one of ten counties of Lithuania. It is in the centre of the country, and its capital is Kaunas. On 1 July 2010, the county administration was abolished .",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Cuyahoga County Ohio adjacent counties Lake Geauga Medina Summit Lorain\"}",
+      "usage": {
+        "prompt_tokens": 3131,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2866
+      },
+      "seconds": 1.4917710830000033,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0285",
+            "score": 10.835587283728273
+          },
+          {
+            "doc_id": "D0530",
+            "score": 10.078153461243502
+          },
+          {
+            "doc_id": "D0365",
+            "score": 9.505477492146165
+          },
+          {
+            "doc_id": "D0130",
+            "score": 9.18929185774894
+          },
+          {
+            "doc_id": "D0487",
+            "score": 9.045744214312768
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0526\"}",
+      "usage": {
+        "prompt_tokens": 3286,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2995
+      },
+      "seconds": 1.7014593330000025,
+      "result": {
+        "ok": true,
+        "doc_id": "D0526",
+        "text": "The river then follows a roughly southwest and then west - northwest course until Cincinnati, before bending to a west - southwest course for most of its length. The course forms the northern borders of West Virginia and Kentucky; and the southern borders of Ohio, Indiana and Illinois, until it joins the Mississippi River at the city of Cairo, Illinois.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0130\"}",
+      "usage": {
+        "prompt_tokens": 3413,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3144
+      },
+      "seconds": 1.2411579999999276,
+      "result": {
+        "ok": true,
+        "doc_id": "D0130",
+        "text": "Silver Lake is a water body located in Cheshire County in southwestern New Hampshire, United States, in the towns of Harrisville and Nelson. Water from Silver Lake flows via Minnewawa Brook and The Branch to the Ashuelot River, a tributary of the Connecticut River.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Geauga County\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 3529,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3267
+      },
+      "seconds": 1.6323671670000977,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0365",
+    "D0503",
+    "D0530",
+    "D0285",
+    "D0526",
+    "D0130"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 35540,
+    "experiment_input_tokens": 32727,
+    "completion_tokens": 227,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 17.88178204099995,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Geauga County",
+  "compliant": true,
+  "identity": "da2e55a2177d4fc08f4a44b4db5bbe2370e22b1ee94ca9dab08ce428135f07c5",
+  "complete": true,
+  "qid": "4hop1__767417_624859_355213_203322",
+  "parent": "10f78a728c869c836417e93efd11242a8ab5ccb5a4a91a73b2078405bf526e81",
+  "sha256": "ac67ad82389a04c700265c3bec1c856957b2df999be2f1bb039a8b850a7703e1"
+}

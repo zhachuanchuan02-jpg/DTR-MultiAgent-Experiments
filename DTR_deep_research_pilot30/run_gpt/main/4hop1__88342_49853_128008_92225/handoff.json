@@ -1,0 +1,30 @@
+{
+  "evidence": [
+    {
+      "doc_id": "D0110",
+      "quote": "The Dodgers as a franchise have won six World Series titles and 21 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 17 Rookie of the Year Award winners, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996."
+    },
+    {
+      "doc_id": "D0253",
+      "quote": "The Dodgers as a franchise have won six World Series titles and 22 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 18 Rookie of the Year Award winners, twice as many as the next closest team, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996."
+    },
+    {
+      "doc_id": "D0391",
+      "quote": "Opening Day is the day on which professional baseball leagues begin their regular season. For Major League Baseball and most of the minor leagues, this day typically falls during the first week of April."
+    }
+  ],
+  "guess": {
+    "candidate_answer": "",
+    "direction": "relation"
+  },
+  "zero_evidence": false,
+  "verification": {
+    "ok": true,
+    "valid": 3,
+    "total": 3,
+    "errors": []
+  },
+  "parent": "422f86a396cd05472324d548fc0783517f3cd7d3157256c964ec065a35eca384",
+  "stop": null,
+  "sha256": "3e6b804d4904237f90d020490e7980fed08914125317d2a1207542614ef4c802"
+}

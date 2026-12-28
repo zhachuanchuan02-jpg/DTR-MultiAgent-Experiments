@@ -1,0 +1,393 @@
+{
+  "arm": "DR_none",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Book Thief author\"}",
+      "usage": {
+        "prompt_tokens": 15256,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 300
+      },
+      "seconds": 17.075648084000022,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0491",
+            "score": 14.595115648019693
+          },
+          {
+            "doc_id": "D0036",
+            "score": 11.499959000992344
+          },
+          {
+            "doc_id": "D0547",
+            "score": 9.804496433732723
+          },
+          {
+            "doc_id": "D0478",
+            "score": 7.344937631269084
+          },
+          {
+            "doc_id": "D0372",
+            "score": 7.248063217149991
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0491\"}",
+      "usage": {
+        "prompt_tokens": 15394,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 414
+      },
+      "seconds": 17.54430804200001,
+      "result": {
+        "ok": true,
+        "doc_id": "D0491",
+        "text": "Demon Thief is a book in Darren Shan's \"Demonata\" series. Though it is the second book in the series, it is a prequel to \"Lord Loss\", the first book in the series. The protagonist is also different from that of the first book. The narrator here is a new character called Kernel Fleck, as opposed to Grubbs Grady, the protagonist of the first book. Demon Thief takes place about thirty years before \"Lord Loss\" so most of the characters from the first book did not appear, though a few did. It was also actually the sixth book of the Demonata to be written, although it was the second released.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Book Thief written\"}",
+      "usage": {
+        "prompt_tokens": 15585,
+        "completion_tokens": 39,
+        "reasoning_tokens": 20,
+        "experiment_input_tokens": 633
+      },
+      "seconds": 18.112180332999742,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0491",
+            "score": 18.251363446821625
+          },
+          {
+            "doc_id": "D0036",
+            "score": 11.499959000992344
+          },
+          {
+            "doc_id": "D0045",
+            "score": 10.789680896757705
+          },
+          {
+            "doc_id": "D0547",
+            "score": 9.804496433732723
+          },
+          {
+            "doc_id": "D0133",
+            "score": 9.528084163177141
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0036\"}",
+      "usage": {
+        "prompt_tokens": 15721,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 749
+      },
+      "seconds": 13.621905042000435,
+      "result": {
+        "ok": true,
+        "doc_id": "D0036",
+        "text": "The Book Thief is a 2013 World War II war drama film directed by Brian Percival and starring Geoffrey Rush, Emily Watson, and Sophie Nélisse. The film is based on the 2005 novel The Book Thief by Markus Zusak and adapted by Michael Petroni. The film is about a young girl living with her adoptive German family during the Nazi era. Taught to read by her kind - hearted foster father, the girl begins ``borrowing ''books and sharing them with the Jewish refugee being sheltered by her foster parents in their home. The film features a musical score by Oscar - winning composer John Williams.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Markus Zusak nationality\"}",
+      "usage": {
+        "prompt_tokens": 15909,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 965
+      },
+      "seconds": 12.064577916000417,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0372",
+            "score": 15.129809453929091
+          },
+          {
+            "doc_id": "D0036",
+            "score": 9.41084956856428
+          },
+          {
+            "doc_id": "D0547",
+            "score": 7.606743168710905
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0002",
+            "score": 0.0
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0372\"}",
+      "usage": {
+        "prompt_tokens": 16039,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1072
+      },
+      "seconds": 16.329017457999726,
+      "result": {
+        "ok": true,
+        "doc_id": "D0372",
+        "text": "The Messenger is a 2002 Novel by Markus Zusak, and winner of the 2003 Children's Book Council of Australia Book of the Year Award.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dutch arrival near Australia\"}",
+      "usage": {
+        "prompt_tokens": 16119,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1157
+      },
+      "seconds": 15.704908167000212,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0480",
+            "score": 12.473071721870141
+          },
+          {
+            "doc_id": "D0134",
+            "score": 9.974307831322683
+          },
+          {
+            "doc_id": "D0444",
+            "score": 8.042398245733905
+          },
+          {
+            "doc_id": "D0525",
+            "score": 6.3962227288464915
+          },
+          {
+            "doc_id": "D0366",
+            "score": 5.968760874975069
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0480\"}",
+      "usage": {
+        "prompt_tokens": 16257,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1274
+      },
+      "seconds": 14.10236870799963,
+      "result": {
+        "ok": true,
+        "doc_id": "D0480",
+        "text": "The first known landing in Australia by Europeans was by Dutch navigator Willem Janszoon in 1606. Twenty - nine other Dutch navigators explored the western and southern coasts in the 17th century, and dubbed the continent New Holland. Macassan trepangers visited Australia's northern coasts after 1720, possibly earlier. Other European explorers followed until, in 1770, Lieutenant James Cook charted the east coast of Australia for Great Britain and returned with accounts favouring colonisation at Botany Bay (now in Sydney), New South Wales.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0134\"}",
+      "usage": {
+        "prompt_tokens": 16424,
+        "completion_tokens": 31,
+        "reasoning_tokens": 12,
+        "experiment_input_tokens": 1477
+      },
+      "seconds": 12.57727445799992,
+      "result": {
+        "ok": true,
+        "doc_id": "D0134",
+        "text": "Frederick de Houtman (1571 – 21 October 1627), or Frederik de Houtman, was a Dutch explorer who sailed along the Western coast of Australia en route to Batavia, known today as Jakarta in Indonesia. He made observations of the southern stars and possibly contributed to the creation of 12 new southern constellations.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dutch arrived in Indonesia\"}",
+      "usage": {
+        "prompt_tokens": 16547,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1614
+      },
+      "seconds": 15.204379041999346,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0134",
+            "score": 11.370012354492003
+          },
+          {
+            "doc_id": "D0444",
+            "score": 8.042398245733905
+          },
+          {
+            "doc_id": "D0024",
+            "score": 7.075316281835557
+          },
+          {
+            "doc_id": "D0480",
+            "score": 6.7776510308099125
+          },
+          {
+            "doc_id": "D0001",
+            "score": 4.944640144106609
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0444\"}",
+      "usage": {
+        "prompt_tokens": 16689,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1731
+      },
+      "seconds": 13.133400333000282,
+      "result": {
+        "ok": true,
+        "doc_id": "D0444",
+        "text": "The Dutch Reformed Church (in Dutch: Nederlandse Hervormde Kerk or NHK) was the largest Christian denomination in the Netherlands from the onset of the Protestant Reformation until 1930. It was the foremost Protestant denomination, and -- since 1892 -- one of the two major Reformed denominations along with the Reformed Churches in the Netherlands.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1596\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16813,
+        "completion_tokens": 54,
+        "reasoning_tokens": 34,
+        "experiment_input_tokens": 1878
+      },
+      "seconds": 14.13468124999963,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 4
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0491",
+    "D0036",
+    "D0372",
+    "D0480",
+    "D0134",
+    "D0444"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 6,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 192753,
+    "experiment_input_tokens": 13264,
+    "completion_tokens": 274,
+    "reasoning_tokens": 66
+  },
+  "elapsed": 179.61373670800003,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "1596",
+  "compliant": true,
+  "identity": "6ed88679de3ddddbd0ce6ff42791bb921b384af3b9414a6ae77a3b7a698ed33d",
+  "complete": true,
+  "qid": "4hop1__58323_375563_161848_84681",
+  "parent": "ae340d0c122ba2f11429db05b4726c5688f6c97f08c8010aa7fff931dea09fd8",
+  "sha256": "bf36b06936e6f2a89ec31d9ea4fc2327e14b30b1c9a0a16e3f515bf2306948f5"
+}

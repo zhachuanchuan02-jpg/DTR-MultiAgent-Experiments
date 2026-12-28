@@ -1,0 +1,329 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lots More Blues, Rags and Hollers\"}",
+      "usage": {
+        "prompt_tokens": 15274,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 326
+      },
+      "seconds": 15.979496625000138,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0405",
+            "score": 36.68076223601312
+          },
+          {
+            "doc_id": "D0034",
+            "score": 7.936611414273247
+          },
+          {
+            "doc_id": "D0476",
+            "score": 4.98975825731859
+          },
+          {
+            "doc_id": "D0276",
+            "score": 2.5254035545037996
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0405\"}",
+      "usage": {
+        "prompt_tokens": 15416,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 440
+      },
+      "seconds": 9.79612779199988,
+      "result": {
+        "ok": true,
+        "doc_id": "D0405",
+        "text": "Lots More Blues, Rags and Hollers is an album by the blues trio Koerner, Ray & Glover, released in 1964.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Koerner Ray Glover formed\"}",
+      "usage": {
+        "prompt_tokens": 15498,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 518
+      },
+      "seconds": 11.00247362500022,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0034",
+            "score": 24.90556923276672
+          },
+          {
+            "doc_id": "D0405",
+            "score": 23.397931796429354
+          },
+          {
+            "doc_id": "D0183",
+            "score": 6.291221942746991
+          },
+          {
+            "doc_id": "D0056",
+            "score": 5.508025584564777
+          },
+          {
+            "doc_id": "D0499",
+            "score": 5.240446147095688
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0034\"}",
+      "usage": {
+        "prompt_tokens": 15642,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 634
+      },
+      "seconds": 12.422253707999971,
+      "result": {
+        "ok": true,
+        "doc_id": "D0034",
+        "text": "Koerner, Ray & Glover was a loose-knit group of three blues musicians from Minneapolis, Minnesota: \"Spider\" John Koerner on guitar and vocals, Dave \"Snaker\" Ray on guitar and vocals, and Tony \"Little Sun\" Glover on harmonica. They were notable figures of the revival of folk music and blues in the 1960s.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Minneapolis Minnesota river\"}",
+      "usage": {
+        "prompt_tokens": 15767,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 770
+      },
+      "seconds": 12.585167875000025,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0324",
+            "score": 16.487244690134187
+          },
+          {
+            "doc_id": "D0420",
+            "score": 15.070789358030549
+          },
+          {
+            "doc_id": "D0034",
+            "score": 11.21178531867696
+          },
+          {
+            "doc_id": "D0107",
+            "score": 9.709396400857194
+          },
+          {
+            "doc_id": "D0518",
+            "score": 7.301234437134665
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0324\"}",
+      "usage": {
+        "prompt_tokens": 15908,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 887
+      },
+      "seconds": 11.820677125000202,
+      "result": {
+        "ok": true,
+        "doc_id": "D0324",
+        "text": "Saint Paul (abbreviated St. Paul) is the capital and second-most populous city of the U.S. state of Minnesota. As of 2017, the city's estimated population was 309,180. Saint Paul is the county seat of Ramsey County, the smallest and most densely populated county in Minnesota. The city lies mostly on the east bank of the Mississippi River in the area surrounding its point of confluence with the Minnesota River, and adjoins Minneapolis, the state's largest city. Known as the ``Twin Cities '', the two form the core of Minneapolis -- Saint Paul, the 16th - largest metropolitan area in the United States, with about 3.6 million residents.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River Ohio River confluence\"}",
+      "usage": {
+        "prompt_tokens": 16098,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1117
+      },
+      "seconds": 11.288124791999962,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0420",
+            "score": 17.701067240503953
+          },
+          {
+            "doc_id": "D0526",
+            "score": 17.674457793733644
+          },
+          {
+            "doc_id": "D0254",
+            "score": 17.322444611876506
+          },
+          {
+            "doc_id": "D0107",
+            "score": 15.97278442472734
+          },
+          {
+            "doc_id": "D0324",
+            "score": 14.851528694918834
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0420\"}",
+      "usage": {
+        "prompt_tokens": 16240,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1238
+      },
+      "seconds": 9.475104874999943,
+      "result": {
+        "ok": true,
+        "doc_id": "D0420",
+        "text": "Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence with the Minnesota River, and adjoins Saint Paul, the state's capital. The city is abundantly rich in water, with 13 lakes, wetlands, the Mississippi River, creeks and waterfalls; many connected by parkways in the Chain of Lakes and the Grand Rounds National Scenic Byway. It was once the world's flour milling capital and a hub for timber. The city and surrounding region is the primary business center between Chicago and Seattle. As of 2018, Minneapolis was home to 6 Fortune 500 companies, and the Twin Cities were the fifth-largest hub of major corporate headquarters in the United States. As an integral link to the global economy, Minneapolis is categorized as a global city.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0526\"}",
+      "usage": {
+        "prompt_tokens": 16451,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1507
+      },
+      "seconds": 12.034184957999969,
+      "result": {
+        "ok": true,
+        "doc_id": "D0526",
+        "text": "The river then follows a roughly southwest and then west - northwest course until Cincinnati, before bending to a west - southwest course for most of its length. The course forms the northern borders of West Virginia and Kentucky; and the southern borders of Ohio, Indiana and Illinois, until it joins the Mississippi River at the city of Cairo, Illinois.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Cairo, Illinois\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16571,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1656
+      },
+      "seconds": 9.383060957999987,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 2,
+          "read_doc": 1,
+          "submit": 0,
+          "rounds": 6
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0405",
+    "D0034",
+    "D0324",
+    "D0420",
+    "D0526"
+  ],
+  "counts": {
+    "search": 4,
+    "read_doc": 5,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 158865,
+    "experiment_input_tokens": 9093,
+    "completion_tokens": 180,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 115.79088162500011,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Cairo, Illinois",
+  "compliant": true,
+  "identity": "2d9cf3fcaf10f347066b35be1dd8d223fb259f12d1f9cfb706a5c61912b50a4f",
+  "complete": true,
+  "qid": "4hop1__525129_315334_131926_90707",
+  "parent": "4a43530b4f0a3929db1e91f96a9471c3c701e9b578de9dec8c03e88c7cacf9b0",
+  "sha256": "5d15a58a129eef3a663cfac956a1edde28555245aa409168444a8e62a089b15d"
+}

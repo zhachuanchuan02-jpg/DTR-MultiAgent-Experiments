@@ -1,0 +1,325 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eduardo Cuervo birthplace\"}",
+      "usage": {
+        "prompt_tokens": 838,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1044
+      },
+      "seconds": 1.5378998749999937,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0264",
+            "score": 15.45090334592546
+          },
+          {
+            "doc_id": "D0166",
+            "score": 5.741329639929991
+          },
+          {
+            "doc_id": "D0516",
+            "score": 5.132046176912318
+          },
+          {
+            "doc_id": "D0001",
+            "score": 0.0
+          },
+          {
+            "doc_id": "D0002",
+            "score": 0.0
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0264\"}",
+      "usage": {
+        "prompt_tokens": 975,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1151
+      },
+      "seconds": 1.120566832999998,
+      "result": {
+        "ok": true,
+        "doc_id": "D0264",
+        "text": "Eduardo Cuervo (born August 2, 1977 in Guadalajara, Jalisco) is a Mexican actor. Best known for his participation in various telenovelas produced by Televisa, such as Abrázame muy fuerte, Amigas y Rivales, and Mujer de Madera.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"John Cabot son Sebastian\"}",
+      "usage": {
+        "prompt_tokens": 1105,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1264
+      },
+      "seconds": 1.4973325830000022,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0160",
+            "score": 26.763195259626006
+          },
+          {
+            "doc_id": "D0318",
+            "score": 10.624404504152045
+          },
+          {
+            "doc_id": "D0266",
+            "score": 10.238556343883651
+          },
+          {
+            "doc_id": "D0380",
+            "score": 8.12754411198133
+          },
+          {
+            "doc_id": "D0001",
+            "score": 6.940375683659656
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0160\"}",
+      "usage": {
+        "prompt_tokens": 1249,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1380
+      },
+      "seconds": 1.0953337500000089,
+      "result": {
+        "ok": true,
+        "doc_id": "D0160",
+        "text": "Sebastian Cabot (Italian and , ; , \"Gaboto\" or \"Cabot\"; 1474 – December 1557) was an Italian explorer, likely born in the Venetian Republic. He was the son of Italian explorer John Cabot (Giovanni Caboto) and his Venetian wife Mattea.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Sebastian Cabot\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1375,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1495
+      },
+      "seconds": 1.1648666669999557,
+      "result": {
+        "ok": false,
+        "error": "Need 1 more follow-up searches with fresh words from reads or evidence.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Guadalajara Jalisco Mexico continent\"}",
+      "usage": {
+        "prompt_tokens": 1448,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1569
+      },
+      "seconds": 1.92976529200007,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0264",
+            "score": 14.343986064107058
+          },
+          {
+            "doc_id": "D0535",
+            "score": 11.742009199420721
+          },
+          {
+            "doc_id": "D0139",
+            "score": 8.787418977703238
+          },
+          {
+            "doc_id": "D0084",
+            "score": 6.688259552566987
+          },
+          {
+            "doc_id": "D0107",
+            "score": 5.929047464383995
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"North America continent Newfoundland Cabot\"}",
+      "usage": {
+        "prompt_tokens": 1596,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1688
+      },
+      "seconds": 1.2191939580000053,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0318",
+            "score": 19.917809719566883
+          },
+          {
+            "doc_id": "D0266",
+            "score": 16.987888987665187
+          },
+          {
+            "doc_id": "D0380",
+            "score": 15.800468790793829
+          },
+          {
+            "doc_id": "D0001",
+            "score": 12.578663088063937
+          },
+          {
+            "doc_id": "D0160",
+            "score": 8.97989127737017
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sebastian Cabot son explorer\"}",
+      "usage": {
+        "prompt_tokens": 1741,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1809
+      },
+      "seconds": 1.3968141249999917,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0160",
+            "score": 29.71059340383519
+          },
+          {
+            "doc_id": "D0318",
+            "score": 11.618109692516255
+          },
+          {
+            "doc_id": "D0380",
+            "score": 9.197738379064765
+          },
+          {
+            "doc_id": "D0266",
+            "score": 7.439436631440699
+          },
+          {
+            "doc_id": "D0360",
+            "score": 7.10347596761561
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Sebastian Cabot\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 1887,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1926
+      },
+      "seconds": 1.1928585419999536,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 7
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0264",
+    "D0160"
+  ],
+  "counts": {
+    "search": 5,
+    "read_doc": 2,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 12214,
+    "experiment_input_tokens": 13326,
+    "completion_tokens": 145,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 12.170887375000007,
+  "status": "submitted",
+  "violations": 1,
+  "soft_limit_hits": 0,
+  "answer": "Sebastian Cabot",
+  "compliant": false,
+  "identity": "1970458130b29da90a31ce8d9be44ade265356775815d7777acd5bf552076272",
+  "complete": true,
+  "qid": "4hop1__341777_508773_85832_745702",
+  "parent": "958dec699a56b86c03e7dbd4fb7b4dbe8a882556ac856874545de06284dfcfac",
+  "sha256": "2eda8f1c12d06712fc11623197a0d3dae96ee631c1b6bc781441e3442e7e131b"
+}

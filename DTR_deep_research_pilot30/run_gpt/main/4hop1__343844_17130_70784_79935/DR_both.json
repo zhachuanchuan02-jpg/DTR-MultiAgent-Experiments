@@ -1,0 +1,435 @@
+{
+  "arm": "DR_both",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Iraq Persian Gulf region immediately north\"}",
+      "usage": {
+        "prompt_tokens": 16597,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1763
+      },
+      "seconds": 11.56243987500011,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0033",
+            "score": 15.838560738797902
+          },
+          {
+            "doc_id": "D0355",
+            "score": 13.681247815803962
+          },
+          {
+            "doc_id": "D0382",
+            "score": 13.381400036291817
+          },
+          {
+            "doc_id": "D0009",
+            "score": 12.894398394012061
+          },
+          {
+            "doc_id": "D0072",
+            "score": 11.408563743124827
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Middle East\\\" Persian Gulf created\"}",
+      "usage": {
+        "prompt_tokens": 16736,
+        "completion_tokens": 69,
+        "reasoning_tokens": 43,
+        "experiment_input_tokens": 1885
+      },
+      "seconds": 12.650850999999875,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0004",
+            "score": 13.490146806252966
+          },
+          {
+            "doc_id": "D0072",
+            "score": 13.47561641595301
+          },
+          {
+            "doc_id": "D0355",
+            "score": 13.391437427911804
+          },
+          {
+            "doc_id": "D0382",
+            "score": 12.567678575466733
+          },
+          {
+            "doc_id": "D0103",
+            "score": 11.366579686671031
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0004\"}",
+      "usage": {
+        "prompt_tokens": 16887,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2013
+      },
+      "seconds": 10.973183749999862,
+      "result": {
+        "ok": true,
+        "doc_id": "D0004",
+        "text": "Alghanim Industries is one of the largest privately owned companies in the Persian Gulf region, predominantly in Kuwait. A multinational company in outlook with operations in 40 countries, Alghanim Industries is a multibillion-dollar conglomerate with more than 30 businesses. They also fund projects and provide loans for non-UAE/Middle East countries. Alghanim Industries claimed that it collected revenues of $2.5 billion in 2009, although has not disclosed its financial standing since.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Western Asia\\\" region created\"}",
+      "usage": {
+        "prompt_tokens": 17036,
+        "completion_tokens": 72,
+        "reasoning_tokens": 47,
+        "experiment_input_tokens": 2201
+      },
+      "seconds": 12.383721417000288,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0030",
+            "score": 9.686045157189461
+          },
+          {
+            "doc_id": "D0072",
+            "score": 8.617026916387758
+          },
+          {
+            "doc_id": "D0135",
+            "score": 8.474458547138278
+          },
+          {
+            "doc_id": "D0470",
+            "score": 7.248292899127482
+          },
+          {
+            "doc_id": "D0266",
+            "score": 7.176095386915267
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0030\"}",
+      "usage": {
+        "prompt_tokens": 17182,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2327
+      },
+      "seconds": 10.8881527919998,
+      "result": {
+        "ok": true,
+        "doc_id": "D0030",
+        "text": "Lauzun is a commune in the Lot-et-Garonne department in south-western France. The village of Lauzun is located in the north of Lot et Garonne, in the Nouvelle-Aquitaine region. It is separated from Périgord (Dordogne) by the river Dropt. It is on the D1 road, between Miramont and Castillonnes.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Arabian Peninsula\\\" \\\"Persian Gulf\\\" created\"}",
+      "usage": {
+        "prompt_tokens": 17320,
+        "completion_tokens": 90,
+        "reasoning_tokens": 60,
+        "experiment_input_tokens": 2459
+      },
+      "seconds": 13.478118583000196,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 25.59359212276112
+          },
+          {
+            "doc_id": "D0334",
+            "score": 17.07015656516733
+          },
+          {
+            "doc_id": "D0198",
+            "score": 13.24685860128361
+          },
+          {
+            "doc_id": "D0215",
+            "score": 12.64204778847926
+          },
+          {
+            "doc_id": "D0103",
+            "score": 11.366579686671031
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0103\"}",
+      "usage": {
+        "prompt_tokens": 17477,
+        "completion_tokens": 47,
+        "reasoning_tokens": 28,
+        "experiment_input_tokens": 2590
+      },
+      "seconds": 10.974785124999926,
+      "result": {
+        "ok": true,
+        "doc_id": "D0103",
+        "text": "Jidda Islands () are a group of 3 small uninhabited islets in Bahrain. It lies to the west of Bahrain Island and just north of Umm an Nasan in Persian Gulf. They lie west of the capital, Manama, on Bahrain Island.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Persian Gulf\\\" Mesopotamia created\"}",
+      "usage": {
+        "prompt_tokens": 17580,
+        "completion_tokens": 85,
+        "reasoning_tokens": 57,
+        "experiment_input_tokens": 2698
+      },
+      "seconds": 13.947032749999835,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 12.21036833948561
+          },
+          {
+            "doc_id": "D0103",
+            "score": 11.366579686671031
+          },
+          {
+            "doc_id": "D0355",
+            "score": 11.127608319521581
+          },
+          {
+            "doc_id": "D0334",
+            "score": 10.492294058671026
+          },
+          {
+            "doc_id": "D0382",
+            "score": 9.49865715574052
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Southwest Asia\\\" \\\"Persian Gulf\\\" created\"}",
+      "usage": {
+        "prompt_tokens": 17733,
+        "completion_tokens": 65,
+        "reasoning_tokens": 35,
+        "experiment_input_tokens": 2826
+      },
+      "seconds": 11.151061749999826,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0334",
+            "score": 15.637691611848265
+          },
+          {
+            "doc_id": "D0355",
+            "score": 14.579238903059462
+          },
+          {
+            "doc_id": "D0072",
+            "score": 12.417161611388412
+          },
+          {
+            "doc_id": "D0551",
+            "score": 12.157729557850391
+          },
+          {
+            "doc_id": "D0139",
+            "score": 11.94157222574519
+          }
+        ],
+        "followups": 5,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0551\"}",
+      "usage": {
+        "prompt_tokens": 17888,
+        "completion_tokens": 63,
+        "reasoning_tokens": 44,
+        "experiment_input_tokens": 2958
+      },
+      "seconds": 9.821742083000117,
+      "result": {
+        "ok": true,
+        "doc_id": "D0551",
+        "text": "Geographically, Iran is located in West Asia and borders the Caspian Sea, Persian Gulf, and Gulf of Oman. Its mountains have helped to shape both the political and the economic history of the country for several centuries. The mountains enclose several broad basins, on which major agricultural and urban settlements are located. Until the 20th century, when major highways and railroads were constructed through the mountains to connect the population centers, these basins tended to be relatively isolated from one another.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0198\"}",
+      "usage": {
+        "prompt_tokens": 18037,
+        "completion_tokens": 56,
+        "reasoning_tokens": 37,
+        "experiment_input_tokens": 3155
+      },
+      "seconds": 10.312987707999582,
+      "result": {
+        "ok": true,
+        "doc_id": "D0198",
+        "text": "The Wollaston Peninsula (previously, Wollaston Land) is a west-pointing peninsula located on southwestern Victoria Island, Canada. It is bordered by Prince Albert Sound to the north, Amundsen Gulf to the west and Dolphin and Union Strait to the south. Most of the peninsula lies in Nunavut's Kitikmeot Region but a smaller portion lies within the Northwest Territories's Inuvik Region. The peninsula is long, and between wide. Its westernmost point is Cape Baring.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0215\"}",
+      "usage": {
+        "prompt_tokens": 18196,
+        "completion_tokens": 62,
+        "reasoning_tokens": 43,
+        "experiment_input_tokens": 3335
+      },
+      "seconds": 12.343920499999967,
+      "result": {
+        "ok": true,
+        "doc_id": "D0215",
+        "text": "The Yucatán Peninsula (Spanish: Península de Yucatán), in southeastern Mexico, separates the Caribbean Sea from the Gulf of Mexico, with the northern coastline on the Yucatán Channel. The peninsula lies east of the Isthmus of Tehuantepec, a northwestern geographic partition separating the region of Central America from the rest of North America.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1902\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 18317,
+        "completion_tokens": 99,
+        "reasoning_tokens": 79,
+        "experiment_input_tokens": 3481
+      },
+      "seconds": 13.132902959000148,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0004",
+    "D0030",
+    "D0103",
+    "D0551",
+    "D0198",
+    "D0215"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 5,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 226986,
+    "experiment_input_tokens": 33691,
+    "completion_tokens": 761,
+    "reasoning_tokens": 473
+  },
+  "elapsed": 153.6296447919999,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "1902",
+  "compliant": true,
+  "identity": "87ae32eb491ed0f5a1f2426f54d14d5234f4944e12c888ad9c52a465420117db",
+  "complete": true,
+  "qid": "4hop1__343844_17130_70784_79935",
+  "parent": "0d89f9d7fe0b3a0f198ff425078af3a442ae3deaad4cec153cfe56f1fd89fab6",
+  "sha256": "a0e3c0e8d59b6175ff16aeeca91f65027b976808f5a8eff463613195b48079af"
+}

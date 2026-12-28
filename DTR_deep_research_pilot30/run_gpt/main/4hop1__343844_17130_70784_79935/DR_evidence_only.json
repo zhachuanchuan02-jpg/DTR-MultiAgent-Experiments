@@ -1,0 +1,435 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Iraq region immediately north Persian Gulf\"}",
+      "usage": {
+        "prompt_tokens": 16580,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1747
+      },
+      "seconds": 13.6304708749999,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0033",
+            "score": 15.838560738797902
+          },
+          {
+            "doc_id": "D0355",
+            "score": 13.681247815803964
+          },
+          {
+            "doc_id": "D0382",
+            "score": 13.381400036291815
+          },
+          {
+            "doc_id": "D0009",
+            "score": 12.894398394012061
+          },
+          {
+            "doc_id": "D0072",
+            "score": 11.408563743124827
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Middle East\\\" \\\"Persian Gulf\\\" created\"}",
+      "usage": {
+        "prompt_tokens": 16725,
+        "completion_tokens": 49,
+        "reasoning_tokens": 20,
+        "experiment_input_tokens": 1869
+      },
+      "seconds": 10.371526459000052,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0004",
+            "score": 13.490146806252966
+          },
+          {
+            "doc_id": "D0072",
+            "score": 13.47561641595301
+          },
+          {
+            "doc_id": "D0355",
+            "score": 13.391437427911804
+          },
+          {
+            "doc_id": "D0382",
+            "score": 12.567678575466733
+          },
+          {
+            "doc_id": "D0103",
+            "score": 11.366579686671031
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0004\"}",
+      "usage": {
+        "prompt_tokens": 16877,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2000
+      },
+      "seconds": 13.20783104100019,
+      "result": {
+        "ok": true,
+        "doc_id": "D0004",
+        "text": "Alghanim Industries is one of the largest privately owned companies in the Persian Gulf region, predominantly in Kuwait. A multinational company in outlook with operations in 40 countries, Alghanim Industries is a multibillion-dollar conglomerate with more than 30 businesses. They also fund projects and provide loans for non-UAE/Middle East countries. Alghanim Industries claimed that it collected revenues of $2.5 billion in 2009, although has not disclosed its financial standing since.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Western Asia\\\" created\"}",
+      "usage": {
+        "prompt_tokens": 17024,
+        "completion_tokens": 66,
+        "reasoning_tokens": 42,
+        "experiment_input_tokens": 2188
+      },
+      "seconds": 16.770751250000103,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0072",
+            "score": 8.617026916387758
+          },
+          {
+            "doc_id": "D0266",
+            "score": 7.176095386915267
+          },
+          {
+            "doc_id": "D0200",
+            "score": 7.135219964460436
+          },
+          {
+            "doc_id": "D0334",
+            "score": 6.663076041330108
+          },
+          {
+            "doc_id": "D0030",
+            "score": 6.167520159666583
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0266\"}",
+      "usage": {
+        "prompt_tokens": 17175,
+        "completion_tokens": 59,
+        "reasoning_tokens": 40,
+        "experiment_input_tokens": 2312
+      },
+      "seconds": 11.539332041000307,
+      "result": {
+        "ok": true,
+        "doc_id": "D0266",
+        "text": "The foundations of the British Empire were laid when England and Scotland were separate kingdoms. In 1496 King Henry VII of England, following the successes of Spain and Portugal in overseas exploration, commissioned John Cabot to lead a voyage to discover a route to Asia via the North Atlantic. Cabot sailed in 1497, five years after the European discovery of America, and although he successfully made landfall on the coast of Newfoundland (mistakenly believing, like Christopher Columbus, that he had reached Asia), there was no attempt to found a colony. Cabot led another voyage to the Americas the following year but nothing was heard of his ships again.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mesopotamia Persian Gulf immediately north region formed created\"}",
+      "usage": {
+        "prompt_tokens": 17360,
+        "completion_tokens": 63,
+        "reasoning_tokens": 39,
+        "experiment_input_tokens": 2548
+      },
+      "seconds": 12.936624833000224,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 13.681247815803962
+          },
+          {
+            "doc_id": "D0009",
+            "score": 12.21036833948561
+          },
+          {
+            "doc_id": "D0103",
+            "score": 11.366579686671031
+          },
+          {
+            "doc_id": "D0334",
+            "score": 10.492294058671026
+          },
+          {
+            "doc_id": "D0004",
+            "score": 9.75908854775852
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0103\"}",
+      "usage": {
+        "prompt_tokens": 17501,
+        "completion_tokens": 139,
+        "reasoning_tokens": 120,
+        "experiment_input_tokens": 2676
+      },
+      "seconds": 13.80703054200012,
+      "result": {
+        "ok": true,
+        "doc_id": "D0103",
+        "text": "Jidda Islands () are a group of 3 small uninhabited islets in Bahrain. It lies to the west of Bahrain Island and just north of Umm an Nasan in Persian Gulf. They lie west of the capital, Manama, on Bahrain Island.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north\\\" \\\"Arabian Peninsula\\\" \\\"Persian Gulf\\\" created\"}",
+      "usage": {
+        "prompt_tokens": 17608,
+        "completion_tokens": 108,
+        "reasoning_tokens": 78,
+        "experiment_input_tokens": 2784
+      },
+      "seconds": 14.023308209000334,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 25.59359212276112
+          },
+          {
+            "doc_id": "D0334",
+            "score": 17.07015656516733
+          },
+          {
+            "doc_id": "D0198",
+            "score": 13.24685860128361
+          },
+          {
+            "doc_id": "D0215",
+            "score": 12.64204778847926
+          },
+          {
+            "doc_id": "D0103",
+            "score": 11.366579686671031
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"immediately north of\\\" \\\"created\\\" Iraq Euphrates\"}",
+      "usage": {
+        "prompt_tokens": 17761,
+        "completion_tokens": 72,
+        "reasoning_tokens": 45,
+        "experiment_input_tokens": 2915
+      },
+      "seconds": 11.781924375000017,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0009",
+            "score": 14.987637922947837
+          },
+          {
+            "doc_id": "D0033",
+            "score": 8.171849071334709
+          },
+          {
+            "doc_id": "D0382",
+            "score": 6.872612356352533
+          },
+          {
+            "doc_id": "D0499",
+            "score": 5.618077563869313
+          },
+          {
+            "doc_id": "D0062",
+            "score": 5.212379491866411
+          }
+        ],
+        "followups": 5,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0198\"}",
+      "usage": {
+        "prompt_tokens": 17911,
+        "completion_tokens": 52,
+        "reasoning_tokens": 33,
+        "experiment_input_tokens": 3040
+      },
+      "seconds": 11.01333783300015,
+      "result": {
+        "ok": true,
+        "doc_id": "D0198",
+        "text": "The Wollaston Peninsula (previously, Wollaston Land) is a west-pointing peninsula located on southwestern Victoria Island, Canada. It is bordered by Prince Albert Sound to the north, Amundsen Gulf to the west and Dolphin and Union Strait to the south. Most of the peninsula lies in Nunavut's Kitikmeot Region but a smaller portion lies within the Northwest Territories's Inuvik Region. The peninsula is long, and between wide. Its westernmost point is Cape Baring.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0215\"}",
+      "usage": {
+        "prompt_tokens": 18063,
+        "completion_tokens": 51,
+        "reasoning_tokens": 32,
+        "experiment_input_tokens": 3220
+      },
+      "seconds": 13.591766000000007,
+      "result": {
+        "ok": true,
+        "doc_id": "D0215",
+        "text": "The Yucatán Peninsula (Spanish: Península de Yucatán), in southeastern Mexico, separates the Caribbean Sea from the Gulf of Mexico, with the northern coastline on the Yucatán Channel. The peninsula lies east of the Isthmus of Tehuantepec, a northwestern geographic partition separating the region of Central America from the rest of North America.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0030\"}",
+      "usage": {
+        "prompt_tokens": 18189,
+        "completion_tokens": 73,
+        "reasoning_tokens": 54,
+        "experiment_input_tokens": 3367
+      },
+      "seconds": 15.936499416999595,
+      "result": {
+        "ok": true,
+        "doc_id": "D0030",
+        "text": "Lauzun is a commune in the Lot-et-Garonne department in south-western France. The village of Lauzun is located in the north of Lot et Garonne, in the Nouvelle-Aquitaine region. It is separated from Périgord (Dordogne) by the river Dropt. It is on the D1 road, between Miramont and Castillonnes.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The creation date cannot be determined from the supplied evidence.\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 18327,
+        "completion_tokens": 84,
+        "reasoning_tokens": 56,
+        "experiment_input_tokens": 3498
+      },
+      "seconds": 20.601223499999833,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0004",
+    "D0266",
+    "D0103",
+    "D0198",
+    "D0215",
+    "D0030"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 5,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 227101,
+    "experiment_input_tokens": 34164,
+    "completion_tokens": 852,
+    "reasoning_tokens": 559
+  },
+  "elapsed": 179.21969649999983,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "The creation date cannot be determined from the supplied evidence.",
+  "compliant": true,
+  "identity": "0b0ee48b8cc6b0fbb9042a501726beca3d2c4f57dc26f0b97da5a6eaebb9797f",
+  "complete": true,
+  "qid": "4hop1__343844_17130_70784_79935",
+  "parent": "0d89f9d7fe0b3a0f198ff425078af3a442ae3deaad4cec153cfe56f1fd89fab6",
+  "sha256": "1f3c1468e9735e7b88c64185925326fc319585f8c0ad349ef65a7319b71814fd"
+}

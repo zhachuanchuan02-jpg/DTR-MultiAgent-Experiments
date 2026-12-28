@@ -1,0 +1,391 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"expelled French Jews relocated Yiddish Poland\"}",
+      "usage": {
+        "prompt_tokens": 16497,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1708
+      },
+      "seconds": 12.064889000000221,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0389",
+            "score": 21.73224695585613
+          },
+          {
+            "doc_id": "D0076",
+            "score": 18.39127905504121
+          },
+          {
+            "doc_id": "D0240",
+            "score": 15.457251240363847
+          },
+          {
+            "doc_id": "D0479",
+            "score": 10.773899495301734
+          },
+          {
+            "doc_id": "D0357",
+            "score": 10.66510545078659
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0076\"}",
+      "usage": {
+        "prompt_tokens": 16637,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1830
+      },
+      "seconds": 12.568747042000723,
+      "result": {
+        "ok": true,
+        "doc_id": "D0076",
+        "text": "France's blended Jewish community is typical of the cultural recombination that is going on among Jews throughout the world. Although France expelled its original Jewish population in the Middle Ages, by the time of the French Revolution, there were two distinct Jewish populations. One consisted of Sephardic Jews, originally refugees from the Inquisition and concentrated in the southwest, while the other community was Ashkenazi, concentrated in formerly German Alsace, and speaking mainly Yiddish. The two communities were so separate and different that the National Assembly emancipated them separately in 1790 and 1791.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"French Jews expelled Alsace Germany migration\"}",
+      "usage": {
+        "prompt_tokens": 16808,
+        "completion_tokens": 48,
+        "reasoning_tokens": 27,
+        "experiment_input_tokens": 2056
+      },
+      "seconds": 14.874074583000038,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0389",
+            "score": 20.408458613984276
+          },
+          {
+            "doc_id": "D0076",
+            "score": 18.72880630064206
+          },
+          {
+            "doc_id": "D0058",
+            "score": 12.405833035810886
+          },
+          {
+            "doc_id": "D0240",
+            "score": 11.95207977000426
+          },
+          {
+            "doc_id": "D0479",
+            "score": 10.773899495301734
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0240\"}",
+      "usage": {
+        "prompt_tokens": 16948,
+        "completion_tokens": 37,
+        "reasoning_tokens": 18,
+        "experiment_input_tokens": 2178
+      },
+      "seconds": 13.42414912499953,
+      "result": {
+        "ok": true,
+        "doc_id": "D0240",
+        "text": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some were allowed back into France, most were not, and many Jews emigrated eastwards, settling in Poland and Hungary. The Jews were expelled from Spain in 1492, and dispersed to Turkey, France, Italy, and Holland. The rise of banking in Italy during the 13th century continued throughout the 14th century, fuelled partly by the increasing warfare of the period and the needs of the papacy to move money between kingdoms. Many banking firms loaned money to royalty, at great risk, as some were bankrupted when kings defaulted on their loans.[AE]",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lithuania Hungary Poland geographical location eastwards\"}",
+      "usage": {
+        "prompt_tokens": 17139,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2406
+      },
+      "seconds": 12.80663983300019,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0240",
+            "score": 13.654590462469177
+          },
+          {
+            "doc_id": "D0230",
+            "score": 12.343160618336809
+          },
+          {
+            "doc_id": "D0384",
+            "score": 10.581725468582029
+          },
+          {
+            "doc_id": "D0053",
+            "score": 9.691181715105861
+          },
+          {
+            "doc_id": "D0231",
+            "score": 9.59702235030532
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0230\"}",
+      "usage": {
+        "prompt_tokens": 17281,
+        "completion_tokens": 38,
+        "reasoning_tokens": 19,
+        "experiment_input_tokens": 2532
+      },
+      "seconds": 12.034131791999243,
+      "result": {
+        "ok": true,
+        "doc_id": "D0230",
+        "text": "Szelment is a settlement in the administrative district of Gmina Szypliszki, within Suwałki County, Podlaskie Voivodeship, in north-eastern Poland, close to the border with Lithuania. Szelment is located 15 km north of Suwałki. It is also home to a 1000m cable car line, the second-longest in Poland. It is located 6.0 km from the nearest city in Lithuania, Salaperaugis.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Empress Maria Theresa Austrian monarchy Hungary\"}",
+      "usage": {
+        "prompt_tokens": 17444,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2685
+      },
+      "seconds": 11.864084832999652,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0331",
+            "score": 22.010512795019224
+          },
+          {
+            "doc_id": "D0093",
+            "score": 17.42744228716318
+          },
+          {
+            "doc_id": "D0498",
+            "score": 7.356057694984151
+          },
+          {
+            "doc_id": "D0522",
+            "score": 5.995543583865013
+          },
+          {
+            "doc_id": "D0365",
+            "score": 5.633624449110853
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Suwałki border Poland Lithuania Hungary Slovakia Austria\"}",
+      "usage": {
+        "prompt_tokens": 17578,
+        "completion_tokens": 37,
+        "reasoning_tokens": 13,
+        "experiment_input_tokens": 2807
+      },
+      "seconds": 16.748704124999676,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0230",
+            "score": 32.56886208814893
+          },
+          {
+            "doc_id": "D0363",
+            "score": 17.324429165797312
+          },
+          {
+            "doc_id": "D0365",
+            "score": 11.305175755466369
+          },
+          {
+            "doc_id": "D0167",
+            "score": 10.930722073052
+          },
+          {
+            "doc_id": "D0053",
+            "score": 9.691181715105861
+          }
+        ],
+        "followups": 5,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Archduchess Maria Theresa Habsburg Austria citizenship\"}",
+      "usage": {
+        "prompt_tokens": 17726,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2931
+      },
+      "seconds": 13.106935374999921,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0093",
+            "score": 18.262196022591613
+          },
+          {
+            "doc_id": "D0331",
+            "score": 15.448157960161277
+          },
+          {
+            "doc_id": "D0144",
+            "score": 9.398632897603528
+          },
+          {
+            "doc_id": "D0498",
+            "score": 9.03448735308168
+          },
+          {
+            "doc_id": "D0106",
+            "score": 6.815932217170094
+          }
+        ],
+        "followups": 6,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0331\"}",
+      "usage": {
+        "prompt_tokens": 17870,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3055
+      },
+      "seconds": 11.231852750000144,
+      "result": {
+        "ok": true,
+        "doc_id": "D0331",
+        "text": "After having served in the Army, he was appointed in 1756 ambassador in Vienna, to emperor Francis I and to queen Maria Theresa of Hungary. In 1761, he was plenipotentiary to the Augsburg convention.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Poland and Hungary\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 17967,
+        "completion_tokens": 95,
+        "reasoning_tokens": 73,
+        "experiment_input_tokens": 3160
+      },
+      "seconds": 13.620700208000017,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 0,
+          "rounds": 5
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0076",
+    "D0240",
+    "D0230",
+    "D0331"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 4,
+    "followups": 6,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 189895,
+    "experiment_input_tokens": 27348,
+    "completion_tokens": 372,
+    "reasoning_tokens": 150
+  },
+  "elapsed": 144.35831599999983,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Poland and Hungary",
+  "compliant": true,
+  "identity": "a02ce90c10910049c912d6733d858a38aa4dd47c795a089ef3663ad556c0411f",
+  "complete": true,
+  "qid": "4hop1__370129_621192_10659_59955",
+  "parent": "1374b67243a88d1c772929a9782df96c35fb07658c2d62baa576510b65370ded",
+  "sha256": "70c9a73d9e2a68b18864c07f25a0c49f44920663e1388e26408ed4332267d24e"
+}

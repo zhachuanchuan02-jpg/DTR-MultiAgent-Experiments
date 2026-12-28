@@ -1,0 +1,157 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"KUAT-TV University of Arizona PBS affiliate\"}",
+      "usage": {
+        "prompt_tokens": 16365,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1410
+      },
+      "seconds": 11.484461667000687,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0322",
+            "score": 32.13906488418341
+          },
+          {
+            "doc_id": "D0244",
+            "score": 9.147168884748487
+          },
+          {
+            "doc_id": "D0013",
+            "score": 6.134484417887997
+          },
+          {
+            "doc_id": "D0120",
+            "score": 5.8777820367093385
+          },
+          {
+            "doc_id": "D0243",
+            "score": 5.861080523665569
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"KUAS 27 sister station Tucson\"}",
+      "usage": {
+        "prompt_tokens": 16506,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1530
+      },
+      "seconds": 18.741945750000014,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0322",
+            "score": 22.20332912631089
+          },
+          {
+            "doc_id": "D0244",
+            "score": 9.145462855684155
+          },
+          {
+            "doc_id": "D0113",
+            "score": 8.921802726834477
+          },
+          {
+            "doc_id": "D0060",
+            "score": 8.28527703706223
+          },
+          {
+            "doc_id": "D0319",
+            "score": 7.696956252420414
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0322\"}",
+      "usage": {
+        "prompt_tokens": 16646,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1647
+      },
+      "seconds": 10.246168541999396,
+      "result": {
+        "ok": true,
+        "doc_id": "D0322",
+        "text": "The Tucson metro area is served by many local television stations and is the 68th largest designated market area (DMA) in the U.S. with 433,310 homes (0.39% of the total U.S.). It is limited to the three counties of southeastern Arizona (Pima, Santa Cruz, and Cochise) The major television networks serving Tucson are: KVOA 4 (NBC), KGUN 9 (ABC), KMSB-TV 11 (Fox), KOLD-TV 13 (CBS), KTTU 18 (My Network TV) and KWBA 58 (The CW). KUAT-TV 6 is a PBS affiliate run by the University of Arizona (as is sister station KUAS 27).",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"KUAT-TV 6\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16853,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1844
+      },
+      "seconds": 9.554819500000121,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 12
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0322"
+  ],
+  "counts": {
+    "search": 2,
+    "read_doc": 1,
+    "followups": 2,
+    "new_read": false,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 66370,
+    "experiment_input_tokens": 6431,
+    "completion_tokens": 77,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 50.0297035829999,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "KUAT-TV 6",
+  "compliant": true,
+  "identity": "bbdcbb51c494ed3606ebdc4ca590784658766b436ad894d7acf8663db38beb0a",
+  "complete": true,
+  "qid": "4hop1__342858_131850_33952_34109",
+  "parent": "a7726ac192b5a5bdfa5679ad8b97cbbdd79c2d8922d99c88007f2aba7ef6eec7",
+  "sha256": "4a5c62e2c311043d61850ac2870cdcc9600c34bad764c7aa279ac3eaba7650ef"
+}

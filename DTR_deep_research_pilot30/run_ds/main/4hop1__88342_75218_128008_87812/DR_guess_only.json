@@ -1,0 +1,435 @@
+{
+  "arm": "DR_guess_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"MLB MVP awarded after series most games team\"}",
+      "usage": {
+        "prompt_tokens": 278,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 322
+      },
+      "seconds": 1.527124583000159,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0428",
+            "score": 14.572012667160077
+          },
+          {
+            "doc_id": "D0159",
+            "score": 12.604819100036034
+          },
+          {
+            "doc_id": "D0281",
+            "score": 12.08382854111552
+          },
+          {
+            "doc_id": "D0125",
+            "score": 11.79298640908613
+          },
+          {
+            "doc_id": "D0253",
+            "score": 11.535008431995607
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"MLB MVP award series games most team\"}",
+      "usage": {
+        "prompt_tokens": 425,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 444
+      },
+      "seconds": 2.0043821249998928,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0159",
+            "score": 17.36822284090252
+          },
+          {
+            "doc_id": "D0253",
+            "score": 16.938628041045973
+          },
+          {
+            "doc_id": "D0110",
+            "score": 16.26274007478921
+          },
+          {
+            "doc_id": "D0247",
+            "score": 15.921893753309963
+          },
+          {
+            "doc_id": "D0067",
+            "score": 14.220740095850996
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0159\"}",
+      "usage": {
+        "prompt_tokens": 572,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 564
+      },
+      "seconds": 1.3942403749999812,
+      "result": {
+        "ok": true,
+        "doc_id": "D0159",
+        "text": "Wayne Gretzky won the award a record nine times during his career, eight consecutively. He has been named MVP more times than any other player in the history of the other three North American major professional leagues (Major League Baseball (MLB), National Basketball Association, and National Football League). Barry Bonds is second, having won the MVP award seven times in the MLB. Gretzky and his Edmonton Oilers teammate Mark Messier are the only players to win the Hart Trophy with more than one team.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series MVP award games series\"}",
+      "usage": {
+        "prompt_tokens": 735,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 756
+      },
+      "seconds": 1.313298125000074,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 24.915900937850054
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.50427405810793
+          },
+          {
+            "doc_id": "D0253",
+            "score": 17.92502092689452
+          },
+          {
+            "doc_id": "D0067",
+            "score": 16.918359159156655
+          },
+          {
+            "doc_id": "D0042",
+            "score": 13.242019928487698
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0247\"}",
+      "usage": {
+        "prompt_tokens": 880,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 876
+      },
+      "seconds": 0.9714646659999744,
+      "result": {
+        "ok": true,
+        "doc_id": "D0247",
+        "text": "Willie Mays World Series MVP Award George Springer, 2017 World Series MVP Given for Annual Most Valuable Player of the World Series Country United States Presented by Major League Baseball History First award 1955 Most recent George Springer, 2017 Houston Astros",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series most games seven games opening day league\"}",
+      "usage": {
+        "prompt_tokens": 993,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 998
+      },
+      "seconds": 1.380803582999988,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0391",
+            "score": 16.49057741106066
+          },
+          {
+            "doc_id": "D0274",
+            "score": 15.19985416965207
+          },
+          {
+            "doc_id": "D0281",
+            "score": 14.194392421157616
+          },
+          {
+            "doc_id": "D0310",
+            "score": 13.20062213471602
+          },
+          {
+            "doc_id": "D0070",
+            "score": 13.011321562817702
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0391\"}",
+      "usage": {
+        "prompt_tokens": 1141,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1123
+      },
+      "seconds": 1.280498833000138,
+      "result": {
+        "ok": true,
+        "doc_id": "D0391",
+        "text": "Opening Day is the day on which professional baseball leagues begin their regular season. For Major League Baseball and most of the minor leagues, this day typically falls during the first week of April.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"World Series seven games 1955 2017 opening day first week April\"}",
+      "usage": {
+        "prompt_tokens": 1238,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1228
+      },
+      "seconds": 1.8652340410001216,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0391",
+            "score": 27.04981859550388
+          },
+          {
+            "doc_id": "D0247",
+            "score": 21.498179353768087
+          },
+          {
+            "doc_id": "D0274",
+            "score": 18.65078210670236
+          },
+          {
+            "doc_id": "D0520",
+            "score": 14.682988449223194
+          },
+          {
+            "doc_id": "D0067",
+            "score": 14.470398124764385
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0274\"}",
+      "usage": {
+        "prompt_tokens": 1392,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1355
+      },
+      "seconds": 1.3338963749999948,
+      "result": {
+        "ok": true,
+        "doc_id": "D0274",
+        "text": "Major League Baseball had most of its teams open the 2011 season on a Thursday (March 31) or Friday (April 1) rather than the traditional Monday, in order to prevent the World Series from extending into November. Similarly, most teams opened the 2012 season on Thursday (April 5) or Friday (April 6). However, subsequent seasons through 2017 returned to Monday openers for most teams. For the 2018 season, all 30 teams were scheduled to open the season on Thursday, March 29 (the earliest domestic start for a regular season in MLB history, and the first time since 1968 that all major league teams were scheduled to start the season on the same day, although two games were subsequently rained out and postponed to Friday, March 30).",
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"2018 MLB opening day March 29 all 30 teams\"}",
+      "usage": {
+        "prompt_tokens": 1617,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1612
+      },
+      "seconds": 1.398476583000047,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0274",
+            "score": 25.832058157121466
+          },
+          {
+            "doc_id": "D0550",
+            "score": 19.11389406246953
+          },
+          {
+            "doc_id": "D0153",
+            "score": 13.700500083946022
+          },
+          {
+            "doc_id": "D0391",
+            "score": 13.026308167518202
+          },
+          {
+            "doc_id": "D0282",
+            "score": 13.02271326598095
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0550\"}",
+      "usage": {
+        "prompt_tokens": 1768,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1733
+      },
+      "seconds": 1.0735268329999599,
+      "result": {
+        "ok": true,
+        "doc_id": "D0550",
+        "text": "The 2018 Major League Baseball season began on March 29, 2018, and is scheduled to end on September 30. The Postseason will begin on October 2. The 2018 World Series is set to begin on October 23, and a potential Game 7 is scheduled on October 31.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0281\"}",
+      "usage": {
+        "prompt_tokens": 1894,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1851
+      },
+      "seconds": 1.4252171250000174,
+      "result": {
+        "ok": true,
+        "doc_id": "D0281",
+        "text": "Lacrosse was a demonstration sport at the 1932 Summer Olympics in Los Angeles. Teams from Canada and the United States played three games, with the team from the United States winning the series 2 games to 1. Games were played in the new Los Angeles Memorial Coliseum in front of large crowds.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"March 29, 2018\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 2018,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1982
+      },
+      "seconds": 1.0852630419999514,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0159",
+    "D0247",
+    "D0391",
+    "D0274",
+    "D0550",
+    "D0281"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 3,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 14951,
+    "experiment_input_tokens": 14844,
+    "completion_tokens": 223,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 18.07461429199998,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "March 29, 2018",
+  "compliant": true,
+  "identity": "c340b39c38319c9e4bb105b257dbcf9be4b5c89d4a85b4f2e8356e1c125fffaf",
+  "complete": true,
+  "qid": "4hop1__88342_75218_128008_87812",
+  "parent": "bb35709038e9458a823bbc4505863afe923358713cef1c87794312aa6bca0ee3",
+  "sha256": "d02a3e96d308d85996a13488c258b30a1e10a748a4016fa0a12c83387edc425e"
+}

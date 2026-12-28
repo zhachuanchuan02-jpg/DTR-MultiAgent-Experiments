@@ -1,0 +1,157 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"Walter Sabo\\\" \\\"NBC\\\" WYNY radio\"}",
+      "usage": {
+        "prompt_tokens": 16935,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2024
+      },
+      "seconds": 12.552616374999161,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0019",
+            "score": 23.984010351330475
+          },
+          {
+            "doc_id": "D0170",
+            "score": 6.3359158593437455
+          },
+          {
+            "doc_id": "D0217",
+            "score": 6.1315962495084255
+          },
+          {
+            "doc_id": "D0341",
+            "score": 6.0152097318116455
+          },
+          {
+            "doc_id": "D0182",
+            "score": 5.610494971568352
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"NBC\\\" \\\"Dan Daniel\\\" \\\"Don Bleu\\\" radio\"}",
+      "usage": {
+        "prompt_tokens": 17083,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2145
+      },
+      "seconds": 11.066739709000103,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0019",
+            "score": 29.540227056763804
+          },
+          {
+            "doc_id": "D0544",
+            "score": 6.982497355988229
+          },
+          {
+            "doc_id": "D0082",
+            "score": 6.618534391144329
+          },
+          {
+            "doc_id": "D0170",
+            "score": 6.3359158593437455
+          },
+          {
+            "doc_id": "D0217",
+            "score": 6.1315962495084255
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 4,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0019\"}",
+      "usage": {
+        "prompt_tokens": 17240,
+        "completion_tokens": 36,
+        "reasoning_tokens": 17,
+        "experiment_input_tokens": 2270
+      },
+      "seconds": 11.69607675000043,
+      "result": {
+        "ok": true,
+        "doc_id": "D0019",
+        "text": "Soft rock reached its commercial peak in the mid-to-late 1970s with acts such as Toto, England Dan & John Ford Coley, Air Supply, Seals and Crofts, America and the reformed Fleetwood Mac, whose Rumours (1977) was the best-selling album of the decade. By 1977, some radio stations, like New York's WTFM and NBC-owned WYNY, had switched to an all-soft rock format. By the 1980s, tastes had changed and radio formats reflected this change, including musical artists such as Journey. Walter Sabo and his team at NBC brought in major personalities from the AM Band to the FM Band taking the format from a background to a foreground listening experience. The addition of major radio stars such as Dan Daniel, Steve O'Brien, Dick Summers, Don Bleu and Tom Parker made it possible to fully monetize the format and provide the foundation for financial success enjoyed to this day",
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Walter Sabo\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 17484,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2566
+      },
+      "seconds": 16.396340084000258,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 0,
+          "rounds": 12
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0019"
+  ],
+  "counts": {
+    "search": 2,
+    "read_doc": 1,
+    "followups": 2,
+    "new_read": false,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 68742,
+    "experiment_input_tokens": 9005,
+    "completion_tokens": 102,
+    "reasoning_tokens": 17
+  },
+  "elapsed": 51.71468104200085,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Walter Sabo",
+  "compliant": true,
+  "identity": "12447232769bbad2f7e8dbbb166e2e63b5fa93a04c8b4a3d64b5b5fc5744cc75",
+  "complete": true,
+  "qid": "4hop1__107309_457883_650651_7262",
+  "parent": "89d000c4409a3d7f48f15d118e7f3520be0cbe1d7cdb3f6381a0d1ffdf990482",
+  "sha256": "557c14c9fed0e7ef25c3dbf96746d4cf883bb099c880baf56ffd6cb6953a5435"
+}

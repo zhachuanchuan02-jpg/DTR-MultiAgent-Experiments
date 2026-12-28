@@ -1,0 +1,435 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Arabian Sea naming history Portuguese Persian Sea\"}",
+      "usage": {
+        "prompt_tokens": 2397,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2494
+      },
+      "seconds": 1.4505547910000587,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 25.815453028915034
+          },
+          {
+            "doc_id": "D0334",
+            "score": 15.12132682798164
+          },
+          {
+            "doc_id": "D0551",
+            "score": 13.833183112684557
+          },
+          {
+            "doc_id": "D0072",
+            "score": 10.69494095569508
+          },
+          {
+            "doc_id": "D0047",
+            "score": 10.635576283310117
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0551\"}",
+      "usage": {
+        "prompt_tokens": 2542,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2617
+      },
+      "seconds": 1.3666032500000256,
+      "result": {
+        "ok": true,
+        "doc_id": "D0551",
+        "text": "Geographically, Iran is located in West Asia and borders the Caspian Sea, Persian Gulf, and Gulf of Oman. Its mountains have helped to shape both the political and the economic history of the country for several centuries. The mountains enclose several broad basins, on which major agricultural and urban settlements are located. Until the 20th century, when major highways and railroads were constructed through the mountains to connect the population centers, these basins tended to be relatively isolated from one another.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Arabian Sea Portuguese Persian Sea naming\"}",
+      "usage": {
+        "prompt_tokens": 2698,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2815
+      },
+      "seconds": 1.3215617079999902,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 25.815453028915034
+          },
+          {
+            "doc_id": "D0334",
+            "score": 15.12132682798164
+          },
+          {
+            "doc_id": "D0072",
+            "score": 10.69494095569508
+          },
+          {
+            "doc_id": "D0047",
+            "score": 10.635576283310117
+          },
+          {
+            "doc_id": "D0551",
+            "score": 10.612744713717252
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Arabian Sea named after Arabs etymology\"}",
+      "usage": {
+        "prompt_tokens": 2843,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2936
+      },
+      "seconds": 1.660248249999995,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 14.802913987967177
+          },
+          {
+            "doc_id": "D0460",
+            "score": 8.525342578046796
+          },
+          {
+            "doc_id": "D0334",
+            "score": 7.03273758524683
+          },
+          {
+            "doc_id": "D0314",
+            "score": 5.958561451154638
+          },
+          {
+            "doc_id": "D0136",
+            "score": 5.186972198430602
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Arabian Sea Portuguese explorer naming 15th century\"}",
+      "usage": {
+        "prompt_tokens": 2988,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3056
+      },
+      "seconds": 2.4274298330000192,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 14.802913987967177
+          },
+          {
+            "doc_id": "D0047",
+            "score": 14.42238983126851
+          },
+          {
+            "doc_id": "D0112",
+            "score": 10.775088469348637
+          },
+          {
+            "doc_id": "D0262",
+            "score": 10.329281262367694
+          },
+          {
+            "doc_id": "D0127",
+            "score": 9.530996343652403
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 2,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0047\"}",
+      "usage": {
+        "prompt_tokens": 3136,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3180
+      },
+      "seconds": 0.9806005000000368,
+      "result": {
+        "ok": true,
+        "doc_id": "D0047",
+        "text": "The first country to attempt to circumnavigate Africa was Portugal, which had, since the early 15th century, begun to explore northern Africa under Henry the Navigator. Emboldened by these early successes and eyeing a lucrative monopoly on a possible sea route to the Indies the Portuguese first crossed the Cape of Good Hope in 1488 on an expedition led by Bartolomeu Dias. Just nine years later in 1497 on the orders of Manuel I of Portugal, four vessels under the command of navigator Vasco da Gama rounded the Cape of Good Hope, continuing to the eastern coast of Africa to Malindi to sail across the Indian Ocean to Calicut, on the Malabar Coast. in south India -- the capital of the local Zamorin rulers. The wealth of the Indies was now open for the Europeans to explore; the Portuguese Empire was the earliest European seaborne empire to grow from the spice trade.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Arabian Sea Portuguese naming Persian Sea 16th century\"}",
+      "usage": {
+        "prompt_tokens": 3382,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3477
+      },
+      "seconds": 1.4634728749999795,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0355",
+            "score": 25.815453028915034
+          },
+          {
+            "doc_id": "D0334",
+            "score": 15.12132682798164
+          },
+          {
+            "doc_id": "D0551",
+            "score": 13.654139385244562
+          },
+          {
+            "doc_id": "D0047",
+            "score": 12.901714023079116
+          },
+          {
+            "doc_id": "D0072",
+            "score": 10.69494095569508
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 1,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0112\"}",
+      "usage": {
+        "prompt_tokens": 3531,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3601
+      },
+      "seconds": 1.1419227499999351,
+      "result": {
+        "ok": true,
+        "doc_id": "D0112",
+        "text": "Stefano Porcari (early 15th century - 9 January 1453) was an Italian politician and humanist from Rome, known as the leader of a rebellion against Pope Nicholas V and the Papal secular authority in Rome.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Arabian Sea named after Arabs Portuguese 15th century Vasco da Gama\"}",
+      "usage": {
+        "prompt_tokens": 3641,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3706
+      },
+      "seconds": 1.2750372499999685,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0047",
+            "score": 28.181578677279724
+          },
+          {
+            "doc_id": "D0355",
+            "score": 14.802913987967177
+          },
+          {
+            "doc_id": "D0112",
+            "score": 10.775088469348637
+          },
+          {
+            "doc_id": "D0127",
+            "score": 9.530996343652403
+          },
+          {
+            "doc_id": "D0513",
+            "score": 9.350931532527017
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 0,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0513\"}",
+      "usage": {
+        "prompt_tokens": 3795,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3835
+      },
+      "seconds": 1.500923291999925,
+      "result": {
+        "ok": true,
+        "doc_id": "D0513",
+        "text": "Opatowiec has a rich and long history. It was granted town charter as early as 1271, and stripped of it by Russian authorities in 1869. The village is located on National Road Nr. 79 (Warsaw - Bytom). Local points of interest include a 15th-century Dominican church, and a monument to Józef Piłsudski next to the Vistula river.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0127\"}",
+      "usage": {
+        "prompt_tokens": 3941,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3976
+      },
+      "seconds": 1.8431475829999044,
+      "result": {
+        "ok": true,
+        "doc_id": "D0127",
+        "text": "Portuguese is the official language of Portugal. Portuguese is a Romance language that originated in what is now Galicia and Northern Portugal, originating from Galician-Portuguese, which was the common language of the Galician and Portuguese people until the independence of Portugal. Particularly in the North of Portugal, there are still many similarities between the Galician culture and the Portuguese culture. Galicia is a consultative observer of the Community of Portuguese Language Countries. According to the Ethnologue of Languages, Portuguese and Spanish have a lexical similarity of 89% - educated speakers of each language can communicate easily with one another.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0355\"}",
+      "usage": {
+        "prompt_tokens": 4122,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4216
+      },
+      "seconds": 1.2887725420000606,
+      "result": {
+        "ok": true,
+        "doc_id": "D0355",
+        "text": "The Arabian Sea is a region of the northern Indian Ocean bounded on the northeast and east by the Indian Peninsula on the west by Somalia and the Arabian Peninsula, on the north by Pakistan and Iran and on the South by the Maldives. Historically the sea has been known by other names including the Erythraean Sea and the Persian Sea. Its total area is 3,862,000 km (1,491,000 sq mi) and its maximum depth is 4,652 metres (15,262 ft). The Gulf of Aden is in the southwest, connecting the Arabian Sea to the Red Sea through the strait of Bab - el - Mandeb, and the Gulf of Oman is in the northwest, connecting it to the Persian Gulf.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The Arabian Sea was historically known as the Erythraean Sea and the Persian Sea; it was not \\\"established\\\" at a single date, but the name \\\"Arabian Sea\\\" came into use in the 15th–16th centuries during the Portuguese era of exploration.\",\"direction\":\"time\"}",
+      "usage": {
+        "prompt_tokens": 4332,
+        "completion_tokens": 68,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4444
+      },
+      "seconds": 1.6104339580000442,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0551",
+    "D0047",
+    "D0112",
+    "D0513",
+    "D0127",
+    "D0355"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 43348,
+    "experiment_input_tokens": 44353,
+    "completion_tokens": 265,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 19.3515460000001,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "The Arabian Sea was historically known as the Erythraean Sea and the Persian Sea; it was not \"established\" at a single date, but the name \"Arabian Sea\" came into use in the 15th–16th centuries during the Portuguese era of exploration.",
+  "compliant": true,
+  "identity": "2127af91f1f35650acc418331d2531934a6e7c1e0c46373ec5ba8797bb261ce7",
+  "complete": true,
+  "qid": "4hop1__17192_17130_70784_61381",
+  "parent": "662fb90e2a8f38d73167d26b177efeaf02f5bfbe5c23df9a86aaaeecf00f5857",
+  "sha256": "842b39d89e13ca9ae22d494b9eff513450f25ad9ee3aa2d04f808abfa95c8487"
+}

@@ -1,0 +1,435 @@
+{
+  "arm": "DR_keep",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Willie Mays World Series MVP Award most games series\"}",
+      "usage": {
+        "prompt_tokens": 2152,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2138
+      },
+      "seconds": 1.338275749999866,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0247",
+            "score": 37.5397131904071
+          },
+          {
+            "doc_id": "D0110",
+            "score": 18.50427405810793
+          },
+          {
+            "doc_id": "D0253",
+            "score": 17.92502092689452
+          },
+          {
+            "doc_id": "D0067",
+            "score": 16.918359159156655
+          },
+          {
+            "doc_id": "D0199",
+            "score": 15.20458748733697
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0199\"}",
+      "usage": {
+        "prompt_tokens": 2301,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2261
+      },
+      "seconds": 1.5696080000000165,
+      "result": {
+        "ok": true,
+        "doc_id": "D0199",
+        "text": "As of 2018, NL players have won the award 27 times (including one award shared by two players), and American League (AL) players have won 30 times. Baltimore Orioles players have won the most awards for a single franchise (with six); players from the Cincinnati Reds, Los Angeles Dodgers and San Francisco Giants are tied for the most in the NL with five each. Five players have won the award twice: Willie Mays (1963, 1968), Steve Garvey (1974, 1978), Gary Carter (1981, 1984), Cal Ripken, Jr. (1991, 2001), and Mike Trout (2014, 2015). The award has been shared by multiple players once; Bill Madlock and Jon Matlack shared the award in 1975. Two players have won the award for a game in which their league lost: Brooks Robinson in 1966 and Carl Yastrzemski in 1970. One pair of awardees were father and son (Ken Griffey Sr. and Ken Griffey Jr.), and another were brothers (Roberto Alomar and Sandy Alomar, Jr.). Mike Trout of the Los Angeles Angels of Anaheim became the first player ever to win the MVP award in back - to - back years in the 86 - year history of the MLB All - Star Game when he accomplished the feat in both 2014 and 2015. Alex Bregman of the Houston Astros is the most recent MLB All - Star Game MVP, winning the award in 2018. Only six players have won the MVP award in the only All - Star Game in which they appeared; LaMarr Hoyt, Bo Jackson, J.D. Drew, Melky Cabrera, Eric Hosmer, and Alex Bregman.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"National League opening day date season\"}",
+      "usage": {
+        "prompt_tokens": 2735,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2716
+      },
+      "seconds": 1.1479147079999166,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0391",
+            "score": 20.111591234942313
+          },
+          {
+            "doc_id": "D0070",
+            "score": 15.994851766231967
+          },
+          {
+            "doc_id": "D0274",
+            "score": 10.887257036491459
+          },
+          {
+            "doc_id": "D0335",
+            "score": 9.618888168150372
+          },
+          {
+            "doc_id": "D0161",
+            "score": 9.57684998289725
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0391\"}",
+      "usage": {
+        "prompt_tokens": 2880,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2836
+      },
+      "seconds": 1.1197712079999746,
+      "result": {
+        "ok": true,
+        "doc_id": "D0391",
+        "text": "Opening Day is the day on which professional baseball leagues begin their regular season. For Major League Baseball and most of the minor leagues, this day typically falls during the first week of April.",
+        "remaining": {
+          "search": 4,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"National League opening day first week April regular season\"}",
+      "usage": {
+        "prompt_tokens": 2977,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 2942
+      },
+      "seconds": 1.4102953330000219,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0391",
+            "score": 39.48071940809933
+          },
+          {
+            "doc_id": "D0274",
+            "score": 20.430402186854963
+          },
+          {
+            "doc_id": "D0070",
+            "score": 15.994851766231967
+          },
+          {
+            "doc_id": "D0335",
+            "score": 14.812568526597639
+          },
+          {
+            "doc_id": "D0430",
+            "score": 13.787907822761309
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0274\"}",
+      "usage": {
+        "prompt_tokens": 3125,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3068
+      },
+      "seconds": 1.220397124999863,
+      "result": {
+        "ok": true,
+        "doc_id": "D0274",
+        "text": "Major League Baseball had most of its teams open the 2011 season on a Thursday (March 31) or Friday (April 1) rather than the traditional Monday, in order to prevent the World Series from extending into November. Similarly, most teams opened the 2012 season on Thursday (April 5) or Friday (April 6). However, subsequent seasons through 2017 returned to Monday openers for most teams. For the 2018 season, all 30 teams were scheduled to open the season on Thursday, March 29 (the earliest domestic start for a regular season in MLB history, and the first time since 1968 that all major league teams were scheduled to start the season on the same day, although two games were subsequently rained out and postponed to Friday, March 30).",
+        "remaining": {
+          "search": 3,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 10
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"National League opening day 2018 March 29\"}",
+      "usage": {
+        "prompt_tokens": 3350,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3326
+      },
+      "seconds": 1.3814816670001164,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0550",
+            "score": 18.04940448113408
+          },
+          {
+            "doc_id": "D0274",
+            "score": 16.58049202817387
+          },
+          {
+            "doc_id": "D0391",
+            "score": 16.49057741106066
+          },
+          {
+            "doc_id": "D0070",
+            "score": 13.011321562817702
+          },
+          {
+            "doc_id": "D0378",
+            "score": 9.916952416139209
+          }
+        ],
+        "followups": 3,
+        "remaining": {
+          "search": 2,
+          "read_doc": 3,
+          "submit": 1,
+          "rounds": 9
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0550\"}",
+      "usage": {
+        "prompt_tokens": 3499,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3446
+      },
+      "seconds": 1.1331373329999224,
+      "result": {
+        "ok": true,
+        "doc_id": "D0550",
+        "text": "The 2018 Major League Baseball season began on March 29, 2018, and is scheduled to end on September 30. The Postseason will begin on October 2. The 2018 World Series is set to begin on October 23, and a potential Game 7 is scheduled on October 31.",
+        "remaining": {
+          "search": 2,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 8
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"National League pennant Dodgers World Series titles franchise\"}",
+      "usage": {
+        "prompt_tokens": 3625,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3564
+      },
+      "seconds": 1.634498917000201,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0110",
+            "score": 25.410290738855018
+          },
+          {
+            "doc_id": "D0253",
+            "score": 24.526345737581646
+          },
+          {
+            "doc_id": "D0067",
+            "score": 17.800245842808167
+          },
+          {
+            "doc_id": "D0218",
+            "score": 16.232230300551652
+          },
+          {
+            "doc_id": "D0517",
+            "score": 16.232230300551652
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 1,
+          "read_doc": 2,
+          "submit": 1,
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0253\"}",
+      "usage": {
+        "prompt_tokens": 3773,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3691
+      },
+      "seconds": 1.5936823750000713,
+      "result": {
+        "ok": true,
+        "doc_id": "D0253",
+        "text": "The Dodgers as a franchise have won six World Series titles and 22 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards, Eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 18 Rookie of the Year Award winners, twice as many as the next closest team, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996.",
+        "remaining": {
+          "search": 1,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 6
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dodgers National League opening day 2018 March 29\"}",
+      "usage": {
+        "prompt_tokens": 3940,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3872
+      },
+      "seconds": 1.3996151670000927,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0550",
+            "score": 18.04940448113408
+          },
+          {
+            "doc_id": "D0274",
+            "score": 16.58049202817387
+          },
+          {
+            "doc_id": "D0391",
+            "score": 16.49057741106066
+          },
+          {
+            "doc_id": "D0070",
+            "score": 13.011321562817702
+          },
+          {
+            "doc_id": "D0110",
+            "score": 12.000171531689897
+          }
+        ],
+        "followups": 4,
+        "remaining": {
+          "search": 0,
+          "read_doc": 1,
+          "submit": 1,
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0070\"}",
+      "usage": {
+        "prompt_tokens": 4092,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 3995
+      },
+      "seconds": 1.2825468329999694,
+      "result": {
+        "ok": true,
+        "doc_id": "D0070",
+        "text": "Baltimore Orioles center fielder Brady Anderson is featured on the cover. \"Bottom of the 9th '99\" does not have a Major League Baseball license, but it is endorsed by the Major League Baseball Players Association. This game has the 1998 opening day rosters with over 700 players. This game has six playing modes: exhibition, season, training, trade, statistics, and scenario mode.",
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 1,
+          "rounds": 4
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"March 29, 2018\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 4235,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 4152
+      },
+      "seconds": 1.3347877080000217,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 0,
+          "read_doc": 0,
+          "submit": 0,
+          "rounds": 3
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0199",
+    "D0391",
+    "D0274",
+    "D0550",
+    "D0253",
+    "D0070"
+  ],
+  "counts": {
+    "search": 6,
+    "read_doc": 6,
+    "followups": 4,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 42684,
+    "experiment_input_tokens": 42007,
+    "completion_tokens": 222,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 17.592062209000005,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "March 29, 2018",
+  "compliant": true,
+  "identity": "874e72b9af4cd9d544bcd8910d62e3796143a989c2101488c203b8ac40f44a77",
+  "complete": true,
+  "qid": "4hop1__88342_75218_128008_87812",
+  "parent": "bb35709038e9458a823bbc4505863afe923358713cef1c87794312aa6bca0ee3",
+  "sha256": "a31d28091c8545153bae673bc891db992563096281cdb07fef558c2e4e7a3df9"
+}

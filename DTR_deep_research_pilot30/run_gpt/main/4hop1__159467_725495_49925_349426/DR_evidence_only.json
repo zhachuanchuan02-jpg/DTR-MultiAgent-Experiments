@@ -1,0 +1,221 @@
+{
+  "arm": "DR_evidence_only",
+  "turns": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Martin Luther married\"}",
+      "usage": {
+        "prompt_tokens": 15823,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1038
+      },
+      "seconds": 9.795323708000069,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0180",
+            "score": 13.252697602917328
+          },
+          {
+            "doc_id": "D0176",
+            "score": 12.848317717781068
+          },
+          {
+            "doc_id": "D0155",
+            "score": 10.504658099240103
+          },
+          {
+            "doc_id": "D0239",
+            "score": 10.437019342138242
+          },
+          {
+            "doc_id": "D0296",
+            "score": 6.168395379462701
+          }
+        ],
+        "followups": 0,
+        "remaining": {
+          "search": 5,
+          "read_doc": 6,
+          "submit": 1,
+          "rounds": 15
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0180\"}",
+      "usage": {
+        "prompt_tokens": 15958,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1153
+      },
+      "seconds": 17.70165999999972,
+      "result": {
+        "ok": true,
+        "doc_id": "D0180",
+        "text": "Katharina von Bora (; 29 January 1499 – 20 December 1552), after her wedding Katharina Luther, also referred to as \"die Lutherin\" (\"the Lutheress\"), was the wife of Martin Luther, German reformer and a seminal figure of the Protestant Reformation. Beyond what is found in the writings of Luther and some of his contemporaries, little is known about her. Despite this, Katharina is often considered one of the most important participants in the Reformation because of her role in helping to define Protestant family life and setting the tone for clergy marriages.",
+        "remaining": {
+          "search": 5,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 14
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Katharina von Bora Protestant Reformation\"}",
+      "usage": {
+        "prompt_tokens": 16132,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1363
+      },
+      "seconds": 11.995003832999828,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0180",
+            "score": 34.390281271465696
+          },
+          {
+            "doc_id": "D0444",
+            "score": 11.73369624727878
+          },
+          {
+            "doc_id": "D0497",
+            "score": 11.660072289709355
+          },
+          {
+            "doc_id": "D0455",
+            "score": 8.18823986630143
+          },
+          {
+            "doc_id": "D0239",
+            "score": 7.8578458131931415
+          }
+        ],
+        "followups": 1,
+        "remaining": {
+          "search": 4,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 13
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Luther Catholic Church indulgences reform\"}",
+      "usage": {
+        "prompt_tokens": 16271,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1484
+      },
+      "seconds": 13.794498915999611,
+      "result": {
+        "ok": true,
+        "hits": [
+          {
+            "doc_id": "D0239",
+            "score": 20.904956197383424
+          },
+          {
+            "doc_id": "D0155",
+            "score": 13.487748900494768
+          },
+          {
+            "doc_id": "D0408",
+            "score": 11.182447801283207
+          },
+          {
+            "doc_id": "D0455",
+            "score": 10.839252098031356
+          },
+          {
+            "doc_id": "D0497",
+            "score": 9.192131719198485
+          }
+        ],
+        "followups": 2,
+        "remaining": {
+          "search": 3,
+          "read_doc": 5,
+          "submit": 1,
+          "rounds": 12
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D0239\"}",
+      "usage": {
+        "prompt_tokens": 16411,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1605
+      },
+      "seconds": 21.749799582999913,
+      "result": {
+        "ok": true,
+        "doc_id": "D0239",
+        "text": "Although there had been significant earlier attempts to reform the Catholic Church before Luther -- such as those of Jan Hus, Peter Waldo, and John Wycliffe -- Martin Luther is widely acknowledged to have started the Reformation with the Ninety - five Theses. Luther began by criticising the sale of indulgences, insisting that the Pope had no authority over purgatory and that the Catholic doctrine of the merits of the saints had no foundation in the Bible. The Protestant Reformation, however, would come to incorporate doctrinal changes such as a complete reliance on Scripture as a source of proper belief (sola scriptura) and the belief that faith in Jesus, and not good works, is the only way to obtain God's pardon for sin (sola fide). The core motivation behind these changes was theological, though many other factors played a part, including the rise of nationalism, the Western Schism that eroded loyalty to the Papacy, the perceived corruption of the Roman Curia, the impact of humanism, and the new learning of the Renaissance that questioned much traditional thought.",
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 1,
+          "rounds": 11
+        }
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Katharina von Bora\",\"direction\":\"relation\"}",
+      "usage": {
+        "prompt_tokens": 16683,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0,
+        "experiment_input_tokens": 1962
+      },
+      "seconds": 21.9917036249999,
+      "result": {
+        "ok": true,
+        "submitted": true,
+        "remaining": {
+          "search": 3,
+          "read_doc": 4,
+          "submit": 0,
+          "rounds": 10
+        }
+      }
+    }
+  ],
+  "reads": [
+    "D0180",
+    "D0239"
+  ],
+  "counts": {
+    "search": 3,
+    "read_doc": 2,
+    "followups": 2,
+    "new_read": true,
+    "submit": 1
+  },
+  "usage": {
+    "prompt_tokens": 97278,
+    "experiment_input_tokens": 8605,
+    "completion_tokens": 107,
+    "reasoning_tokens": 0
+  },
+  "elapsed": 97.03236616600043,
+  "status": "submitted",
+  "violations": 0,
+  "soft_limit_hits": 0,
+  "answer": "Katharina von Bora",
+  "compliant": true,
+  "identity": "88de39b1805fc91fc31f2f473aec1a273cf29fd58107fa4f20053345da39f2a3",
+  "complete": true,
+  "qid": "4hop1__159467_725495_49925_349426",
+  "parent": "0da36c27d703b71c99146d74ea19e107ae5d1056e4d2cab47cf6e4fb4f65263b",
+  "sha256": "4109e3f32986877cff2e8b726618352c5e3054d5f719fa09401d88f489df9049"
+}
