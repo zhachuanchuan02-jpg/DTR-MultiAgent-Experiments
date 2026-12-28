@@ -1,0 +1,15 @@
+{
+  "diff": "--- a/jinja2/filters.py\n+++ b/jinja2/filters.py\n@@ -129,8 +129,15 @@\n \n \n def do_urlencode(value):\n-    \"\"\"Escape strings for use in URLs (uses UTF-8 encoding).  It accepts both\n-    dictionaries and regular strings as well as pairwise iterables.\n+    \"\"\"Quote data for use in a URL path or query string using UTF-8.\n+\n+    When given a string, the filter quotes it as a URL path. Slashes\n+    (``/``) are left unchanged and spaces are encoded as ``%20``. To\n+    quote slashes as well, use ``{{ value|urlencode|replace(\"/\", \"%2F\") }}``.\n+\n+    When given a dict or an iterable of key-value pairs, the filter\n+    builds a query string. Keys are quoted like URL paths. In values,\n+    slashes are encoded as ``%2F`` and spaces as ``+``.\n \n     .. versionadded:: 2.7\n     \"\"\"\n",
+  "runs": 3,
+  "tokens": 433,
+  "repro_verified": true,
+  "loose_pass": true,
+  "strict_pass": true,
+  "visible_output": "..................................................................       [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_verify_ladder/ladder_work/tmp5113qwtf/.scratch/report.xml -\n66 passed, 10 warnings in 0.15s\n",
+  "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+  "repro_test": "from jinja2 import Environment\nfrom jinja2.filters import do_urlencode\n\n\ndef test_urlencode_quoting_documentation():\n    env = Environment()\n    template = env.from_string('{{ value|urlencode }}')\n    assert template.render(value='a/b c') == 'a/b%20c'\n    assert template.render(value={'path': 'a/b c'}) == 'path=a%2Fb+c'\n    assert env.from_string('{{ value|urlencode|replace(\"/\", \"%2F\") }}').render(value='a/b c') == 'a%2Fb%20c'\n    doc = do_urlencode.__doc__\n    assert '/' in doc and '%2F' in doc and 'replace' in doc\n",
+  "repro_trace": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_urlencode_quoting_documentation _____________________\nrepro_test.py:12: in test_urlencode_quoting_documentation\n    assert '/' in doc and '%2F' in doc and 'replace' in doc\nE   AssertionError: assert ('/' in 'Escape strings for use in URLs (uses UTF-8 encoding).  It accepts both\\n    dictionaries and regular strings as well as pairwise iterables.\\n\\n    .. versionadded:: 2.7\\n    ')\n- generated xml file: /Users/chen/cc随手做/DTR_code_verify_ladder/ladder_work/tmp3xvl5u6t/.scratch/report.xml -\n=========================== short test summary info ============================\nFAILED repro_test.py::test_urlencode_quoting_documentation - AssertionError: ...\n1 failed in 0.05s\n",
+  "repro_nodes": {
+    "repro_test.py::test_urlencode_quoting_documentation": "passed"
+  }
+}

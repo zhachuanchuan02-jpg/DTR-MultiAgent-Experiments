@@ -1,0 +1,15 @@
+{
+  "diff": "--- a/src/click/formatting.py\n+++ b/src/click/formatting.py\n@@ -67,6 +67,7 @@\n         initial_indent=initial_indent,\n         subsequent_indent=subsequent_indent,\n         replace_whitespace=False,\n+        break_on_hyphens=False,\n     )\n     if not preserve_paragraphs:\n         return wrapper.fill(text)\n",
+  "runs": 5,
+  "tokens": 233,
+  "repro_verified": true,
+  "loose_pass": true,
+  "strict_pass": true,
+  "visible_output": "........................................................................ [ 54%]\n............................................................             [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_verify_ladder/ladder_work/tmp_6hgvm3j/.scratch/report.xml -\n132 passed in 0.12s\n",
+  "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+  "repro_test": "from click.formatting import HelpFormatter\n\n\ndef test_help_preserves_hyphenated_word():\n    formatter = HelpFormatter(width=16)\n    formatter.write_text('Use the command-line interface.')\n    assert formatter.getvalue() == 'Use the\\ncommand-line\\ninterface.\\n'\n",
+  "repro_trace": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_help_preserves_hyphenated_word ______________________\nrepro_test.py:7: in test_help_preserves_hyphenated_word\n    assert formatter.getvalue() == 'Use the\\ncommand-line\\ninterface.\\n'\nE   AssertionError: assert 'Use the comm... interface.\\n' == 'Use the\\ncom...ninterface.\\n'\nE     \nE     + Use the command-\nE     - Use the\nE     - command-line\nE     - interface.\nE     + line interface.\nE     ? +++++\n- generated xml file: /Users/chen/cc随手做/DTR_code_verify_ladder/ladder_work/tmp6glxgeis/.scratch/report.xml -\n=========================== short test summary info ============================\nFAILED repro_test.py::test_help_preserves_hyphenated_word - AssertionError: a...\n1 failed in 0.03s\n",
+  "repro_nodes": {
+    "repro_test.py::test_help_preserves_hyphenated_word": "passed"
+  }
+}

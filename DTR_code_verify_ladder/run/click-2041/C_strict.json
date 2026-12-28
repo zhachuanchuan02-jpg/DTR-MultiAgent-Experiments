@@ -1,0 +1,10 @@
+{
+  "diff": "--- a/src/click/shell_completion.py\n+++ b/src/click/shell_completion.py\n@@ -467,7 +467,7 @@\n     if not isinstance(param, Option):\n         return False\n \n-    if param.is_flag:\n+    if param.is_flag or param.count:\n         return False\n \n     last_option = None\n@@ -555,6 +555,14 @@\n         name, _, incomplete = incomplete.partition(\"=\")\n         args.append(name)\n \n+    params = ctx.command.get_params(ctx)\n+\n+    # An option waiting for a value takes priority even if the value\n+    # looks like the start of another option.\n+    for param in params:\n+        if _is_incomplete_option(args, param):\n+            return param, incomplete\n+\n     # The \"--\" marker tells Click to stop treating values as options\n     # even if they start with the option character. If it hasn't been\n     # given and the incomplete arg looks like an option, the current\n@@ -562,14 +570,6 @@\n     if \"--\" not in args and _start_of_option(incomplete):\n         return ctx.command, incomplete\n \n-    params = ctx.command.get_params(ctx)\n-\n-    # If the last complete arg is an option name with an incomplete\n-    # value, the option will provide value completions.\n-    for param in params:\n-        if _is_incomplete_option(args, param):\n-            return param, incomplete\n-\n     # It's not an option name or value. The first argument without a\n     # parsed value will provide value completions.\n     for param in params:\n",
+  "runs": 2,
+  "tokens": 377,
+  "repro_verified": false,
+  "loose_pass": true,
+  "strict_pass": false,
+  "visible_output": "........................................................................ [ 97%]\n..                                                                       [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_verify_ladder/ladder_work/tmph0lf3zzq/.scratch/report.xml -\n74 passed in 0.07s\n",
+  "source": "e4ee35ebbd289784c9eb01566aae32f8b2fad6ebdce78e6c65666015f1386d39"
+}

@@ -1,0 +1,15 @@
+{
+  "diff": "--- a/src/marshmallow/fields.py\n+++ b/src/marshmallow/fields.py\n@@ -443,11 +443,9 @@\n         schema = self.schema\n         if nested_obj is None:\n             return None\n-        if not self.__updated_fields:\n-            schema._update_fields(obj=nested_obj, many=self.many)\n-            self.__updated_fields = True\n         ret, errors = schema.dump(nested_obj, many=self.many,\n                 update_fields=not self.__updated_fields)\n+        self.__updated_fields = True\n         if isinstance(self.only, basestring):  # self.only is a field name\n             only_field = self.schema.fields[self.only]\n             key = ''.join([self.schema.prefix or '', only_field.dump_to or self.only])\n",
+  "runs": 5,
+  "tokens": 394,
+  "repro_verified": true,
+  "loose_pass": true,
+  "strict_pass": true,
+  "visible_output": "........................................................................ [ 34%]\n........................................................................ [ 69%]\n..............................................................           [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_verify_ladder/ladder_work/tmpl9s4ep0q/.scratch/report.xml -\n206 passed, 7 warnings in 0.18s\n",
+  "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+  "repro_test": "from marshmallow import Schema, fields\n\n\ndef test_nested_many_preserves_first_generator_element():\n    class ChildSchema(Schema):\n        id = fields.Integer()\n\n    class ParentSchema(Schema):\n        children = fields.Nested(ChildSchema, many=True)\n\n    children = ({'id': i} for i in range(3))\n    data, errors = ParentSchema().dump({'children': children})\n    assert not errors\n    assert data == {'children': [{'id': 0}, {'id': 1}, {'id': 2}]}\n",
+  "repro_trace": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________ test_nested_many_preserves_first_generator_element ______________\nrepro_test.py:14: in test_nested_many_preserves_first_generator_element\n    assert data == {'children': [{'id': 0}, {'id': 1}, {'id': 2}]}\nE   AssertionError: assert {'children': ...}, {'id': 2}]} == {'children': ...}, {'id': 2}]}\nE     \nE     Differing items:\nE     {'children': [{'id': 1}, {'id': 2}]} != {'children': [{'id': 0}, {'id': 1}, {'id': 2}]}\nE     Use -v to get more diff\n- generated xml file: /Users/chen/cc随手做/DTR_code_verify_ladder/ladder_work/tmpkpioe7sv/.scratch/report.xml -\n=========================== short test summary info ============================\nFAILED repro_test.py::test_nested_many_preserves_first_generator_element - As...\n1 failed, 1 warning in 0.06s\n",
+  "repro_nodes": {
+    "repro_test.py::test_nested_many_preserves_first_generator_element": "passed"
+  }
+}

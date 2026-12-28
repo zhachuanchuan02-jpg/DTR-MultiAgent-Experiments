@@ -1,0 +1,10 @@
+{
+  "diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -2510,11 +2510,10 @@\n         self.is_flag: bool = is_flag\n         self.flag_value: t.Any = flag_value\n \n-        if self.is_flag and isinstance(self.flag_value, bool) and type in [None, bool]:\n-            self.type: \"ParamType\" = BOOL\n-            self.is_bool_flag = True\n-        else:\n-            self.is_bool_flag = False\n+        if self.is_flag and type is None:\n+            self.type = convert_type(None, self.flag_value)\n+\n+        self.is_bool_flag = self.is_flag and self.type is BOOL\n \n         # Counting\n         self.count = count\n--- a/src/click/types.py\n+++ b/src/click/types.py\n@@ -1000,10 +1000,7 @@\n     if ty is float:\n         return FLOAT\n \n-    # Booleans are only okay if not guessed. For is_flag options with\n-    # flag_value, default=True indicates which flag_value is the\n-    # default.\n-    if ty is bool and not guessed_type:\n+    if ty is bool:\n         return BOOL\n \n     if guessed_type:\n",
+  "runs": 2,
+  "tokens": 390,
+  "repro_verified": false,
+  "loose_pass": true,
+  "strict_pass": false,
+  "visible_output": "............................................................             [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_verify_ladder/ladder_work/tmp548wvt4s/.scratch/report.xml -\n60 passed in 0.08s\n",
+  "source": "2034909bdbd70fe1fa7280af70497f466f1e496c640a0cfed82e0b3fa9dc81d3"
+}

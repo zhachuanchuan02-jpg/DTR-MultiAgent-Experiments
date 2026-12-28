@@ -1,0 +1,10 @@
+{
+  "diff": "--- a/src/jinja2/compiler.py\n+++ b/src/jinja2/compiler.py\n@@ -1009,8 +1009,13 @@\n         # try to figure out if we have an extended loop.  An extended loop\n         # is necessary if the loop is in recursive mode if the special loop\n         # variable is accessed in the body.\n-        extended_loop = node.recursive or \"loop\" in find_undeclared(\n-            node.iter_child_nodes(only=(\"body\",)), (\"loop\",)\n+        extended_loop = (\n+            node.recursive\n+            or \"loop\" in find_undeclared(\n+                node.iter_child_nodes(only=(\"body\",)), (\"loop\",)\n+            )\n+            or any(block.scoped for block in node.find_all(nodes.Block))\n+            or any(node.find_all(nodes.Call))\n         )\n \n         loop_ref = None\n@@ -1670,10 +1675,11 @@\n     def visit_Call(self, node, frame, forward_caller=False):\n         if self.environment.is_async:\n             self.write(\"await auto_await(\")\n+        context = self.get_context_ref() if frame.toplevel else self.derive_context(frame)\n         if self.environment.sandboxed:\n-            self.write(\"environment.call(context, \")\n+            self.write(f\"environment.call({context}, \")\n         else:\n-            self.write(\"context.call(\")\n+            self.write(f\"{context}.call(\")\n         self.visit(node.node, frame)\n         extra_kwargs = {\"caller\": \"caller\"} if forward_caller else None\n         self.signature(node, frame, extra_kwargs)\n",
+  "runs": 2,
+  "tokens": 555,
+  "repro_verified": false,
+  "loose_pass": true,
+  "strict_pass": false,
+  "visible_output": "..................................................................       [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_verify_ladder/ladder_work/tmpt5vy7opa/.scratch/report.xml -\n66 passed, 1 warning in 0.16s\n",
+  "source": "5e8a7aed83818107afbdb080cce25c451fcb86c1d54522910f4246a0ffc18332"
+}

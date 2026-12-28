@@ -1,0 +1,15 @@
+{
+  "diff": "--- a/src/jinja2/compiler.py\n+++ b/src/jinja2/compiler.py\n@@ -1670,10 +1670,11 @@\n     def visit_Call(self, node, frame, forward_caller=False):\n         if self.environment.is_async:\n             self.write(\"await auto_await(\")\n+        context = self.get_context_ref() if frame.toplevel else self.derive_context(frame)\n         if self.environment.sandboxed:\n-            self.write(\"environment.call(context, \")\n+            self.write(f\"environment.call({context}, \")\n         else:\n-            self.write(\"context.call(\")\n+            self.write(f\"{context}.call(\")\n         self.visit(node.node, frame)\n         extra_kwargs = {\"caller\": \"caller\"} if forward_caller else None\n         self.signature(node, frame, extra_kwargs)\n",
+  "runs": 5,
+  "tokens": 564,
+  "repro_verified": true,
+  "loose_pass": true,
+  "strict_pass": true,
+  "visible_output": "..................................................................       [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_verify_ladder/ladder_work/tmpq7s2ogg3/.scratch/report.xml -\n66 passed, 1 warning in 0.14s\n",
+  "source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+  "repro_test": "from jinja2 import Environment, contextfunction\n\n\ndef test_contextfunction_nested_loop_variables():\n    @contextfunction\n    def read_value(context):\n        return context.get('value', 'missing')\n\n    env = Environment()\n    env.globals['read_value'] = read_value\n    template = env.from_string(\n        \"{% set value = 'root' %}\"\n        \"{% for outer in [1, 2] %}\"\n        \"{% set value = outer %}{{ read_value() }}:\"\n        \"{% for inner in [3, 4] %}\"\n        \"{% set value = inner %}{{ read_value() }}\"\n        \"{% endfor %}:{{ read_value() }};\"\n        \"{% endfor %}{{ read_value() }}\"\n    )\n    assert template.render() == '1:34:1;2:34:2;root'\n",
+  "repro_trace": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_contextfunction_nested_loop_variables __________________\nrepro_test.py:20: in test_contextfunction_nested_loop_variables\n    assert template.render() == '1:34:1;2:34:2;root'\nE   AssertionError: assert 'root:rootroo...oot:root;root' == '1:34:1;2:34:2;root'\nE     \nE     - 1:34:1;2:34:2;root\nE     + root:rootroot:root;root:rootroot:root;root\n- generated xml file: /Users/chen/cc随手做/DTR_code_verify_ladder/ladder_work/tmpuj2fpxcb/.scratch/report.xml -\n=========================== short test summary info ============================\nFAILED repro_test.py::test_contextfunction_nested_loop_variables - AssertionE...\n1 failed in 0.05s\n",
+  "repro_nodes": {
+    "repro_test.py::test_contextfunction_nested_loop_variables": "passed"
+  }
+}

@@ -1,0 +1,533 @@
+{
+  "sha256": "1c62915014c2edf663442db56a8230fa344bfc9a08d3b6218d29aab65e0c7e06",
+  "scores": {
+    "click-3902": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      }
+    },
+    "click-3420": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      }
+    },
+    "click-3328": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      }
+    },
+    "click-2956": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      }
+    },
+    "click-2800": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      }
+    },
+    "click-1489": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      }
+    },
+    "click-2555": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      }
+    },
+    "click-2553": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      }
+    },
+    "click-2041": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      }
+    },
+    "click-1913": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      }
+    },
+    "click-1478": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      }
+    },
+    "jinja-1454": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      }
+    },
+    "jinja-1242": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      }
+    },
+    "jinja-1241": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      }
+    },
+    "jinja-1146": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      }
+    },
+    "jinja-1114": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      }
+    },
+    "jinja-1101": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      }
+    },
+    "jinja-1098": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": false
+      }
+    },
+    "marshmallow-2792": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      }
+    },
+    "marshmallow-1810": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      }
+    },
+    "marshmallow-1385": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      }
+    },
+    "marshmallow-1164": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      }
+    },
+    "jinja-1095": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      }
+    },
+    "marshmallow-1230": {
+      "senior": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_none": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_loose": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      },
+      "C_strict": {
+        "patch": true,
+        "visible": true,
+        "regression": true
+      }
+    }
+  }
+}

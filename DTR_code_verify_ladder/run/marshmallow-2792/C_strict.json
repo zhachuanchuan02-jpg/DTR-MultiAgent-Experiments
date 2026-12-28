@@ -1,0 +1,10 @@
+{
+  "diff": "--- a/src/marshmallow/schema.py\n+++ b/src/marshmallow/schema.py\n@@ -840,7 +840,11 @@\n             else:\n                 validator_func(output, partial=partial, many=many)\n         except ValidationError as err:\n-            error_store.store_error(err.messages, err.field_name, index=index)\n+            field_name = err.field_name\n+            field_obj = self.fields.get(field_name)\n+            if field_obj is not None and field_obj.data_key is not None:\n+                field_name = field_obj.data_key\n+            error_store.store_error(err.messages, field_name, index=index)\n \n     def validate(\n         self,\n",
+  "runs": 4,
+  "tokens": 208,
+  "repro_verified": false,
+  "loose_pass": true,
+  "strict_pass": false,
+  "visible_output": "........................................................................ [ 17%]\n........................................................................ [ 35%]\n........................................................................ [ 53%]\n........................................................................ [ 71%]\n........................................................................ [ 89%]\n..........................................                               [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_verify_ladder/ladder_work/tmp4pwgay1y/.scratch/report.xml -\n402 passed, 32 warnings in 0.27s\n",
+  "source": "4f8a9fc61e3c38f1f2cc77c98e4a09fdd37044828eae6d0adaf2f6041bff8eba"
+}

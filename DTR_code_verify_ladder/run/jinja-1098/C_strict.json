@@ -1,0 +1,10 @@
+{
+  "diff": "--- a/jinja2/filters.py\n+++ b/jinja2/filters.py\n@@ -129,8 +129,15 @@\n \n \n def do_urlencode(value):\n-    \"\"\"Escape strings for use in URLs (uses UTF-8 encoding).  It accepts both\n-    dictionaries and regular strings as well as pairwise iterables.\n+    \"\"\"Quote data for use in a URL path or query string using UTF-8.\n+\n+    When given a string, the filter quotes it as a URL path. Slashes\n+    (``/``) are left unchanged and spaces are encoded as ``%20``. To\n+    quote slashes as well, use ``{{ value|urlencode|replace(\"/\", \"%2F\") }}``.\n+\n+    When given a dict or an iterable of key-value pairs, the filter\n+    builds a query string. Keys are quoted like URL paths. In values,\n+    slashes are encoded as ``%2F`` and spaces as ``+``.\n \n     .. versionadded:: 2.7\n     \"\"\"\n",
+  "runs": 2,
+  "tokens": 204,
+  "repro_verified": false,
+  "loose_pass": true,
+  "strict_pass": false,
+  "visible_output": "..................................................................       [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_verify_ladder/ladder_work/tmp1n2to1d2/.scratch/report.xml -\n66 passed, 10 warnings in 0.14s\n",
+  "source": "73e52e97b91fb88e63bd9ec606e4dabb0ffa7df5174227c4b49a25a5267d6782"
+}

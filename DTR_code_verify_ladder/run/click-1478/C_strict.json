@@ -1,0 +1,10 @@
+{
+  "diff": "--- a/click/core.py\n+++ b/click/core.py\n@@ -945,8 +945,7 @@\n         for param in self.get_params(ctx):\n             rv = param.get_help_record(ctx)\n             if rv is not None:\n-                part_a, part_b = rv\n-                opts.append((part_a, part_b.replace('\\n', ' ')))\n+                opts.append(rv)\n \n         if opts:\n             with formatter.section('Options'):\n--- a/click/formatting.py\n+++ b/click/formatting.py\n@@ -198,14 +198,13 @@\n                 self.write(' ' * (first_col + self.current_indent))\n \n             text_width = max(self.width - first_col - 2, 10)\n-            lines = iter(wrap_text(second, text_width).splitlines())\n-            if lines:\n-                self.write(next(lines) + '\\n')\n-                for line in lines:\n-                    self.write('%*s%s\\n' % (\n-                        first_col + self.current_indent, '', line))\n-            else:\n-                self.write('\\n')\n+            lines = iter(wrap_text(second, text_width,\n+                                   preserve_paragraphs=True).splitlines())\n+            self.write(next(lines, '') + '\\n')\n+            for line in lines:\n+                if line:\n+                    self.write(' ' * (first_col + self.current_indent))\n+                self.write(line + '\\n')\n \n     @contextmanager\n     def section(self, name):\n",
+  "runs": 2,
+  "tokens": 221,
+  "repro_verified": false,
+  "loose_pass": true,
+  "strict_pass": false,
+  "visible_output": "...............................................                          [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_verify_ladder/ladder_work/tmp6iw90eqx/.scratch/report.xml -\n47 passed in 0.09s\n",
+  "source": "1cdd84c13bd57291646b9c31f640bc349391a2af9fcce4142286aaaeca8d9ffc"
+}

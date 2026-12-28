@@ -1,0 +1,10 @@
+{
+  "diff": "--- a/click/core.py\n+++ b/click/core.py\n@@ -945,8 +945,7 @@\n         for param in self.get_params(ctx):\n             rv = param.get_help_record(ctx)\n             if rv is not None:\n-                part_a, part_b = rv\n-                opts.append((part_a, part_b.replace('\\n', ' ')))\n+                opts.append(rv)\n \n         if opts:\n             with formatter.section('Options'):\n--- a/click/formatting.py\n+++ b/click/formatting.py\n@@ -198,10 +198,11 @@\n                 self.write(' ' * (first_col + self.current_indent))\n \n             text_width = max(self.width - first_col - 2, 10)\n-            lines = iter(wrap_text(second, text_width).splitlines())\n+            lines = wrap_text(second, text_width,\n+                              preserve_paragraphs=True).splitlines()\n             if lines:\n-                self.write(next(lines) + '\\n')\n-                for line in lines:\n+                self.write(lines[0] + '\\n')\n+                for line in lines[1:]:\n                     self.write('%*s%s\\n' % (\n                         first_col + self.current_indent, '', line))\n             else:\n",
+  "runs": 2,
+  "tokens": 318,
+  "repro_verified": false,
+  "loose_pass": true,
+  "strict_pass": false,
+  "visible_output": "...............................................                          [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_verify_ladder/ladder_work/tmppyk5et2w/.scratch/report.xml -\n47 passed in 0.08s\n",
+  "source": "1cdd84c13bd57291646b9c31f640bc349391a2af9fcce4142286aaaeca8d9ffc"
+}

@@ -1,0 +1,10 @@
+{
+  "diff": "--- a/src/marshmallow/base.py\n+++ b/src/marshmallow/base.py\n@@ -15,6 +15,7 @@\n \n     parent = None\n     name = None\n+    root = None\n \n     def serialize(self, attr, obj, accessor=None):\n         raise NotImplementedError\n--- a/src/marshmallow/fields.py\n+++ b/src/marshmallow/fields.py\n@@ -356,6 +356,9 @@\n         \"\"\"\n         self.parent = self.parent or schema\n         self.name = self.name or field_name\n+        self.root = self.root or (\n+            schema.root if isinstance(schema, FieldABC) else schema\n+        )\n \n     def _serialize(self, value: typing.Any, attr: str, obj: typing.Any, **kwargs):\n         \"\"\"Serializes ``value`` to a basic Python datatype. Noop by default.\n@@ -407,17 +410,6 @@\n     def context(self):\n         \"\"\"The context dictionary for the parent :class:`Schema`.\"\"\"\n         return self.parent.context\n-\n-    @property\n-    def root(self):\n-        \"\"\"Reference to the `Schema` that this field belongs to even if it is buried in a\n-        container field (e.g. `List`).\n-        Return `None` for unbound fields.\n-        \"\"\"\n-        ret = self\n-        while hasattr(ret, \"parent\"):\n-            ret = ret.parent\n-        return ret if isinstance(ret, SchemaABC) else None\n \n \n class Raw(Field):\n",
+  "runs": 2,
+  "tokens": 247,
+  "repro_verified": false,
+  "loose_pass": true,
+  "strict_pass": false,
+  "visible_output": "........................................................................ [ 18%]\n........................................................................ [ 36%]\n........................................................................ [ 54%]\n........................................................................ [ 73%]\n........................................................................ [ 91%]\n.................................                                        [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_verify_ladder/ladder_work/tmp8rbt_w28/.scratch/report.xml -\n393 passed, 1 warning in 0.28s\n",
+  "source": "4dbae6c81c0aa89cfce491a491309a89fcd27ad729cd36a56890c64647f391f3"
+}

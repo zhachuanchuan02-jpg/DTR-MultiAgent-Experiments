@@ -1,0 +1,957 @@
+[
+  {
+    "id": "click-3902",
+    "repo": "pallets/click",
+    "pr": 3902,
+    "base_commit": "8abb77a8432e03ed14a95f972b44f905279415a7",
+    "commit": "a46a95c733d0ed72f63cd2915f2bc4a09a7179f9",
+    "files": [
+      "src/click/_textwrap.py",
+      "src/click/formatting.py"
+    ],
+    "visible": [
+      "tests/test_abort_interrupt.py",
+      "tests/test_basic.py",
+      "tests/test_chain.py"
+    ],
+    "regression": [
+      "tests/test_compat.py",
+      "tests/test_formatting.py"
+    ],
+    "title": "Help pages no longer break a line within a hyphenated word (#3902)",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.3732
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2359
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.2226
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.3231
+      }
+    },
+    "old_passed": 132
+  },
+  {
+    "id": "click-3420",
+    "repo": "pallets/click",
+    "pr": 3420,
+    "base_commit": "d959898db264aaf07e70ad4eafa254286f9a5185",
+    "commit": "7c99ebe23b931f27562d926814423cce85fd9766",
+    "files": [
+      "src/click/_textwrap.py",
+      "src/click/formatting.py"
+    ],
+    "visible": [
+      "tests/test_basic.py",
+      "tests/test_chain.py",
+      "tests/test_command_decorators.py"
+    ],
+    "regression": [
+      "tests/test_formatting.py"
+    ],
+    "title": "Make `TextWrapper` ANSI-aware (#3420)",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.3005
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2199
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.2001
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.3042
+      }
+    },
+    "old_passed": 112
+  },
+  {
+    "id": "click-3328",
+    "repo": "pallets/click",
+    "pr": 3328,
+    "base_commit": "8c95c73bd5ef89eac638f85f1904a104ba4b1a32",
+    "commit": "76552ff1e8c85837f911fc34037e702ae4327eda",
+    "files": [
+      "src/click/core.py",
+      "src/click/termui.py"
+    ],
+    "visible": [
+      "tests/test_basic.py",
+      "tests/test_chain.py",
+      "tests/test_command_decorators.py"
+    ],
+    "regression": [
+      "tests/test_options.py",
+      "tests/test_termui.py"
+    ],
+    "title": "Show default string in prompt (#3328)",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.2972
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.3697
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.2924
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.3018
+      }
+    },
+    "old_passed": 112
+  },
+  {
+    "id": "click-2956",
+    "repo": "pallets/click",
+    "pr": 2956,
+    "base_commit": "5c1239b0116b66492cdd0848144ab3c78a04495a",
+    "commit": "565f36d5bc4a15d304337b749e113fb4477b1843",
+    "files": [
+      "src/click/core.py",
+      "src/click/types.py"
+    ],
+    "visible": [
+      "tests/test_chain.py",
+      "tests/test_command_decorators.py",
+      "tests/test_commands.py"
+    ],
+    "regression": [
+      "tests/test_arguments.py",
+      "tests/test_basic.py",
+      "tests/test_imports.py",
+      "tests/test_options.py"
+    ],
+    "title": "Fix reconciliation of envvar with `default`, `flag_value` and `type` parameters for flag options (#2956)",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.2759
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.8024
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.34
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.275
+      }
+    },
+    "old_passed": 87
+  },
+  {
+    "id": "click-2800",
+    "repo": "pallets/click",
+    "pr": 2800,
+    "base_commit": "d8763b93021c416549b5f8b4b5497234619410db",
+    "commit": "0ef55fda47bb3d0dece21197d81d8d72a4250e73",
+    "files": [
+      "src/click/core.py",
+      "src/click/shell_completion.py"
+    ],
+    "visible": [
+      "tests/test_basic.py",
+      "tests/test_chain.py",
+      "tests/test_command_decorators.py"
+    ],
+    "regression": [
+      "tests/test_shell_completion.py"
+    ],
+    "title": "Close contexts created during shell completion #2644. (#2800)",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.2919
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2303
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.2201
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.2849
+      }
+    },
+    "old_passed": 80
+  },
+  {
+    "id": "click-1489",
+    "repo": "pallets/click",
+    "pr": 1489,
+    "base_commit": "4271fe283dc9365563aebb369ada8d20eee015a8",
+    "commit": "d8763b93021c416549b5f8b4b5497234619410db",
+    "files": [
+      "src/click/core.py",
+      "src/click/exceptions.py"
+    ],
+    "visible": [
+      "tests/test_basic.py",
+      "tests/test_chain.py",
+      "tests/test_command_decorators.py"
+    ],
+    "regression": [
+      "tests/test_commands.py"
+    ],
+    "title": "Help shown via no_args_is_help results in exit code 2, was 0 (#1489)",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.2843
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2121
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.197
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.2841
+      }
+    },
+    "old_passed": 80
+  },
+  {
+    "id": "click-2555",
+    "repo": "pallets/click",
+    "pr": 2555,
+    "base_commit": "9a536eebd958558c2cd24c17fb66fac112f1ac91",
+    "commit": "549947111c4af2191dd4b245e1de2c25d20c36d6",
+    "files": [
+      "src/click/_compat.py",
+      "src/click/_termui_impl.py",
+      "src/click/utils.py"
+    ],
+    "visible": [
+      "tests/test_basic.py",
+      "tests/test_chain.py",
+      "tests/test_command_decorators.py"
+    ],
+    "regression": [
+      "tests/test_utils.py"
+    ],
+    "title": "echo doesn't fail with no streams (#2555)",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.2909
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2251
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.2087
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.2869
+      }
+    },
+    "old_passed": 75
+  },
+  {
+    "id": "click-2553",
+    "repo": "pallets/click",
+    "pr": 2553,
+    "base_commit": "0c8f301d2a28b67451eef872e327ef67e3993ec6",
+    "commit": "af1e8d44d64181484a60dd63044da706bcc13439",
+    "files": [
+      "src/click/_compat.py",
+      "src/click/exceptions.py",
+      "src/click/types.py",
+      "src/click/utils.py"
+    ],
+    "visible": [
+      "tests/test_basic.py",
+      "tests/test_chain.py",
+      "tests/test_command_decorators.py"
+    ],
+    "regression": [
+      "tests/test_types.py",
+      "tests/test_utils.py"
+    ],
+    "title": "`format_filename` replaces invalid bytes (#2553)",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.2855
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2613
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.224
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.2875
+      }
+    },
+    "old_passed": 75
+  },
+  {
+    "id": "click-2041",
+    "repo": "pallets/click",
+    "pr": 2041,
+    "base_commit": "d251cb0abc9b0dbda2402d4d831c18718cfb51bf",
+    "commit": "ef11be6e49e19a055fe7e5a89f0f1f4062c68dba",
+    "files": [
+      "src/click/core.py",
+      "src/click/shell_completion.py"
+    ],
+    "visible": [
+      "tests/test_basic.py",
+      "tests/test_chain.py",
+      "tests/test_command_decorators.py"
+    ],
+    "regression": [
+      "tests/test_commands.py",
+      "tests/test_context.py",
+      "tests/test_parser.py",
+      "tests/test_shell_completion.py"
+    ],
+    "title": "Make shell completion prioritize option values over new options",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.2872
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2603
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.2399
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.2831
+      }
+    },
+    "old_passed": 74
+  },
+  {
+    "id": "click-1913",
+    "repo": "pallets/click",
+    "pr": 1913,
+    "base_commit": "b131f71de8bba96e367da7c7e9b5fbf721670e28",
+    "commit": "ba9bb3c4c4a9f28b8efd405e17a41480c2bc51fd",
+    "files": [
+      "src/click/core.py",
+      "src/click/types.py"
+    ],
+    "visible": [
+      "tests/test_basic.py",
+      "tests/test_chain.py",
+      "tests/test_commands.py"
+    ],
+    "regression": [
+      "tests/test_options.py"
+    ],
+    "title": "detect type from flag_value",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.2891
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.233
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.2193
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.2877
+      }
+    },
+    "old_passed": 60
+  },
+  {
+    "id": "click-1478",
+    "repo": "pallets/click",
+    "pr": 1478,
+    "base_commit": "70c449386b91261f4c5fa43b87f0a84692535525",
+    "commit": "3307fc051bba33048755f9591061f46cb5af2f26",
+    "files": [
+      "click/core.py",
+      "click/formatting.py"
+    ],
+    "visible": [
+      "tests/test_bashcomplete.py",
+      "tests/test_basic.py",
+      "tests/test_chain.py"
+    ],
+    "regression": [
+      "tests/test_options.py"
+    ],
+    "title": "fix newline wrapping in option help",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.2799
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.217
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.2078
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.284
+      }
+    },
+    "old_passed": 47
+  },
+  {
+    "id": "jinja-1454",
+    "repo": "pallets/jinja",
+    "pr": 1454,
+    "base_commit": "02071b3e5933560f070e3a898f8aa82622d2001e",
+    "commit": "189132094135d4c84414404c3b388500d35dc49e",
+    "files": [
+      "src/jinja2/compiler.py",
+      "src/jinja2/idtracking.py"
+    ],
+    "visible": [
+      "tests/test_bytecode_cache.py",
+      "tests/test_core_tags.py",
+      "tests/test_features.py"
+    ],
+    "regression": [
+      "tests/test_compile.py"
+    ],
+    "title": "make compile_templates deterministic",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.3414
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2573
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.2185
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.3448
+      }
+    },
+    "old_passed": 66
+  },
+  {
+    "id": "jinja-1242",
+    "repo": "pallets/jinja",
+    "pr": 1242,
+    "base_commit": "94ccd028ef1f3cd9eaec862d6a1d646d02a242bc",
+    "commit": "f71f5ebab2e76c5ee6f5f705a2703f3891e762bc",
+    "files": [
+      "src/jinja2/compiler.py",
+      "src/jinja2/runtime.py"
+    ],
+    "visible": [
+      "tests/test_bytecode_cache.py",
+      "tests/test_core_tags.py",
+      "tests/test_features.py"
+    ],
+    "regression": [
+      "tests/test_regression.py"
+    ],
+    "title": "fix bugs with contextfunction and nested loop variables",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.3308
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2557
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.2302
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.3236
+      }
+    },
+    "old_passed": 66
+  },
+  {
+    "id": "jinja-1241",
+    "repo": "pallets/jinja",
+    "pr": 1241,
+    "base_commit": "5eea6e49e09971f844f7a3b6812c7be167ee04c9",
+    "commit": "9b718ed3d26fc2f80ab58f3249b517a65db9cc7b",
+    "files": [
+      "src/jinja2/asyncsupport.py",
+      "src/jinja2/compiler.py",
+      "src/jinja2/environment.py",
+      "src/jinja2/runtime.py"
+    ],
+    "visible": [
+      "tests/test_bytecode_cache.py",
+      "tests/test_core_tags.py",
+      "tests/test_features.py"
+    ],
+    "regression": [
+      "tests/test_imports.py"
+    ],
+    "title": "Fix bug with imported macros and template globals",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.3431
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2239
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.2085
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.3347
+      }
+    },
+    "old_passed": 66
+  },
+  {
+    "id": "jinja-1146",
+    "repo": "pallets/jinja",
+    "pr": 1146,
+    "base_commit": "3d5bfc6109bcc682f5266b118180e8b5fb775ae9",
+    "commit": "9fe06d886672a303d98ad7d6d23ba8bbe3c0b0b5",
+    "files": [
+      "src/jinja2/asyncfilters.py",
+      "src/jinja2/compiler.py",
+      "src/jinja2/environment.py",
+      "src/jinja2/nodes.py",
+      "src/jinja2/runtime.py"
+    ],
+    "visible": [
+      "tests/test_bytecode_cache.py",
+      "tests/test_core_tags.py",
+      "tests/test_features.py"
+    ],
+    "regression": [
+      "tests/test_runtime.py"
+    ],
+    "title": "Use stricter getattr() checks for decorator functions",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.3435
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2166
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.209
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.3441
+      }
+    },
+    "old_passed": 66
+  },
+  {
+    "id": "jinja-1114",
+    "repo": "pallets/jinja",
+    "pr": 1114,
+    "base_commit": "9176fbd8183ac491bfa9a69eb6d42b485c2749c6",
+    "commit": "f81c74437e555d43529fd7746307d0dfd577f6c5",
+    "files": [
+      "jinja2/environment.py",
+      "jinja2/exceptions.py",
+      "jinja2/runtime.py"
+    ],
+    "visible": [
+      "tests/test_bytecode_cache.py",
+      "tests/test_core_tags.py",
+      "tests/test_features.py"
+    ],
+    "regression": [
+      "tests/test_api.py"
+    ],
+    "title": "handle Undefined in get/select_template",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.3173
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2397
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.2223
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.3204
+      }
+    },
+    "old_passed": 66
+  },
+  {
+    "id": "jinja-1101",
+    "repo": "pallets/jinja",
+    "pr": 1101,
+    "base_commit": "d8820b95d60ecc6a7b3c9e0fc178573e62e2f012",
+    "commit": "540b260198285f0ed41fbe80c0b1b6f13be579c1",
+    "files": [
+      "jinja2/asyncsupport.py",
+      "jinja2/compiler.py",
+      "jinja2/runtime.py"
+    ],
+    "visible": [
+      "tests/test_bytecode_cache.py",
+      "tests/test_core_tags.py",
+      "tests/test_features.py"
+    ],
+    "regression": [
+      "tests/test_async.py",
+      "tests/test_runtime.py"
+    ],
+    "title": "don't prefetch next item in loop context",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.3269
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2839
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.2324
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.3178
+      }
+    },
+    "old_passed": 66
+  },
+  {
+    "id": "jinja-1098",
+    "repo": "pallets/jinja",
+    "pr": 1098,
+    "base_commit": "77aa538b6803a9c66509ba11d9e5099c70b4cb96",
+    "commit": "d8820b95d60ecc6a7b3c9e0fc178573e62e2f012",
+    "files": [
+      "jinja2/filters.py",
+      "jinja2/utils.py"
+    ],
+    "visible": [
+      "tests/test_bytecode_cache.py",
+      "tests/test_core_tags.py",
+      "tests/test_features.py"
+    ],
+    "regression": [
+      "tests/test_filters.py"
+    ],
+    "title": "clarify quoting behavior of urlencode filter",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.3165
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2478
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.229
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.315
+      }
+    },
+    "old_passed": 66
+  },
+  {
+    "id": "marshmallow-2792",
+    "repo": "marshmallow-code/marshmallow",
+    "pr": 2792,
+    "base_commit": "a578ed23092bd558acfbd9cd09a164108689326d",
+    "commit": "9f751e1cef943e2ca1a77f93d3483b4a171d4303",
+    "files": [
+      "src/marshmallow/decorators.py",
+      "src/marshmallow/schema.py",
+      "src/marshmallow/types.py"
+    ],
+    "visible": [
+      "tests/test_deserialization.py",
+      "tests/test_error_store.py",
+      "tests/test_exceptions.py"
+    ],
+    "regression": [
+      "tests/test_decorators.py"
+    ],
+    "title": "Fix handling data_key in ValidationErrors raised in schema validators (#2792)",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.4317
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2387
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.223
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.4189
+      }
+    },
+    "old_passed": 402
+  },
+  {
+    "id": "marshmallow-1810",
+    "repo": "marshmallow-code/marshmallow",
+    "pr": 1810,
+    "base_commit": "23d0551569d748460c504af85996451edd685371",
+    "commit": "dbfc7476e06aa191b359676a6e4a6e920bd6e826",
+    "files": [
+      "src/marshmallow/base.py",
+      "src/marshmallow/fields.py"
+    ],
+    "visible": [
+      "tests/test_decorators.py",
+      "tests/test_deserialization.py",
+      "tests/test_error_store.py"
+    ],
+    "regression": [
+      "tests/test_fields.py"
+    ],
+    "title": "Bind the root schema to the field to avoid the parent attribute being overwritten (#1810)",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.4362
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2476
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.2283
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.4303
+      }
+    },
+    "old_passed": 393
+  },
+  {
+    "id": "marshmallow-1385",
+    "repo": "marshmallow-code/marshmallow",
+    "pr": 1385,
+    "base_commit": "8b3a32614fd4a74e93e9a63a042e74c1fea34466",
+    "commit": "d104a5c3a07d97c4f7579be90048faf234bfed4c",
+    "files": [
+      "src/marshmallow/fields.py",
+      "src/marshmallow/schema.py"
+    ],
+    "visible": [
+      "tests/test_decorators.py",
+      "tests/test_deserialization.py",
+      "tests/test_error_store.py"
+    ],
+    "regression": [
+      "tests/test_fields.py"
+    ],
+    "title": "Fix propagating `only` and `exclude` to nested field instances (#1385)",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.4081
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2531
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.2273
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.4011
+      }
+    },
+    "old_passed": 318
+  },
+  {
+    "id": "marshmallow-1164",
+    "repo": "marshmallow-code/marshmallow",
+    "pr": 1164,
+    "base_commit": "efe2ce4e45b56c7197e0ae21798642db64d7cee3",
+    "commit": "97db0e10ebf4242cb3fa545967fb5af64402f899",
+    "files": [
+      "src/marshmallow/fields.py",
+      "src/marshmallow/schema.py"
+    ],
+    "visible": [
+      "tests/test_decorators.py",
+      "tests/test_deserialization.py",
+      "tests/test_exceptions.py"
+    ],
+    "regression": [
+      "tests/test_serialization.py"
+    ],
+    "title": "Fix a Nested(many=True).dump swallowing a first element from a generator",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.3493
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2634
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.2444
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.336
+      }
+    },
+    "old_passed": 206
+  },
+  {
+    "id": "jinja-1095",
+    "repo": "pallets/jinja",
+    "pr": 1095,
+    "base_commit": "4c95c5f5f008ea057b2b59cdb1eadb813a5f70b2",
+    "commit": "848809089cae513f66678802e5f12ef8b0693523",
+    "files": [
+      "jinja2/environment.py",
+      "jinja2/nativetypes.py"
+    ],
+    "visible": [
+      "tests/test_bytecode_cache.py",
+      "tests/test_core_tags.py",
+      "tests/test_features.py"
+    ],
+    "regression": [
+      "tests/test_nativetypes.py"
+    ],
+    "title": "creating a NativeTemplate creates a NativeEnvironment",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.3272
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2206
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.204
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.3183
+      }
+    },
+    "old_passed": 66
+  },
+  {
+    "id": "marshmallow-1230",
+    "repo": "marshmallow-code/marshmallow",
+    "pr": 1230,
+    "base_commit": "a5597e21683c129f1f93865aae38b15c07772102",
+    "commit": "0d718a2f30be072963d31d3a475687817a079dae",
+    "files": [
+      "src/marshmallow/fields.py",
+      "src/marshmallow/schema.py"
+    ],
+    "visible": [
+      "tests/test_decorators.py"
+    ],
+    "regression": [
+      "tests/test_fields.py"
+    ],
+    "title": "Fix propagation of \"partial\" to Nested containers",
+    "runs": {
+      "old": {
+        "rc": 0,
+        "s": 0.2512
+      },
+      "base": {
+        "rc": 1,
+        "s": 0.2863
+      },
+      "gold": {
+        "rc": 0,
+        "s": 0.2283
+      },
+      "fixed_old": {
+        "rc": 0,
+        "s": 0.2486
+      }
+    },
+    "old_passed": 38
+  }
+]

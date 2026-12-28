@@ -1,0 +1,10 @@
+{
+  "diff": "--- a/src/jinja2/compiler.py\n+++ b/src/jinja2/compiler.py\n@@ -556,7 +556,7 @@\n             visitor.tests,\n             \"tests\",\n         ):\n-            for name in names:\n+            for name in sorted(names):\n                 if name not in id_map:\n                     id_map[name] = self.temporary_identifier()\n \n@@ -781,7 +781,7 @@\n         \"\"\"Pops the topmost level for assignment tracking and updates the\n         context variables if necessary.\n         \"\"\"\n-        vars = self._assign_stack.pop()\n+        vars = sorted(self._assign_stack.pop())\n         if (\n             not frame.block_frame\n             and not frame.loop_frame\n--- a/src/jinja2/idtracking.py\n+++ b/src/jinja2/idtracking.py\n@@ -120,7 +120,7 @@\n     def branch_update(self, branch_symbols: t.Sequence[\"Symbols\"]) -> None:\n         stores: t.Dict[str, int] = {}\n         for branch in branch_symbols:\n-            for target in branch.stores:\n+            for target in sorted(branch.stores):\n                 if target in self.stores:\n                     continue\n                 stores[target] = stores.get(target, 0) + 1\n@@ -149,7 +149,7 @@\n         node: t.Optional[\"Symbols\"] = self\n \n         while node is not None:\n-            for name in node.stores:\n+            for name in sorted(node.stores):\n                 if name not in rv:\n                     rv[name] = self.find_ref(name)  # type: ignore\n \n",
+  "runs": 2,
+  "tokens": 322,
+  "repro_verified": false,
+  "loose_pass": true,
+  "strict_pass": false,
+  "visible_output": "..................................................................       [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_verify_ladder/ladder_work/tmpfrctqii1/.scratch/report.xml -\n66 passed in 0.15s\n",
+  "source": "a0002dbe5a0b0cf3cd8209a9e91628452735bb52b54f3a82e1b51145b2144423"
+}

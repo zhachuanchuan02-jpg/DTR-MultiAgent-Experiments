@@ -1,0 +1,10 @@
+{
+  "diff": "--- a/src/marshmallow/fields.py\n+++ b/src/marshmallow/fields.py\n@@ -443,11 +443,9 @@\n         schema = self.schema\n         if nested_obj is None:\n             return None\n-        if not self.__updated_fields:\n-            schema._update_fields(obj=nested_obj, many=self.many)\n-            self.__updated_fields = True\n         ret, errors = schema.dump(nested_obj, many=self.many,\n                 update_fields=not self.__updated_fields)\n+        self.__updated_fields = True\n         if isinstance(self.only, basestring):  # self.only is a field name\n             only_field = self.schema.fields[self.only]\n             key = ''.join([self.schema.prefix or '', only_field.dump_to or self.only])\n",
+  "runs": 2,
+  "tokens": 252,
+  "repro_verified": false,
+  "loose_pass": true,
+  "strict_pass": false,
+  "visible_output": "........................................................................ [ 34%]\n........................................................................ [ 69%]\n..............................................................           [100%]\n- generated xml file: /Users/chen/cc随手做/DTR_code_verify_ladder/ladder_work/tmps1572794/.scratch/report.xml -\n206 passed, 7 warnings in 0.20s\n",
+  "source": "6bca763245cbd6a7d72d551d76e162ba7c10600d39e11e488bb0b6ecffef341a"
+}
