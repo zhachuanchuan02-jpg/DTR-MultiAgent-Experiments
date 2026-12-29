@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DTR 实验报告：数学、写代码与查资料的交接对照</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --card: #ffffff;
+    --ink: #182230;
+    --muted: #5c6b7e;
+    --line: #e4e9f1;
+    --blue: #2563eb;
+    --amber: #d97706;
+    --green: #0f766e;
+    --green-bg: #ecfdf5;
+    --red: #b91c1c;
+    --red-bg: #fef2f2;
+    --slate: #64748b;
+    --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.62;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 64px; }
+  header {
+    background: linear-gradient(135deg, #0f172a 0%, #0f766e 58%, #0d9488 100%);
+    color: #fff;
+    padding: 34px 36px;
+    border-radius: 18px;
+    box-shadow: 0 12px 32px rgba(15, 118, 110, 0.18);
+    margin-bottom: 22px;
+  }
+  .eyebrow {
+    display: inline-block; font-size: 12px; font-weight: 650; letter-spacing: .04em;
+    padding: 4px 11px; border-radius: 999px; background: rgba(255,255,255,0.18); margin-bottom: 12px;
+  }
+  header h1 { margin: 0 0 10px; font-size: 28px; font-weight: 750; letter-spacing: -0.01em; }
+  header p { margin: 0; opacity: 0.94; font-size: 15.5px; max-width: 880px; }
+  .oneliner {
+    background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.24);
+    border-radius: 12px; padding: 13px 16px; margin-top: 16px; font-size: 14.5px;
+  }
+  .grid-4 {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 22px;
+  }
+  .grid-3 {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px;
+  }
+  @media (max-width: 960px) { .grid-4 { grid-template-columns: repeat(2, 1fr); } .grid-3 { grid-template-columns: 1fr; } }
+  @media (max-width: 560px) { .grid-4 { grid-template-columns: 1fr; } }
+  .kpi {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 18px 20px; box-shadow: var(--shadow);
+  }
+  .kpi .label { font-size: 12.5px; color: var(--muted); font-weight: 600; margin-bottom: 6px; }
+  .kpi .val { font-size: 24px; font-weight: 750; letter-spacing: -0.02em; margin-bottom: 4px; }
+  .kpi .sub { font-size: 12.5px; color: var(--muted); }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 650; }
+  .b-green { background: var(--green-bg); color: var(--green); }
+  .b-red { background: var(--red-bg); color: var(--red); }
+  .b-blue { background: #dbeafe; color: #1d4ed8; }
+  .b-amber { background: #fef3c7; color: #b45309; }
+  .b-slate { background: #f1f5f9; color: #475569; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 22px 24px; box-shadow: var(--shadow); margin-bottom: 20px;
+  }
+  .card-head {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 12px; margin-bottom: 14px;
+  }
+  .card h2 { margin: 0; font-size: 18.5px; font-weight: 720; }
+  .card .desc { margin: 4px 0 0; font-size: 13.5px; color: var(--muted); }
+  .tabs { display: inline-flex; background: #f1f5f9; padding: 4px; border-radius: 10px; gap: 4px; }
+  .tabs button {
+    border: 0; background: transparent; color: var(--muted); font-size: 13px; font-weight: 650;
+    padding: 6px 14px; border-radius: 7px; cursor: pointer; transition: all .15s;
+  }
+  .tabs button.active { background: #fff; color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  svg { display: block; width: 100%; height: auto; }
+  .tooltip {
+    position: fixed; pointer-events: none; z-index: 99;
+    background: #0f172a; color: #f8fafc; font-size: 12.5px; line-height: 1.5;
+    padding: 10px 12px; border-radius: 10px; box-shadow: 0 8px 24px rgba(15,23,42,.28);
+    display: none; min-width: 220px;
+  }
+  .table-scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th, td { padding: 9px 11px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; font-weight: 600; }
+  th { font-size: 12px; color: var(--muted); font-weight: 650; background: #f8fafc; }
+  tr:last-child td { border-bottom: 0; }
+  tr.win td { background: #ecfdf5; }
+  tr.old td { background: #f8fafc; color: #475569; }
+  .story-table { width: 100%; table-layout: fixed; min-width: 760px; }
+  .story-table th, .story-table td {
+    white-space: normal;
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.55;
+    padding: 11px 12px;
+    word-break: break-word;
+  }
+  .story-table th:first-child, .story-table td:first-child { font-weight: 600; }
+  .story-table col.c1 { width: 15%; }
+  .story-table col.c2 { width: 15%; }
+  .story-table col.c3 { width: 18%; }
+  .story-table col.c4 { width: 17%; }
+  .story-table col.c5 { width: 35%; }
+  .story-table tr.act-row td {
+    background: #eef2f7;
+    color: #0f172a;
+    font-weight: 700;
+    font-size: 12.5px;
+    padding: 7px 12px;
+    border-top: 2px solid #cbd5e1;
+    border-bottom: 1px solid #cbd5e1;
+    letter-spacing: .01em;
+  }
+  .story-table tr.act-row.act-win td {
+    background: #d1fae5;
+    color: #065f46;
+    border-top-color: #6ee7b7;
+    border-bottom-color: #6ee7b7;
+  }
+  .pos { color: var(--green); font-weight: 700; }
+  .neg { color: var(--red); font-weight: 650; }
+  .code-tag {
+    display: inline-block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 11px; background: #f1f5f9; color: #475569; padding: 1px 5px; border-radius: 4px; margin-left: 5px; font-weight: 500;
+  }
+  .split-box {
+    display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 10px; align-items: center;
+    margin: 14px 0 8px;
+  }
+  @media (max-width: 820px) { .split-box { grid-template-columns: 1fr; } .plus { text-align: center; } }
+  .split-item {
+    border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; background: #fafcff; text-align: center;
+  }
+  .split-item .big { font-size: 26px; font-weight: 800; margin: 4px 0; }
+  .split-item .ttl { font-size: 13px; color: var(--muted); font-weight: 600; }
+  .split-item .dtl { font-size: 12.5px; color: #475569; margin-top: 4px; }
+  .plus { font-size: 24px; font-weight: 700; color: var(--muted); }
+  .insight {
+    border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; background: #fafcff;
+  }
+  .insight h3 { margin: 0 0 8px; font-size: 15px; }
+  .insight p { margin: 0; font-size: 13.5px; color: #334155; }
+  .matrix-grid {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 16px;
+  }
+  @media (max-width: 960px) { .matrix-grid { grid-template-columns: 1fr; } }
+  .matrix-card {
+    border: 1px solid var(--line); border-radius: 12px; padding: 13px 14px; background: #fff;
+  }
+  .matrix-card h3 {
+    margin: 0 0 8px; font-size: 13.5px; font-weight: 700; color: var(--ink);
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  }
+  .m-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 12.5px; }
+  .m-table th, .m-table td {
+    white-space: normal; text-align: center; vertical-align: middle;
+    padding: 8px 6px; border: 1px solid var(--line); line-height: 1.4;
+  }
+  .m-table th { background: #f8fafc; color: var(--muted); font-weight: 650; font-size: 11.5px; }
+  .m-table th:first-child, .m-table td:first-child { text-align: center; font-weight: 650; width: 28%; background: #f8fafc; color: #334155; }
+  .m-table td.m-best { background: #ecfdf5; color: #065f46; font-weight: 700; }
+  .m-table td.m-worst { background: #fef2f2; color: #991b1b; font-weight: 700; }
+  .m-table .m-score { font-size: 15px; font-weight: 800; display: block; }
+  .m-table .m-sub { font-size: 11px; opacity: 0.85; font-weight: 500; display: block; }
+  .m-foot { font-size: 11.5px; color: var(--muted); margin-top: 7px; line-height: 1.5; }
+  .takeaway-box {
+    margin-top: 14px; background: #f0fdfa; border: 1px solid #99f6e4;
+    border-radius: 10px; padding: 12px 15px; font-size: 13px; color: #134e4a; line-height: 1.7;
+  }
+  .type-h3 {
+    margin: 16px 0 8px; font-size: 15px; font-weight: 700; color: var(--ink);
+  }
+  .type-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .type-table th, .type-table td {
+    white-space: normal; text-align: center; vertical-align: middle;
+    line-height: 1.5; padding: 9px 10px; border-bottom: 1px solid var(--line);
+  }
+  .type-table th:first-child, .type-table td:first-child { text-align: left; font-weight: 600; }
+  .type-table th:last-child, .type-table td:last-child { text-align: left; }
+  .type-table tr.win td { background: #ecfdf5; }
+  .sub-note { font-size: 12.5px; color: var(--muted); margin-top: 10px; }
+  footer {
+    margin-top: 26px; font-size: 12px; color: var(--muted);
+    background: #eef2f7; padding: 14px 18px; border-radius: 12px; line-height: 1.65;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">DTR 实验报告 · v3 至 v8、写代码与查资料</div>
+    <h1>多智能体交接实验：留谁、传什么，取决于有没有客观裁判</h1>
+    <p>早期的 v3 到 v5 一直在调“换掉几个人”，在三个模型上都没有跑赢不换人。后续的数学、写代码和查资料实验显示，真正影响结果的是交接内容和验证器是否独立。</p>
+    <div class="oneliner">
+      <strong>核心结果：</strong>在 200 道 Lean 4 数学题（DeepSeek 关思考 100 题 + Astra 6.3 low 100 题）的完整 2×2 实验里，只发猜想为 43/200（21.5%），啥都不发为 48/200（24.0%），只发电脑验过的硬结论为 55/200（27.5%），相对全空白 41/200（20.5%）多赢 14 题（+7.0%，p = 0.024）。写代码（24 题）里把老手自写测试和补丁一起交接，23/24 份补丁照搬、救回 0/7。查资料 v2（100 题）里不换人有 87.5% 死守错误答案，只看原文把纠错率提到最高（7/48），但因缺少客观裁判误改对题 4 道，总分没有拉开显著差距。
+    </div>
+  </header>
+
+  <!-- 顶部 4 张核心数据卡 -->
+  <section class="grid-4">
+    <div class="kpi">
+      <div class="label">v3–v5：固定换一半人</div>
+      <div class="val" style="color:var(--red);">3 家均未赢</div>
+      <div class="sub">step-5 (p=0.93) · Astra (p=0.77) · DS (p=0.87) 均未跑赢不换人</div>
+    </div>
+    <div class="kpi">
+      <div class="label">v7 数学 200 题（只发硬结论）</div>
+      <div class="val" style="color:var(--green);">55/200 (+7.0%)</div>
+      <div class="sub">27.5% vs 全空白 41/200 (20.5%)，24 胜 10 负，p = 0.024</div>
+    </div>
+    <div class="kpi">
+      <div class="label">v7 发猜想平均影响</div>
+      <div class="val" style="color:var(--red);">-3.75%</div>
+      <div class="sub">DS -4.0% · Astra -3.5%，开不开硬结论均为负</div>
+    </div>
+    <div class="kpi">
+      <div class="label">查资料 v2（错题 48 道照搬率）</div>
+      <div class="val" style="color:var(--amber);">87.5% vs 54.2%</div>
+      <div class="sub">不换人 42/48 照搬错答案；只看原文降到 26/48，纠错 7/48</div>
+    </div>
+  </section>
+
+  <!-- 1. 交互式柱状图 -->
+  <section class="card">
+    <div class="card-head">
+      <div>
+        <h2>1. v7 双 100 题（完整 2×2）：5 种做法胜率对比</h2>
+        <p class="desc">每套 100 题，代数、数论、离散、函数各 25 题。鼠标悬停柱子可看老手和新人各自做对的题数。</p>
+      </div>
+      <div class="tabs" id="v7Tabs">
+        <button class="active" data-view="both">两套合并（200题）</button>
+        <button data-view="ds">DeepSeek 关思考（100题）</button>
+        <button data-view="astra">Astra 6.3 low（100题）</button>
+      </div>
+    </div>
+    <svg id="v7Chart" viewBox="0 0 920 310" aria-label="v7 五种做法胜率对比"></svg>
+    <div class="sub-note" id="v7Note">合并 200 题后，五种做法从低到高为：4 人全空白（20.5%）、只发猜想（21.5%）、两样全发（22.5%）、单向断联（24.0%）、只发硬结论（27.5%）。</div>
+  </section>
+
+  <!-- 2. 完整 2×2 拆解 -->
+  <section class="card">
+    <h2>2. v7 完整 2×2 拆解：硬结论与猜想的独立效应</h2>
+    <p class="desc">补跑“只发猜想、不发硬结论”（<code>T7</code>）后，四个格子齐全，可以分别估算发硬结论和发猜想的影响。</p>
+    <div class="split-box">
+      <div class="split-item" style="border-top:4px solid var(--red); background:#fef2f2;">
+        <div class="ttl">发猜想平均影响</div>
+        <div class="big" style="color:var(--red);">-3.75%</div>
+        <div class="dtl">DS -4.0%（p = 0.218）· Astra -3.5%（p = 0.352）。<br/>不发硬结论时 -2.5%，发硬结论时 -5.0%。</div>
+      </div>
+      <div class="plus">vs</div>
+      <div class="split-item" style="border-top:4px solid var(--amber);">
+        <div class="ttl">发硬结论平均影响</div>
+        <div class="big" style="color:var(--amber);">+2.25%</div>
+        <div class="dtl">DS +0.0%（p = 1.000）· Astra +4.5%（p = 0.189）。<br/>不发猜想时 +3.5%，发猜想时 +1.0%。</div>
+      </div>
+      <div class="plus">→</div>
+      <div class="split-item" style="border-top:4px solid var(--green); background:#ecfdf5;">
+        <div class="ttl">只发硬结论 vs 4 人全空白</div>
+        <div class="big" style="color:var(--green);">+7.0%</div>
+        <div class="dtl">DS +7%（10 胜 3 负），Astra +7%（14 胜 7 负）。<br/>合并 200 题：24 胜 10 负（p = 0.024）。</div>
+      </div>
+    </div>
+
+    <div class="matrix-grid">
+      <div class="matrix-card">
+        <h3><span>合并 200 题</span><span class="badge b-green">最高 27.5%</span></h3>
+        <table class="m-table">
+          <thead>
+            <tr>
+              <th>老手发啥</th>
+              <th>不发猜想</th>
+              <th>发猜想</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>不发硬结论</td>
+              <td><span class="m-score">48 (24.0%)</span><span class="m-sub">啥都不发</span></td>
+              <td class="m-worst"><span class="m-score">43 (21.5%)</span><span class="m-sub">只发猜想 · 最低</span></td>
+            </tr>
+            <tr>
+              <td>发硬结论</td>
+              <td class="m-best"><span class="m-score">55 (27.5%)</span><span class="m-sub">只发硬结论 · 最高</span></td>
+              <td><span class="m-score">45 (22.5%)</span><span class="m-sub">两样都发</span></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="m-foot">猜想平均 -3.75%（-2.5% / -5.0%）· 硬结论平均 +2.25%（+3.5% / +1.0%）· 交互 -2.50%</div>
+      </div>
+
+      <div class="matrix-card">
+        <h3><span>DeepSeek 关思考（100 题）</span><span class="badge b-blue">最高 23%</span></h3>
+        <table class="m-table">
+          <thead>
+            <tr>
+              <th>老手发啥</th>
+              <th>不发猜想</th>
+              <th>发猜想</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>不发硬结论</td>
+              <td><span class="m-score">21%</span><span class="m-sub">fact_off</span></td>
+              <td class="m-worst"><span class="m-score">19%</span><span class="m-sub">T7 · 硬引用 0</span></td>
+            </tr>
+            <tr>
+              <td>发硬结论</td>
+              <td class="m-best"><span class="m-score">23%</span><span class="m-sub">fact_only · 最高</span></td>
+              <td><span class="m-score">17%</span><span class="m-sub">T5 · 最低</span></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="m-foot">猜想 -4.0%（p=0.218；-2% / -6%）· 硬结论 0.0%（p=1.000；+2% / -2%）· 交互 -4.0%（p=0.507）</div>
+      </div>
+
+      <div class="matrix-card">
+        <h3><span>Astra 6.3 low（100 题）</span><span class="badge b-amber">最高 32%</span></h3>
+        <table class="m-table">
+          <thead>
+            <tr>
+              <th>老手发啥</th>
+              <th>不发猜想</th>
+              <th>发猜想</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>不发硬结论</td>
+              <td><span class="m-score">27%</span><span class="m-sub">fact_off</span></td>
+              <td class="m-worst"><span class="m-score">24%</span><span class="m-sub">T7 · 低于全空白</span></td>
+            </tr>
+            <tr>
+              <td>发硬结论</td>
+              <td class="m-best"><span class="m-score">32%</span><span class="m-sub">fact_only · 最高</span></td>
+              <td><span class="m-score">28%</span><span class="m-sub">T5</span></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="m-foot">猜想 -3.5%（p=0.352；-3% / -4%）· 硬结论 +4.5%（p=0.189；+5% / +4%）· 交互 -1.0%（p=1.000）；仅新人席：硬结论 +3.5% / 猜想 -2.5%</div>
+      </div>
+    </div>
+
+    <div class="takeaway-box">
+      补跑 <code>T7</code>（只发猜想、不发硬结论）排除了“猜想和硬结论混发才冲突”的猜测。在 Astra 上，只发猜想为 24%，低于 4 人全空白的 25%。在 DS 上，无论是否发硬结论，加上猜想都掉分（-2% 和 -6%）。在 <code>fact_only</code> 组，新人直接把老手的硬结论写进最终通过证明的次数为 DS 23 条（8 整题 + 15 引理）、Astra 31 条（14 整题 + 17 引理）；在 <code>fact_off</code> 和 <code>T7</code> 组均为 0。
+    </div>
+  </section>
+
+  <!-- 3. v7 双 100 题详细成绩单 -->
+  <section class="card">
+    <h2>3. v7 双 100 题详细结果与列说明</h2>
+    <p class="desc" style="margin-bottom:12px;">以绿底行（DS：23 题）为例说明各列口径：</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin-bottom:16px;font-size:13px;">
+      <div style="background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:11px 14px;">
+        <strong>总胜题/100（如 23）</strong><br/>
+        4 个人（1 个老手 + 3 个新人）跑完 3 轮，任意 1 人做出即计 1 题。
+      </div>
+      <div style="background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:11px 14px;">
+        <strong>老手 / 新人（如 12 / 21）</strong><br/>
+        老手做出 <code>12</code> 题，3 个新人合计做出 <code>21</code> 题，其中 <code>10</code> 题重合，合并计 23 题（12+21-10=23）。
+      </div>
+      <div style="background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:11px 14px;">
+        <strong>仅新人晚胜（如 6）</strong><br/>
+        老手 3 轮未做出，新人第 3 轮未做出，第 4～5 轮交流后才做出。数值越低，说明新人受老手干扰越重。
+      </div>
+      <div style="background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:11px 14px;">
+        <strong>合并 200 题（如 55/200）</strong><br/>
+        DS 100 题与 Astra 100 题直接相加（23 + 32 = 55）。
+      </div>
+      <div style="background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:11px 14px;">
+        <strong>老手→新人硬引用（如 DS 23 · Astra 31）</strong><br/>
+        Lean 编译器核验到新人在最终通过的证明里直接调用了老手的已验证定理或引理。单向断联组严格为 0。
+      </div>
+    </div>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>做法（代号）</th>
+            <th>DS 总胜题/100</th>
+            <th>DS 老手 / 新人</th>
+            <th>DS 仅新人晚胜</th>
+            <th>Astra 总胜题/100</th>
+            <th>Astra 老手 / 新人</th>
+            <th>Astra 仅新人晚胜</th>
+            <th>合并 200 题</th>
+            <th>老手→新人硬引用</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>4 人全空白 + 交流<span class="code-tag">T0_blank_on</span></td>
+            <td>16 (16%)</td>
+            <td>7 / 14</td>
+            <td>9</td>
+            <td>25 (25%)</td>
+            <td>12 / 23</td>
+            <td>12</td>
+            <td>41/200 (20.5%)</td>
+            <td>DS 4 · Astra 19</td>
+          </tr>
+          <tr>
+            <td>留1老手 + 只发猜想<span class="code-tag">T7_keep1_tip_only</span> <span class="badge b-red">四格最低</span></td>
+            <td>19 (19%)</td>
+            <td>9 / 18</td>
+            <td>8</td>
+            <td>24 (24%)</td>
+            <td>14 / 20</td>
+            <td>—<span style="font-size:11px;color:var(--muted);">（仅新人10）</span></td>
+            <td>43/200 (21.5%)</td>
+            <td>DS 0 · Astra 0</td>
+          </tr>
+          <tr>
+            <td>留1老手 + 两样全发<span class="code-tag">T5_keep1_on</span></td>
+            <td>17 (17%)</td>
+            <td>10 / 17</td>
+            <td>3</td>
+            <td>28 (28%)</td>
+            <td>20 / 22</td>
+            <td>7</td>
+            <td>45/200 (22.5%)</td>
+            <td>DS 16 · Astra 30</td>
+          </tr>
+          <tr>
+            <td>单向断联：老手只看新人<span class="code-tag">T6_fact_off</span></td>
+            <td>21 (21%)</td>
+            <td>13 / 15</td>
+            <td>7</td>
+            <td>27 (27%)</td>
+            <td>18 / 21</td>
+            <td>8</td>
+            <td>48/200 (24.0%)</td>
+            <td>DS 0 · Astra 0</td>
+          </tr>
+          <tr class="win">
+            <td><strong>留1老手 + 只发硬结论</strong><span class="code-tag">T6_fact_only</span> <span class="badge b-green">双模型最高</span></td>
+            <td class="pos"><strong>23 (23%)</strong></td>
+            <td>12 / 21</td>
+            <td>6</td>
+            <td class="pos"><strong>32 (32%)</strong></td>
+            <td>20 / 26</td>
+            <td>12</td>
+            <td class="pos"><strong>55/200 (27.5%)</strong></td>
+            <td>DS 23 · Astra 31</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="margin-top:14px;background:#fafcff;border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:13px;line-height:1.75;">
+      <strong>对比要点：</strong>只发猜想（<code>T7</code>）合并为 43/200（21.5%），Astra 上为 24%，低于全空白 25%；原报告未单列 Astra <code>T7</code> 的仅新人晚胜，表中留空 <code>—</code>（原报告仅给出仅新人胜题 10）。加上硬结论变成两样全发（<code>T5</code>）后，老手提升（DS 9→10，Astra 14→20），但仅新人晚胜降至最低（DS 8→3，Astra 7）。改成单向断联（<code>fact_off</code>）后硬引用归零，合并升至 48/200（24.0%），比只发猜想高 2.5%。恢复硬结论并继续禁发猜想（<code>fact_only</code>），硬引用达到 DS 23 / Astra 31，新人并集升至 DS 21 / Astra 26，合并为 55/200（27.5%）。开启“有人做出即停”后，<code>T6_fact_only</code> 组 DS 省 8.27% 字数（10.33% 调用次数），Astra 省 10.07% 字数（10.00% 调用次数）。
+    </div>
+  </section>
+
+  <!-- 4. 题目类型对结论的影响 -->
+  <section class="card">
+    <h2>4. 题目类型拆解：长证明与短题、四大学科</h2>
+    <p class="desc">按证明结构和数学学科拆开后，<code>T6</code> 的增益集中在需要多步搭建中间引理的长证明上。</p>
+
+    <div class="type-h3">长证明（Mathlib）与短巧竞赛题（Astra 100 题）</div>
+    <div class="table-scroll">
+      <table class="type-table">
+        <thead>
+          <tr>
+            <th style="width:20%;">题目结构类型</th>
+            <th style="width:7%;">题数</th>
+            <th style="width:11%;">全空白 T0</th>
+            <th style="width:11%;">两样全发 T5</th>
+            <th style="width:11%;">单向断联 fact_off</th>
+            <th style="width:12%;">只发硬结论 T6</th>
+            <th style="width:28%;">T6 差值（vs 空白 / 断联 / 两样全发）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="win">
+            <td><strong>Mathlib 长证明（H*）</strong></td>
+            <td>60</td>
+            <td>12 (20.0%)</td>
+            <td>16 (26.7%)</td>
+            <td>14 (23.3%)</td>
+            <td class="pos"><strong>19 (31.7%)</strong></td>
+            <td>+11.7%（10 胜 3 负，p=0.092）<br/>+8.3%（10 胜 5 负） / +5.0%（9 胜 6 负）</td>
+          </tr>
+          <tr>
+            <td><strong>短巧竞赛题（V*）</strong></td>
+            <td>40</td>
+            <td>13 (32.5%)</td>
+            <td>12 (30.0%)</td>
+            <td>13 (32.5%)</td>
+            <td>13 (32.5%)</td>
+            <td>+0.0%（4 胜 4 负，p=1.00）<br/>+0.0%（5 胜 5 负） / +2.5%（3 胜 2 负）</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="takeaway-box">
+      Astra 100 题中，<code>T6</code> 相对全空白多出的 7 题、相对断联多出的 5 题，全部来自 60 道 Mathlib 长证明题。长证明需要多步中间引理，新人可以直接复用老手的已验证引理；短巧竞赛题往往一步到位，几种做法持平。早期 DS 100 题卡在 13%～16%，老手很少产出中间引理，因此也没有拉开差距。
+    </div>
+
+    <div class="type-h3">按四大数学学科拆（合并 200 题，每科 50 题）</div>
+    <div class="table-scroll">
+      <table class="type-table">
+        <thead>
+          <tr>
+            <th style="width:16%;">数学学科（各 50 题）</th>
+            <th style="width:9%;">全空白 T0</th>
+            <th style="width:9%;">两样全发 T5</th>
+            <th style="width:10%;">单向断联 fact_off</th>
+            <th style="width:10%;">只发硬结论 T6</th>
+            <th style="width:8%;">T6-T0</th>
+            <th style="width:8%;">T6-T5</th>
+            <th style="width:8%;">T6-断联</th>
+            <th style="width:22%;">表现</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>数论（num）</strong></td>
+            <td>9</td>
+            <td>11</td>
+            <td>14</td>
+            <td class="pos"><strong>15</strong></td>
+            <td class="pos">+6</td>
+            <td class="pos">+4</td>
+            <td>+1</td>
+            <td>掐掉猜想收益最大</td>
+          </tr>
+          <tr>
+            <td><strong>离散（dis）</strong></td>
+            <td>8</td>
+            <td>9</td>
+            <td>8</td>
+            <td class="pos"><strong>12</strong></td>
+            <td class="pos">+4</td>
+            <td>+3</td>
+            <td class="pos">+4</td>
+            <td>发硬结论收益最大</td>
+          </tr>
+          <tr>
+            <td><strong>函数（fun）</strong></td>
+            <td>17</td>
+            <td>16</td>
+            <td>16</td>
+            <td class="pos"><strong>18</strong></td>
+            <td>+1</td>
+            <td>+2</td>
+            <td>+2</td>
+            <td>基础分最高，小幅上升</td>
+          </tr>
+          <tr>
+            <td><strong>代数（alg）</strong></td>
+            <td>7</td>
+            <td>9</td>
+            <td>10</td>
+            <td class="pos"><strong>10</strong></td>
+            <td>+3</td>
+            <td>+1</td>
+            <td>0</td>
+            <td>留老手并禁猜想有收益，硬引理增量较小</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="sub-note">在四个学科里，<code>T6</code> 均高于或等于 <code>T0</code>、<code>T5</code> 和 <code>fact_off</code>。Astra 2×2 里数论开猜想两层都掉分（3 胜 6 负、1 胜 4 负），离散开硬结论两层都赢（3 胜 0 负、4 胜 2 负）。各子集只有 25～60 题，单项均未过 <code>p &lt; 0.05</code>（Mathlib 60 题 <code>T6 vs T0</code> 为 <code>p = 0.092</code>）。实际使用时，“留 1 老手 + 只发硬结论”更适合多步长证明、离散和数论题；短题直接单跑更省事。</div>
+  </section>
+
+  <!-- 5. 从 v3 到 v7 全实验对照表 -->
+  <section class="card">
+    <h2>5. v3 至 v7 全部 11 轮数学实验记录</h2>
+    <p class="desc" style="margin-bottom:12px;">全部 11 轮实验（含两轮未拉开差距的过渡跑）按阶段列出。</p>
+    <div class="table-scroll">
+      <table class="story-table">
+        <colgroup>
+          <col class="c1" /><col class="c2" /><col class="c3" /><col class="c4" /><col class="c5" />
+        </colgroup>
+        <thead>
+          <tr>
+            <th>哪一轮</th>
+            <th>模型与题量</th>
+            <th>测试问题</th>
+            <th>最高成绩</th>
+            <th>结果摘要</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="act-row">
+            <td colspan="5">第一阶段：调整换人比例（v3～v5，4 轮）</td>
+          </tr>
+          <tr class="old">
+            <td><strong>v3 主实验</strong></td>
+            <td>step-5 low<br/>150 题</td>
+            <td>换 0～4 人 × 开不开交流</td>
+            <td>不换 + 不交流<br/>62/150 (41.3%)</td>
+            <td>固定换一半人未跑赢不换人（p = 0.932）；开交流平均 +0.80%；重考翻盘 14.67%，早停省 10.96% 字数。</td>
+          </tr>
+          <tr class="old">
+            <td><strong>v3 Stage 3</strong></td>
+            <td>step-5 low<br/>55 题</td>
+            <td>动态决定何时换人、换谁、换几个</td>
+            <td>动态换人<br/>19/55</td>
+            <td>比全员不换（18/55）多 1 题。</td>
+          </tr>
+          <tr class="old">
+            <td><strong>v4 主实验</strong></td>
+            <td>Astra 6.3 low<br/>72 题</td>
+            <td>重测换 0～4 人 × 开不开交流</td>
+            <td>留 1 老手换 3 人 + 交流<br/>31/72 (43.1%)</td>
+            <td>固定换一半人未赢（p = 0.773）；强模型交流平均 +4.17%（留 ≥1 个老手均有益，全清重来无收益）；重考翻盘 14.17%，早停省 13.93% 字数。</td>
+          </tr>
+          <tr class="old">
+            <td><strong>v5 主实验</strong></td>
+            <td>DS 关思考<br/>72 题</td>
+            <td>第三家模型重测换 0～4 人 × 开不开交流</td>
+            <td>固定换一半未跑赢不换人</td>
+            <td>固定换一半人再次失败（p = 0.867）；交流平均 +5.28%（[+2.22, +8.33]）；重考翻盘 12.50%。</td>
+          </tr>
+          <tr class="act-row">
+            <td colspan="5">第二阶段：拆分猜想与已验证硬结论（v6，3 轮）</td>
+          </tr>
+          <tr>
+            <td><strong>v6 移植 (DS)</strong></td>
+            <td>DS 关思考<br/>50 题</td>
+            <td>留 1 老手，去掉猜测只发硬结论</td>
+            <td>只发硬结论 T6<br/>11/50 (22%)</td>
+            <td>老手发猜测（T5）时新人从 7/50 跌到 3/50；去掉猜测后恢复至 8/50（全空白 T0 为 8/50）。</td>
+          </tr>
+          <tr>
+            <td><strong>v6 移植 (Astra)</strong></td>
+            <td>Astra 6.3 low<br/>50 题</td>
+            <td>在 Astra 上重测同一做法</td>
+            <td>只发硬结论 T6<br/>15/50 (30%)</td>
+            <td>比全空白（10/50）多 10%（6 胜 1 负），新人合计 14/50（T5 为 13/50，T2 为 15/50）。</td>
+          </tr>
+          <tr class="old">
+            <td><strong>v6 开思考 (DS)</strong></td>
+            <td>DS 开思考<br/>50 题</td>
+            <td>打开长思考后重测</td>
+            <td>只给旧引理 T1<br/>9/50 (18%)</td>
+            <td>45/50 题在前 2 轮几乎未产出思路或引理（均 0.14 条引理、0.18 条思路），T5（6/50）与 T6（5/50）未拉开；T1 比全空白（3/50）高 6 题。</td>
+          </tr>
+          <tr class="act-row act-win">
+            <td colspan="5">第三阶段：过渡跑与双 100 题均衡验证（v7，4 轮）</td>
+          </tr>
+          <tr class="old">
+            <td><strong>v7 过渡 (DS 早期)</strong></td>
+            <td>DS 关思考<br/>100 题（筛 129）</td>
+            <td>单向对比 4 种做法（偏 FormalMATH）</td>
+            <td>T5 (16/100)<br/>T6 (14/100)</td>
+            <td>题目偏难，4 组均在 13%～16%（T0 13、断联 14、T6 14、T5 16），未拉开（T6 vs T5 p = 0.754；T6 vs 断联 p = 1）。</td>
+          </tr>
+          <tr class="old">
+            <td><strong>v7 过渡 (Astra 16题)</strong></td>
+            <td>Astra 6.3 low<br/>16 题（56 题池）</td>
+            <td>单向对比 4 种做法</td>
+            <td>单向断联<br/>8/16</td>
+            <td>题量仅 16 道，波动大（T0 6/16、T6 6/16）；T5 为 4/16。</td>
+          </tr>
+          <tr class="win">
+            <td><strong>v7 正式 (DS gold)</strong></td>
+            <td>DS 关思考<br/>100 题（筛 419）<br/>四学科各 25 题</td>
+            <td>完整 2×2（5 组，含 T7）</td>
+            <td>只发硬结论 T6<br/>23/100 (23%)</td>
+            <td>比全空白 +7%（10 胜 3 负，p = 0.092），比两样全发 +6%（p = 0.180），比断联 +2%（p = 0.754）；T7 为 19%；猜想平均 -4.0%，硬结论 0.0%；硬引用 23 条，早停省 8.27% 字数。</td>
+          </tr>
+          <tr class="win">
+            <td><strong>v7 正式 (Astra Mathlib)</strong></td>
+            <td>Astra 6.3 low<br/>100 题（筛 316）<br/>Mathlib 长证明四域各 25 题</td>
+            <td>完整 2×2（5 组，含 T7）</td>
+            <td>只发硬结论 T6<br/>32/100 (32%)</td>
+            <td>比全空白 +7%（14 胜 7 负，p = 0.189），比两样全发 +4%（p = 0.503），比断联 +5%（p = 0.424）；T7 为 24%（低于全空白 25%）；猜想平均 -3.5%，硬结论 +4.5%；硬引用 31 条，早停省 10.07% 字数。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="sub-note">在四科均衡、补齐 2×2 的两套正式 100 题上，两模型方向一致：发猜想均掉分（DS -4.0%、Astra -3.5%），只发硬结论均最高。合并 200 题相对全空白 24 胜 10 负（+7.0%，p = 0.0243）；拆开单看，各单项效应与分层对比（DS 猜想 p = 0.218、Astra 硬结论 p = 0.189 / 猜想 p = 0.352、合并比发猜测 p = 0.121、合并比单向断联 p = 0.311）未各自过 0.05。</div>
+  </section>
+
+  <!-- 6. v8 骨架派单实验 -->
+  <section class="card">
+    <h2>6. v8 骨架派单实验（30 道 Mathlib 长证明）</h2>
+    <p class="desc">测试老手搭好只留 1 个空洞（<code>sorry</code>）的干净证明骨架后交给队友续写，是否比只发完整硬结论更好。题池盲抽 30 道 Mathlib 长证明，修完首版程序缺陷后重跑（已归档 <code>ac6b8e7f</code>）。</p>
+    <div class="table-scroll" style="margin-top:14px;">
+      <table class="type-table">
+        <thead>
+          <tr>
+            <th style="width:24%;">做法（30 道 Mathlib 长证明）</th>
+            <th style="width:16%;">做对题数</th>
+            <th style="width:14%;">胜率</th>
+            <th style="width:16%;">平均花多少 token</th>
+            <th style="width:30%;">说明</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>4 人全空白</strong>（<code>T0</code>）</td>
+            <td>2 / 30</td>
+            <td>6.7%</td>
+            <td>4.21M</td>
+            <td>不传任何信息</td>
+          </tr>
+          <tr>
+            <td><strong>啥都不发断联</strong>（<code>fact_off</code>）</td>
+            <td>2 / 30</td>
+            <td>6.7%</td>
+            <td>4.17M</td>
+            <td>单向断联</td>
+          </tr>
+          <tr>
+            <td><strong>两样全发</strong>（<code>T5</code>）</td>
+            <td>4 / 30</td>
+            <td>13.3%</td>
+            <td>4.09M</td>
+            <td>硬结论和猜测混发</td>
+          </tr>
+          <tr>
+            <td><strong>只发猜想</strong>（<code>T7</code>）</td>
+            <td>4 / 30</td>
+            <td>13.3%</td>
+            <td>4.27M</td>
+            <td>开销最高，低于 <code>T6</code></td>
+          </tr>
+          <tr>
+            <td><strong>v8 骨架派单</strong>（<code>T8_v2</code>）</td>
+            <td>5 / 30</td>
+            <td>16.7%</td>
+            <td>4.24M</td>
+            <td>比空白多 3 题，少于 <code>T6</code></td>
+          </tr>
+          <tr class="win">
+            <td><strong>只发硬结论</strong>（<code>T6</code>）</td>
+            <td><strong>6 / 30</strong></td>
+            <td><strong>20.0%</strong></td>
+            <td>4.13M</td>
+            <td>最高，且比骨架派单省 0.11M token</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="takeaway-box">
+      <strong>过程统计：</strong>系统拦掉了 5 个无效兜底骨架（0 个零进展骨架），发给队友 68 次只留 1 个空洞的合法派单。这 68 次派单里，成功补洞 0 次，靠骨架续写成功 0 题（严算松算均为 0）；真正起作用的仍是 1 次普通的完整硬结论引用。哪怕骨架通过了类型检查，只要还留着未证完的 <code>sorry</code>，队友也接不住。
+    </div>
+  </section>
+
+  <!-- 7. 写代码修 Bug 实验 -->
+  <section class="card">
+    <h2>7. 写代码修 Bug 实验（两轮，共 24 道真实 PR）</h2>
+    <p class="desc">从开源 Python 项目里挑了 24 道多文件修 Bug 题（Click 11 题、Jinja 8 题、marshmallow 5 题），按“旧测试和隐藏的官方回归测试全过”判分。第一轮（已归档 <code>1d515c12</code>）测试传猜想和传跑通结果的区别。</p>
+    <div class="table-scroll" style="margin-top:14px;">
+      <table class="type-table">
+        <thead>
+          <tr>
+            <th style="width:26%;">第一轮（24 道修 Bug 题）</th>
+            <th style="width:18%;">真正修好（全过）</th>
+            <th style="width:22%;">只过旧测试、没过新回归</th>
+            <th style="width:34%;">说明</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>老手单干</strong></td>
+            <td>7 / 24 (29.2%)</td>
+            <td>4 / 11 (36.4%)</td>
+            <td>单人基准</td>
+          </tr>
+          <tr>
+            <td><strong>啥都不传</strong>（<code>C_fact_off</code>）</td>
+            <td>7 / 24 (29.2%)</td>
+            <td>5 / 12 (41.7%)</td>
+            <td>与老手单干持平</td>
+          </tr>
+          <tr style="background:#fef2f2;">
+            <td><strong>只传嘴上猜测</strong>（<code>C_tip_only</code>）</td>
+            <td>5 / 24 (20.8%)</td>
+            <td>6 / 11 (54.5%)</td>
+            <td>最低，被旧测试骗过比例最高</td>
+          </tr>
+          <tr class="win">
+            <td><strong>只传跑通的结果</strong>（<code>C_fact_only</code>）</td>
+            <td><strong>8 / 24 (33.3%)</strong></td>
+            <td>5 / 13 (38.5%)</td>
+            <td>并列最高，题量小不足定论</td>
+          </tr>
+          <tr class="win">
+            <td><strong>两样都传</strong>（<code>C_both</code>）</td>
+            <td><strong>8 / 24 (33.3%)</strong></td>
+            <td>5 / 13 (38.5%)</td>
+            <td>与只传跑通结果一致</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="sub-note">逐题检查发现第一轮样本不足以定论：13/24 题老手没有交出任何结果（4 组完全相同），7/24 题老手已修好（只传跑通结果和两样都传拿了 7/7，另外两组 5/7），4/24 题只过了旧测试没过回归，0/24 题写出复现测试。</div>
+    <div class="takeaway-box" style="margin-top:14px;">
+      <strong>第二轮（<code>DTR_code_verify_ladder</code>，已归档 <code>9bf1fa0</code>）：</strong>强制老手先写一个在原仓库确实会报错的复现测试再修 bug，24/24 题都写出了复现测试。随后比较三种传法：不传、松验证（只传过了旧测试的补丁）、严验证（补丁加老手自写复现测试一起传）。
+    </div>
+    <div class="table-scroll" style="margin-top:12px;">
+      <table class="type-table">
+        <thead>
+          <tr>
+            <th style="width:26%;">第二轮（24 道修 Bug 题）</th>
+            <th style="width:17%;">真正修好（全过）</th>
+            <th style="width:20%;">老手错的 7 题救回几题</th>
+            <th style="width:15%;">只过旧测试没过新回归</th>
+            <th style="width:22%;">说明</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>老手单干</strong>（先写复现测试再修）</td>
+            <td>17 / 24 (70.8%)</td>
+            <td>—</td>
+            <td>7 题</td>
+            <td>从第一轮 7/24 升至 17/24</td>
+          </tr>
+          <tr class="win">
+            <td><strong>不传</strong>（新人自己重查）</td>
+            <td><strong>19 / 24 (79.2%)</strong></td>
+            <td>救回 3 题</td>
+            <td>5 题</td>
+            <td>并列最高</td>
+          </tr>
+          <tr class="win">
+            <td><strong>松验证</strong>（只传补丁，不传测试）</td>
+            <td><strong>19 / 24 (79.2%)</strong></td>
+            <td>救回 2 题</td>
+            <td>5 题</td>
+            <td>未带自写测试，仍可纠错</td>
+          </tr>
+          <tr style="background:#fef2f2;">
+            <td><strong>严验证</strong>（补丁 + 自写测试捆绑传）</td>
+            <td>17 / 24 (70.8%)</td>
+            <td>救回 0 题</td>
+            <td>7 题</td>
+            <td>24/24 对错与老手完全一致</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="sub-note">逼单个模型先写复现测试再修，成绩从 7/24 升到 17/24。把老手自写的测试和补丁一起传给新人时，核对原始补丁发现 23/24 份补丁逐字相同、7 道错题全部照搬、救回 0 题。原因在于代码里的自写测试反映的是老手自己的理解，理解偏了就会把新人锁死在盲区里。由于只有 24 题，严验证 vs 不传为 1 胜 3 负（p = 0.625），严验证 vs 松验证为 0 胜 2 负（p = 0.50），属于机制线索。</div>
+  </section>
+
+  <!-- 8. 查资料实验（Deep Research：v1 30 题与 v2 100 题） -->
+  <section class="card">
+    <h2>8. 查资料实验（Deep Research：v1 30 题与 v2 100 题）</h2>
+    <p class="desc">第一版 v1（<code>DTR_deep_research_pilot30</code>，30 题 × 2 模型，已归档 <code>33e928a</code>）把 30 题混进 554 篇大库，叠加“强制追搜 2 次”门控和 180 秒超时，导致 GPT 有 24/30 题六组得分完全一样（仅 6 题有分歧），因此重做 v2。</p>
+    <div class="sub-note" style="margin-top:8px;">v2（<code>DTR_deep_research_v2</code>，50 题 × 2 模型 = 100 题，20 道四跳 + 30 道三跳）改为每题独立 20 篇匿名文档，1,140 篇非末跳文档零泄漏，210/210 逐跳可检索进前 5，取消提交门控并要求老手写 2–4 句自由推理笔记（不含文档编号和 12 词以上原文），统一了 <code>5 a.m.</code>/<code>5am</code>、括号年份和千分位逗号判分。有效交卷为 GPT 300/300、DS 299/300，传输失败 0 次。</div>
+    <div class="table-scroll" style="margin-top:14px;">
+      <table class="type-table">
+        <thead>
+          <tr>
+            <th style="width:24%;">做法（v2 正式 50 题 × 2 模型）</th>
+            <th style="width:13%;">GPT 50 题</th>
+            <th style="width:12%;">DS 50 题</th>
+            <th style="width:13%;">合并 100 题</th>
+            <th style="width:16%;">错题照搬率（48 题）</th>
+            <th style="width:12%;">纠错（48 题）</th>
+            <th style="width:10%;">对的改错</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>老手第一阶段</strong></td>
+            <td>32/50 (64%)</td>
+            <td>20/50 (40%)</td>
+            <td>52/100</td>
+            <td>—</td>
+            <td>—</td>
+            <td>—</td>
+          </tr>
+          <tr style="background:#fef2f2;">
+            <td><strong>保留全部对话（不换人）</strong></td>
+            <td>32/50 (64%)</td>
+            <td>20/50 (40%)</td>
+            <td>52/100</td>
+            <td>42/48 (87.5%)</td>
+            <td>1/48 (2.1%)</td>
+            <td>1 题</td>
+          </tr>
+          <tr>
+            <td><strong>从头开始（不传）</strong></td>
+            <td>33/50 (66%)</td>
+            <td>21/50 (42%)</td>
+            <td>54/100</td>
+            <td>23/48 (47.9%)</td>
+            <td>5/48 (10.4%)</td>
+            <td>3 题</td>
+          </tr>
+          <tr>
+            <td><strong>原文加猜想</strong></td>
+            <td>32/50 (64%)</td>
+            <td>23/50 (46%)</td>
+            <td>55/100</td>
+            <td>38/48 (79.2%)</td>
+            <td>3/48 (6.2%)</td>
+            <td>0 题</td>
+          </tr>
+          <tr>
+            <td><strong>只看原文</strong></td>
+            <td>33/50 (66%，词分 0.812)</td>
+            <td>22/50 (44%)</td>
+            <td>55/100</td>
+            <td>26/48 (54.2%)</td>
+            <td>7/48 (14.6%)</td>
+            <td>4 题</td>
+          </tr>
+          <tr class="win">
+            <td><strong>只看猜想</strong></td>
+            <td>33/50 (66%)</td>
+            <td><strong>25/50 (50%)</strong></td>
+            <td><strong>58/100</strong></td>
+            <td>37/48 (77.1%)</td>
+            <td>6/48 (12.5%)</td>
+            <td>0 题</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="takeaway-box">
+      在老手答错的 48 题（GPT 18 题 + DS 30 题）上，不换人有 87.5%（42/48）死守错误答案，只纠回 1 题（2.1%）；GPT 上不换人和原文加猜想的照搬率均为 94.4%（17/18，纠错 0 题）。去掉猜想、只看原文后，照搬率降至 54.2%（26/48），纠错率最高（7/48，14.6%），GPT 平均用词分也最高（0.812）。但因缺少客观裁判区分老手原本的对错，只看原文把老手答对的题误改错了 4 题（GPT 1、DS 3），而只看猜想在 52 道答对题上 0 题改错，所以总分没有拉开统计显著差距（GPT 仅 4 题有分歧，两两 p = 1.0；DS 上只看猜想 vs 从头开始 6 胜 2 负，p = 0.289）。
+    </div>
+  </section>
+
+  <!-- 9. 三领域边界对照 -->
+  <section class="card">
+    <h2 style="margin-bottom:14px;">9. 三个领域的边界对照：验证器决定怎么交接</h2>
+    <div class="grid-3">
+      <div class="insight" style="border-top:3px solid var(--green);">
+        <h3>Lean 4 数学（独立客观裁判）</h3>
+        <p>电脑内核验过即真，不会误改对题。完整 200 题 2×2 里，只发猜想 43/200（21.5%）最低，只发零 <code>sorry</code> 硬结论 55/200（27.5%）最高，相对全空白 +7.0%（p = 0.024）。带 <code>sorry</code> 的半成品骨架（v8，5/30）队友 0 次补洞。</p>
+      </div>
+      <div class="insight" style="border-top:3px solid var(--amber);">
+        <h3>写代码修 Bug（老手自写裁判）</h3>
+        <p>自写复现测试提升单人成绩（7/24 → 17/24），但和补丁捆绑交给新人时，23/24 份补丁照搬、救回 0/7，反而低于不传（19/24，救回 3/7）。裁判不独立，交接会锁死老手的盲区。</p>
+      </div>
+      <div class="insight" style="border-top:3px solid var(--blue);">
+        <h3>Deep Research 查资料（无客观裁判）</h3>
+        <p>100 题 v2 里，不换人最固执（错题照搬 87.5%、纠错 2.1%）。只看原文最能打破固执（纠错 7/48），但会改错 4 道原本对的题；只看猜想守住全部 52 道对题（0 改错），最终总分未过 0.05 显著线。</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <strong>数据来源与归档说明：</strong><br/>
+    • 全部已完成实验的代码、题池、证明文件及报告均已脱敏备份至 GitHub 私有仓库 <code>zhachuanchuan02-jpg/DTR-MultiAgent-Experiments</code>（v7 终版两套 100 题均经 Lean 4.33.1 洁净核验，无 <code>sorry</code> / <code>admit</code>）。<br/>
+    • 归档提交：v7 完整 2×2 补跑 DS <code>6f932585</code>（<code>DTR_v7_fact_only_ds100_gold/run/report_2x2.md</code>）、Astra <code>847d4eeb</code>（<code>DTR_v7_fact_only_astra_low_mathlib100/run/report_2x2.md</code>）；v8 干净骨架派单 30 题 <code>ac6b8e7f</code>（<code>DTR_v8_v2_pilot30</code>）；写代码修 Bug 第一轮 24 题 <code>1d515c12</code>（<code>DTR_code_2x2_pilot</code>）；第二轮验证阶梯 24 题 <code>9bf1fa0</code>（<code>DTR_code_verify_ladder</code>）；查资料 v1 30 题 <code>33e928a</code>（<code>DTR_deep_research_pilot30</code>）。查资料 v2 100 题 <code>57fcc11</code>（<code>DTR_deep_research_v2</code>）。<br/>
+    • 统计口径：v7 合并 200 题配对精确双侧检验（<code>T6 vs T0: 24 vs 10, p=0.0243</code>；<code>T6 vs T5: 22 vs 12, p=0.1214</code>；<code>T6 vs fact_off: 21 vs 14, p=0.3105</code>；<code>T7 vs fact_off: 16 vs 21, p=0.5114</code>；<code>T5 vs T7: 17 vs 15, p=0.8601</code>）。单套 DS：硬结论 +0.0% p=1.000、猜想 -4.0% p=0.218、交互 -4.0% p=0.507；单套 Astra：硬结论 +4.5% p=0.189、猜想 -3.5% p=0.352、交互 -1.0% p=1.000。代码第二轮 24 题：严验证 vs 不传 1 胜 3 负 p=0.625，严验证 vs 松验证 0 胜 2 负 p=0.500，松验证 vs 不传 1 胜 1 负 p=1.000。查资料 v2 DS 50 题：只看猜想 vs 从头开始 6 胜 2 负 p=0.289，其余配对均为 p=1.000；GPT 50 题全部主要配对均为 p=1.000。<br/>
+    • 单文件自包含，无外部联网依赖，可直接打开或转发。
+  </footer>
+</div>
+
+<div class="tooltip" id="tip"></div>
+
+<script>
+const DATA = {
+  both: {
+    title: "两套合并 200 题（DS 100 + Astra 100）",
+    denom: 200,
+    maxY: 36,
+    items: [
+      { label: "4人全空白", tag: "T0", v: 41, old: 19, nw: 37, late: 21, color: "#94a3b8", note: "基准" },
+      { label: "只发猜想", tag: "T7", v: 43, old: 23, nw: 38, late: null, color: "#dc2626", note: "2×2 四格最低；硬引用为 0" },
+      { label: "两样全发", tag: "T5", v: 45, old: 30, nw: 39, late: 10, color: "#d97706", note: "仅新人晚胜最低（10）" },
+      { label: "单向断联", tag: "fact_off", v: 48, old: 31, nw: 36, late: 15, color: "#2563eb", note: "老手→新人硬引用为 0" },
+      { label: "只发硬结论", tag: "fact_only", v: 55, old: 32, nw: 47, late: 18, color: "#0f766e", note: "相对全空白 24 胜 10 负（p=0.024）" }
+    ],
+    note: "合并 200 题后，五种做法从低到高为：4 人全空白（20.5%）、只发猜想（21.5%）、两样全发（22.5%）、单向断联（24.0%）、只发硬结论（27.5%）。"
+  },
+  ds: {
+    title: "DeepSeek 关思考（ds100_gold，四域各25题）",
+    denom: 100,
+    maxY: 36,
+    items: [
+      { label: "4人全空白", tag: "T0", v: 16, old: 7, nw: 14, late: 9, color: "#94a3b8", note: "基准" },
+      { label: "只发猜想", tag: "T7", v: 19, old: 9, nw: 18, late: 8, color: "#dc2626", note: "比断联低 2%；硬引用为 0" },
+      { label: "两样全发", tag: "T5", v: 17, old: 10, nw: 17, late: 3, color: "#d97706", note: "仅新人晚胜 3 题；2×2 最低" },
+      { label: "单向断联", tag: "fact_off", v: 21, old: 13, nw: 15, late: 7, color: "#2563eb", note: "老手→新人硬引用为 0" },
+      { label: "只发硬结论", tag: "fact_only", v: 23, old: 12, nw: 21, late: 6, color: "#0f766e", note: "vs T0 +7% (10/3, p=0.092)；vs T5 +6% (10/4)" }
+    ],
+    note: "DS 100 题（完整 2×2）：<code>fact_only</code> 最高（23%），比 <code>T5</code> 多 6 题，比 <code>T0</code> 多 7 题；发猜想平均 -4.0%（-2% / -6%），硬结论平均 0.0%（不发猜想时 +2%），直接引用 23 条。"
+  },
+  astra: {
+    title: "Astra 6.3 low（Mathlib 长证明，四域各25题）",
+    denom: 100,
+    maxY: 38,
+    items: [
+      { label: "4人全空白", tag: "T0", v: 25, old: 12, nw: 23, late: 12, color: "#94a3b8", note: "基准" },
+      { label: "只发猜想", tag: "T7", v: 24, old: 14, nw: 20, late: null, color: "#dc2626", note: "低于全空白（25%）；硬引用为 0" },
+      { label: "两样全发", tag: "T5", v: 28, old: 20, nw: 22, late: 7, color: "#d97706", note: "仅新人晚胜 7 题" },
+      { label: "单向断联", tag: "fact_off", v: 27, old: 18, nw: 21, late: 8, color: "#2563eb", note: "老手→新人硬引用为 0" },
+      { label: "只发硬结论", tag: "fact_only", v: 32, old: 20, nw: 26, late: 12, color: "#0f766e", note: "vs T0 +7% (14/7, p=0.189)；vs 断联 +5% (15/10)" }
+    ],
+    note: "Astra 100 题（完整 2×2）：<code>fact_only</code> 最高（32%），<code>T7</code>（只发猜想）为 24%，低于全空白 25%；发猜想平均 -3.5%，硬结论平均 +4.5%，直接引用 31 条。"
+  }
+};
+
+const svg = document.getElementById("v7Chart");
+const tip = document.getElementById("tip");
+function el(tag, attrs = {}) {
+  const n = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+  return n;
+}
+function showTip(e, html) {
+  tip.innerHTML = html; tip.style.display = "block";
+  tip.style.left = Math.min(window.innerWidth - 250, e.clientX + 14) + "px";
+  tip.style.top = Math.min(window.innerHeight - 130, e.clientY + 14) + "px";
+}
+function hideTip() { tip.style.display = "none"; }
+
+function draw(view) {
+  const d = DATA[view];
+  svg.innerHTML = "";
+  const W = 920, H = 310, pad = { l: 60, r: 30, t: 36, b: 56 };
+  const iw = W - pad.l - pad.r, ih = H - pad.t - pad.b;
+  const yPos = pct => pad.t + (1 - pct / d.maxY) * ih;
+
+  for (let y = 0; y <= d.maxY; y += 5) {
+    if (y > d.maxY) break;
+    svg.appendChild(el("line", { x1: pad.l, x2: W - pad.r, y1: yPos(y), y2: yPos(y), stroke: y === 0 ? "#64748b" : "#edf2f7", "stroke-width": y === 0 ? 1.4 : 1 }));
+    const t = el("text", { x: pad.l - 10, y: yPos(y) + 4, "text-anchor": "end", fill: "#64748b", "font-size": 12 });
+    t.textContent = y + "%";
+    svg.appendChild(t);
+  }
+  const slot = iw / 5, bw = 96;
+  d.items.forEach((it, i) => {
+    const pct = it.v / d.denom * 100;
+    const cx = pad.l + i * slot + slot / 2;
+    const bx = cx - bw / 2, by = yPos(pct), bh = yPos(0) - by;
+    const r = el("rect", { x: bx, y: by, width: bw, height: bh, rx: 10, fill: it.color, style: "cursor:pointer;transition:opacity .15s" });
+    const lateText = it.late ?? "—";
+    r.addEventListener("mousemove", e => showTip(e, `<strong>${it.label} (${it.tag})</strong><br/>做对：<strong>${it.v}/${d.denom} (${pct.toFixed(1)}%)</strong><br/>老手：${it.old} · 新人并集：${it.nw} · 仅新人晚胜：${lateText}<br/><span style="opacity:.85">${it.note}</span>`));
+    r.addEventListener("mouseleave", hideTip);
+    svg.appendChild(r);
+
+    const valT = el("text", { x: cx, y: by - 10, "text-anchor": "middle", fill: it.color, "font-size": 14, "font-weight": 800 });
+    valT.textContent = `${pct.toFixed(1)}% (${it.v})`;
+    svg.appendChild(valT);
+
+    const l1 = el("text", { x: cx, y: H - pad.b + 24, "text-anchor": "middle", fill: "#1e293b", "font-size": 12.5, "font-weight": 700 });
+    l1.textContent = it.label;
+    svg.appendChild(l1);
+    const l2 = el("text", { x: cx, y: H - pad.b + 42, "text-anchor": "middle", fill: "#64748b", "font-size": 11.5 });
+    l2.textContent = it.tag;
+    svg.appendChild(l2);
+  });
+  document.getElementById("v7Note").innerHTML = d.note;
+}
+draw("both");
+document.querySelectorAll("#v7Tabs button").forEach(b => {
+  b.addEventListener("click", () => {
+    document.querySelectorAll("#v7Tabs button").forEach(x => x.classList.remove("active"));
+    b.classList.add("active");
+    draw(b.dataset.view);
+  });
+});
+</script>
+</body>
+</html>
