@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2013\",\"reasoning_note\":\"Sony Music ranks second behind Universal Music Group, based in Santa Monica. The city's most recent Bicycle Friendly Community award was Silver in 2013.\"}",
+      "usage": {
+        "prompt_tokens": 15709,
+        "completion_tokens": 48,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.907043000000044,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 884,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "2013",
+  "reasoning_note": "Sony Music ranks second behind Universal Music Group, based in Santa Monica. The city's most recent Bicycle Friendly Community award was Silver in 2013.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47116,
+    "raw_input": 284291,
+    "output": 1952
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "8ee3ad14ae6c06761bdeca786d4a5cc8b18910c5d789bab5d61b1a40012e6ffa",
+  "qid": "Q021",
+  "arm": "DR_evidence_only",
+  "sha256": "e9da9d9db514806ec7443fb72e8a47de6dfd3e26bce66d965ef9bc2247dd5d56"
+}

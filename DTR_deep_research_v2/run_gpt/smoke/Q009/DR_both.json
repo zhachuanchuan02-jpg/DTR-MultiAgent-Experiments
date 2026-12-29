@@ -1,0 +1,119 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Biggest Loser Brunei created by Radio Television Brunei radio division prominent figure\"}",
+      "usage": {
+        "prompt_tokens": 15623,
+        "completion_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.253800749999755,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 748,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D10",
+            "score": 10.872308741614496,
+            "preview": "The Biggest Loser Brunei (season 3): Lose It All is the third season of The"
+          },
+          {
+            "doc_id": "D04",
+            "score": 7.472531139135302,
+            "preview": "Johnny Dare (born John William Caprefoli) is an American radio personality. He is host of"
+          },
+          {
+            "doc_id": "D05",
+            "score": 5.98470098713005,
+            "preview": "KAGH-FM (104.9 FM, \"Today's Country 104.9\") is a radio station licensed to serve"
+          },
+          {
+            "doc_id": "D11",
+            "score": 5.905934769334312,
+            "preview": "The Embassy of the Philippines in Bandar Seri Begawan is the diplomatic mission of the"
+          },
+          {
+            "doc_id": "D02",
+            "score": 5.138947243561809,
+            "preview": "Alison \"Ali\" Vincent is the winner of the of the fitness reality television show \"The"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"NBC radio division prominent figure\"}",
+      "usage": {
+        "prompt_tokens": 15857,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.623183457999858,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 994,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 4.427348854348994,
+            "preview": "Johnny Dare (born John William Caprefoli) is an American radio personality. He is host of"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.298697879766747,
+            "preview": "Soft rock reached its commercial peak in the mid-to-late 1970s with acts such as Toto"
+          },
+          {
+            "doc_id": "D08",
+            "score": 3.6666164220624093,
+            "preview": "NCAA Division I Women's Basketball Tournament Current season, competition or edition: 2018 NCAA Division I"
+          },
+          {
+            "doc_id": "D03",
+            "score": 3.4845707078663786,
+            "preview": "United had finished third in the First Division that season, and were strong favourites, while"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.992350493565025,
+            "preview": "KAGH-FM (104.9 FM, \"Today's Country 104.9\") is a radio station licensed to serve"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Walter Sabo\",\"reasoning_note\":\"The Philippine embassy identifies Brunei. The Biggest Loser Brunei derives from NBC’s series, and Walter Sabo was a prominent figure in NBC radio.\"}",
+      "usage": {
+        "prompt_tokens": 16078,
+        "completion_tokens": 51,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.497805209000035,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1235,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Walter Sabo",
+  "reasoning_note": "The Philippine embassy identifies Brunei. The Biggest Loser Brunei derives from NBC’s series, and Walter Sabo was a prominent figure in NBC radio.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 6,
+    "rounds": 9,
+    "input": 45023,
+    "raw_input": 252442,
+    "output": 1904
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "afbef20afbcae1002ab6d47c7b71bebe41bf952cc252810babf44304a051cd81",
+  "qid": "Q009",
+  "arm": "DR_both",
+  "sha256": "a53ae83df6e4d6bf26410ca13b0d9eec85d68fbdf78d68ceba151ee17b7fa83d"
+}

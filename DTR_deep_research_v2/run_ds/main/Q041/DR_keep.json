@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Warner Bros. Records Nashville\",\"reasoning_note\":\"Miranda Lambert performed the song; her spouse is Blake Shelton, whose album Pure BS was released on Warner Bros. Records Nashville.\"}",
+      "usage": {
+        "prompt_tokens": 1295,
+        "completion_tokens": 48,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3366072090000216,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1383,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Warner Bros. Records Nashville",
+  "reasoning_note": "Miranda Lambert performed the song; her spouse is Blake Shelton, whose album Pure BS was released on Warner Bros. Records Nashville.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46617,
+    "raw_input": 298705,
+    "output": 1952
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "f446c762cdaf20ddacf5596623a2ce261d46e7825c2e5cfb8e99f57b3cd61c14",
+  "qid": "Q041",
+  "arm": "DR_keep",
+  "sha256": "33dea8ab96d38f9482eafd0b2b30cd03305b755a00d1f7edb6f3a6f31a292aa3"
+}

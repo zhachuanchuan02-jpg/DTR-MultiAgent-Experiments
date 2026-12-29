@@ -1,0 +1,192 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Celebrity Big Brother network premiere date\"}",
+      "usage": {
+        "prompt_tokens": 211,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4829033339999569,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 241,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D12",
+            "score": 8.095878066626941,
+            "preview": "Celebrity Big Brother also known as Big Brother: Celebrity Edition is a spin - off series"
+          },
+          {
+            "doc_id": "D15",
+            "score": 5.354169354280314,
+            "preview": "The main television coverage of Celebrity Big Brother was screened on CBS during the winter"
+          },
+          {
+            "doc_id": "D06",
+            "score": 5.121551099110389,
+            "preview": "The series currently has two spin - offs: Big Brother: Over The Top, which was the"
+          },
+          {
+            "doc_id": "D19",
+            "score": 4.996909630804759,
+            "preview": "Bigg Boss is a Hindi (Bollywood) adaption of Big Brother created in Netherlands by John"
+          },
+          {
+            "doc_id": "D09",
+            "score": 4.6772291158321835,
+            "preview": "Big Brother Brasil 2 was the second season of Big Brother Brasil which premiered May"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Then Came Bronson original network New York based network\"}",
+      "usage": {
+        "prompt_tokens": 442,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4487670409998827,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 477,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 7.417805449195608,
+            "preview": "The New York Giants Radio Network is a broadcast radio network based in New York"
+          },
+          {
+            "doc_id": "D14",
+            "score": 6.881236771984542,
+            "preview": "The television industry developed in New York and is a significant employer in the city's"
+          },
+          {
+            "doc_id": "D20",
+            "score": 6.808131022687883,
+            "preview": "Then Came Bronson is an American adventure/drama television series starring Michael Parks that aired"
+          },
+          {
+            "doc_id": "D01",
+            "score": 5.152894786409697,
+            "preview": "Cannonball Run 2001 is a reality television series broadcast on the USA Network in 2001"
+          },
+          {
+            "doc_id": "D02",
+            "score": 4.860243196018132,
+            "preview": "Mr. Majestyk is a 1974 American action film directed by Richard Fleischer and starring Charles"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D20\"}",
+      "usage": {
+        "prompt_tokens": 671,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4562277499999254,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 722,
+      "result": {
+        "doc_id": "D20",
+        "text": "Then Came Bronson is an American adventure/drama television series starring Michael Parks that aired on NBC. It was created by Denne Bart Petitclerc, and produced by MGM Television. \"Then Came Bronson\" began with a television film pilot that aired on NBC on March 24, 1969; the pilot was also released in Europe as a theatrical feature film. This was followed by a single season of 26 episodes airing between September 17, 1969 and April 1, 1970."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"NBC CBS New York based television network headquarters\"}",
+      "usage": {
+        "prompt_tokens": 810,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.087844749999931,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 876,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D14",
+            "score": 8.477499794874323,
+            "preview": "The television industry developed in New York and is a significant employer in the city's"
+          },
+          {
+            "doc_id": "D18",
+            "score": 7.837031914603344,
+            "preview": "The New York Giants Radio Network is a broadcast radio network based in New York"
+          },
+          {
+            "doc_id": "D15",
+            "score": 4.102438083314268,
+            "preview": "The main television coverage of Celebrity Big Brother was screened on CBS during the winter"
+          },
+          {
+            "doc_id": "D13",
+            "score": 4.087596262428459,
+            "preview": "Augustus Kountze (November 19, 1826–April 30, 1892) was an American businessman based in Omaha"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.7478495709029858,
+            "preview": "Cannonball Run 2001 is a reality television series broadcast on the USA Network in 2001"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D15\"}",
+      "usage": {
+        "prompt_tokens": 1046,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1261229159999857,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1118,
+      "result": {
+        "doc_id": "D15",
+        "text": "The main television coverage of Celebrity Big Brother was screened on CBS during the winter of the 2017 -- 18 network television season. CBS decided to schedule the spin - off during the February 2018 sweeps period to counterprogram NBC's coverage of the 2018 Winter Olympics. Episodes aired on Sundays, Mondays, Wednesdays, and Fridays with two special episodes on Thursday, February 8 and Saturday, February 24. All episodes aired for one hour and aired from 8: 00 - 9: 00 p.m. EST; the Friday episodes and the season finale, however, ran for two hours each (from 8: 00 - 10: 00 p.m. EST). The live Internet feeds returned for the American version of Celebrity Big Brother as part of CBS All Access. Alongside the weekly shows on CBS, the companion series Big Brother: After Dark returned on Pop under the title Celebrity Big Brother: After Dark. The show provided live coverage nightly from inside the House."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"During the winter of the 2017–18 network television season, beginning in February 2018\",\"reasoning_note\":\"Then Came Bronson aired on NBC; NBC and CBS are New York-based networks, and Celebrity Big Brother aired on CBS during the winter 2017–18 season.\"}",
+      "usage": {
+        "prompt_tokens": 1290,
+        "completion_tokens": 70,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4561303329999191,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1404,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "During the winter of the 2017–18 network television season, beginning in February 2018",
+  "reasoning_note": "Then Came Bronson aired on NBC; NBC and CBS are New York-based networks, and Celebrity Big Brother aired on CBS during the winter 2017–18 season.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 4,
+    "rounds": 6,
+    "input": 43162,
+    "raw_input": 295530,
+    "output": 1848
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "7bb1abfce0089b1fe7831facc6deaaaa5ef8d2b3018dcbcbce0e0597836b5fc6",
+  "qid": "Q057",
+  "arm": "DR_none",
+  "sha256": "9f0001328816da9485c28419d37d56e443bb41af683811eb52a5d23aca965a1e"
+}

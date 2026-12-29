@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Southeast Asia religion widely practiced Islam Christianity\"}",
+      "usage": {
+        "prompt_tokens": 15546,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.234761208999998,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 698,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 11.089501517745855,
+            "preview": "Islam is the most widely practised religion in Southeast Asia, numbering approximately 240 million adherents"
+          },
+          {
+            "doc_id": "D14",
+            "score": 6.351352864108494,
+            "preview": "The climate in Southeast Asia is mainly tropical–hot and humid all year round with"
+          },
+          {
+            "doc_id": "D19",
+            "score": 5.678699188113496,
+            "preview": "Nigeria is a religiously diverse society, with Islam and Christianity being the most widely professed"
+          },
+          {
+            "doc_id": "D05",
+            "score": 4.705029829969428,
+            "preview": "According to recent estimates, 50% of the population adheres to Christianity, Islam 48%, while 2"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.7393861678568276,
+            "preview": "Buddhism is a religion practiced by an estimated 488 million in the world, 495 million"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"48%\",\"reasoning_note\":\"Southeast Asia has the second-largest rainforest, and Islam is its most widely practiced religion. Recent estimates place Eritrea’s Muslim population at 48%.\"}",
+      "usage": {
+        "prompt_tokens": 15766,
+        "completion_tokens": 51,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.147138291999909,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 950,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "48%",
+  "reasoning_note": "Southeast Asia has the second-largest rainforest, and Islam is its most widely practiced religion. Recent estimates place Eritrea’s Muslim population at 48%.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46352,
+    "raw_input": 268688,
+    "output": 1928
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "5a2aabcd5eedcdcc414f34e8d2a9d9e5e13819004b65842fa75573bf6308e4f0",
+  "qid": "Q031",
+  "arm": "DR_evidence_only",
+  "sha256": "5090fe014b2519a032c4bb5f8920fe3f078a98362d402ab848f84c1bff760f69"
+}

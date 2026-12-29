@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Russia\",\"reasoning_note\":\"Many expelled French Jews settled in Poland and Hungary. Marie Antoinette’s mother was queen of Hungary. Russia’s Kaliningrad exclave lies between Lithuania and Poland.\"}",
+      "usage": {
+        "prompt_tokens": 15964,
+        "completion_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.486134833999984,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1146,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Russia",
+  "reasoning_note": "Many expelled French Jews settled in Poland and Hungary. Marie Antoinette’s mother was queen of Hungary. Russia’s Kaliningrad exclave lies between Lithuania and Poland.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46854,
+    "raw_input": 284036,
+    "output": 1948
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "0b841eaa8c3995555105b11e3ae90ee6a4e2c70581c66dffd9d29037a464f68f",
+  "qid": "Q011",
+  "arm": "DR_both",
+  "sha256": "5d76720f19d063edbee3d9d9adc4ad2ee0e1a18e71a4881fe7692231e2693390"
+}

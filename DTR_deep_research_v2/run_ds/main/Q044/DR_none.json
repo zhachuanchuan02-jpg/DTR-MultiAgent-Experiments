@@ -1,0 +1,160 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Longest Night film produced country\"}",
+      "usage": {
+        "prompt_tokens": 205,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 2.9965501659999063,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 232,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 11.706082213493184,
+            "preview": "The Longest Night in Shanghai () is a 2007 film produced by Japan's Movie Eye Entertainment"
+          },
+          {
+            "doc_id": "D10",
+            "score": 4.832934242664306,
+            "preview": "``There Ai n't Nothin 'Wrong with the Radio ''is a song co-written and recorded by"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.128231705849268,
+            "preview": "Marmande is a railway station in Marmande, Nouvelle-Aquitaine, France. The station is located on the"
+          },
+          {
+            "doc_id": "D05",
+            "score": 1.7373320047749126,
+            "preview": "The Republic of the Congo's sparse population is concentrated in the southwestern portion of the"
+          },
+          {
+            "doc_id": "D17",
+            "score": 1.4924727040318397,
+            "preview": "The North east Gorakhpur Railway Station is located in the city of Gorakhpur in the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"You Wenhui born city\"}",
+      "usage": {
+        "prompt_tokens": 444,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1625391669999772,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 473,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 7.4264929878620345,
+            "preview": "You Wenhui (; born October 20, 1979 in Shanghai) is a female Chinese beach volleyball player"
+          },
+          {
+            "doc_id": "D12",
+            "score": 1.1586937943688638,
+            "preview": "Kranj railway station () is the railway station in Kranj, the third largest municipality and fourth"
+          },
+          {
+            "doc_id": "D04",
+            "score": 1.1283791311440972,
+            "preview": "Kassel-Wilhelmshöhe is a railway station in the city of Kassel, in the German state"
+          },
+          {
+            "doc_id": "D14",
+            "score": 1.0812323707898868,
+            "preview": "The City & Brixton Railway (C&BR) was an authorised underground railway line in London planned"
+          },
+          {
+            "doc_id": "D19",
+            "score": 1.0056021272372264,
+            "preview": "Dinmore railway station is located on the Main line in Queensland, Australia. It serves the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Shanghai railway line\"}",
+      "usage": {
+        "prompt_tokens": 690,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1780160830001023,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 711,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D15",
+            "score": 3.613276668220606,
+            "preview": "The Shanghai–Hangzhou high-speed railway (), also known as the Huhang high-speed railway or Huhang passenger"
+          },
+          {
+            "doc_id": "D16",
+            "score": 2.1674603591216166,
+            "preview": "You Wenhui (; born October 20, 1979 in Shanghai) is a female Chinese beach volleyball player"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.0155355675944002,
+            "preview": "The Longest Night in Shanghai () is a 2007 film produced by Japan's Movie Eye Entertainment"
+          },
+          {
+            "doc_id": "D03",
+            "score": 1.8533302477373483,
+            "preview": "The Beijing -- Shanghai High - Speed Railway (or Jinghu High - Speed Railway from its Chinese name"
+          },
+          {
+            "doc_id": "D13",
+            "score": 1.0392339794111596,
+            "preview": "Luino railway station is a border railway station in Italy. It divides the Swiss network"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Shanghai–Hangzhou high-speed railway\",\"reasoning_note\":\"The Longest Night in Shanghai was produced by Japan's Movie Eye Entertainment; You Wenhui was born in Shanghai; the Shanghai–Hangzhou high-speed railway is a railway line there.\"}",
+      "usage": {
+        "prompt_tokens": 933,
+        "completion_tokens": 63,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3189024169998902,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 954,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Shanghai–Hangzhou high-speed railway",
+  "reasoning_note": "The Longest Night in Shanghai was produced by Japan's Movie Eye Entertainment; You Wenhui was born in Shanghai; the Shanghai–Hangzhou high-speed railway is a railway line there.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 6,
+    "rounds": 8,
+    "input": 45630,
+    "raw_input": 297728,
+    "output": 1893
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "35a5d83bcb175f54251cdb7284bc9c14027107f388c1b2522c67263e9a706256",
+  "qid": "Q044",
+  "arm": "DR_none",
+  "sha256": "41712721755067ca493abbd46e6cf3e22e616340db0f21a198f288ad821354cb"
+}

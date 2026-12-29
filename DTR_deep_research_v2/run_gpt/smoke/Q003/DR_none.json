@@ -1,0 +1,331 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Washington State Prison\"}",
+      "usage": {
+        "prompt_tokens": 15221,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.998674334000043,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 241,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D20",
+            "score": 5.8071375850491656,
+            "preview": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility"
+          },
+          {
+            "doc_id": "D12",
+            "score": 5.4139482535402115,
+            "preview": "Fremont Correctional Facility (FCF) is a state prison located in the East Canon prison complex"
+          },
+          {
+            "doc_id": "D04",
+            "score": 1.810961811779626,
+            "preview": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United"
+          },
+          {
+            "doc_id": "D19",
+            "score": 1.5964217542205246,
+            "preview": "The United States of America (USA), commonly known as the United States (U.S.) or"
+          },
+          {
+            "doc_id": "D02",
+            "score": 1.5879702454037765,
+            "preview": "A Nigerian State is a federated political entity, which shares sovereignty with the Federal Government"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Georgia most populous city Atlanta county\"}",
+      "usage": {
+        "prompt_tokens": 15463,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.239249291000078,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 481,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 5.478964050593134,
+            "preview": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the"
+          },
+          {
+            "doc_id": "D20",
+            "score": 3.9226077793404124,
+            "preview": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.864529460824495,
+            "preview": "Detroit (/dᵻˈtrɔɪt/) is the most populous city in the U.S. state of"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.805886277163487,
+            "preview": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United"
+          },
+          {
+            "doc_id": "D16",
+            "score": 2.984784695354688,
+            "preview": "Mexico (Spanish: México [ˈmexiko] (listen); Nahuatl languages: Mēxihco), officially the United Mexican States"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fulton County Georgia adjacent counties border Atlanta\"}",
+      "usage": {
+        "prompt_tokens": 15717,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.586356832999968,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 724,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 4.9056090560879575,
+            "preview": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the"
+          },
+          {
+            "doc_id": "D20",
+            "score": 3.9226077793404124,
+            "preview": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility"
+          },
+          {
+            "doc_id": "D01",
+            "score": 2.8492288360138023,
+            "preview": "Sno*Drift is a rally racing event held in Montmorency County, Michigan, annually, with headquarters"
+          },
+          {
+            "doc_id": "D04",
+            "score": 2.406447248008843,
+            "preview": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United"
+          },
+          {
+            "doc_id": "D11",
+            "score": 1.8019016025411778,
+            "preview": "Blaine is a city in Whatcom County, Washington, United States. The city's northern boundary is"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D09\"}",
+      "usage": {
+        "prompt_tokens": 15958,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.851486124999951,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 975,
+      "result": {
+        "doc_id": "D09",
+        "text": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the smallest municipality by population is Edge Hill with 24 residents. The largest municipality by land area is Augusta, a consolidated city - county, which spans 302.47 sq mi (783.4 km), while Edge Hill and Santa Claus are tied for the smallest at 0.18 sq mi (0.47 km) each."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fulton DeKalb Cobb Clayton Gwinnett bordering\"}",
+      "usage": {
+        "prompt_tokens": 16072,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.775851332999991,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1106,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Sno*Drift is a rally racing event held in Montmorency County, Michigan, annually, with headquarters"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "A Nigerian State is a federated political entity, which shares sovereignty with the Federal Government"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.0,
+            "preview": "The Canada -- United States border (French: Frontière entre le Canada et les États - Unis"
+          },
+          {
+            "doc_id": "D04",
+            "score": 0.0,
+            "preview": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United"
+          },
+          {
+            "doc_id": "D05",
+            "score": 0.0,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D01\"}",
+      "usage": {
+        "prompt_tokens": 16294,
+        "completion_tokens": 25,
+        "reasoning_tokens": 7
+      },
+      "seconds": 12.001679625000065,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1331,
+      "result": {
+        "doc_id": "D01",
+        "text": "Sno*Drift is a rally racing event held in Montmorency County, Michigan, annually, with headquarters in Atlanta, Michigan. The event is currently the first Rally America National Rally Championship event of the season. Currently the event is organized into three distinct rallies: the national championship event covering both days of rallying, and two regional rally events each covering one of the two days. Competitors may be entered in any or all of these events simultaneously."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Montmorency County shares border adjacent counties\"}",
+      "usage": {
+        "prompt_tokens": 16417,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.549655750000056,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1495,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D14",
+            "score": 3.66504627334934,
+            "preview": "Alpena Power Company is a public utility company that provides electricity to most of Alpena"
+          },
+          {
+            "doc_id": "D05",
+            "score": 3.171883792371505,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D01",
+            "score": 2.8492288360138023,
+            "preview": "Sno*Drift is a rally racing event held in Montmorency County, Michigan, annually, with headquarters"
+          },
+          {
+            "doc_id": "D02",
+            "score": 2.3732080173139316,
+            "preview": "A Nigerian State is a federated political entity, which shares sovereignty with the Federal Government"
+          },
+          {
+            "doc_id": "D11",
+            "score": 1.8019016025411778,
+            "preview": "Blaine is a city in Whatcom County, Washington, United States. The city's northern boundary is"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D14\"}",
+      "usage": {
+        "prompt_tokens": 16638,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.277517708999994,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1743,
+      "result": {
+        "doc_id": "D14",
+        "text": "Alpena Power Company is a public utility company that provides electricity to most of Alpena County, Michigan, as well as southeastern Presque Isle County and the village of Hillman, in Montmorency County. The headquarters are located in Alpena, Michigan. The company was founded in 1881 by George N. Fletcher."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlanta Georgia county borders neighboring counties\"}",
+      "usage": {
+        "prompt_tokens": 16729,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.436450959000013,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1858,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 4.905609056087957,
+            "preview": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the"
+          },
+          {
+            "doc_id": "D05",
+            "score": 3.933210443176587,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D20",
+            "score": 3.9226077793404124,
+            "preview": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility"
+          },
+          {
+            "doc_id": "D06",
+            "score": 3.2850129132195707,
+            "preview": "Landover is an unincorporated community and census-designated place in Prince George's County, Maryland, United States"
+          },
+          {
+            "doc_id": "D01",
+            "score": 2.8492288360138023,
+            "preview": "Sno*Drift is a rally racing event held in Montmorency County, Michigan, annually, with headquarters"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Alpena County\",\"reasoning_note\":\"The collection links Atlanta to Montmorency County and suggests neighboring Alpena County, although those references concern Michigan rather than Georgia.\"}",
+      "usage": {
+        "prompt_tokens": 16958,
+        "completion_tokens": 45,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.283171333000041,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 2112,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Alpena County",
+  "reasoning_note": "The collection links Atlanta to Montmorency County and suggests neighboring Alpena County, although those references concern Michigan rather than Georgia.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 0,
+    "read": 3,
+    "rounds": 2,
+    "input": 35934,
+    "raw_input": 138533,
+    "output": 1777
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "d2906aaaf035e513b5a146543e4f56bd2f3cb2774dbf48984f3ea93b50cce5df",
+  "qid": "Q003",
+  "arm": "DR_none",
+  "sha256": "84b4be7e15895c11759f8acbdc10acea112fba7a19e410e37142623c84f7cea3"
+}

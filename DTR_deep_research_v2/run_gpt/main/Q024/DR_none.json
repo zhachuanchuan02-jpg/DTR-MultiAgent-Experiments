@@ -1,0 +1,167 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Williamsburg Main Street station\"}",
+      "usage": {
+        "prompt_tokens": 15226,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.816037625000035,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 239,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 5.827531678228565,
+            "preview": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular"
+          },
+          {
+            "doc_id": "D16",
+            "score": 5.1005089087098066,
+            "preview": "Metropolitan Avenue/Lorimer Street is an underground New York City Subway station complex shared by"
+          },
+          {
+            "doc_id": "D04",
+            "score": 4.330052930421508,
+            "preview": "The Dallas Municipal Building is a Dallas Landmark located along S. Harwood Street between Main"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.441879268033684,
+            "preview": "The interchange consists of a National Rail station, a London Underground station and two bus"
+          },
+          {
+            "doc_id": "D19",
+            "score": 2.358405407015141,
+            "preview": "Booval railway station is located on the Main line in Queensland, Australia. It serves the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D07\"}",
+      "usage": {
+        "prompt_tokens": 15437,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 20.41395508400001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 484,
+      "result": {
+        "doc_id": "D07",
+        "text": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular service from north of Richmond including Washington, D.C., Philadelphia, and New York. The suburban Staples Mill Road Station is located on a major north-south freight line and receives all service to and from all points south including, Raleigh, Durham, Savannah, Newport News, Williamsburg and Florida. Richmond's only railway station located within the city limits, the historic Main Street Station, was renovated in 2004. As of 2010, the station only receives trains headed to and from Newport News and Williamsburg due to track layout. As a result, the Staples Mill Road station receives more trains and serves more passengers overall."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Virginia Atlantic Ocean began to open\"}",
+      "usage": {
+        "prompt_tokens": 15601,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.307099416000028,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 720,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D20",
+            "score": 8.937260252390663,
+            "preview": "Rocks from the North Atlantic Igneous Province have been found in Greenland, the Irminger Basin"
+          },
+          {
+            "doc_id": "D15",
+            "score": 7.106223590091565,
+            "preview": "Virginia has a total area of , including of water, making it the 35th-largest state by"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.780920593765992,
+            "preview": "San Juan is located along the north - eastern coast of Puerto Rico. It lies south"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.4563475886829744,
+            "preview": "Newport News is included in the Hampton Roads metropolitan area. It is at the southeastern"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Tanum Tunnel () is double-track railway tunnel on the Asker Line, between Jong in Bærum"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D20\"}",
+      "usage": {
+        "prompt_tokens": 15815,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 20.22266929200009,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 952,
+      "result": {
+        "doc_id": "D20",
+        "text": "Rocks from the North Atlantic Igneous Province have been found in Greenland, the Irminger Basin, Faroe Islands, Vøring Plateau (off Norway), Faroe - Shetland Basin, Hebrides, Outer Moray Firth and Denmark. The supercontinent known as Pangea existed during the late Paleozoic and early Mesozoic eras and began to rift around 200 million years ago. Pangea had three major phases of breakup. The first major phase began in the Early - Middle Jurassic, taking place between North America and Africa. The second major phase of breakup began in the Early Cretaceous. The South Atlantic Ocean opened around 140 million years ago as Africa separated from South America, and about the same time, India separated from Antarctica and Australia, forming the central Indian Ocean. The final major phase of breakup occurred in the early Cenozoic, as Laurentia separated from Eurasia. As the two plates broke free from each other, the Atlantic Ocean continued to expand."
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D15\"}",
+      "usage": {
+        "prompt_tokens": 16045,
+        "completion_tokens": 25,
+        "reasoning_tokens": 7
+      },
+      "seconds": 14.625019332999955,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1252,
+      "result": {
+        "doc_id": "D15",
+        "text": "Virginia has a total area of , including of water, making it the 35th-largest state by area. Virginia is bordered by Maryland and Washington, D.C. to the north and east; by the Atlantic Ocean to the east; by North Carolina to the south; by Tennessee to the southwest; by Kentucky to the west; and by West Virginia to the north and west. Virginia's boundary with Maryland and Washington, D.C. extends to the low-water mark of the south shore of the Potomac River. The southern border is defined as the 36° 30′ parallel north, though surveyor error led to deviations of as much as three arcminutes. The border with Tennessee was not settled until 1893, when their dispute was brought to the U.S. Supreme Court."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Around 200 million years ago.\",\"reasoning_note\":\"The stations are in Virginia, which borders the Atlantic Ocean. Its opening began with the breakup of Pangea around 200 million years ago.\"}",
+      "usage": {
+        "prompt_tokens": 16232,
+        "completion_tokens": 69,
+        "reasoning_tokens": 15
+      },
+      "seconds": 18.64375270900007,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1480,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Around 200 million years ago.",
+  "reasoning_note": "The stations are in Virginia, which borders the Atlantic Ocean. Its opening began with the breakup of Pangea around 200 million years ago.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 3,
+    "rounds": 6,
+    "input": 42873,
+    "raw_input": 205644,
+    "output": 1817
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "f3f0622047be77c9957db6673775a35defc07226fd662a76bab8bc184dfbda8b",
+  "qid": "Q024",
+  "arm": "DR_none",
+  "sha256": "89ced2815815e92476ddecd3a365f0696294f2696164d77ddff96be2dabde16d"
+}

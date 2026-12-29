@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Miranda Lambert married Blake Shelton\"}",
+      "usage": {
+        "prompt_tokens": 15586,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 19.598683875000006,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 701,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 6.513286879538696,
+            "preview": "Candy Coburn is an American national performing country music artist who has shared the stage"
+          },
+          {
+            "doc_id": "D04",
+            "score": 4.211950592666521,
+            "preview": "Pure BS is the fourth studio album by American country music artist Blake Shelton, released"
+          },
+          {
+            "doc_id": "D11",
+            "score": 4.121842579735445,
+            "preview": "\"Mama's Broken Heart\" is a song recorded by American country music artist Miranda Lambert. It"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Soundsigns is an album by the American jazz saxophonist Dewey Redman of performances recorded in"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "It's What's Happenin' (subtitled The Varitone Sound of Clark Terry) is an album by American"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Warner Bros. Records Nashville\",\"reasoning_note\":\"Miranda Lambert recorded the song. Blake Shelton released Pure BS on this label, though the collection does not explicitly confirm their marriage.\"}",
+      "usage": {
+        "prompt_tokens": 15789,
+        "completion_tokens": 49,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.782370041000377,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 936,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Warner Bros. Records Nashville",
+  "reasoning_note": "Miranda Lambert recorded the song. Blake Shelton released Pure BS on this label, though the collection does not explicitly confirm their marriage.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46363,
+    "raw_input": 268625,
+    "output": 1933
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "24e3128cc5b91b0984b27f410c14c19d135ff61d691cf2cc4691a531cb8fa8e4",
+  "qid": "Q041",
+  "arm": "DR_both",
+  "sha256": "bb8aadb73493205c42aca5a216f3c0f7f591219c569395666c201e9237289154"
+}

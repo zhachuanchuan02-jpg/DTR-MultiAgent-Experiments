@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Williamsburg Main Street station state ocean\"}",
+      "usage": {
+        "prompt_tokens": 579,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1493823330000055,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 742,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 5.827531678228565,
+            "preview": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular"
+          },
+          {
+            "doc_id": "D16",
+            "score": 5.1005089087098066,
+            "preview": "Metropolitan Avenue/Lorimer Street is an underground New York City Subway station complex shared by"
+          },
+          {
+            "doc_id": "D04",
+            "score": 4.330052930421508,
+            "preview": "The Dallas Municipal Building is a Dallas Landmark located along S. Harwood Street between Main"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.668522228328816,
+            "preview": "Virginia has a total area of , including of water, making it the 35th-largest state by"
+          },
+          {
+            "doc_id": "D02",
+            "score": 2.9767973094728513,
+            "preview": "San Juan is located along the north - eastern coast of Puerto Rico. It lies south"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Around 200 million years ago\",\"reasoning_note\":\"Williamsburg and Main Street Station are in Virginia, a state next to the Atlantic Ocean; Pangea began rifting around 200 million years ago, opening the Atlantic.\"}",
+      "usage": {
+        "prompt_tokens": 807,
+        "completion_tokens": 56,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.453085666999982,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 986,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Around 200 million years ago",
+  "reasoning_note": "Williamsburg and Main Street Station are in Virginia, a state next to the Atlantic Ocean; Pangea began rifting around 200 million years ago, opening the Atlantic.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46272,
+    "raw_input": 298614,
+    "output": 1928
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "bddbc9957472bf99c43053acf002c9f826049ff13472cb2f4418772e0abb3405",
+  "qid": "Q024",
+  "arm": "DR_evidence_only",
+  "sha256": "6b96a0b163d395cae4553954774e3ac8d5de382994ade45bb9a02635892d6a79"
+}

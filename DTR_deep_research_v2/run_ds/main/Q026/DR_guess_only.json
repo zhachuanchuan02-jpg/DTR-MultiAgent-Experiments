@@ -1,0 +1,135 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Timor Leste Commission of Truth and Friendship president\"}",
+      "usage": {
+        "prompt_tokens": 303,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1170622500000036,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 380,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D08",
+            "score": 15.09856376654631,
+            "preview": "The Indonesia–Timor Leste Commission on Truth and Friendship was a truth commission established jointly"
+          },
+          {
+            "doc_id": "D02",
+            "score": 5.667954735136436,
+            "preview": "United Nations Security Council resolution 1264, adopted unanimously on 15 September 1999, after recalling previous"
+          },
+          {
+            "doc_id": "D10",
+            "score": 4.289718997753809,
+            "preview": "Democratic Republic of Timor - Leste Repúblika Demokrátika Timór Lorosa'e (Tetum) República"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.811319009956511,
+            "preview": "\"The Trouble with the Truth\" is a song written by Gary Nicholson, and recorded by"
+          },
+          {
+            "doc_id": "D06",
+            "score": 2.2660308810481418,
+            "preview": "After repeated efforts by the Samoan independence movement, the New Zealand Western Samoa Act 1961"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D08\"}",
+      "usage": {
+        "prompt_tokens": 544,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.20320049999998,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 636,
+      "result": {
+        "doc_id": "D08",
+        "text": "The Indonesia–Timor Leste Commission on Truth and Friendship was a truth commission established jointly by the governments of Indonesia and East Timor in August 2005. The commission was officially created to investigate acts of violence that occurred around the independence referendum held in East Timor in 1999 and sought to find the \"conclusive truth\" behind the events. After holding private hearings and document reviews, the commission handed in the final report on July 15, 2008 to the presidents of both nations, and was fully endorsed by Indonesian President Susilo Bambang Yudhoyono, providing the first acknowledgement by the government of Indonesia of the human rights violations committed by state institutions in Timor. The commission is notable for being the first modern truth commission to be bilateral."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lion Air airport Indonesia Juanda\"}",
+      "usage": {
+        "prompt_tokens": 730,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.5725230000000465,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 897,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D11",
+            "score": 8.205997090858364,
+            "preview": "BULLET::::- On 4 March 2006, Lion Air Flight 8987, a McDonnell Douglas MD-82, crashed after"
+          },
+          {
+            "doc_id": "D14",
+            "score": 5.634813858083504,
+            "preview": "Cathay Pacific Flight 780 was a flight from Surabaya Juanda International Airport in Indonesia to"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.3643556504270165,
+            "preview": "Stockholm Arlanda Airport (IATA: ARN, ICAO: ESSA), is an international airport located in the Sigtuna"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.0599680417305564,
+            "preview": "Transport in the Republic of the Congo includes land, air and water transportation. The country's"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.961027669628634,
+            "preview": "Nigeria has 30 airports and 26 of the airports are operated by the Federal Airports"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Susilo Bambang Yudhoyono\",\"reasoning_note\":\"The commission was bilateral between Indonesia and East Timor; Lion Air's airport is Juanda in Indonesia, and the document names Susilo Bambang Yudhoyono as the Indonesian president who endorsed the commission's report.\"}",
+      "usage": {
+        "prompt_tokens": 985,
+        "completion_tokens": 68,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2572892499999853,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1140,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Susilo Bambang Yudhoyono",
+  "reasoning_note": "The commission was bilateral between Indonesia and East Timor; Lion Air's airport is Juanda in Indonesia, and the document names Susilo Bambang Yudhoyono as the Indonesian president who endorsed the commission's report.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 5,
+    "rounds": 8,
+    "input": 44947,
+    "raw_input": 297438,
+    "output": 1884
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "6aebc5099f27a1c930bedee6de5e4c1d2c6ab697a674170c9754a92595ad3d5f",
+  "qid": "Q026",
+  "arm": "DR_guess_only",
+  "sha256": "132592ba03754b0e19d682835de84932678fe0844da3e5465c2ca28cc64ba53b"
+}

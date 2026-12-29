@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"She's Out of My Life Michael Jackson\"}",
+      "usage": {
+        "prompt_tokens": 15394,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.34478633399999,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 448,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 8.531145040187734,
+            "preview": "Michael Jackson: The Life of an Icon is a documentary film about pop singer Michael"
+          },
+          {
+            "doc_id": "D15",
+            "score": 5.104893751049616,
+            "preview": "``She's Out of My Life ''is a song written by American songwriter Tom Bahler and"
+          },
+          {
+            "doc_id": "D11",
+            "score": 2.2158391945272955,
+            "preview": "Life Toward Twilight began in 1999 as a solo project by then Ogun's Will member"
+          },
+          {
+            "doc_id": "D03",
+            "score": 1.862345386339832,
+            "preview": "Virginia Ann Patton (born June 25, 1925) is an American retired businesswoman and former actress"
+          },
+          {
+            "doc_id": "D17",
+            "score": 1.5529893716948269,
+            "preview": "\"Always Look on the Bright Side of Life\" is a comedy song written by Monty"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Liza Minnelli\",\"reasoning_note\":\"David Gest produced the Michael Jackson documentary and was married to Liza Minnelli.\"}",
+      "usage": {
+        "prompt_tokens": 15610,
+        "completion_tokens": 37,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.150331999999935,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 677,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Liza Minnelli",
+  "reasoning_note": "David Gest produced the Michael Jackson documentary and was married to Liza Minnelli.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46875,
+    "raw_input": 268996,
+    "output": 1944
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "176dd01f9d8bb5d1a52b8af2da03ec23ccf8ff75352b1909ad9fff002cbc7fd4",
+  "qid": "Q042",
+  "arm": "DR_evidence_only",
+  "sha256": "37c14bcef6ae400bdd963a77b04d00caae4017fb76491fcc50cd345ec105bed6"
+}

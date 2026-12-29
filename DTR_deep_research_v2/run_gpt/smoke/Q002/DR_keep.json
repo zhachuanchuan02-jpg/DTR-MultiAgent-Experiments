@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Sebastian Cabot\",\"reasoning_note\":\"His father, navigator John Cabot, explored the eastern coast of North America, where Ignacio Esparza was later born.\"}",
+      "usage": {
+        "prompt_tokens": 16448,
+        "completion_tokens": 46,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.349036082999987,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1622,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Sebastian Cabot",
+  "reasoning_note": "His father, navigator John Cabot, explored the eastern coast of North America, where Ignacio Esparza was later born.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46378,
+    "raw_input": 283552,
+    "output": 1954
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "05ef35ce7b0f6edc0c9bb9b08c449fe9e6f6626065d98e689920e894c84775f0",
+  "qid": "Q002",
+  "arm": "DR_keep",
+  "sha256": "e40c0061ee129bd482cf0e806090b99d9a255abb5406cbf6b9e9ea465ec08489"
+}

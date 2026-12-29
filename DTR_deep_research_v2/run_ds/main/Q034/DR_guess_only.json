@@ -1,0 +1,151 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"San Pietro in Ciel d'Oro named saint\"}",
+      "usage": {
+        "prompt_tokens": 315,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1949662499999931,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 367,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 12.326275751302235,
+            "preview": "San Pietro in Ciel d'Oro (Italian for \"Saint Peter in Golden Sky\") is a Roman"
+          },
+          {
+            "doc_id": "D20",
+            "score": 5.668736479699524,
+            "preview": "In the following century Ravenna, the capital of the Western Roman Empire, became the center"
+          },
+          {
+            "doc_id": "D07",
+            "score": 4.291722913015473,
+            "preview": "Sant'Eustachio is a Roman Catholic titular church and minor basilica in Rome, named for the"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.9579458273281634,
+            "preview": "The Monastery and Church of San Pietro (St Peter) is a building complex located on"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.556103299372398,
+            "preview": "San Pietro a Ovile is a medieval Roman Catholic church located in Via del Giglio"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D06\"}",
+      "usage": {
+        "prompt_tokens": 549,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.9534221669999852,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 599,
+      "result": {
+        "doc_id": "D06",
+        "text": "San Pietro in Ciel d'Oro (Italian for \"Saint Peter in Golden Sky\") is a Roman Catholic basilica (and a former cathedral) of the Augustinians in Pavia, Italy, in the Lombardy region. Its name refers to the mosaics of gold leaf behind glass tesserae that decorates the ceiling of the apse. The plain exterior is of brick, with sandstone quoins and window framing. The paving of the church floor is now lower than the modern street level of Piazza San Pietro in Ciel d'Oro, which lies before its façade."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"governor Vatican City abolished 1952\"}",
+      "usage": {
+        "prompt_tokens": 700,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3322460419999516,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 769,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D15",
+            "score": 10.756358097937929,
+            "preview": "The post of Governor of Vatican City (Governatore dello Stato della Città del Vaticano in"
+          },
+          {
+            "doc_id": "D19",
+            "score": 5.217601596703086,
+            "preview": "The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro"
+          },
+          {
+            "doc_id": "D08",
+            "score": 2.1354803872666466,
+            "preview": "Antonio Tosti (4 October 1776 – 20 March 1866) was Catholic Cardinal-Priest of San Pietro in"
+          },
+          {
+            "doc_id": "D10",
+            "score": 1.9538614127091094,
+            "preview": "Foligno Cathedral () is a Roman Catholic cathedral situated on the Piazza della Repubblica in the"
+          },
+          {
+            "doc_id": "D16",
+            "score": 1.7400950153956944,
+            "preview": "The Church of St. Leodegar (German: St. Leodegar im Hof or Hofkirche St. Leodegar) is"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D15\"}",
+      "usage": {
+        "prompt_tokens": 959,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.389493041000037,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1008,
+      "result": {
+        "doc_id": "D15",
+        "text": "The post of Governor of Vatican City (Governatore dello Stato della Città del Vaticano in Italian) was held by Marchese Camillo Serafini from the foundation of the state in 1929 until his death in 1952. No successor was appointed, and the post itself was not mentioned in the Fundamental Law of Vatican City State issued by Pope John Paul II on 26 November 2000, which entered into force on 22 February 2001."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"22 February 2001\",\"reasoning_note\":\"San Pietro in Ciel d'Oro is named for Saint Peter; the basilica named for him is St. Peter's in Vatican City, where the Pope is head of Catholicism. The Vatican City governorship post was omitted from the Fundamental Law that entered into force on 22 February 2001.\"}",
+      "usage": {
+        "prompt_tokens": 1089,
+        "completion_tokens": 81,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4030918329999622,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1151,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "22 February 2001",
+  "reasoning_note": "San Pietro in Ciel d'Oro is named for Saint Peter; the basilica named for him is St. Peter's in Vatican City, where the Pope is head of Catholicism. The Vatican City governorship post was omitted from the Fundamental Law that entered into force on 22 February 2001.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 4,
+    "rounds": 7,
+    "input": 44106,
+    "raw_input": 296388,
+    "output": 1854
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "55953843587d08f273acffa38f5064c30b8778833dc6d1c0870147f2557cda26",
+  "qid": "Q034",
+  "arm": "DR_guess_only",
+  "sha256": "d39dc137f52d338eba152ee5e20824f4af78aaaf62ada1a621f6c4e6ac03fc87"
+}

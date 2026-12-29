@@ -1,0 +1,119 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"You Wenhui birthplace The Longest Night in Shanghai\"}",
+      "usage": {
+        "prompt_tokens": 15281,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.89705029200013,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 298,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 6.813624849734113,
+            "preview": "The Longest Night in Shanghai () is a 2007 film produced by Japan's Movie Eye Entertainment"
+          },
+          {
+            "doc_id": "D03",
+            "score": 6.653939261271372,
+            "preview": "You Wenhui (; born October 20, 1979 in Shanghai) is a female Chinese beach volleyball player"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.3718921674067817,
+            "preview": "USA Up All Night (also known as Up All Night and Up All Night with"
+          },
+          {
+            "doc_id": "D19",
+            "score": 2.7692923522682404,
+            "preview": "The newlywed country bumpkins from Connecticut, Mr. and Mrs. Horace Jason (John Beal and Wanda"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.3297397563733258,
+            "preview": "The John Trumbull Birthplace, also known as the Governor Jonathan Trumbull House, is a historic"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"United States declaration of war on Japan December 8 1941\"}",
+      "usage": {
+        "prompt_tokens": 15512,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.423135208000076,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 538,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D13",
+            "score": 13.1115876207996,
+            "preview": "On December 8, 1941, the United States Congress declared war (Public Law 77 - 328, 55"
+          },
+          {
+            "doc_id": "D02",
+            "score": 11.00818787517139,
+            "preview": "On 11 December 1941, Adolf Hitler and Nazi Germany declared war against the United States"
+          },
+          {
+            "doc_id": "D10",
+            "score": 5.819095294228112,
+            "preview": "The last time the United States declared war on any nation was in 1942, when"
+          },
+          {
+            "doc_id": "D06",
+            "score": 3.8436323045543475,
+            "preview": "The Allies of World War II, called the United Nations from the 1 January 1942"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.631955207414922,
+            "preview": "The Longest Night in Shanghai () is a 2007 film produced by Japan's Movie Eye Entertainment"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"December 8, 1941\",\"reasoning_note\":\"You Wenhui was born in Shanghai. The Longest Night in Shanghai was produced by a Japanese company. The USA declared war on Japan on December 8, 1941.\"}",
+      "usage": {
+        "prompt_tokens": 15740,
+        "completion_tokens": 61,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.868330291999882,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 774,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "December 8, 1941",
+  "reasoning_note": "You Wenhui was born in Shanghai. The Longest Night in Shanghai was produced by a Japanese company. The USA declared war on Japan on December 8, 1941.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 6,
+    "rounds": 9,
+    "input": 46390,
+    "raw_input": 253467,
+    "output": 1891
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "383deb610a56880afe6ae0946613aa0118e0070a140f694ecfed5ca794c1ef35",
+  "qid": "Q050",
+  "arm": "DR_guess_only",
+  "sha256": "f7a69d54dc9f7e3a00e6e765862fe31157301671c3bbb8fef52f3b7e3b8b1ea9"
+}

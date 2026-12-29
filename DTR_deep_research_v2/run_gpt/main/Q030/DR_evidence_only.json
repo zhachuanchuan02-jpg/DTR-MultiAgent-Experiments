@@ -1,0 +1,135 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Phoenix Indy Car Race winner\"}",
+      "usage": {
+        "prompt_tokens": 15622,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 23.785727749999978,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 710,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D11",
+            "score": 8.115333122081381,
+            "preview": "After a hiatus of eleven years, the race was revived by the Verizon IndyCar Series"
+          },
+          {
+            "doc_id": "D04",
+            "score": 6.3411109937941355,
+            "preview": "Logan Gomez (born December 16, 1988) is an American race car driver from Crown Point"
+          },
+          {
+            "doc_id": "D05",
+            "score": 3.197129831754289,
+            "preview": "Automobiles Ettore Bugatti was a French car manufacturer of high-performance automobiles, founded in 1909 in"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.842167790223341,
+            "preview": "Auto racing is also popular in the area. The Richmond International Raceway (RIR) has hosted"
+          },
+          {
+            "doc_id": "D15",
+            "score": 2.47087396609144,
+            "preview": "Tucson (/ˈtuːsɒn/ /tuːˈsɒn/) is a city and the county seat of"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D11\"}",
+      "usage": {
+        "prompt_tokens": 15854,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.201850541000113,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 940,
+      "result": {
+        "doc_id": "D11",
+        "text": "After a hiatus of eleven years, the race was revived by the Verizon IndyCar Series in 2016. It was held on Saturday night under the lights. Long considered a popular Indy car track, Phoenix has a rich history of open wheel races, including a spectacular crash involving Johnny Rutherford (1980), and the final career victory for Indy legend Mario Andretti (1993)."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Charles Mingus born Arizona\"}",
+      "usage": {
+        "prompt_tokens": 15959,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.543008124999915,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1070,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D10",
+            "score": 11.419364542830408,
+            "preview": "Charles Mingus was born in Nogales, Arizona. His father, Charles Mingus Sr., was a sergeant"
+          },
+          {
+            "doc_id": "D02",
+            "score": 5.67287951257205,
+            "preview": "The Black Saint and the Sinner Lady is a studio album by American jazz musician"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.3745901823959406,
+            "preview": "Tucson (/ˈtuːsɒn/ /tuːˈsɒn/) is a city and the county seat of"
+          },
+          {
+            "doc_id": "D04",
+            "score": 2.507546348079756,
+            "preview": "Logan Gomez (born December 16, 1988) is an American race car driver from Crown Point"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.03818917830626,
+            "preview": "Automobiles Ettore Bugatti was a French car manufacturer of high-performance automobiles, founded in 1909 in"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Mario Andretti\",\"reasoning_note\":\"Charles Mingus was born in Arizona, whose largest city is Phoenix. Mario Andretti won the Phoenix Indy car race in 1993.\"}",
+      "usage": {
+        "prompt_tokens": 16192,
+        "completion_tokens": 48,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.612098542000012,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1298,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Mario Andretti",
+  "reasoning_note": "Charles Mingus was born in Arizona, whose largest city is Phoenix. Mario Andretti won the Phoenix Indy car race in 1993.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 5,
+    "rounds": 8,
+    "input": 43982,
+    "raw_input": 236373,
+    "output": 1902
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "8b344772de163457bf05def8733f3f9a50206e89c1073c41d93c846ba5d84cdb",
+  "qid": "Q030",
+  "arm": "DR_evidence_only",
+  "sha256": "f31d560be3949f9eede853b8c01c1247beeff1069f8e53407153e1c67dfed582"
+}

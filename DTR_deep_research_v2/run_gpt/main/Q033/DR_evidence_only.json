@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"11 February 1929\",\"reasoning_note\":\"The Lateran Treaty established Vatican City, home to St. Peter’s Basilica, on that date.\"}",
+      "usage": {
+        "prompt_tokens": 15326,
+        "completion_tokens": 42,
+        "reasoning_tokens": 0
+      },
+      "seconds": 20.779542291000098,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 362,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "11 February 1929",
+  "reasoning_note": "The Lateran Treaty established Vatican City, home to St. Peter’s Basilica, on that date.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47638,
+    "raw_input": 284674,
+    "output": 1958
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "499f83d19a6f2ca48bc8a6cd7db12ab319d35544907e2efd45a90fe19398c61f",
+  "qid": "Q033",
+  "arm": "DR_evidence_only",
+  "sha256": "3e955a63335bb61e3ab23e7c3724f3279226cfc927d077152c07e37439a6c7af"
+}

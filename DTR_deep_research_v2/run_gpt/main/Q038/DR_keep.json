@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"At the Politburo.\",\"reasoning_note\":\"Mao Zedong argued that the Soviet Union had become an imperialist power and announced his intention to intervene in Korea to the Politburo.\"}",
+      "usage": {
+        "prompt_tokens": 16711,
+        "completion_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.522986749999973,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 2096,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "At the Politburo.",
+  "reasoning_note": "Mao Zedong argued that the Soviet Union had become an imperialist power and announced his intention to intervene in Korea to the Politburo.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 45904,
+    "raw_input": 283289,
+    "output": 1948
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "91714fdbfdb975b87e7039695a94b0c685477a97f2f283d7c342815da8c60b21",
+  "qid": "Q038",
+  "arm": "DR_keep",
+  "sha256": "c08066893d119742a0d7951e139b89930ba65b2130abbe1279a07c47fc190f4f"
+}

@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Casa Loma\",\"reasoning_note\":\"Paul Kane painted the portrait. The collection connects him to Toronto, where Casa Loma is located, but does not explicitly confirm his place of death.\"}",
+      "usage": {
+        "prompt_tokens": 16376,
+        "completion_tokens": 50,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.84242066700017,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1500,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Casa Loma",
+  "reasoning_note": "Paul Kane painted the portrait. The collection connects him to Toronto, where Casa Loma is located, but does not explicitly confirm his place of death.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46500,
+    "raw_input": 283624,
+    "output": 1950
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "5af93692c6748dc61c0e217ffa8d73bec176b3671a294c1dc9be4d29d8488953",
+  "qid": "Q056",
+  "arm": "DR_keep",
+  "sha256": "f10eb800e7b35ed5b916aa25fab5cd49c8a2e29912be2e7a08b3e6bdcb288ec3"
+}

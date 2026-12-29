@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1989\",\"reasoning_note\":\"New Zealand abolished the death penalty for murder in 1961 and for all offences in 1989.\"}",
+      "usage": {
+        "prompt_tokens": 16279,
+        "completion_tokens": 40,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.271757125000022,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1452,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1989",
+  "reasoning_note": "New Zealand abolished the death penalty for murder in 1961 and for all offences in 1989.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46548,
+    "raw_input": 283721,
+    "output": 1960
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "a70e53c0e6fe26c780c333885269ac7109f07c0b2ea7acd0cf4017e4a289e292",
+  "qid": "Q029",
+  "arm": "DR_keep",
+  "sha256": "6fbd171828e9f6d516e8a6ae4103c16535f29cc73f6e85a2a4b0e1c05ab42ac3"
+}

@@ -1,0 +1,233 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"People's Socialist Republic of Albania Warsaw Pact member\"}",
+      "usage": {
+        "prompt_tokens": 285,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.9176940830000149,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 343,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 9.997350361906575,
+            "preview": "Hero of Socialist Labour () was an honorary title in Albania and other Warsaw Pact countries"
+          },
+          {
+            "doc_id": "D17",
+            "score": 6.999693843385099,
+            "preview": "The Warsaw Treaty's organization was two-fold: the Political Consultative Committee handled political matters, and the"
+          },
+          {
+            "doc_id": "D02",
+            "score": 6.31880743802798,
+            "preview": "Vangjush Dako is the current mayor of the city of Durrës, Albania. He was"
+          },
+          {
+            "doc_id": "D12",
+            "score": 5.0758958938478305,
+            "preview": "Florjon Prokop Mima is a member of the Assembly of the Republic of Albania for"
+          },
+          {
+            "doc_id": "D15",
+            "score": 4.743317788634593,
+            "preview": "Ndriçim Babasi was a member of the Assembly of the Republic of Albania for"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Warsaw Pact Albania Soviet Union control political military functions\"}",
+      "usage": {
+        "prompt_tokens": 518,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0430589579998468,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 583,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 7.309526390193131,
+            "preview": "The Warsaw Treaty's organization was two-fold: the Political Consultative Committee handled political matters, and the"
+          },
+          {
+            "doc_id": "D16",
+            "score": 6.849616912146322,
+            "preview": "Hero of Socialist Labour () was an honorary title in Albania and other Warsaw Pact countries"
+          },
+          {
+            "doc_id": "D04",
+            "score": 6.7251724121945715,
+            "preview": "Pan-Slavism, a movement which came into prominence in the mid-19th century, emphasized the common heritage"
+          },
+          {
+            "doc_id": "D03",
+            "score": 6.652433964030668,
+            "preview": "The Transcaucasian Socialist Federative Soviet Republic (Transcaucasian SFSR or TSFSR), also known as the Transcaucasian"
+          },
+          {
+            "doc_id": "D06",
+            "score": 3.340895614294147,
+            "preview": "Rita Marko (17 February 1920 – 15 June 2018) was an Albanian political figure who served"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"United States Soviet Union allies 1941 Operation Barbarossa alliance\"}",
+      "usage": {
+        "prompt_tokens": 774,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1142222500000116,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 853,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D05",
+            "score": 14.242765301246605,
+            "preview": "At the start of the war on 1 September 1939, the Allies consisted of France"
+          },
+          {
+            "doc_id": "D03",
+            "score": 6.8904835087331975,
+            "preview": "The Transcaucasian Socialist Federative Soviet Republic (Transcaucasian SFSR or TSFSR), also known as the Transcaucasian"
+          },
+          {
+            "doc_id": "D20",
+            "score": 3.8496873120937174,
+            "preview": "The phrase \"51st state\" can be used in a positive sense, meaning that a region"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.1285706944246696,
+            "preview": "Pan-Slavism, a movement which came into prominence in the mid-19th century, emphasized the common heritage"
+          },
+          {
+            "doc_id": "D10",
+            "score": 2.116171373526138,
+            "preview": "On October 11, 1944, the Tuvan People's Republic joined the Russian SFSR as the Tuvan"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D17\"}",
+      "usage": {
+        "prompt_tokens": 1036,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0383110000000215,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1106,
+      "result": {
+        "doc_id": "D17",
+        "text": "The Warsaw Treaty's organization was two-fold: the Political Consultative Committee handled political matters, and the Combined Command of Pact Armed Forces controlled the assigned multi-national forces, with headquarters in Warsaw, Poland. Furthermore, the Supreme Commander of the Unified Armed Forces of the Warsaw Treaty Organization which commands and controls all the military forces of the member countries was also a First Deputy Minister of Defense of the USSR, and the Chief of Combined Staff of the Unified Armed Forces of the Warsaw Treaty Organization was also a First Deputy Chief of the General Staff of the Armed Forces of the USSR. Therefore, although ostensibly an international collective security alliance, the USSR dominated the Warsaw Treaty armed forces."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"United States Soviet Union diplomatic relations established 1933 allies World War II\"}",
+      "usage": {
+        "prompt_tokens": 1201,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.8599707500000022,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1355,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D05",
+            "score": 13.552761190713024,
+            "preview": "At the start of the war on 1 September 1939, the Allies consisted of France"
+          },
+          {
+            "doc_id": "D03",
+            "score": 6.8904835087331975,
+            "preview": "The Transcaucasian Socialist Federative Soviet Republic (Transcaucasian SFSR or TSFSR), also known as the Transcaucasian"
+          },
+          {
+            "doc_id": "D20",
+            "score": 5.6093121140232665,
+            "preview": "The phrase \"51st state\" can be used in a positive sense, meaning that a region"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.1285706944246696,
+            "preview": "Pan-Slavism, a movement which came into prominence in the mid-19th century, emphasized the common heritage"
+          },
+          {
+            "doc_id": "D10",
+            "score": 2.116171373526138,
+            "preview": "On October 11, 1944, the Tuvan People's Republic joined the Russian SFSR as the Tuvan"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D05\"}",
+      "usage": {
+        "prompt_tokens": 1464,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2538515000001098,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1613,
+      "result": {
+        "doc_id": "D05",
+        "text": "At the start of the war on 1 September 1939, the Allies consisted of France, Poland and the United Kingdom, as well as their dependent states, such as British India. Within days they were joined by the independent Dominions of the British Commonwealth: Australia, Canada, New Zealand and South Africa. After the start of the German invasion of North Europe until the Balkan Campaign, the Netherlands, Belgium, Greece, and Yugoslavia joined the Allies. After first having cooperated with Germany in invading Poland whilst remaining neutral in the Allied - Axis conflict, the Soviet Union perforce joined the Allies in June 1941 after being invaded by Germany. The United States provided war materiel and money all along, and officially joined in December 1941 after the Japanese attack on Pearl Harbor. China had already been in a prolonged war with Japan since the Marco Polo Bridge Incident of 1937, but officially joined the Allies in 1941."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"June 1941\",\"reasoning_note\":\"Albania was in the Warsaw Pact, whose military forces were dominated by the USSR; the U.S. and USSR became allies when the Soviet Union joined the Allies in June 1941.\"}",
+      "usage": {
+        "prompt_tokens": 1686,
+        "completion_tokens": 58,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.538342959000147,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1908,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "June 1941",
+  "reasoning_note": "Albania was in the Warsaw Pact, whose military forces were dominated by the USSR; the U.S. and USSR became allies when the Soviet Union joined the Allies in June 1941.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 4,
+    "rounds": 5,
+    "input": 40239,
+    "raw_input": 293036,
+    "output": 1831
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "d3bf282c207613a29073124911d3790ad1f5e435ac7d81ac94d95bbb2b3d3a4a",
+  "qid": "Q059",
+  "arm": "DR_guess_only",
+  "sha256": "74caf79b9393ab1a2d347353909dad1309d3abfdc7e7542a3ae8eb307555b1b8"
+}

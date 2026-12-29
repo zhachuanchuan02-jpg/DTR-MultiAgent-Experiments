@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Usually in the summer or fall.\",\"reasoning_note\":\"Richmond is in Virginia, which borders the Atlantic Ocean, where hurricanes usually form in summer or fall.\"}",
+      "usage": {
+        "prompt_tokens": 15463,
+        "completion_tokens": 44,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.515803375000019,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 582,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Usually in the summer or fall.",
+  "reasoning_note": "Richmond is in Virginia, which borders the Atlantic Ocean, where hurricanes usually form in summer or fall.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47418,
+    "raw_input": 284537,
+    "output": 1956
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "987b64b293e1eeaea3120887dac516b1a2e3a3a7ab411313f9ae3783356fd5d6",
+  "qid": "Q012",
+  "arm": "DR_evidence_only",
+  "sha256": "7830ae54494bc0ec7e41c9f45a624a87691f13fb39d56963e8832a28870f30cb"
+}

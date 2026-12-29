@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Dutch East Indies\",\"reasoning_note\":\"Atika Suri studied at Trisakti University in Jakarta, Indonesia; the country's former name was the Dutch East Indies.\"}",
+      "usage": {
+        "prompt_tokens": 1166,
+        "completion_tokens": 44,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.294078582999873,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1248,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Dutch East Indies",
+  "reasoning_note": "Atika Suri studied at Trisakti University in Jakarta, Indonesia; the country's former name was the Dutch East Indies.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46752,
+    "raw_input": 298834,
+    "output": 1956
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "adb8ffb05dd667d0a869527042423d9c9a243b689f0dfcb06971dd815118a7ad",
+  "qid": "Q055",
+  "arm": "DR_keep",
+  "sha256": "6e6454e04c851996fd9123eb46ec09db3ec65b8dccb6b5b223edc736a8c771b0"
+}

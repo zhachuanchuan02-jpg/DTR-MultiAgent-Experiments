@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"13 December 1642\",\"reasoning_note\":\"Dutch navigator Abel Tasman first sighted New Zealand on that date.\"}",
+      "usage": {
+        "prompt_tokens": 16433,
+        "completion_tokens": 36,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.861681958000005,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1636,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "13 December 1642",
+  "reasoning_note": "Dutch navigator Abel Tasman first sighted New Zealand on that date.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46364,
+    "raw_input": 283567,
+    "output": 1964
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "dd3d3166d518e3807509db4ea53a8aa2fb05441d840a7f7ea1df10f0259916c9",
+  "qid": "Q015",
+  "arm": "DR_keep",
+  "sha256": "186667574a0c26f3fdeb34aaa1a70cb250bf30cfc52fd29ad01ecacde296dfda"
+}

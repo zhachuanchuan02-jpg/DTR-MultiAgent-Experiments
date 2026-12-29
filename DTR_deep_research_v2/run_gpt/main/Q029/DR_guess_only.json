@@ -1,0 +1,135 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Book Thief Markus Zusak citizenship Australia\"}",
+      "usage": {
+        "prompt_tokens": 15282,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.81493645799992,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 321,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 12.518493652914824,
+            "preview": "The Messenger is a 2002 Novel by Markus Zusak, and winner of the 2003 Children's"
+          },
+          {
+            "doc_id": "D02",
+            "score": 8.619126515156202,
+            "preview": "The Book Thief is a 2013 World War II war drama film directed by Brian"
+          },
+          {
+            "doc_id": "D17",
+            "score": 6.486817266230566,
+            "preview": "Demon Thief is a book in Darren Shan's \"Demonata\" series. Though it is the second"
+          },
+          {
+            "doc_id": "D13",
+            "score": 2.418876856990242,
+            "preview": "Thirty nations sent competitors, which was the highest number of participants at a Winter Games"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Democratic Governor Pat Quinn signed legislation on March 9, 2011 to abolish the death penalty"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"death penalty abolished capital punishment New Zealand Australia nearby countries\"}",
+      "usage": {
+        "prompt_tokens": 15499,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 19.804386999999906,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 551,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D14",
+            "score": 10.49501228773505,
+            "preview": "Capital punishment in New Zealand first appeared in a codified form when it became a"
+          },
+          {
+            "doc_id": "D11",
+            "score": 9.016457211824726,
+            "preview": "Puerto Rico's constitution expressly forbids capital punishment, stating \"The death penalty shall not exist\", setting"
+          },
+          {
+            "doc_id": "D20",
+            "score": 7.984313789679392,
+            "preview": "Capital punishment is a legal penalty in the United States, currently used by 31 states"
+          },
+          {
+            "doc_id": "D08",
+            "score": 7.915057789156894,
+            "preview": "Capital punishment is a legal penalty in the United States, currently used by 31 states"
+          },
+          {
+            "doc_id": "D13",
+            "score": 6.588571939633001,
+            "preview": "Thirty nations sent competitors, which was the highest number of participants at a Winter Games"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D14\"}",
+      "usage": {
+        "prompt_tokens": 15713,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.31035220800004,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 809,
+      "result": {
+        "doc_id": "D14",
+        "text": "Capital punishment in New Zealand first appeared in a codified form when it became a British territory in 1840, and was first employed in 1842. It was last used in 1957, abolished for murder in 1961, and abolished altogether, including for treason, in 1989. During the period that it was in effect, 85 people were executed."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1989\",\"reasoning_note\":\"New Zealand, near Australia, abolished the death penalty for murder in 1961 and for all offences in 1989.\"}",
+      "usage": {
+        "prompt_tokens": 15818,
+        "completion_tokens": 44,
+        "reasoning_tokens": 0
+      },
+      "seconds": 23.52772766699991,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 928,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1989",
+  "reasoning_note": "New Zealand, near Australia, abolished the death penalty for murder in 1961 and for all offences in 1989.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 5,
+    "rounds": 8,
+    "input": 45391,
+    "raw_input": 237688,
+    "output": 1897
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "2cdf9a1e5238814c0f16876b5a448a6b3d8628e81f49025bb132d2da6d080f46",
+  "qid": "Q029",
+  "arm": "DR_guess_only",
+  "sha256": "be4aa15b935c7ece95d0510c0d9439e778852da349c902090d503644869a93f9"
+}

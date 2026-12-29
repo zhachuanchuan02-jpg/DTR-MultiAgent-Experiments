@@ -1,0 +1,208 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Black Saint and the Sinner Lady performer\"}",
+      "usage": {
+        "prompt_tokens": 15263,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.676564999999982,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 288,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D02",
+            "score": 10.79474825767007,
+            "preview": "The Black Saint and the Sinner Lady is a studio album by American jazz musician"
+          },
+          {
+            "doc_id": "D08",
+            "score": 2.584752493880962,
+            "preview": "The city's population in 2010 was 44% white (33.3% non-Hispanic white), 25.5% black"
+          },
+          {
+            "doc_id": "D13",
+            "score": 2.545218638614297,
+            "preview": "Gleason is a town in Weakley County, Tennessee, United States. The population was 1,375"
+          },
+          {
+            "doc_id": "D14",
+            "score": 2.50663544368324,
+            "preview": "Saint Paul (abbreviated St. Paul) is the capital and second-most populous city of the U"
+          },
+          {
+            "doc_id": "D19",
+            "score": 1.9419579732553494,
+            "preview": "European Russia is the western part of Russia that is a part of Eastern Europe"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D02\"}",
+      "usage": {
+        "prompt_tokens": 15494,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.200222500000109,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 519,
+      "result": {
+        "doc_id": "D02",
+        "text": "The Black Saint and the Sinner Lady is a studio album by American jazz musician Charles Mingus, released on Impulse! Records in 1963. The album consists of a single continuous composition—partially written as a ballet—divided into four tracks and six movements."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Charles Mingus born Arizona Phoenix Indy Car Race winner\"}",
+      "usage": {
+        "prompt_tokens": 15577,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.706893416999947,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 620,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D10",
+            "score": 11.419364542830408,
+            "preview": "Charles Mingus was born in Nogales, Arizona. His father, Charles Mingus Sr., was a sergeant"
+          },
+          {
+            "doc_id": "D04",
+            "score": 8.848657341873892,
+            "preview": "Logan Gomez (born December 16, 1988) is an American race car driver from Crown Point"
+          },
+          {
+            "doc_id": "D11",
+            "score": 8.115333122081381,
+            "preview": "After a hiatus of eleven years, the race was revived by the Verizon IndyCar Series"
+          },
+          {
+            "doc_id": "D15",
+            "score": 5.84546414848738,
+            "preview": "Tucson (/ˈtuːsɒn/ /tuːˈsɒn/) is a city and the county seat of"
+          },
+          {
+            "doc_id": "D02",
+            "score": 5.67287951257205,
+            "preview": "The Black Saint and the Sinner Lady is a studio album by American jazz musician"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D11\"}",
+      "usage": {
+        "prompt_tokens": 15813,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.77824854200003,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 849,
+      "result": {
+        "doc_id": "D11",
+        "text": "After a hiatus of eleven years, the race was revived by the Verizon IndyCar Series in 2016. It was held on Saturday night under the lights. Long considered a popular Indy car track, Phoenix has a rich history of open wheel races, including a spectacular crash involving Johnny Rutherford (1980), and the final career victory for Indy legend Mario Andretti (1993)."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Phoenix most populous Arizona IndyCar race won winner 2016 Scott Dixon\"}",
+      "usage": {
+        "prompt_tokens": 15918,
+        "completion_tokens": 26,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.826056333999986,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 979,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D11",
+            "score": 8.464612235972572,
+            "preview": "After a hiatus of eleven years, the race was revived by the Verizon IndyCar Series"
+          },
+          {
+            "doc_id": "D15",
+            "score": 5.84546414848738,
+            "preview": "Tucson (/ˈtuːsɒn/ /tuːˈsɒn/) is a city and the county seat of"
+          },
+          {
+            "doc_id": "D07",
+            "score": 3.8019567900732287,
+            "preview": "Jersey City is the second-most - populous city in the U.S. state of New Jersey"
+          },
+          {
+            "doc_id": "D13",
+            "score": 3.156130925616499,
+            "preview": "Gleason is a town in Weakley County, Tennessee, United States. The population was 1,375"
+          },
+          {
+            "doc_id": "D20",
+            "score": 2.422047071005516,
+            "preview": "Detroit (/dᵻˈtrɔɪt/) is the most populous city in the U.S. state of"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D15\"}",
+      "usage": {
+        "prompt_tokens": 16164,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.621447167000042,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1206,
+      "result": {
+        "doc_id": "D15",
+        "text": "Tucson (/ˈtuːsɒn/ /tuːˈsɒn/) is a city and the county seat of Pima County, Arizona, United States, and home to the University of Arizona. The 2010 United States Census put the population at 520,116, while the 2013 estimated population of the entire Tucson metropolitan statistical area (MSA) was 996,544. The Tucson MSA forms part of the larger Tucson-Nogales combined statistical area (CSA), with a total population of 980,263 as of the 2010 Census. Tucson is the second-largest populated city in Arizona behind Phoenix, both of which anchor the Arizona Sun Corridor. The city is  located 108 miles (174 km) southeast of Phoenix and 60 mi (97 km) north of the U.S.-Mexico border. Tucson is the 33rd largest city and the 59th largest metropolitan area in the United States. Roughly 150 Tucson companies are involved in the design and manufacture of optics and optoelectronics systems, earning Tucson the nickname Optics Valley."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Mario Andretti\",\"reasoning_note\":\"Charles Mingus performed the album and was born in Arizona. Phoenix is Arizona’s most populous city, and the race history identifies Mario Andretti as the winner there in 1993. The question does not specify a year.\"}",
+      "usage": {
+        "prompt_tokens": 16423,
+        "completion_tokens": 65,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.663489042000037,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1497,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Mario Andretti",
+  "reasoning_note": "Charles Mingus performed the album and was born in Arizona. Phoenix is Arizona’s most populous city, and the race history identifies Mario Andretti as the winner there in 1993. The question does not specify a year.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 1,
+    "read": 1,
+    "rounds": 1,
+    "input": 42042,
+    "raw_input": 189348,
+    "output": 1818
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "59aeef544434f8495d83d26cb0b676c38d4e8106a06840c3284342afc487f71f",
+  "qid": "Q030",
+  "arm": "senior",
+  "sha256": "41469b3035a2c8871898e9a3e12350e6c5410e99cb3210439468dda7651ed9ea"
+}

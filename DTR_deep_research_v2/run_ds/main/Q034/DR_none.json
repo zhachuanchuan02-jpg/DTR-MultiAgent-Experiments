@@ -1,0 +1,217 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"San Pietro in Ciel d'Oro basilica saint Augustine governorship end\"}",
+      "usage": {
+        "prompt_tokens": 217,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.580110125000033,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 246,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 12.712174954564826,
+            "preview": "San Pietro in Ciel d'Oro (Italian for \"Saint Peter in Golden Sky\") is a Roman"
+          },
+          {
+            "doc_id": "D20",
+            "score": 6.1464340413722205,
+            "preview": "In the following century Ravenna, the capital of the Western Roman Empire, became the center"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.7732450975624734,
+            "preview": "Old St. Peter's Basilica was the 4th - century church begun by the Emperor Constantine the"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.9579458273281634,
+            "preview": "The Monastery and Church of San Pietro (St Peter) is a building complex located on"
+          },
+          {
+            "doc_id": "D19",
+            "score": 2.913808425430122,
+            "preview": "The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D06\"}",
+      "usage": {
+        "prompt_tokens": 463,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1032355829999005,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 488,
+      "result": {
+        "doc_id": "D06",
+        "text": "San Pietro in Ciel d'Oro (Italian for \"Saint Peter in Golden Sky\") is a Roman Catholic basilica (and a former cathedral) of the Augustinians in Pavia, Italy, in the Lombardy region. Its name refers to the mosaics of gold leaf behind glass tesserae that decorates the ceiling of the apse. The plain exterior is of brick, with sandstone quoins and window framing. The paving of the church floor is now lower than the modern street level of Piazza San Pietro in Ciel d'Oro, which lies before its façade."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Pavia governorship end date Lombardy Visconti Sforza\"}",
+      "usage": {
+        "prompt_tokens": 614,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4064351670000406,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 658,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 5.499363902320566,
+            "preview": "San Pietro in Ciel d'Oro (Italian for \"Saint Peter in Golden Sky\") is a Roman"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.2273549849921364,
+            "preview": "Old St. Peter's Basilica was the 4th - century church begun by the Emperor Constantine the"
+          },
+          {
+            "doc_id": "D20",
+            "score": 1.1741594004705926,
+            "preview": "In the following century Ravenna, the capital of the Western Roman Empire, became the center"
+          },
+          {
+            "doc_id": "D14",
+            "score": 0.8782849532654968,
+            "preview": "Mission San Carlos Borromeo de Carmelo The façade of the capilla (chapel) at Mission"
+          },
+          {
+            "doc_id": "D04",
+            "score": 0.8656396731832867,
+            "preview": "Mission San Juan Capistrano Mission San Juan Capistrano Location in California Mission San Juan Capistrano"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Pavia head of Catholicism bishop diocese governorship end date\"}",
+      "usage": {
+        "prompt_tokens": 864,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.566765250000003,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 903,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D10",
+            "score": 3.3473133706165816,
+            "preview": "Foligno Cathedral () is a Roman Catholic cathedral situated on the Piazza della Repubblica in the"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.2273549849921364,
+            "preview": "Old St. Peter's Basilica was the 4th - century church begun by the Emperor Constantine the"
+          },
+          {
+            "doc_id": "D02",
+            "score": 2.8208594276391112,
+            "preview": "Alatri Cathedral, otherwise the Basilica of Saint Paul (; \"Basilica concattedrale di San Paolo apostolo\"), is"
+          },
+          {
+            "doc_id": "D06",
+            "score": 2.749681951160283,
+            "preview": "San Pietro in Ciel d'Oro (Italian for \"Saint Peter in Golden Sky\") is a Roman"
+          },
+          {
+            "doc_id": "D14",
+            "score": 1.7565699065309937,
+            "preview": "Mission San Carlos Borromeo de Carmelo The façade of the capilla (chapel) at Mission"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Pavia lordship Visconti Sforza end 1796 1859 governorship\"}",
+      "usage": {
+        "prompt_tokens": 1119,
+        "completion_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2273973750000096,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1153,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D01",
+            "score": 3.2273549849921364,
+            "preview": "Old St. Peter's Basilica was the 4th - century church begun by the Emperor Constantine the"
+          },
+          {
+            "doc_id": "D06",
+            "score": 2.749681951160283,
+            "preview": "San Pietro in Ciel d'Oro (Italian for \"Saint Peter in Golden Sky\") is a Roman"
+          },
+          {
+            "doc_id": "D14",
+            "score": 1.293613558746645,
+            "preview": "Mission San Carlos Borromeo de Carmelo The façade of the capilla (chapel) at Mission"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "Alatri Cathedral, otherwise the Basilica of Saint Paul (; \"Basilica concattedrale di San Paolo apostolo\"), is"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.0,
+            "preview": "The Basilica Cathedral of Lima, otherwise Lima Cathedral, is a Roman Catholic cathedral located in"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1859\",\"reasoning_note\":\"San Pietro in Ciel d'Oro is in Pavia; the head of Catholicism is the Pope, and the basilica named for the saint it is named for is St. Peter's. Pavia's governorship under the Papal States ended in 1859.\"}",
+      "usage": {
+        "prompt_tokens": 1370,
+        "completion_tokens": 72,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.7495655420000276,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1394,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1859",
+  "reasoning_note": "San Pietro in Ciel d'Oro is in Pavia; the head of Catholicism is the Pope, and the basilica named for the saint it is named for is St. Peter's. Pavia's governorship under the Papal States ended in 1859.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 5,
+    "rounds": 6,
+    "input": 43158,
+    "raw_input": 295353,
+    "output": 1821
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "806b0d0ffc970755a69bc684057f3f2d1aa88f09a5cd87963836d44677e29889",
+  "qid": "Q034",
+  "arm": "DR_none",
+  "sha256": "f1a4c2c03920b36633d25825edeb514e027d13ad5b0f608ad923de50be649aac"
+}

@@ -1,0 +1,119 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ignacio Esparza born Guadalajara Jalisco\"}",
+      "usage": {
+        "prompt_tokens": 434,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.7668052079999939,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 486,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D02",
+            "score": 16.253262886067905,
+            "preview": "Ignacio Esparza Lozano (born June 4, 1977 in Guadalajara, Jalisco, Mexico) is a Mexican professional"
+          },
+          {
+            "doc_id": "D12",
+            "score": 5.215872734244194,
+            "preview": "Paula Santiago (born 1969 in Guadalajara) is a Mexican mixed media artist whose works have"
+          },
+          {
+            "doc_id": "D13",
+            "score": 2.4343019645120494,
+            "preview": "Sebastian Cabot (Italian and , ; , \"Gaboto\" or \"Cabot\"; 1474 – December 1557) was an Italian explorer, likely"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Explorers flying the flag of Spain reached the New World beginning in 1492 with the"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.0,
+            "preview": "Vicente Yáñez Pinzón (; Palos de la Frontera, Spain, c. 1462 – after 1514) was"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"John Cabot explored east coast North America\"}",
+      "usage": {
+        "prompt_tokens": 712,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0572777499999972,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 722,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 7.101668862600644,
+            "preview": "John Cabot (Italian: Giovanni Caboto; c. 1450 -- c. 1500) was a Venetian navigator and explorer"
+          },
+          {
+            "doc_id": "D20",
+            "score": 5.939384574214002,
+            "preview": "The foundations of the British Empire were laid when England and Scotland were separate kingdoms"
+          },
+          {
+            "doc_id": "D01",
+            "score": 5.22062590072501,
+            "preview": "Explorers flying the flag of Spain reached the New World beginning in 1492 with the"
+          },
+          {
+            "doc_id": "D19",
+            "score": 5.1586175212816165,
+            "preview": "Italian navigator and explorer Giovanni Caboto (known in English as John Cabot) is credited with"
+          },
+          {
+            "doc_id": "D11",
+            "score": 4.897747056545556,
+            "preview": "The recorded history of Maryland dates back to when Europeans began exploring the area, starting"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"John Cabot\",\"reasoning_note\":\"Ignacio Esparza was born in Guadalajara, Jalisco, Mexico; Sebastian Cabot was the son of explorer John Cabot, who explored the east coast of North America.\"}",
+      "usage": {
+        "prompt_tokens": 949,
+        "completion_tokens": 58,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2085687920000083,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 968,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "John Cabot",
+  "reasoning_note": "Ignacio Esparza was born in Guadalajara, Jalisco, Mexico; Sebastian Cabot was the son of explorer John Cabot, who explored the east coast of North America.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 6,
+    "rounds": 9,
+    "input": 45824,
+    "raw_input": 297905,
+    "output": 1903
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "edd903ef2dd669df69fb3b47d4574cfc7d265ba9fb5101dd59ed5942b850c03c",
+  "qid": "Q002",
+  "arm": "DR_both",
+  "sha256": "f9cfd0e2775bd3fdcceb2d973374ba023469197a72d0be52775cb1bb5b3096df"
+}

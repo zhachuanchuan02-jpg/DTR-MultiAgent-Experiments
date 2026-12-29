@@ -1,0 +1,151 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Here Come the Girls performer born\"}",
+      "usage": {
+        "prompt_tokens": 15255,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.383562666999978,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 278,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D12",
+            "score": 4.934097442460816,
+            "preview": "\"Here Come the Girls\" is a song written by Allen Toussaint and originally recorded by"
+          },
+          {
+            "doc_id": "D08",
+            "score": 3.317672071516325,
+            "preview": "Giovanni Cifolelli was an Italian mandolin virtuoso and dramatic composer whose date and place of"
+          },
+          {
+            "doc_id": "D13",
+            "score": 2.0840865534422286,
+            "preview": "The Bellas are left in disgrace after the incident with no hopes of winning the"
+          },
+          {
+            "doc_id": "D14",
+            "score": 1.7742938613246841,
+            "preview": "The Reed Dance today is not an ancient ceremony but a development of the old"
+          },
+          {
+            "doc_id": "D07",
+            "score": 1.3598385391417502,
+            "preview": "La Rosière de Pessac (The Virgin of Pessac) is the title of two hour-long"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D12\"}",
+      "usage": {
+        "prompt_tokens": 15476,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.480865125000037,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 506,
+      "result": {
+        "doc_id": "D12",
+        "text": "\"Here Come the Girls\" is a song written by Allen Toussaint and originally recorded by Ernie K-Doe and released in 1970. It failed to chart at that time."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ernie K-Doe born New Orleans Saints symbol\"}",
+      "usage": {
+        "prompt_tokens": 15538,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.108739874999856,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 576,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 16.716046326375366,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D12",
+            "score": 9.543522041053542,
+            "preview": "\"Here Come the Girls\" is a song written by Allen Toussaint and originally recorded by"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.9694369608829145,
+            "preview": "The fleur - de-lis is used by a number of sports teams, especially when it echoes"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.668833571946897,
+            "preview": "Orthodox Christianity includes a large number of traditions regarding the Ever Virgin Mary, the Theotokos"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.2954250479258302,
+            "preview": "The show's theme was called ``There's a New Girl in Town '', with music by David"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D10\"}",
+      "usage": {
+        "prompt_tokens": 15762,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.522920707999901,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 813,
+      "result": {
+        "doc_id": "D10",
+        "text": "The fleur - de-lis is used by a number of sports teams, especially when it echoes a local flag. This is true with the former Quebec Nordiques National Hockey League team and the former Montreal Expos Major League Baseball team, the Serie A team Fiorentina, the Bundesliga side SV Darmstadt 98 (also known as Die Lilien -- The Lilies), the Major League Soccer team the Montreal Impact, the sports teams of New Orleans, Louisiana in the NFL, NBA and the Pacific Coast League, the Rugby League team Wakefield Trinity Wildcats and the NPSL team Detroit City FC. Marc - André Fleury, a Canadian ice hockey goaltender, has a fleur - de-lis logo on his mask. The UFC Welterweight Champion from 2006 to 2013, Georges St - Pierre, has a tattoo of the fleur - de-lis on his right calf. The IT University of Copenhagen's soccer team ITU F.C. has it in their logo. France used the symbol in the official emblem on the 2019 FIFA Women's World Cup"
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fleur-de-lis\",\"reasoning_note\":\"Ernie K-Doe originally performed the song. The collection identifies the fleur-de-lis as the symbol used by the New Orleans NFL team, the Saints, although the birthplace link is not explicitly confirmed.\"}",
+      "usage": {
+        "prompt_tokens": 16004,
+        "completion_tokens": 63,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.307242624999844,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1106,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Fleur-de-lis",
+  "reasoning_note": "Ernie K-Doe originally performed the song. The collection identifies the fleur-de-lis as the symbol used by the New Orleans NFL team, the Saints, although the birthplace link is not explicitly confirmed.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 2,
+    "rounds": 3,
+    "input": 44721,
+    "raw_input": 221965,
+    "output": 1865
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "481ed5290af6a7646511cbef7401b3312840b845815dc2555fa46a2ab49179d0",
+  "qid": "Q036",
+  "arm": "senior",
+  "sha256": "983e00209ba580c1d1539a50cb55add1c044adad1082bcaef83e967316341d56"
+}

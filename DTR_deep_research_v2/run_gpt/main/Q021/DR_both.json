@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2013\",\"reasoning_note\":\"Universal Music Group ranks above Sony Music Entertainment and is based in Santa Monica, which received its most recent listed Bicycle Friendly Community award in 2013.\"}",
+      "usage": {
+        "prompt_tokens": 15757,
+        "completion_tokens": 49,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.18654191600001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 962,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "2013",
+  "reasoning_note": "Universal Music Group ranks above Sony Music Entertainment and is based in Santa Monica, which received its most recent listed Bicycle Friendly Community award in 2013.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47038,
+    "raw_input": 284243,
+    "output": 1951
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "c0eca8eeb9f1d24e6f4088e49f1a848455a741874edc8e8acd5b5dc67cf3ee2d",
+  "qid": "Q021",
+  "arm": "DR_both",
+  "sha256": "b2d9beb943c873a39377edfa3f5309211728684003f954096cf3dc96711b9052"
+}

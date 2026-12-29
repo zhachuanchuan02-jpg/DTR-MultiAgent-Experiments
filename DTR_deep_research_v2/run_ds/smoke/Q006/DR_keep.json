@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Richland County\",\"reasoning_note\":\"Thomas Tudor Tucker represented Charleston, South Carolina; Charleston was the state capital before Columbia took that status in 1786. Forest Acres is a city in Richland County within the Columbia metropolitan area, so Richland is the county tied to the capital city.\"}",
+      "usage": {
+        "prompt_tokens": 1389,
+        "completion_tokens": 69,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2287607910000133,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1553,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Richland County",
+  "reasoning_note": "Thomas Tudor Tucker represented Charleston, South Carolina; Charleston was the state capital before Columbia took that status in 1786. Forest Acres is a city in Richland County within the Columbia metropolitan area, so Richland is the county tied to the capital city.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46447,
+    "raw_input": 298611,
+    "output": 1931
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "d61be53b9e44377cf57865ec153fe3e61cb96395c8b778652847113e3d7e8ab9",
+  "qid": "Q006",
+  "arm": "DR_keep",
+  "sha256": "ec36960dafa696b330a54acf12e09b18ec52d089f60f6fc934c95a291d753c2b"
+}

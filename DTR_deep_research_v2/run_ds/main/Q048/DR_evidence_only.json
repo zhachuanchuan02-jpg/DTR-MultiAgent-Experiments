@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ágnes Konkoly Hungary\"}",
+      "usage": {
+        "prompt_tokens": 669,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1496329999999944,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 797,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D13",
+            "score": 10.616258984090262,
+            "preview": "Ágnes Konkoly (born 23 July 1987) is a Hungarian model, wedding planner and beauty pageant"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.331151862881353,
+            "preview": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "The original Regensburg Synagogue, erected between 1210 and 1227, was an edifice in Old Romanesque"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "The United States presidential election of 1788 -- 89 was the first quadrennial presidential election. It"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.0,
+            "preview": "Jean-Pierre Bel (born 30 December 1951) is a French retired politician who served as President"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Gabriel Narutowicz\",\"reasoning_note\":\"Ágnes Konkoly is Hungarian; many expelled French Jews settled in Poland and Hungary. Poland's first elected president was Gabriel Narutowicz.\"}",
+      "usage": {
+        "prompt_tokens": 908,
+        "completion_tokens": 50,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0985591250000653,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1028,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Gabriel Narutowicz",
+  "reasoning_note": "Ágnes Konkoly is Hungarian; many expelled French Jews settled in Poland and Hungary. Poland's first elected president was Gabriel Narutowicz.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46175,
+    "raw_input": 298423,
+    "output": 1934
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "41afea96c6804fd25eab69396aa4f4941f6178f227e182e2873b24b2b2212faf",
+  "qid": "Q048",
+  "arm": "DR_evidence_only",
+  "sha256": "25c7feff5c714182d4655f3f5f4fad36f3414dda58e084ae9ac28ce8930e0d4b"
+}

@@ -1,0 +1,176 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nadezhda Tkachenko Soviet Union imperialist power intervene Korean conflict\"}",
+      "usage": {
+        "prompt_tokens": 556,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.60750024999993,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 701,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D19",
+            "score": 9.231030505514756,
+            "preview": "Trotsky, and others, believed that the revolution could only succeed in Russia as part of"
+          },
+          {
+            "doc_id": "D15",
+            "score": 9.055097959514613,
+            "preview": "She competed for the USSR in the 1980 Summer Olympics held in Moscow, in the"
+          },
+          {
+            "doc_id": "D18",
+            "score": 7.432106961383845,
+            "preview": "Korea was ruled by Imperial Japan from 1910 until the closing days of World War"
+          },
+          {
+            "doc_id": "D17",
+            "score": 5.389196736236279,
+            "preview": "In April 1950, Stalin gave Kim permission to invade the South under the condition that"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.4654283183362424,
+            "preview": "World War II (often abbreviated to WWII or WW2), also known as the Second World"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mao declared would intervene Korean conflict imperialist power United States\"}",
+      "usage": {
+        "prompt_tokens": 792,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2218893750000461,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 939,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D19",
+            "score": 8.250068228001158,
+            "preview": "Trotsky, and others, believed that the revolution could only succeed in Russia as part of"
+          },
+          {
+            "doc_id": "D17",
+            "score": 7.665629641470939,
+            "preview": "In April 1950, Stalin gave Kim permission to invade the South under the condition that"
+          },
+          {
+            "doc_id": "D18",
+            "score": 7.500666804040399,
+            "preview": "Korea was ruled by Imperial Japan from 1910 until the closing days of World War"
+          },
+          {
+            "doc_id": "D07",
+            "score": 5.91512846664248,
+            "preview": "On 27 June 1950, two days after the KPA invaded and three months before the"
+          },
+          {
+            "doc_id": "D04",
+            "score": 5.840465576720817,
+            "preview": "The Cuban War of Independence (, 1895–98) was the last of three liberation wars that"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mao imperialist United States intervene Korea promise\"}",
+      "usage": {
+        "prompt_tokens": 1028,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2383457920000183,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1179,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 7.385038630473648,
+            "preview": "On 27 June 1950, two days after the KPA invaded and three months before the"
+          },
+          {
+            "doc_id": "D17",
+            "score": 6.436149921772287,
+            "preview": "In April 1950, Stalin gave Kim permission to invade the South under the condition that"
+          },
+          {
+            "doc_id": "D19",
+            "score": 6.163720719028751,
+            "preview": "Trotsky, and others, believed that the revolution could only succeed in Russia as part of"
+          },
+          {
+            "doc_id": "D18",
+            "score": 6.000370436143381,
+            "preview": "Korea was ruled by Imperial Japan from 1910 until the closing days of World War"
+          },
+          {
+            "doc_id": "D13",
+            "score": 5.206252140951559,
+            "preview": "A major consideration was the possible Soviet reaction in the event that the US intervened"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D07\"}",
+      "usage": {
+        "prompt_tokens": 1256,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0070217500000354,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1413,
+      "result": {
+        "doc_id": "D07",
+        "text": "On 27 June 1950, two days after the KPA invaded and three months before the Chinese entered the war, President Truman dispatched the United States Seventh Fleet to the Taiwan Strait, to prevent hostilities between the Nationalist Republic of China (Taiwan) and the People's Republic of China (PRC). On 4 August 1950, with the PRC invasion of Taiwan aborted, Mao Zedong reported to the Politburo that he would intervene in Korea when the People's Liberation Army's (PLA) Taiwan invasion force was reorganized into the PLA North East Frontier Force. China justified its entry into the war as a response to \"American aggression in the guise of the UN\"."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Korea\",\"reasoning_note\":\"Nadezhda Tkachenko competed for the USSR, so her country of citizenship was the Soviet Union. The document on the Korean conflict says Mao, the arguer who called the Americans imperialists and feared their intervention, agreed to support the North Korean invasion and sent ethnic Korean veterans to Korea. Thus he declared he would intervene in Korea, though the text does not use that exact verb.\"}",
+      "usage": {
+        "prompt_tokens": 1432,
+        "completion_tokens": 97,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.5317046669999854,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1626,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Korea",
+  "reasoning_note": "Nadezhda Tkachenko competed for the USSR, so her country of citizenship was the Soviet Union. The document on the Korean conflict says Mao, the arguer who called the Americans imperialists and feared their intervention, agreed to support the North Korean invasion and sent ethnic Korean veterans to Korea. Thus he declared he would intervene in Korea, though the text does not use that exact verb.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 5,
+    "rounds": 7,
+    "input": 42142,
+    "raw_input": 294936,
+    "output": 1825
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "9821f4525063278ee406b3e5a17381730a574299cb3c1cd9c9ce511439cb4bc9",
+  "qid": "Q038",
+  "arm": "DR_both",
+  "sha256": "91c41ed46142eb1c6a064ba20b3a230baed9e4f3b5399d1ac4e430c9c49c640f"
+}

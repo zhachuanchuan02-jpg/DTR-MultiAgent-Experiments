@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Wittenberg, in Saxony-Anhalt, Germany\",\"reasoning_note\":\"Martin Luther, the reformer who addressed Marian devotion, preached his final sermon on it at Wittenberg a month before his death; Wittenberg is a district in eastern Saxony-Anhalt, Germany.\"}",
+      "usage": {
+        "prompt_tokens": 1313,
+        "completion_tokens": 68,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.713239249999999,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1521,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Wittenberg, in Saxony-Anhalt, Germany",
+  "reasoning_note": "Martin Luther, the reformer who addressed Marian devotion, preached his final sermon on it at Wittenberg a month before his death; Wittenberg is a district in eastern Saxony-Anhalt, Germany.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46479,
+    "raw_input": 298687,
+    "output": 1932
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "a1b85eac229a28dd2bdfac8b4275955d83a90078983a397fd15db0ce1e886d09",
+  "qid": "Q001",
+  "arm": "DR_keep",
+  "sha256": "f6ec5fecf0acba4df94e5983dcd08f3632b888b7e56b8bcd0891fa42ae244a9c"
+}

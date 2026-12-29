@@ -1,0 +1,208 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Jim Wilson Cleveland team\"}",
+      "usage": {
+        "prompt_tokens": 15216,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.388129666999703,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 228,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 4.428189737823804,
+            "preview": "West Dallas Kings were an American soccer team, founded in 2001 by Michael Gordon, Reagan"
+          },
+          {
+            "doc_id": "D12",
+            "score": 3.577592587465005,
+            "preview": "He was released by the Indians following the 1986 season. After a brief tour in"
+          },
+          {
+            "doc_id": "D16",
+            "score": 2.886019133836861,
+            "preview": "After attending Ohio State University, he joined the Akron Pros of the National Football League"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.2326117709835023,
+            "preview": "The Cleveland Indians are an American professional baseball team based in Cleveland, Ohio. The Indians"
+          },
+          {
+            "doc_id": "D06",
+            "score": 1.4346319561705863,
+            "preview": "The 2017 NBA Finals was the championship series of the National Basketball Association (NBA)'s"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D12\"}",
+      "usage": {
+        "prompt_tokens": 15422,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 19.897911790999842,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 466,
+      "result": {
+        "doc_id": "D12",
+        "text": "He was released by the Indians following the 1986 season. After a brief tour in the Minnesota Twins organization, Wilson signed as a free agent with the Seattle Mariners on March 1, 1988, playing five games for them in the 1989 season."
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D17\"}",
+      "usage": {
+        "prompt_tokens": 15505,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.551901291999911,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 560,
+      "result": {
+        "doc_id": "D17",
+        "text": "The Cleveland Indians are an American professional baseball team based in Cleveland, Ohio. The Indians compete in Major League Baseball (MLB) as a member club of the American League (AL) Central division. Since , they have played at Progressive Field. The team's spring training facility is at Goodyear Ballpark in Goodyear, Arizona. Since their establishment as a major league franchise in 1901, the Indians have won two World Series championships: in 1920 and 1948, along with 10 Central Division titles and six American League pennants. The Indians' current World Series championship drought is the longest active drought among all 30 current Major League teams."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Major League Baseball regular season begins\"}",
+      "usage": {
+        "prompt_tokens": 15668,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 19.280196666999927,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 776,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 4.930292678939578,
+            "preview": "The Cleveland Indians are an American professional baseball team based in Cleveland, Ohio. The Indians"
+          },
+          {
+            "doc_id": "D03",
+            "score": 4.54156418698058,
+            "preview": "The 2018 Major League Baseball season began on March 29, 2018, and is scheduled to"
+          },
+          {
+            "doc_id": "D05",
+            "score": 3.978892702934842,
+            "preview": "The Milwaukee Brewers' 1998 season was the first season for the franchise as a member"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.0935769160965907,
+            "preview": "The Chicago White Stockings, (today's Chicago Cubs), began spring training in Hot Springs, Arkansas in"
+          },
+          {
+            "doc_id": "D14",
+            "score": 2.706463276877378,
+            "preview": "For the 2013 season, the league's new national broadcast partner was the CBS Sports Network"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"regular season starts April March Opening Day baseball\"}",
+      "usage": {
+        "prompt_tokens": 15885,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.579177915999935,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1020,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D03",
+            "score": 4.983361345394955,
+            "preview": "The 2018 Major League Baseball season began on March 29, 2018, and is scheduled to"
+          },
+          {
+            "doc_id": "D12",
+            "score": 3.3090611174093576,
+            "preview": "He was released by the Indians following the 1986 season. After a brief tour in"
+          },
+          {
+            "doc_id": "D02",
+            "score": 2.200777886705481,
+            "preview": "The 2017 -- 18 NBA season is the 72nd season of the National Basketball Association (NBA"
+          },
+          {
+            "doc_id": "D08",
+            "score": 2.200777886705481,
+            "preview": "The 2017 -- 18 NBA season will be the 72nd season of the National Basketball Association"
+          },
+          {
+            "doc_id": "D20",
+            "score": 2.1898473049955443,
+            "preview": "The 2005–06 Southern Professional Hockey League season was the second season of the Southern"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D03\"}",
+      "usage": {
+        "prompt_tokens": 16114,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.790043458000127,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1259,
+      "result": {
+        "doc_id": "D03",
+        "text": "The 2018 Major League Baseball season began on March 29, 2018, and is scheduled to end on September 30. The Postseason will begin on October 2. The 2018 World Series is set to begin on October 23, and a potential Game 7 is scheduled on October 31."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"March 29, 2018\",\"reasoning_note\":\"Jim Wilson played for the Cleveland Indians, a Major League Baseball team. The 2018 MLB season began on March 29.\"}",
+      "usage": {
+        "prompt_tokens": 16207,
+        "completion_tokens": 50,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.72818987499977,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1356,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "March 29, 2018",
+  "reasoning_note": "Jim Wilson played for the Cleveland Indians, a Major League Baseball team. The 2018 MLB season began on March 29.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 3,
+    "rounds": 5,
+    "input": 42335,
+    "raw_input": 189983,
+    "output": 1848
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "67fea3d3951cb56dd07f004ea1984adb0601e4cf6b424bc190ea02d949d12619",
+  "qid": "Q052",
+  "arm": "DR_none",
+  "sha256": "6700b271d19bdaa3787b50f13409385552be65287231288a1654b3197cc51e2b"
+}

@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"December 8, 1941\",\"reasoning_note\":\"You Wenhui was born in Shanghai. The Longest Night in Shanghai was produced by a Japanese company. The United States declared war on Japan on December 8, 1941.\"}",
+      "usage": {
+        "prompt_tokens": 15993,
+        "completion_tokens": 62,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.268214833000002,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1026,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "December 8, 1941",
+  "reasoning_note": "You Wenhui was born in Shanghai. The Longest Night in Shanghai was produced by a Japanese company. The United States declared war on Japan on December 8, 1941.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46974,
+    "raw_input": 284007,
+    "output": 1938
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "d2c4f736918d939ab63038f8df528049130f8dc93742d68b2938fe83905b72a8",
+  "qid": "Q050",
+  "arm": "DR_keep",
+  "sha256": "4ed2f452f08873e6497de72da516e06744e54504e432b019e1567d17f14ab4d5"
+}

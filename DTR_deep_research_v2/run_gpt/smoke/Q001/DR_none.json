@@ -1,0 +1,192 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"John Kodwo Amissah\"}",
+      "usage": {
+        "prompt_tokens": 15229,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.684513625000008,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 247,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 9.053740085110984,
+            "preview": "John Kodwo Amissah (November 27, 1922 – September 22, 1991) was a Ghanaian prelate of the"
+          },
+          {
+            "doc_id": "D04",
+            "score": 1.5954322471191278,
+            "preview": "Both the main painting, \"\"Ansidei Madonna\"\", and the predella \"\"Saint John the Baptist Preaching\"\", are"
+          },
+          {
+            "doc_id": "D19",
+            "score": 1.4359026225457123,
+            "preview": "Soon after the fishing excursion, Norman is again contacted by the police. They tell him"
+          },
+          {
+            "doc_id": "D15",
+            "score": 1.0882913596772033,
+            "preview": "Madonna's Italian-Catholic background and her relationship with her parents are reflected in the album Like"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.8161921535557588,
+            "preview": "Although there had been significant earlier attempts to reform the Catholic Church before Luther -- such"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D03\"}",
+      "usage": {
+        "prompt_tokens": 15466,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.628415333999996,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 496,
+      "result": {
+        "doc_id": "D03",
+        "text": "Although there had been significant earlier attempts to reform the Catholic Church before Luther -- such as those of Jan Hus, Peter Waldo, and John Wycliffe -- Martin Luther is widely acknowledged to have started the Reformation with the Ninety - five Theses. Luther began by criticising the sale of indulgences, insisting that the Pope had no authority over purgatory and that the Catholic doctrine of the merits of the saints had no foundation in the Bible. The Protestant Reformation, however, would come to incorporate doctrinal changes such as a complete reliance on Scripture as a source of proper belief (sola scriptura) and the belief that faith in Jesus, and not good works, is the only way to obtain God's pardon for sin (sola fide). The core motivation behind these changes was theological, though many other factors played a part, including the rise of nationalism, the Western Schism that eroded loyalty to the Papacy, the perceived corruption of the Roman Curia, the impact of humanism, and the new learning of the Renaissance that questioned much traditional thought."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Martin Luther sermon Marian devotion before his death\"}",
+      "usage": {
+        "prompt_tokens": 15708,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.109443166000005,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 831,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D14",
+            "score": 9.408374774030804,
+            "preview": "Despite Martin Luther's harsh polemics against his Roman Catholic opponents over issues concerning Mary and"
+          },
+          {
+            "doc_id": "D03",
+            "score": 4.784200056971462,
+            "preview": "Although there had been significant earlier attempts to reform the Catholic Church before Luther -- such"
+          },
+          {
+            "doc_id": "D19",
+            "score": 4.102063265991509,
+            "preview": "Soon after the fishing excursion, Norman is again contacted by the police. They tell him"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.7072143799820436,
+            "preview": "From the 16th to the early 20th century, the structure of the rosary remained essentially"
+          },
+          {
+            "doc_id": "D02",
+            "score": 2.3943221598708555,
+            "preview": "Protestants in general reject the veneration and invocation of the Saints.:1174 Protestants typically hold"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D14\"}",
+      "usage": {
+        "prompt_tokens": 15928,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.341194040999994,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1088,
+      "result": {
+        "doc_id": "D14",
+        "text": "Despite Martin Luther's harsh polemics against his Roman Catholic opponents over issues concerning Mary and the saints, theologians appear to agree that Luther adhered to the Marian decrees of the ecumenical councils and dogmas of the church. He held fast to the belief that Mary was a perpetual virgin and the Theotokos or Mother of God. Special attention is given to the assertion that Luther, some three-hundred years before the dogmatization of the Immaculate Conception by Pope Pius IX in 1854, was a firm adherent of that view. Others maintain that Luther in later years changed his position on the Immaculate Conception, which, at that time was undefined in the Church, maintaining however the sinlessness of Mary throughout her life. For Luther, early in his life, the Assumption of Mary was an understood fact, although he later stated that the Bible did not say anything about it and stopped celebrating its feast. Important to him was the belief that Mary and the saints do live on after death. \"Throughout his career as a priest-professor-reformer, Luther preached, taught, and argued about the veneration of Mary with a verbosity that ranged from childlike piety to sophisticated polemics. His views are intimately linked to his Christocentric theology and its consequences for liturgy and piety.\" Luther, while revering Mary, came to criticize the \"Papists\" for blurring the line, between high admiration of the grace of God wherever it is seen in a human being, and religious service given to another creature. He considered the Roman Catholic practice of celebrating saints' days and making intercessory requests addressed especially to Mary and other departed saints to be idolatry. His final thoughts on Marian devotion and veneration are preserved in a sermon preached at Wittenberg only a month before his death:"
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Wittenberg district located\"}",
+      "usage": {
+        "prompt_tokens": 16329,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.78479275000001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1639,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D08",
+            "score": 7.708042073881052,
+            "preview": "Wittenberg is a district () in the east of Saxony-Anhalt, Germany. Neighboring districts are (from west"
+          },
+          {
+            "doc_id": "D04",
+            "score": 4.089314066348327,
+            "preview": "Both the main painting, \"\"Ansidei Madonna\"\", and the predella \"\"Saint John the Baptist Preaching\"\", are"
+          },
+          {
+            "doc_id": "D14",
+            "score": 1.214096893357069,
+            "preview": "Despite Martin Luther's harsh polemics against his Roman Catholic opponents over issues concerning Mary and"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Luke -- Acts is an attempt to answer a theological problem, namely how the Messiah of"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "Protestants in general reject the veneration and invocation of the Saints.:1174 Protestants typically hold"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"In eastern Saxony-Anhalt, Germany.\",\"reasoning_note\":\"Martin Luther preached the sermon at Wittenberg, a district in eastern Saxony-Anhalt, Germany.\"}",
+      "usage": {
+        "prompt_tokens": 16550,
+        "completion_tokens": 46,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.875777124999985,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1885,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "In eastern Saxony-Anhalt, Germany.",
+  "reasoning_note": "Martin Luther preached the sermon at Wittenberg, a district in eastern Saxony-Anhalt, Germany.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 4,
+    "rounds": 6,
+    "input": 41814,
+    "raw_input": 204790,
+    "output": 1867
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "f6e12d608722999cc5c776a6aba8c720d70b8a2eab099285cb4d6de0c6595441",
+  "qid": "Q001",
+  "arm": "DR_none",
+  "sha256": "2da7ffc1da9abe43f29230e4ed6a3b080d8aa54d4fdb72a5ca5f888ada91a53f"
+}

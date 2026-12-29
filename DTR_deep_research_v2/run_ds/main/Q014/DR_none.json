@@ -1,0 +1,249 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"former newspaper publisher founded city selling supplies\"}",
+      "usage": {
+        "prompt_tokens": 203,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2260483750000049,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 241,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D13",
+            "score": 8.672520553152616,
+            "preview": "Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.241448977261258,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.294551813647022,
+            "preview": "The discovery of gold in Victoria in mid 1851 led to the Victorian gold rush"
+          },
+          {
+            "doc_id": "D11",
+            "score": 1.1672524912113116,
+            "preview": "\"Valley Girls\" is the twenty-fourth episode of the second season of The CW television series"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "The Philadelphia dialect, which is spread throughout the Delaware Valley and South Jersey, is part"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"valley girl accent originated San Fernando Valley\"}",
+      "usage": {
+        "prompt_tokens": 424,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2852051250000045,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 478,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D01",
+            "score": 6.102308826978004,
+            "preview": "The Philadelphia dialect, which is spread throughout the Delaware Valley and South Jersey, is part"
+          },
+          {
+            "doc_id": "D05",
+            "score": 5.981310514866233,
+            "preview": "Valley girl is a socio - economic stereotype depicting a class of women characterized by the"
+          },
+          {
+            "doc_id": "D11",
+            "score": 5.034813303781396,
+            "preview": "\"Valley Girls\" is the twenty-fourth episode of the second season of The CW television series"
+          },
+          {
+            "doc_id": "D03",
+            "score": 4.398340302642688,
+            "preview": "A group of Cherokee crossed the South Platte and Cache la Poudre River valleys on"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.7429164206017957,
+            "preview": "Dahongliutan () is a village and valley in Hotan County in the Xinjiang region of China"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D05\"}",
+      "usage": {
+        "prompt_tokens": 654,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.331786582999996,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 721,
+      "result": {
+        "doc_id": "D05",
+        "text": "Valley girl is a socio - economic stereotype depicting a class of women characterized by the colloquial California English dialect Valleyspeak and materialism."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"newspaper publisher founded city selling supplies\"}",
+      "usage": {
+        "prompt_tokens": 715,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0489455419999985,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 792,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D13",
+            "score": 8.672520553152616,
+            "preview": "Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.241448977261258,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.294551813647022,
+            "preview": "The discovery of gold in Victoria in mid 1851 led to the Victorian gold rush"
+          },
+          {
+            "doc_id": "D11",
+            "score": 1.1672524912113116,
+            "preview": "\"Valley Girls\" is the twenty-fourth episode of the second season of The CW television series"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "The Philadelphia dialect, which is spread throughout the Delaware Valley and South Jersey, is part"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D13\"}",
+      "usage": {
+        "prompt_tokens": 938,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1243899589999984,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1027,
+      "result": {
+        "doc_id": "D13",
+        "text": "Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper publisher and merchant Samuel Brannan. Brannan hurriedly set up a store to sell gold prospecting supplies, and walked through the streets of San Francisco, holding aloft a vial of gold, shouting ``Gold! Gold! Gold from the American River! ''"
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"San Francisco borders city founded by Samuel Brannan\"}",
+      "usage": {
+        "prompt_tokens": 1043,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1605316670000008,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1148,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D13",
+            "score": 11.544787603983139,
+            "preview": "Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper"
+          },
+          {
+            "doc_id": "D16",
+            "score": 6.981980920608816,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D17",
+            "score": 5.193435818603218,
+            "preview": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.9363169134279454,
+            "preview": "The Klondike Gold Rush was a migration by an estimated 100,000 prospectors to the"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.294551813647022,
+            "preview": "The discovery of gold in Victoria in mid 1851 led to the Victorian gold rush"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D17\"}",
+      "usage": {
+        "prompt_tokens": 1273,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1460472500000094,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1384,
+      "result": {
+        "doc_id": "D17",
+        "text": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus Sutter, Jr. in 1848 around an embarcadero that his father, John Sutter, Sr. constructed at the confluence of the American and Sacramento Rivers a few years prior."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"San Francisco\",\"reasoning_note\":\"Samuel Brannan, a former San Francisco newspaper publisher, sold prospecting supplies and co-founded Sacramento; San Francisco borders Sacramento.\"}",
+      "usage": {
+        "prompt_tokens": 1364,
+        "completion_tokens": 42,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.554595415999998,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1485,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "San Francisco",
+  "reasoning_note": "Samuel Brannan, a former San Francisco newspaper publisher, sold prospecting supplies and co-founded Sacramento; San Francisco borders Sacramento.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 3,
+    "rounds": 4,
+    "input": 40724,
+    "raw_input": 293386,
+    "output": 1848
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "36630da367df0bb716cc06423370af8625c7c981f72093fdea6014f4c6e30946",
+  "qid": "Q014",
+  "arm": "DR_none",
+  "sha256": "89df0a823292675752c568b395cc3a11a638f98c0a5fc95ef9eb5dacc2a1cf44"
+}

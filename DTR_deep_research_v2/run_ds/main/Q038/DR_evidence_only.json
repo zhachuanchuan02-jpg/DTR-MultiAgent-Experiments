@@ -1,0 +1,160 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nadezhda Tkachenko country of citizenship imperialist power intervene Korean conflict\"}",
+      "usage": {
+        "prompt_tokens": 461,
+        "completion_tokens": 26,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0311173329999974,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 571,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D15",
+            "score": 7.408939443220875,
+            "preview": "She competed for the USSR in the 1980 Summer Olympics held in Moscow, in the"
+          },
+          {
+            "doc_id": "D06",
+            "score": 5.6802763929240125,
+            "preview": "On October 11, 2017, Sophia was introduced to the United Nations with a brief conversation"
+          },
+          {
+            "doc_id": "D19",
+            "score": 5.262130037124083,
+            "preview": "Trotsky, and others, believed that the revolution could only succeed in Russia as part of"
+          },
+          {
+            "doc_id": "D12",
+            "score": 4.496682097676306,
+            "preview": "Cultural imperialism is when a country's influence is felt in social and cultural circles, i"
+          },
+          {
+            "doc_id": "D17",
+            "score": 4.185580386339685,
+            "preview": "In April 1950, Stalin gave Kim permission to invade the South under the condition that"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mao Zedong intervene Korean conflict promised move army closer border\"}",
+      "usage": {
+        "prompt_tokens": 699,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1443313329999683,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 819,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 20.688628660430837,
+            "preview": "In April 1950, Stalin gave Kim permission to invade the South under the condition that"
+          },
+          {
+            "doc_id": "D07",
+            "score": 7.680895331424257,
+            "preview": "On 27 June 1950, two days after the KPA invaded and three months before the"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.689846586738231,
+            "preview": "Korea was ruled by Imperial Japan from 1910 until the closing days of World War"
+          },
+          {
+            "doc_id": "D04",
+            "score": 2.6361067909462053,
+            "preview": "The Cuban War of Independence (, 1895–98) was the last of three liberation wars that"
+          },
+          {
+            "doc_id": "D19",
+            "score": 2.598304270528508,
+            "preview": "Trotsky, and others, believed that the revolution could only succeed in Russia as part of"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mao Zedong promised intervene Korean conflict where Manchuria border\"}",
+      "usage": {
+        "prompt_tokens": 936,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4767333749999807,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1058,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 13.690429505818715,
+            "preview": "In April 1950, Stalin gave Kim permission to invade the South under the condition that"
+          },
+          {
+            "doc_id": "D07",
+            "score": 5.990822797835138,
+            "preview": "On 27 June 1950, two days after the KPA invaded and three months before the"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.689846586738231,
+            "preview": "Korea was ruled by Imperial Japan from 1910 until the closing days of World War"
+          },
+          {
+            "doc_id": "D04",
+            "score": 2.6361067909462053,
+            "preview": "The Cuban War of Independence (, 1895–98) was the last of three liberation wars that"
+          },
+          {
+            "doc_id": "D19",
+            "score": 2.598304270528508,
+            "preview": "Trotsky, and others, believed that the revolution could only succeed in Russia as part of"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"He promised to move an army closer to the Korean border.\",\"reasoning_note\":\"Mao Zedong, whose country was the USSR's ally, agreed to support the invasion and promised to move an army closer to the Korean border.\"}",
+      "usage": {
+        "prompt_tokens": 1173,
+        "completion_tokens": 57,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.57152604099997,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1295,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "He promised to move an army closer to the Korean border.",
+  "reasoning_note": "Mao Zedong, whose country was the USSR's ally, agreed to support the invasion and promised to move an army closer to the Korean border.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 6,
+    "rounds": 8,
+    "input": 44257,
+    "raw_input": 296731,
+    "output": 1875
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "bd4d0e6e838a4c09ea6e181c29ea917e6a78f9e0cf65dc3abb3f9d310272d13f",
+  "qid": "Q038",
+  "arm": "DR_evidence_only",
+  "sha256": "60aaeb75da4fca07b51dc6bf625a82ea54a31c51e2ed24b305c076a173ad89cd"
+}

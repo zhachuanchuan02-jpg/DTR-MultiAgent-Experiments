@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1,335,907\",\"reasoning_note\":\"Stephen King wrote the short story featuring Herman Wouk and the book behind Storm of the Century; the story is set on a fictional island off Maine, whose 2017 estimated population is 1,335,907.\"}",
+      "usage": {
+        "prompt_tokens": 1743,
+        "completion_tokens": 64,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.7955885830000398,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1815,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1,335,907",
+  "reasoning_note": "Stephen King wrote the short story featuring Herman Wouk and the book behind Storm of the Century; the story is set on a fictional island off Maine, whose 2017 estimated population is 1,335,907.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46185,
+    "raw_input": 298257,
+    "output": 1936
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "a1a2ee2c65e82de97effa87200f21c6ca4d6fb6e21a915df4feb89ed22c43a39",
+  "qid": "Q027",
+  "arm": "DR_keep",
+  "sha256": "5517074da697c0a0e73dbf6ba9f8b3a596d78bd83284d71f01b67f4e8a0b57da"
+}

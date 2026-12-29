@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Liza Minnelli\",\"reasoning_note\":\"David Gest produced the Michael Jackson documentary; Liza Minnelli was his then-wife.\"}",
+      "usage": {
+        "prompt_tokens": 989,
+        "completion_tokens": 37,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.304329832999997,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1050,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Liza Minnelli",
+  "reasoning_note": "David Gest produced the Michael Jackson documentary; Liza Minnelli was his then-wife.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46950,
+    "raw_input": 299011,
+    "output": 1963
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "f084baf43aae1444d42d848e83b41f9cb0d6fa8c20d6de80bf8998c1410948cd",
+  "qid": "Q042",
+  "arm": "DR_keep",
+  "sha256": "8d40d2a08bbb44b4c64da18896f4d286e7ff9d6743acec1c381c9715299b3b9d"
+}

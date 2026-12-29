@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"13 December 1642\",\"reasoning_note\":\"The Book Thief author Markus Zusak is Australian; the nearby country is New Zealand, where Dutch navigator Abel Tasman arrived on 13 December 1642.\"}",
+      "usage": {
+        "prompt_tokens": 495,
+        "completion_tokens": 55,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3451696249999827,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 626,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "13 December 1642",
+  "reasoning_note": "The Book Thief author Markus Zusak is Australian; the nearby country is New Zealand, where Dutch navigator Abel Tasman arrived on 13 December 1642.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47374,
+    "raw_input": 299505,
+    "output": 1945
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "f3deaf32723c27e242b907e71621aded04a21c6ba862b977414ff4f4d12aa610",
+  "qid": "Q015",
+  "arm": "DR_evidence_only",
+  "sha256": "20a2d393d33cc6317717553ea3eebe7c945aec1820bf21fe8fb8e8afef19aea3"
+}

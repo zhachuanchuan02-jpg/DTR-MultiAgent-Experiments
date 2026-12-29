@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"John Cabot explored east coast North America\"}",
+      "usage": {
+        "prompt_tokens": 349,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1472488749999954,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 376,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 7.101668862600644,
+            "preview": "John Cabot (Italian: Giovanni Caboto; c. 1450 -- c. 1500) was a Venetian navigator and explorer"
+          },
+          {
+            "doc_id": "D20",
+            "score": 5.939384574214002,
+            "preview": "The foundations of the British Empire were laid when England and Scotland were separate kingdoms"
+          },
+          {
+            "doc_id": "D01",
+            "score": 5.22062590072501,
+            "preview": "Explorers flying the flag of Spain reached the New World beginning in 1492 with the"
+          },
+          {
+            "doc_id": "D19",
+            "score": 5.1586175212816165,
+            "preview": "Italian navigator and explorer Giovanni Caboto (known in English as John Cabot) is credited with"
+          },
+          {
+            "doc_id": "D11",
+            "score": 4.897747056545556,
+            "preview": "The recorded history of Maryland dates back to when Europeans began exploring the area, starting"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Sebastian Cabot\",\"reasoning_note\":\"Ignacio Esparza was born in Guadalajara, Jalisco, Mexico; Sebastian Cabot's father John Cabot explored the east coast of North America.\"}",
+      "usage": {
+        "prompt_tokens": 585,
+        "completion_tokens": 55,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0416380829999952,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 622,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Sebastian Cabot",
+  "reasoning_note": "Ignacio Esparza was born in Guadalajara, Jalisco, Mexico; Sebastian Cabot's father John Cabot explored the east coast of North America.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 47002,
+    "raw_input": 299066,
+    "output": 1928
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "8da5f13a5ff9a6592fcb42f738eb152b3ff542a54a5081f9aeee5aeb5b3970fb",
+  "qid": "Q002",
+  "arm": "DR_evidence_only",
+  "sha256": "5cd4c7b4ae5f392b86ece8fad79f016639f9ec3a94bc4e02b5299d68801facbb"
+}

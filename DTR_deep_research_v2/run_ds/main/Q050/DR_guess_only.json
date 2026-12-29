@@ -1,0 +1,176 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Longest Night film producer country\"}",
+      "usage": {
+        "prompt_tokens": 286,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1007048750000195,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 330,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 7.475360463302069,
+            "preview": "The Longest Night in Shanghai () is a 2007 film produced by Japan's Movie Eye Entertainment"
+          },
+          {
+            "doc_id": "D19",
+            "score": 4.492347214978588,
+            "preview": "The newlywed country bumpkins from Connecticut, Mr. and Mrs. Horace Jason (John Beal and Wanda"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.3718921674067817,
+            "preview": "USA Up All Night (also known as Up All Night and Up All Night with"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.1068534474542306,
+            "preview": "The Sandia Peak Tramway is an aerial tramway located adjacent to Albuquerque, New Mexico, USA"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.00203969632564,
+            "preview": "The Francis Scott Key Bridge, also known as the Outer Harbor Bridge or simply the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"You Wenhui birthplace\"}",
+      "usage": {
+        "prompt_tokens": 518,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.984639917000095,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 563,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D03",
+            "score": 3.683461826551888,
+            "preview": "You Wenhui (; born October 20, 1979 in Shanghai) is a female Chinese beach volleyball player"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.3297397563733258,
+            "preview": "The John Trumbull Birthplace, also known as the Governor Jonathan Trumbull House, is a historic"
+          },
+          {
+            "doc_id": "D09",
+            "score": 1.5897565007865568,
+            "preview": "Annibale Bergonzoli (1 November 1884 – 31 July 1973), nicknamed \"\"barba elettrica\"\", \"Electric Whiskers\", was an"
+          },
+          {
+            "doc_id": "D15",
+            "score": 1.0583131929237481,
+            "preview": "San Miguel de Allende (Spanish pronunciation: (san mi'ɣel de a'ʎende)) is a city"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "On 10 June 1940, as the French government fled to Bordeaux during the German invasion"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D17\"}",
+      "usage": {
+        "prompt_tokens": 780,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.061624083000197,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 800,
+      "result": {
+        "doc_id": "D17",
+        "text": "The Longest Night in Shanghai () is a 2007 film produced by Japan's Movie Eye Entertainment and directed by Chinese director Zhang Yibai. It is a rare collaboration between China and Japan."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"United States declaration of war on Japan 1941\"}",
+      "usage": {
+        "prompt_tokens": 853,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.9861356660001093,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 880,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D13",
+            "score": 10.05536738621462,
+            "preview": "On December 8, 1941, the United States Congress declared war (Public Law 77 - 328, 55"
+          },
+          {
+            "doc_id": "D02",
+            "score": 8.211014366632769,
+            "preview": "On 11 December 1941, Adolf Hitler and Nazi Germany declared war against the United States"
+          },
+          {
+            "doc_id": "D10",
+            "score": 5.819095294228112,
+            "preview": "The last time the United States declared war on any nation was in 1942, when"
+          },
+          {
+            "doc_id": "D06",
+            "score": 3.8436323045543475,
+            "preview": "The Allies of World War II, called the United Nations from the 1 January 1942"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.631955207414922,
+            "preview": "The Longest Night in Shanghai () is a 2007 film produced by Japan's Movie Eye Entertainment"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"December 8, 1941\",\"reasoning_note\":\"The film was produced by Japan's Movie Eye Entertainment, and You Wenhui was born in Shanghai; the US declared war on Japan on December 8, 1941.\"}",
+      "usage": {
+        "prompt_tokens": 1095,
+        "completion_tokens": 58,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.5743985830001748,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1113,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "December 8, 1941",
+  "reasoning_note": "The film was produced by Japan's Movie Eye Entertainment, and You Wenhui was born in Shanghai; the US declared war on Japan on December 8, 1941.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 5,
+    "rounds": 7,
+    "input": 44314,
+    "raw_input": 296468,
+    "output": 1879
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "4f4483b6ef678a9bec1740291797514507a69cd898d6e765f40d23cdeaf1b855",
+  "qid": "Q050",
+  "arm": "DR_guess_only",
+  "sha256": "ba4a2fdf69790c91dee7c2012d3e052ccb580df9a534da328e442bc5f10a76b8"
+}

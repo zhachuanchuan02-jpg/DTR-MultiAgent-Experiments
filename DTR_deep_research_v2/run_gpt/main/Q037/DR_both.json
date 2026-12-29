@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Warner Bros. Records owner Warner Music Group\"}",
+      "usage": {
+        "prompt_tokens": 15504,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.380932457999961,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 561,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D15",
+            "score": 11.441339231027511,
+            "preview": "Warner Bros. Records Parent company Warner Music Group Founded March 19, 1958; 60 years ago"
+          },
+          {
+            "doc_id": "D11",
+            "score": 7.584578672345327,
+            "preview": "Sunset Man is the second studio album from American country music singer James Otto, released"
+          },
+          {
+            "doc_id": "D07",
+            "score": 3.8972484506153244,
+            "preview": "Larry David Norman (April 8, 1947 – February 24, 2008) was an American musician, singer, songwriter"
+          },
+          {
+            "doc_id": "D12",
+            "score": 3.7964263253849175,
+            "preview": "Robert \"Bob\" Shad (born Abraham Shadrinsky; February 12, 1920 – March 13, 1985) was an American"
+          },
+          {
+            "doc_id": "D03",
+            "score": 1.9072519451801875,
+            "preview": "Happiness Is You is the 24th album by country singer Johnny Cash, released on Columbia"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Warner Music Group\",\"reasoning_note\":\"James Otto recorded the song for Sunset Man, released by Warner Bros. Records, whose parent company is Warner Music Group.\"}",
+      "usage": {
+        "prompt_tokens": 15746,
+        "completion_tokens": 45,
+        "reasoning_tokens": 0
+      },
+      "seconds": 27.25818712499995,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 808,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Warner Music Group",
+  "reasoning_note": "James Otto recorded the song for Sunset Man, released by Warner Bros. Records, whose parent company is Warner Music Group.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46631,
+    "raw_input": 268750,
+    "output": 1934
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "8c507c654a190b276d549dc26e8ab02a0bde23433ce54083943d2542a368c937",
+  "qid": "Q037",
+  "arm": "DR_both",
+  "sha256": "c31d99b958d7123cf6a1812285d7bf7d065001f81de3170c4dad182418596447"
+}

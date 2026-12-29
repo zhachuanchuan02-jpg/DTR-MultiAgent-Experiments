@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Treaty of Paris\",\"reasoning_note\":\"The British ceded lands extending west to the Mississippi River, which runs through Minneapolis.\"}",
+      "usage": {
+        "prompt_tokens": 16425,
+        "completion_tokens": 38,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.921500499999993,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1707,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Treaty of Paris",
+  "reasoning_note": "The British ceded lands extending west to the Mississippi River, which runs through Minneapolis.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46293,
+    "raw_input": 283575,
+    "output": 1962
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "dfe911c51a6db44b2d5963803c793d2154e498d5843b5abf2ceee7cd3e504d1a",
+  "qid": "Q013",
+  "arm": "DR_keep",
+  "sha256": "99e6bb8ddf07107e4f7c1a1ffb1f864f0c8e7aa9f29dd56191e7e58ea72530b5"
+}

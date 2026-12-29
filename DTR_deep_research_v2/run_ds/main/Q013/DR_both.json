@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Treaty of Paris\",\"reasoning_note\":\"Southeast Library was designed by Ralph Rapson, who died in Minneapolis, a city on the Mississippi River. The local document states that the Treaty of Paris after the Revolution ceded lands west to the Mississippi River to the United States.\"}",
+      "usage": {
+        "prompt_tokens": 561,
+        "completion_tokens": 66,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4508892909999958,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 726,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Treaty of Paris",
+  "reasoning_note": "Southeast Library was designed by Ralph Rapson, who died in Minneapolis, a city on the Mississippi River. The local document states that the Treaty of Paris after the Revolution ceded lands west to the Mississippi River to the United States.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47274,
+    "raw_input": 299439,
+    "output": 1934
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "ff983a0fa005ab3885578034e78f047a427a1fda03d03238f7b7d6d181f665a0",
+  "qid": "Q013",
+  "arm": "DR_both",
+  "sha256": "2fd08252bce2bc1f96b808c13449df1b2491b3a918204f0f4b3f3464d846cb01"
+}

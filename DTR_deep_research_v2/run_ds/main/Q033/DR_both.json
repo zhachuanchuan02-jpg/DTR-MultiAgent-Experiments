@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1929\",\"reasoning_note\":\"San Pietro in Montorio is dedicated to Saint Peter; St. Peter's Basilica is in Vatican City, which became a country in 1929.\"}",
+      "usage": {
+        "prompt_tokens": 409,
+        "completion_tokens": 48,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2436029589999862,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 474,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1929",
+  "reasoning_note": "San Pietro in Montorio is dedicated to Saint Peter; St. Peter's Basilica is in Vatican City, which became a country in 1929.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47526,
+    "raw_input": 299591,
+    "output": 1952
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "bced7cfc44a11dd6342c153e7b20558d9f40b68b00b6ed12f7bf8e50a0e97f1f",
+  "qid": "Q033",
+  "arm": "DR_both",
+  "sha256": "97ba042f226dfd74aac4efa4dfec6084e1cda2f65f950d1323ac08423579c7c4"
+}

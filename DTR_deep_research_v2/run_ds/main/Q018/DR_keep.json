@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1912\",\"reasoning_note\":\"Tito is buried in Belgrade; the film titled after the city is Serbian. Serbia first competed at the Olympics in 1912.\"}",
+      "usage": {
+        "prompt_tokens": 1392,
+        "completion_tokens": 44,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3027626670000245,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1510,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1912",
+  "reasoning_note": "Tito is buried in Belgrade; the film titled after the city is Serbian. Serbia first competed at the Olympics in 1912.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46490,
+    "raw_input": 298608,
+    "output": 1956
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "d14cb7bcfb8a8142430b053674cf10f40261667a8e8aed7efb6927f2f9a60796",
+  "qid": "Q018",
+  "arm": "DR_keep",
+  "sha256": "22c3c6fe9e440788e5b6bf0388e78a525e05f3e42974977aedab9c374bdbac29"
+}

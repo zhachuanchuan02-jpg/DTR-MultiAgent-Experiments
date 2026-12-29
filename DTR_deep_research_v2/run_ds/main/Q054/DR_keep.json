@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Liam Garrigan\",\"reasoning_note\":\"Luigi Nono composed Al gran sole carico d'amore and died in Venice; the Once Upon a Time film set there features Spyder, played by Liam Garrigan.\"}",
+      "usage": {
+        "prompt_tokens": 1755,
+        "completion_tokens": 57,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.6014277079998465,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1764,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Liam Garrigan",
+  "reasoning_note": "Luigi Nono composed Al gran sole carico d'amore and died in Venice; the Once Upon a Time film set there features Spyder, played by Liam Garrigan.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46236,
+    "raw_input": 298245,
+    "output": 1943
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "fbc9e7f1493db72cb2abf893d0578d68a2c5d43f222e21acd3f86a03891bc21a",
+  "qid": "Q054",
+  "arm": "DR_keep",
+  "sha256": "fbad3ad22e1505d6968da3f7dceb9966ca705ee5f7c5379601bc3dbfa746db0a"
+}

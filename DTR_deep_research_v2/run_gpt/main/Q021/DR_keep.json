@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2013\",\"reasoning_note\":\"Santa Monica received its most recent listed Bicycle Friendly Community award, Silver, in 2013.\"}",
+      "usage": {
+        "prompt_tokens": 16482,
+        "completion_tokens": 38,
+        "reasoning_tokens": 0
+      },
+      "seconds": 25.573246499999982,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1745,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "2013",
+  "reasoning_note": "Santa Monica received its most recent listed Bicycle Friendly Community award, Silver, in 2013.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46255,
+    "raw_input": 283518,
+    "output": 1962
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "ccc4180af72efd5888bb5096afc171dccd5f1b59b0c0132743ee6255ab60ce5a",
+  "qid": "Q021",
+  "arm": "DR_keep",
+  "sha256": "61239475cc8fae3b70d46ea41fea543f17643648e7a133b1cd90c59dd0df09a3"
+}

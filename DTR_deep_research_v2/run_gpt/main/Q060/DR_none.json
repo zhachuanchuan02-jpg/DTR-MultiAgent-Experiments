@@ -1,0 +1,208 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lebanon most common religion\"}",
+      "usage": {
+        "prompt_tokens": 15215,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.014884749999965,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 228,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 4.120198528846281,
+            "preview": "On 23 August 2013 two mosques were bombed in Tripoli, Lebanon. 47 people were killed"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.7185028913027613,
+            "preview": "Lebanon has several different main religions. The country has the most religiously diverse society of"
+          },
+          {
+            "doc_id": "D15",
+            "score": 2.020483605952525,
+            "preview": "83% of the total population adheres to Christianity, making it the most common religion in"
+          },
+          {
+            "doc_id": "D01",
+            "score": 1.8332753961547814,
+            "preview": "Alternative proposals for the etymology of *Slověninъ propounded by some scholars have much less"
+          },
+          {
+            "doc_id": "D11",
+            "score": 1.5994035522551893,
+            "preview": "William Jennings Bryan (March 19, 1860 -- July 26, 1925) was an American orator and politician"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D02\"}",
+      "usage": {
+        "prompt_tokens": 15448,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.225960417000351,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 470,
+      "result": {
+        "doc_id": "D02",
+        "text": "Lebanon has several different main religions. The country has the most religiously diverse society of all states within the Middle East, comprising 18 recognized religious sects. The main two religions are Islam (Shia and Sunni) with 54% of followers and Christianity (the Maronite Church, the Greek Orthodox Church, the Melkite Greek Catholic Church, the Protestant Church, the Armenian Apostolic Church) with 40.4% of followers. There is also the Druze minority religion, which under the Lebanese political division (Parliament of Lebanon Seat Allocation) the Druze community is designated as one of the five Lebanese Muslim communities (Sunni, Shia, Druze, Alawi, and Ismaili)."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"first convert to Islam spouse\"}",
+      "usage": {
+        "prompt_tokens": 15618,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.827178709000236,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 690,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D12",
+            "score": 6.768802590539788,
+            "preview": "One account in Tabari says that the first male convert is Zayd ibn Harithah, a"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.8545439099650576,
+            "preview": "The first Huguenots to leave France sought freedom from persecution in Switzerland and the Netherlands"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.7551330057259404,
+            "preview": "Teri Bauer 24 character Leslie Hope as Teri Bauer First appearance Day 1 -- Episode 1"
+          },
+          {
+            "doc_id": "D05",
+            "score": 1.982297299511432,
+            "preview": "Molly Flynn - Biggs First appearance ``Pilot ''1x01, September 20, 2010 Last appearance`` I See Love"
+          },
+          {
+            "doc_id": "D14",
+            "score": 1.9710139451835045,
+            "preview": "Dr. Izzie Stevens Grey's Anatomy character The Season 6 Promotional Photo of Katherine Heigl as"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D12\"}",
+      "usage": {
+        "prompt_tokens": 15851,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.15226312499999,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 931,
+      "result": {
+        "doc_id": "D12",
+        "text": "One account in Tabari says that the first male convert is Zayd ibn Harithah, a freed slave who had become Muhammad's adopted son. It is known that Ali is the first person to convert to Islam, however some dispute this arguing he was only 12 years old at the time he embraced Islam."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ali ibn Abi Talib spouse wife Fatimah\"}",
+      "usage": {
+        "prompt_tokens": 15943,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.840061249999962,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1037,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D08",
+            "score": 15.884280987954758,
+            "preview": "Ali had four children with Fatimah: Hasan ibn Ali, Husayn ibn Ali, Zaynab bint Ali"
+          },
+          {
+            "doc_id": "D12",
+            "score": 5.768605764163777,
+            "preview": "One account in Tabari says that the first male convert is Zayd ibn Harithah, a"
+          },
+          {
+            "doc_id": "D07",
+            "score": 1.8157397972227391,
+            "preview": "Teri Bauer 24 character Leslie Hope as Teri Bauer First appearance Day 1 -- Episode 1"
+          },
+          {
+            "doc_id": "D16",
+            "score": 1.4849250418454265,
+            "preview": "Fitzwilliam Darcy Mr. Darcy and Elizabeth Bennet by C.E. Brock (1895) She is tolerable"
+          },
+          {
+            "doc_id": "D05",
+            "score": 1.3064110114356147,
+            "preview": "Molly Flynn - Biggs First appearance ``Pilot ''1x01, September 20, 2010 Last appearance`` I See Love"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D08\"}",
+      "usage": {
+        "prompt_tokens": 16191,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 9.691151292000086,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1272,
+      "result": {
+        "doc_id": "D08",
+        "text": "Ali had four children with Fatimah: Hasan ibn Ali, Husayn ibn Ali, Zaynab bint Ali and Umm Kulthum bint Ali. His other well-known sons were al-Abbas ibn Ali, born to Fatima binte Hizam (Um al-Banin), and Muhammad ibn al-Hanafiyyah. Muhammad ibn al-Hanafiyyah was Ali's son from another wife from the Bani Hanifa tribe of central Arabia named Khawlah bint Ja'far, whom Ali had married after Fatimah's death."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fatimah\",\"reasoning_note\":\"Islam is Lebanon’s most common religion. The collection identifies Ali as its first convert and Fatimah as his wife.\"}",
+      "usage": {
+        "prompt_tokens": 16325,
+        "completion_tokens": 44,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.065297583000302,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1414,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Fatimah",
+  "reasoning_note": "Islam is Lebanon’s most common religion. The collection identifies Ali as its first convert and Fatimah as his wife.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 3,
+    "rounds": 5,
+    "input": 41958,
+    "raw_input": 189409,
+    "output": 1852
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "87f6a4f66bf9c693731dfd80151551704249eaa4a6bde4ee4d2ffc1a9079a8a6",
+  "qid": "Q060",
+  "arm": "DR_none",
+  "sha256": "54d827ec2529d5125dcb604cf776cee9214ef746db2134803c17a67fa47f531a"
+}

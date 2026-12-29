@@ -1,0 +1,208 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"I'm Alive and on Fire album band formed city\"}",
+      "usage": {
+        "prompt_tokens": 205,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3615807499999164,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 234,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 11.32543223896435,
+            "preview": "I'm Alive and on Fire is a 2001 album by Canadian rock band Danko Jones"
+          },
+          {
+            "doc_id": "D11",
+            "score": 7.557416216051949,
+            "preview": "Cerberus Shoal was a United States rock band formed in 1994 in Boston but largely"
+          },
+          {
+            "doc_id": "D13",
+            "score": 5.648898809538018,
+            "preview": "Escanaba Firing Line is an American rock band formed in Traverse City, Michigan in 2002"
+          },
+          {
+            "doc_id": "D08",
+            "score": 4.300296366563741,
+            "preview": "``I'm Leaving It Up to You ''Single by Dale & Grace from the album I'm Leaving"
+          },
+          {
+            "doc_id": "D10",
+            "score": 4.094023010264213,
+            "preview": "Usher Josh Kaufman ``Signed, Sealed, Delivered I'm Yours ''`` Every Breath You Take'' 9 ``Set Fire"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D07\"}",
+      "usage": {
+        "prompt_tokens": 452,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.051035957999943,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 465,
+      "result": {
+        "doc_id": "D07",
+        "text": "I'm Alive and on Fire is a 2001 album by Canadian rock band Danko Jones. It collects tracks the band recorded from 1996 to 1999, including several that appeared on the EPs \"Danko Jones\" and \"My Love is Bold\"."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Danko Jones band formed city\"}",
+      "usage": {
+        "prompt_tokens": 542,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0941566249999823,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 552,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 9.822961121094124,
+            "preview": "I'm Alive and on Fire is a 2001 album by Canadian rock band Danko Jones"
+          },
+          {
+            "doc_id": "D06",
+            "score": 9.084454312223961,
+            "preview": "Danko Jones is a Canadian rock trio from Toronto, Ontario. The band consists of Danko"
+          },
+          {
+            "doc_id": "D13",
+            "score": 5.648898809538018,
+            "preview": "Escanaba Firing Line is an American rock band formed in Traverse City, Michigan in 2002"
+          },
+          {
+            "doc_id": "D11",
+            "score": 4.881853863661567,
+            "preview": "Cerberus Shoal was a United States rock band formed in 1994 in Boston but largely"
+          },
+          {
+            "doc_id": "D14",
+            "score": 1.1445167504871225,
+            "preview": "The first motor bus service in the city was organised by the Madras Tramway Corporation"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D06\"}",
+      "usage": {
+        "prompt_tokens": 776,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.258755333999943,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 777,
+      "result": {
+        "doc_id": "D06",
+        "text": "Danko Jones is a Canadian rock trio from Toronto, Ontario. The band consists of Danko Jones (vocals/guitar), John 'JC' Calabrese (bass guitar) and Rich Knox (drums). The band's rock music includes elements of punk and they are known for their humorous lyrics and energetic live shows."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Greyhound bus terminal Toronto departure location\"}",
+      "usage": {
+        "prompt_tokens": 877,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0998064999999997,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 884,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 10.287455394095794,
+            "preview": "The Toronto Coach Terminal is the central bus station for inter-city services in Toronto, Ontario"
+          },
+          {
+            "doc_id": "D15",
+            "score": 8.86577036443904,
+            "preview": "Philadelphia is also a major hub for Greyhound Lines, which operates 24-hour service to points"
+          },
+          {
+            "doc_id": "D16",
+            "score": 2.963883929346469,
+            "preview": "The GMC PD-4501 Scenicruiser, manufactured by General Motors for The Greyhound Corporation, was a three-axle"
+          },
+          {
+            "doc_id": "D06",
+            "score": 2.428861589106477,
+            "preview": "Danko Jones is a Canadian rock trio from Toronto, Ontario. The band consists of Danko"
+          },
+          {
+            "doc_id": "D18",
+            "score": 1.8033479849051002,
+            "preview": "The Hyundai Global 900 (hangul:현대 글로벌900) is a heavy-duty bus built by Hyundai Motor Company"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D04\"}",
+      "usage": {
+        "prompt_tokens": 1126,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4907318750000513,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1135,
+      "result": {
+        "doc_id": "D04",
+        "text": "The Toronto Coach Terminal is the central bus station for inter-city services in Toronto, Ontario, Canada. It is located at 610 Bay Street, in the city's Downtown. The terminal is owned by Toronto Coach Terminal Inc., a wholly owned subsidiary of the Toronto Transit Commission (TTC). The TTC managed the station directly until July 8, 2012, when it was leased out in its entirety to bus lines Coach Canada and Greyhound Canada for $1.2 million annually. Opened in 1931 as the Gray Coach Terminal, the Art Deco style terminal was home base for Gray Coach, an interurban bus service then owned by the TTC. It replaced an earlier open air terminal, Gray Line Terminal."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The Toronto Coach Terminal at 610 Bay Street\",\"reasoning_note\":\"Danko Jones, the band behind I'm Alive and on Fire, is from Toronto; Greyhound Canada operated out of the Toronto Coach Terminal at 610 Bay Street.\"}",
+      "usage": {
+        "prompt_tokens": 1306,
+        "completion_tokens": 59,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4476762499999722,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1351,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "The Toronto Coach Terminal at 610 Bay Street",
+  "reasoning_note": "Danko Jones, the band behind I'm Alive and on Fire, is from Toronto; Greyhound Canada operated out of the Toronto Coach Terminal at 610 Bay Street.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 3,
+    "rounds": 5,
+    "input": 42602,
+    "raw_input": 294716,
+    "output": 1847
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "1052c9ae57366802b99e4640db258bddf5181c7fa78fd6db403f6fa527901ce3",
+  "qid": "Q032",
+  "arm": "DR_none",
+  "sha256": "59950c118b6ace3381c9e01938bf71d9e09b15ee6c0411b1e0cbbd86b3ee7b43"
+}

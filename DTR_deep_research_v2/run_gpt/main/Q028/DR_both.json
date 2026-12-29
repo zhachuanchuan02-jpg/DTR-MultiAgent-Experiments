@@ -1,0 +1,119 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Thief 2005 novel author\"}",
+      "usage": {
+        "prompt_tokens": 15443,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.512054916999887,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 517,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 4.9464919430855465,
+            "preview": "Kamilla and the Thief (\"Kamilla og Tyven\") is a Norwegian family movie from 1988 directed"
+          },
+          {
+            "doc_id": "D15",
+            "score": 4.59477669837522,
+            "preview": "The Book Thief is a 2013 World War II war drama film directed by Brian"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.8953600657707166,
+            "preview": "The book was published in the United Kingdom by Bloomsbury and in the United States"
+          },
+          {
+            "doc_id": "D13",
+            "score": 2.5303087997470435,
+            "preview": "The Book Thief Theatrical release poster Directed by Brian Percival Produced by Karen Rosenfelt Ken"
+          },
+          {
+            "doc_id": "D04",
+            "score": 2.072243678162491,
+            "preview": "Demon Thief is a book in Darren Shan's \"Demonata\" series. Though it is the second"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Markus Zusak Australian author The Book Thief 2005\"}",
+      "usage": {
+        "prompt_tokens": 15668,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.311821624999993,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 746,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D15",
+            "score": 7.974122790617747,
+            "preview": "The Book Thief is a 2013 World War II war drama film directed by Brian"
+          },
+          {
+            "doc_id": "D09",
+            "score": 7.309647646928584,
+            "preview": "The Messenger is a 2002 Novel by Markus Zusak, and winner of the 2003 Children's"
+          },
+          {
+            "doc_id": "D13",
+            "score": 5.278323851126291,
+            "preview": "The Book Thief Theatrical release poster Directed by Brian Percival Produced by Karen Rosenfelt Ken"
+          },
+          {
+            "doc_id": "D04",
+            "score": 4.426603041758618,
+            "preview": "Demon Thief is a book in Darren Shan's \"Demonata\" series. Though it is the second"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.918605696617254,
+            "preview": "The book was published in the United Kingdom by Bloomsbury and in the United States"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"4\",\"reasoning_note\":\"New Zealand, near Australia, made its Winter Olympic debut in 1952. Its flag has four stars representing the Southern Cross.\"}",
+      "usage": {
+        "prompt_tokens": 15894,
+        "completion_tokens": 64,
+        "reasoning_tokens": 18
+      },
+      "seconds": 18.74076500000001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 978,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "4",
+  "reasoning_note": "New Zealand, near Australia, made its Winter Olympic debut in 1952. Its flag has four stars representing the Southern Cross.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 6,
+    "rounds": 9,
+    "input": 45759,
+    "raw_input": 252995,
+    "output": 1874
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "d777a06ccc86461230bf42aeedb0c4df85ea54ecc8770284ac302973fe3e8455",
+  "qid": "Q028",
+  "arm": "DR_both",
+  "sha256": "b2a5cedfc6a7c0cfbefb5454ed4a2cdc10cda8b07498c00a09bc780676c0259d"
+}

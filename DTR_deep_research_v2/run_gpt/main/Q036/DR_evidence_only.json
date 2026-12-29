@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ernie K-Doe born New Orleans\"}",
+      "usage": {
+        "prompt_tokens": 15495,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.463477624999996,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 560,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 16.716046326375366,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D12",
+            "score": 9.543522041053542,
+            "preview": "\"Here Come the Girls\" is a song written by Allen Toussaint and originally recorded by"
+          },
+          {
+            "doc_id": "D10",
+            "score": 2.8496180966317577,
+            "preview": "The fleur - de-lis is used by a number of sports teams, especially when it echoes"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.2954250479258302,
+            "preview": "The show's theme was called ``There's a New Girl in Town '', with music by David"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Auguste Levêque (1866 in Nivelles, Walloon Brabant – 1921 in Saint-Josse-ten-Noode) is a Belgian painter"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fleur-de-lis\",\"reasoning_note\":\"Ernie K-Doe performed Here Come the Girls. The New Orleans Saints use the fleur-de-lis as their symbol.\"}",
+      "usage": {
+        "prompt_tokens": 15720,
+        "completion_tokens": 47,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.837595040999986,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 788,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Fleur-de-lis",
+  "reasoning_note": "Ernie K-Doe performed Here Come the Girls. The New Orleans Saints use the fleur-de-lis as their symbol.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46652,
+    "raw_input": 268785,
+    "output": 1933
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "21015c72963037a1ff86165a5b9ea99fe8b7689fd88312662144452075287814",
+  "qid": "Q036",
+  "arm": "DR_evidence_only",
+  "sha256": "aeac4e6e7a8332071a9d60fc73f97d7352582967c9f8931e5e62c61d44c23243"
+}

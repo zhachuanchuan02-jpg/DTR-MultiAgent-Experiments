@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"You Wenhui birthplace The Longest Night in Shanghai\"}",
+      "usage": {
+        "prompt_tokens": 15406,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.01402345800011,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 503,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 6.8156733671411125,
+            "preview": "The Longest Night in Shanghai () is a 2007 film produced by Japan's Movie Eye Entertainment"
+          },
+          {
+            "doc_id": "D16",
+            "score": 5.880706853052634,
+            "preview": "You Wenhui (; born October 20, 1979 in Shanghai) is a female Chinese beach volleyball player"
+          },
+          {
+            "doc_id": "D15",
+            "score": 2.675710989238224,
+            "preview": "The Shanghai–Hangzhou high-speed railway (), also known as the Huhang high-speed railway or Huhang passenger"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.128231705849268,
+            "preview": "Marmande is a railway station in Marmande, Nouvelle-Aquitaine, France. The station is located on the"
+          },
+          {
+            "doc_id": "D03",
+            "score": 2.109166804230815,
+            "preview": "The Beijing -- Shanghai High - Speed Railway (or Jinghu High - Speed Railway from its Chinese name"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Yamanote Line\",\"reasoning_note\":\"You Wenhui was born in Shanghai. The Longest Night in Shanghai was produced by a Japanese company, and the Yamanote Line runs in Tokyo, Japan.\"}",
+      "usage": {
+        "prompt_tokens": 15644,
+        "completion_tokens": 55,
+        "reasoning_tokens": 0
+      },
+      "seconds": 19.713724374999856,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 757,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Yamanote Line",
+  "reasoning_note": "You Wenhui was born in Shanghai. The Longest Night in Shanghai was produced by a Japanese company, and the Yamanote Line runs in Tokyo, Japan.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46740,
+    "raw_input": 268950,
+    "output": 1922
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "fb181f0d3e84998bde1d8d9aea464891f873da0ca60b571bc9bf945d6ae813db",
+  "qid": "Q044",
+  "arm": "DR_both",
+  "sha256": "a8c85ed80395976b4bae3792fde02916ca46478a371de012f68e64932e726f7e"
+}

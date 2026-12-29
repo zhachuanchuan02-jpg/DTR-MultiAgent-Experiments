@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Wittenberg district located Saxony-Anhalt\"}",
+      "usage": {
+        "prompt_tokens": 15685,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.306480499999964,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 878,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D08",
+            "score": 16.618366686925242,
+            "preview": "Wittenberg is a district () in the east of Saxony-Anhalt, Germany. Neighboring districts are (from west"
+          },
+          {
+            "doc_id": "D04",
+            "score": 4.089314066348327,
+            "preview": "Both the main painting, \"\"Ansidei Madonna\"\", and the predella \"\"Saint John the Baptist Preaching\"\", are"
+          },
+          {
+            "doc_id": "D14",
+            "score": 1.214096893357069,
+            "preview": "Despite Martin Luther's harsh polemics against his Roman Catholic opponents over issues concerning Mary and"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Luke -- Acts is an attempt to answer a theological problem, namely how the Messiah of"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "Protestants in general reject the veneration and invocation of the Saints.:1174 Protestants typically hold"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Eastern Saxony-Anhalt, Germany\",\"reasoning_note\":\"Martin Luther preached the sermon at Wittenberg, a district in eastern Saxony-Anhalt, Germany.\"}",
+      "usage": {
+        "prompt_tokens": 15914,
+        "completion_tokens": 45,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.130337499999996,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1128,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Eastern Saxony-Anhalt, Germany",
+  "reasoning_note": "Martin Luther preached the sermon at Wittenberg, a district in eastern Saxony-Anhalt, Germany.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 45994,
+    "raw_input": 268401,
+    "output": 1934
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "663d9c9f811ea473315dc142c786edf32f99664ff0851b9be57fe4aef5eb2062",
+  "qid": "Q001",
+  "arm": "DR_both",
+  "sha256": "37f8652e81ca12e07155b0b9a03df0461d055312f6505f0abf650695f6226cd5"
+}

@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Usually in summer or fall.\",\"reasoning_note\":\"Virginia borders the Atlantic Ocean, where hurricanes usually form in summer or fall.\"}",
+      "usage": {
+        "prompt_tokens": 15975,
+        "completion_tokens": 37,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.389754917000005,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1182,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Usually in summer or fall.",
+  "reasoning_note": "Virginia borders the Atlantic Ocean, where hurricanes usually form in summer or fall.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46818,
+    "raw_input": 284025,
+    "output": 1963
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "934a6718eea7394c9f76212244c83a34f518c77ce86530959072ec6a20d8cd86",
+  "qid": "Q012",
+  "arm": "DR_keep",
+  "sha256": "5ff0abf5a6ad43652cffc51b7c5187c8e3de932a789e0ec9b37f0cb97084e25d"
+}

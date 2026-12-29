@@ -1,0 +1,183 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Jim Wilson\"}",
+      "usage": {
+        "prompt_tokens": 15209,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.24909691699986,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 219,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D10",
+            "score": 3.6203241425761403,
+            "preview": "He was released by the Indians following the 1986 season. After a brief tour in"
+          },
+          {
+            "doc_id": "D03",
+            "score": 3.3464749664817113,
+            "preview": "West Dallas Kings were an American soccer team, founded in 2001 by Michael Gordon, Reagan"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Sports played on the island include football, cricket, volleyball, tennis, golf, motocross, shooting sports and"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "Amanda Cinalli (born May 10, 1986, in Cleveland, Ohio) is an American soccer forward who"
+          },
+          {
+            "doc_id": "D04",
+            "score": 0.0,
+            "preview": "In 1997, MLB retired his uniform number 42 across all major league teams; he was"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D10\"}",
+      "usage": {
+        "prompt_tokens": 15425,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.190967083000032,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 438,
+      "result": {
+        "doc_id": "D10",
+        "text": "He was released by the Indians following the 1986 season. After a brief tour in the Minnesota Twins organization, Wilson signed as a free agent with the Seattle Mariners on March 1, 1988, playing five games for them in the 1989 season."
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D03\"}",
+      "usage": {
+        "prompt_tokens": 15502,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.983801708000101,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 531,
+      "result": {
+        "doc_id": "D03",
+        "text": "West Dallas Kings were an American soccer team, founded in 2001 by Michael Gordon, Reagan Angell, and David Angell, who were members of the United Soccer Leagues Premier Development League (PDL), the fourth tier of the American Soccer Pyramid, for only one season. Coached by Jim Benedek."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Major League Baseball opening day\"}",
+      "usage": {
+        "prompt_tokens": 15596,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.450390625000182,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 640,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 6.4986891550235,
+            "preview": "The Major League Baseball (MLB) season schedule consists of 162 games for each of the"
+          },
+          {
+            "doc_id": "D13",
+            "score": 3.598950193157711,
+            "preview": "Major League Baseball had most of its teams open the 2011 season on a Thursday"
+          },
+          {
+            "doc_id": "D12",
+            "score": 3.5794809478925647,
+            "preview": "In 1916, the Cleveland Indians became the first team to add numbers on their uniforms"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.062056869148618,
+            "preview": "In 1997, MLB retired his uniform number 42 across all major league teams; he was"
+          },
+          {
+            "doc_id": "D07",
+            "score": 3.061006956659763,
+            "preview": "The Cleveland Indians are an American professional baseball team based in Cleveland, Ohio. The Indians"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D18\"}",
+      "usage": {
+        "prompt_tokens": 15808,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 22.29773945800025,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 872,
+      "result": {
+        "doc_id": "D18",
+        "text": "The Major League Baseball (MLB) season schedule consists of 162 games for each of the 30 teams in the American League (AL) and National League (NL), played over approximately six months -- a total of 2,430 games, plus the postseason. The regular season runs from late March / early April to late September / early October, followed by the postseason which can run to early November. The season begins with the official Opening Day, and, as of 2018, runs 261⁄2 weeks through the last Sunday of September or first Sunday of October. One or more International Opener games may be scheduled outside the United States before the official Opening Day. It is possible for a given team to play a maximum of 20 games in the postseason in a given year, provided the team is a wild card and advances to each of the Division Series, Championship Series, and World Series with each series going the distance (5 games in the Division Series, 7 games in the League Championship Series / World Series)."
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D13\"}",
+      "usage": {
+        "prompt_tokens": 16040,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.285677082999882,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1180,
+      "result": {
+        "doc_id": "D13",
+        "text": "Major League Baseball had most of its teams open the 2011 season on a Thursday (March 31) or Friday (April 1) rather than the traditional Monday, in order to prevent the World Series from extending into November. Similarly, most teams opened the 2012 season on Thursday (April 5) or Friday (April 6). However, subsequent seasons through 2017 returned to Monday openers for most teams. For the 2018 season, all 30 teams were scheduled to open the season on Thursday, March 29 (the earliest domestic start for a regular season in MLB history, and the first time since 1968 that all major league teams were scheduled to start the season on the same day, although two games were subsequently rained out and postponed to Friday, March 30)."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Late March or early April\",\"reasoning_note\":\"Jim Wilson played for the Seattle Mariners in Major League Baseball, whose regular season begins in late March or early April.\"}",
+      "usage": {
+        "prompt_tokens": 16233,
+        "completion_tokens": 45,
+        "reasoning_tokens": 0
+      },
+      "seconds": 26.389231208000183,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1416,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Late March or early April",
+  "reasoning_note": "Jim Wilson played for the Seattle Mariners in Major League Baseball, whose regular season begins in late March or early April.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 2,
+    "rounds": 5,
+    "input": 42704,
+    "raw_input": 190187,
+    "output": 1860
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "3817d57d6831171a88739598bbd2520b4f9fd708053133e39ff5e9b1aad6d2f8",
+  "qid": "Q051",
+  "arm": "DR_none",
+  "sha256": "fae3971646fc1995c507ea0c51bbce56ecf59792ff35f9741b1d00dc47dd56d9"
+}

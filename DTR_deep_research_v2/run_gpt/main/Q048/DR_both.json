@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Gabriel Narutowicz\",\"reasoning_note\":\"Ágnes Konkoly is Hungarian. Many expelled French Jews settled in Hungary and Poland. Poland’s first elected president was Gabriel Narutowicz.\"}",
+      "usage": {
+        "prompt_tokens": 15748,
+        "completion_tokens": 54,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.91310775000011,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 867,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Gabriel Narutowicz",
+  "reasoning_note": "Ágnes Konkoly is Hungarian. Many expelled French Jews settled in Hungary and Poland. Poland’s first elected president was Gabriel Narutowicz.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47133,
+    "raw_input": 284252,
+    "output": 1946
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "ea35029e088232024abf6c5e4136f9a7ae5433ea0ac3441a1d6932a66a7a8098",
+  "qid": "Q048",
+  "arm": "DR_both",
+  "sha256": "2a3327e63e5eef6cbe073ea23a66d1cfcd490d53d547a9a7beecaeb23436acb8"
+}

@@ -1,0 +1,176 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"I'm Alive and on Fire album\"}",
+      "usage": {
+        "prompt_tokens": 15223,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 21.488411083000074,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 234,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 8.715121610460283,
+            "preview": "I'm Alive and on Fire is a 2001 album by Canadian rock band Danko Jones"
+          },
+          {
+            "doc_id": "D08",
+            "score": 4.300296366563741,
+            "preview": "``I'm Leaving It Up to You ''Single by Dale & Grace from the album I'm Leaving"
+          },
+          {
+            "doc_id": "D10",
+            "score": 4.094023010264213,
+            "preview": "Usher Josh Kaufman ``Signed, Sealed, Delivered I'm Yours ''`` Every Breath You Take'' 9 ``Set Fire"
+          },
+          {
+            "doc_id": "D03",
+            "score": 2.9057065171637584,
+            "preview": "\"I'm Alright\" is a song written and performed by American pop singer Kenny Loggins. It"
+          },
+          {
+            "doc_id": "D11",
+            "score": 2.6755623523903815,
+            "preview": "Cerberus Shoal was a United States rock band formed in 1994 in Boston but largely"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Danko Jones formed city\"}",
+      "usage": {
+        "prompt_tokens": 15447,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.621514166999987,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 461,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 7.2126504925900585,
+            "preview": "I'm Alive and on Fire is a 2001 album by Canadian rock band Danko Jones"
+          },
+          {
+            "doc_id": "D06",
+            "score": 6.670391245799393,
+            "preview": "Danko Jones is a Canadian rock trio from Toronto, Ontario. The band consists of Danko"
+          },
+          {
+            "doc_id": "D13",
+            "score": 3.698652557130911,
+            "preview": "Escanaba Firing Line is an American rock band formed in Traverse City, Michigan in 2002"
+          },
+          {
+            "doc_id": "D11",
+            "score": 2.8320064407527497,
+            "preview": "Cerberus Shoal was a United States rock band formed in 1994 in Boston but largely"
+          },
+          {
+            "doc_id": "D14",
+            "score": 1.1445167504871225,
+            "preview": "The first motor bus service in the city was organised by the Madras Tramway Corporation"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Toronto Greyhound buses leave from terminal\"}",
+      "usage": {
+        "prompt_tokens": 15662,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.98366083299993,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 686,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 8.81544958200019,
+            "preview": "The Toronto Coach Terminal is the central bus station for inter-city services in Toronto, Ontario"
+          },
+          {
+            "doc_id": "D15",
+            "score": 7.083685607240962,
+            "preview": "Philadelphia is also a major hub for Greyhound Lines, which operates 24-hour service to points"
+          },
+          {
+            "doc_id": "D01",
+            "score": 4.247024133787108,
+            "preview": "In the original city plan, the interstate buses should also stop at the Central Station"
+          },
+          {
+            "doc_id": "D16",
+            "score": 2.963883929346469,
+            "preview": "The GMC PD-4501 Scenicruiser, manufactured by General Motors for The Greyhound Corporation, was a three-axle"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.5790082553925626,
+            "preview": "``I'm So Lonesome I Could Cry ''Single by Hank Williams A-side`` My Bucket's Got a"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D04\"}",
+      "usage": {
+        "prompt_tokens": 15882,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.43090370799996,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 931,
+      "result": {
+        "doc_id": "D04",
+        "text": "The Toronto Coach Terminal is the central bus station for inter-city services in Toronto, Ontario, Canada. It is located at 610 Bay Street, in the city's Downtown. The terminal is owned by Toronto Coach Terminal Inc., a wholly owned subsidiary of the Toronto Transit Commission (TTC). The TTC managed the station directly until July 8, 2012, when it was leased out in its entirety to bus lines Coach Canada and Greyhound Canada for $1.2 million annually. Opened in 1931 as the Gray Coach Terminal, the Art Deco style terminal was home base for Gray Coach, an interurban bus service then owned by the TTC. It replaced an earlier open air terminal, Gray Line Terminal."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Toronto Coach Terminal, 610 Bay Street, downtown Toronto.\",\"reasoning_note\":\"Danko Jones recorded the album and formed in Toronto, where Greyhound Canada operated from the Toronto Coach Terminal.\"}",
+      "usage": {
+        "prompt_tokens": 16053,
+        "completion_tokens": 50,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.314666916000078,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1148,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Toronto Coach Terminal, 610 Bay Street, downtown Toronto.",
+  "reasoning_note": "Danko Jones recorded the album and formed in Toronto, where Greyhound Canada operated from the Toronto Coach Terminal.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 5,
+    "rounds": 7,
+    "input": 44540,
+    "raw_input": 221733,
+    "output": 1880
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "01f067641db1d68e13dc7fc32ad84b85eefc3b731a1c0207b3db940fbeb7e229",
+  "qid": "Q032",
+  "arm": "DR_none",
+  "sha256": "0dabd56986699ceed4bb079d594a67864bfc33f100764ca4e93af3571713b0d2"
+}

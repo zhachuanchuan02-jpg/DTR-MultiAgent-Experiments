@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"KUAT-TV 6\",\"reasoning_note\":\"Tucson is Arizona’s second-largest city, and KUAT-TV 6 is its PBS affiliate.\"}",
+      "usage": {
+        "prompt_tokens": 15591,
+        "completion_tokens": 43,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.340268292000019,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 644,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "KUAT-TV 6",
+  "reasoning_note": "Tucson is Arizona’s second-largest city, and KUAT-TV 6 is its PBS affiliate.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47356,
+    "raw_input": 284409,
+    "output": 1957
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "3f4c113f816bc095611b43a551d7345fedbf1d358011f85ba2d373e2eba8597a",
+  "qid": "Q004",
+  "arm": "DR_both",
+  "sha256": "3bf99885a2fa49dbe06204a1b4942c543376c1a501b416518a9af0cb826553e1"
+}

@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"February 2018\",\"reasoning_note\":\"NBC aired Then Came Bronson; CBS is the New York-based network grouped with NBC and ABC. Celebrity Big Brother aired on CBS in February 2018.\"}",
+      "usage": {
+        "prompt_tokens": 1580,
+        "completion_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.550154042000031,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1729,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "February 2018",
+  "reasoning_note": "NBC aired Then Came Bronson; CBS is the New York-based network grouped with NBC and ABC. Celebrity Big Brother aired on CBS in February 2018.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46271,
+    "raw_input": 298420,
+    "output": 1948
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "e950ad96876280e719a8232f443cf95389be8829280125db8cba4b9371ea86dd",
+  "qid": "Q057",
+  "arm": "DR_keep",
+  "sha256": "349d55df080b73c30f6b489805b4ad3bb62ffc0606e46401593d7c1174660078"
+}

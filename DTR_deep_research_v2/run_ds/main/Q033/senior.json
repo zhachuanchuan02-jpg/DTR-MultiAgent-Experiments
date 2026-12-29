@@ -1,0 +1,151 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"San Pietro in Montorio basilica saint named after\"}",
+      "usage": {
+        "prompt_tokens": 249,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3473473340000055,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 288,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D10",
+            "score": 6.307769724807672,
+            "preview": "The Church of San Pietro in Montorio was built on the site of an earlier"
+          },
+          {
+            "doc_id": "D01",
+            "score": 5.319833190448531,
+            "preview": "Antonio Tosti (4 October 1776 – 20 March 1866) was Catholic Cardinal-Priest of San Pietro in"
+          },
+          {
+            "doc_id": "D13",
+            "score": 4.32843509204699,
+            "preview": "Mission San Juan Capistrano (originally christened in 1716 as \"La Misión San José de"
+          },
+          {
+            "doc_id": "D08",
+            "score": 3.7877309540327286,
+            "preview": "Sant'Eustachio is a Roman Catholic titular church and minor basilica in Rome, named for the"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.463050259711231,
+            "preview": "The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D10\"}",
+      "usage": {
+        "prompt_tokens": 498,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.214734333000024,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 524,
+      "result": {
+        "doc_id": "D10",
+        "text": "The Church of San Pietro in Montorio was built on the site of an earlier 9th-century church dedicated to Saint Peter on Rome's Janiculum hill. It serves as a shrine, marking the supposed site of St. Peter's crucifixion."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Basilica named after Saint Peter city country became a country\"}",
+      "usage": {
+        "prompt_tokens": 582,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1493118749999667,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 612,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D15",
+            "score": 5.835255649722464,
+            "preview": "The Basílica Minore del Santo Niño de Cebú (Minor Basilica of the Holy"
+          },
+          {
+            "doc_id": "D17",
+            "score": 5.590221298194149,
+            "preview": "The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro"
+          },
+          {
+            "doc_id": "D16",
+            "score": 5.19850455505716,
+            "preview": "Sunni Islam is the dominant religion, representing as much as 99% of the population. A"
+          },
+          {
+            "doc_id": "D08",
+            "score": 3.7877309540327286,
+            "preview": "Sant'Eustachio is a Roman Catholic titular church and minor basilica in Rome, named for the"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.4460137741134513,
+            "preview": "The Church of San Pietro in Montorio was built on the site of an earlier"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D17\"}",
+      "usage": {
+        "prompt_tokens": 824,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.359762708000062,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 846,
+      "result": {
+        "doc_id": "D17",
+        "text": "The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro in Vaticano), or simply St. Peter's Basilica (Latin: Basilica Sancti Petri), is an Italian Renaissance church in Vatican City, the papal enclave within the city of Rome."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1929\",\"reasoning_note\":\"San Pietro in Montorio is dedicated to Saint Peter, and the basilica named after the same saint is St. Peter's Basilica, located in Vatican City. Vatican City became a sovereign country in 1929 under the Lateran Treaty.\"}",
+      "usage": {
+        "prompt_tokens": 919,
+        "completion_tokens": 66,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4314904169999636,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 946,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1929",
+  "reasoning_note": "San Pietro in Montorio is dedicated to Saint Peter, and the basilica named after the same saint is St. Peter's Basilica, located in Vatican City. Vatican City became a sovereign country in 1929 under the Lateran Treaty.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 2,
+    "rounds": 3,
+    "input": 44784,
+    "raw_input": 296928,
+    "output": 1866
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "280489e3bf346e230cfc5b9fb7edd4a9f299a0977ff0394d978290e59558dfb4",
+  "qid": "Q033",
+  "arm": "senior",
+  "sha256": "e5572a9ca973324c1976b78e342866d467f3d4c3d34c1c6dafb5c0fb79560439"
+}

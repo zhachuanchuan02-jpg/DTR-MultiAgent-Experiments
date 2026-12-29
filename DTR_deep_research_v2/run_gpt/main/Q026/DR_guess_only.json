@@ -1,0 +1,94 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"East Timor president newly independent Commission of Truth and Friendship Indonesia\"}",
+      "usage": {
+        "prompt_tokens": 15280,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0
+      },
+      "seconds": 25.68215966699995,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 328,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D08",
+            "score": 18.111416588062625,
+            "preview": "The Indonesia–Timor Leste Commission on Truth and Friendship was a truth commission established jointly"
+          },
+          {
+            "doc_id": "D02",
+            "score": 5.980374801046363,
+            "preview": "United Nations Security Council resolution 1264, adopted unanimously on 15 September 1999, after recalling previous"
+          },
+          {
+            "doc_id": "D06",
+            "score": 4.17380355331974,
+            "preview": "After repeated efforts by the Samoan independence movement, the New Zealand Western Samoa Act 1961"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.917250707806795,
+            "preview": "Democratic Republic of Timor - Leste Repúblika Demokrátika Timór Lorosa'e (Tetum) República"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.8439900810111096,
+            "preview": "In 1959, an international gathering of over 185 judges, lawyers, and law professors from 53"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D10\"}",
+      "usage": {
+        "prompt_tokens": 15517,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.796500666000043,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 594,
+      "result": {
+        "doc_id": "D10",
+        "text": "Democratic Republic of Timor - Leste Repúblika Demokrátika Timór Lorosa'e (Tetum) República Democrática de Timor - Leste (Portuguese) Flag Coat of arms Motto: Unidade, Acção, Progresso (Portuguese) Unidade, Asaun, Progresu (Tetum) (English: ``Unity, Action, Progress '') Anthem: Pátria (Portuguese) (English:`` Fatherland'') Capital and largest city Dili 8 ° 20 ′ S 125 ° 20 ′ E ﻿ / ﻿ 8.34 ° S 125.34 ° E ﻿ / - 8.34; 125.34 Coordinates: 8 ° 20 ′ S 125 ° 20 ′ E ﻿ / ﻿ 8.34 ° S 125.34 ° E ﻿ / - 8.34; 125.34 Official languages Tetum Portuguese National languages 15 languages (show) Atauru Baikeno Bekais Bunak Fataluku Galoli Habun Idalaka Kawaimina Kemak Makalero Makasae Makuva Mambai Tokodede Religion (2010) 96.9% Roman Catholic 3.1% other religions Demonym East Timorese Timorese Maubere (informal) Government Unitary semi-presidential constitutional republic President Francisco Guterres Prime Minister Mari Alkatiri Legislature National Parliament Formation Portuguese Timor 16th century Independence declared 28 November 1975 Annexation by Indonesia 17 July 1976 Administered by UNTAET 25 October 1999 Independence restored 20 May 2002 Area Total 15,410 km (5,950 sq mi) (154th) Water (%) negligible Population 2015 census 1,167,242 Density 78 / km (202.0 / sq mi) GDP (PPP) 2017 estimate Total $4.567 billion Per capita $5,479 (148th) GDP (nominal) 2014 estimate Total $2.498 billion Per capita $3,330 HDI (2015) 0.605 medium 133rd Currency United States Dollar (USD) Time zone (UTC + 9) Drives on the left Calling code + 670 ISO 3166 code TL Internet TLD. tl Website timor-leste.gov.tl Fifteen further ``national languages ''are recognised by the Constitution. Centavo coins also used.. tp has been phased out."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Francisco Guterres\",\"reasoning_note\":\"East Timor jointly established the commission with Indonesia, and its country profile lists Francisco Guterres as president.\"}",
+      "usage": {
+        "prompt_tokens": 16058,
+        "completion_tokens": 44,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.977817999999957,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1111,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Francisco Guterres",
+  "reasoning_note": "East Timor jointly established the commission with Indonesia, and its country profile lists Francisco Guterres as president.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 5,
+    "rounds": 9,
+    "input": 45967,
+    "raw_input": 253145,
+    "output": 1916
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "814cba87c79ffd08c8e1c734c23a6c366b644a72ae7caa341a02bbe63f8c0724",
+  "qid": "Q026",
+  "arm": "DR_guess_only",
+  "sha256": "b8e653427e822a9e251f85938dc1791f11484b9c8a3fe4a4bcb22d04570efac3"
+}

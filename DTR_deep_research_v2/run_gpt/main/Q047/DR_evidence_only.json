@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5 years\",\"reasoning_note\":\"Pakistan’s senators serve six-year terms, and its prime minister serves a five-year term.\"}",
+      "usage": {
+        "prompt_tokens": 15486,
+        "completion_tokens": 37,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.41891108300024,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 573,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "5 years",
+  "reasoning_note": "Pakistan’s senators serve six-year terms, and its prime minister serves a five-year term.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47427,
+    "raw_input": 284514,
+    "output": 1963
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "386a5c6f522f7aa15caad4e0b1f3ad430ea0ded9443eb0bd2f103db6554531fa",
+  "qid": "Q047",
+  "arm": "DR_evidence_only",
+  "sha256": "a4c90eab71afaa3ea47e5d3216c7283ebfb3e5a77562d2d6e131a8eb5db99163"
+}

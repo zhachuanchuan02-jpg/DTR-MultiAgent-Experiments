@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"50%\",\"reasoning_note\":\"The region with the second largest rainforest is Southeast Asia; the widely practiced religion referenced is Christianity. The Eritrea document gives recent estimates of 50% Christian adherence (Pew study: 63%).\"}",
+      "usage": {
+        "prompt_tokens": 974,
+        "completion_tokens": 57,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3946989579999354,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1124,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "50%",
+  "reasoning_note": "The region with the second largest rainforest is Southeast Asia; the widely practiced religion referenced is Christianity. The Eritrea document gives recent estimates of 50% Christian adherence (Pew study: 63%).",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46876,
+    "raw_input": 299026,
+    "output": 1943
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "60de28deb8eb9f7feb62f75c49c6466417d2caba3bcd6c66c0f152547bba6151",
+  "qid": "Q031",
+  "arm": "DR_keep",
+  "sha256": "74ed7947f20d00cba21608d7f2551685d23c1f2843c4c45fedb04f481fea1a7e"
+}

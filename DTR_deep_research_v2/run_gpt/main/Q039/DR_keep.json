@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Rialto Bridge\",\"reasoning_note\":\"Antonio Vivaldi composed the motet. The Rialto Bridge is a famous Venetian landmark, though the collection does not explicitly confirm his birthplace.\"}",
+      "usage": {
+        "prompt_tokens": 16305,
+        "completion_tokens": 50,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.000982291000128,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1380,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Rialto Bridge",
+  "reasoning_note": "Antonio Vivaldi composed the motet. The Rialto Bridge is a famous Venetian landmark, though the collection does not explicitly confirm his birthplace.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46620,
+    "raw_input": 283695,
+    "output": 1950
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "1b165a59b7840cb9e586a28e2d8399ce8dc1d6c130a7b731755fc442b5a9aeba",
+  "qid": "Q039",
+  "arm": "DR_keep",
+  "sha256": "88a055c2b86068220ddca990a6500dd11874bbed139670e23073d59189474714"
+}

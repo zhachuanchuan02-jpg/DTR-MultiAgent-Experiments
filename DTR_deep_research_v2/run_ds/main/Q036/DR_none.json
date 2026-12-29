@@ -1,0 +1,208 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Here Come the Girl's performer born\"}",
+      "usage": {
+        "prompt_tokens": 201,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0586834999999155,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 230,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D08",
+            "score": 3.317672071516325,
+            "preview": "Giovanni Cifolelli was an Italian mandolin virtuoso and dramatic composer whose date and place of"
+          },
+          {
+            "doc_id": "D12",
+            "score": 3.1811740136845144,
+            "preview": "\"Here Come the Girls\" is a song written by Allen Toussaint and originally recorded by"
+          },
+          {
+            "doc_id": "D13",
+            "score": 2.2422608640359103,
+            "preview": "The Bellas are left in disgrace after the incident with no hopes of winning the"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.0375805684726203,
+            "preview": "The show's theme was called ``There's a New Girl in Town '', with music by David"
+          },
+          {
+            "doc_id": "D06",
+            "score": 1.8718948823106811,
+            "preview": "Celie is a poor, uneducated, 14 - year - old girl living in the American South in"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D12\"}",
+      "usage": {
+        "prompt_tokens": 438,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.9787442500000907,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 462,
+      "result": {
+        "doc_id": "D12",
+        "text": "\"Here Come the Girls\" is a song written by Allen Toussaint and originally recorded by Ernie K-Doe and released in 1970. It failed to chart at that time."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ernie K-Doe born place\"}",
+      "usage": {
+        "prompt_tokens": 510,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1156906250000702,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 532,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 9.826882460226402,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D12",
+            "score": 9.543522041053542,
+            "preview": "\"Here Come the Girls\" is a song written by Allen Toussaint and originally recorded by"
+          },
+          {
+            "doc_id": "D08",
+            "score": 1.6842877486097112,
+            "preview": "Giovanni Cifolelli was an Italian mandolin virtuoso and dramatic composer whose date and place of"
+          },
+          {
+            "doc_id": "D15",
+            "score": 1.6533676267586408,
+            "preview": "The Governor's Cup is a yacht race between Cape Town and Saint Helena island, held"
+          },
+          {
+            "doc_id": "D07",
+            "score": 1.5535476358762312,
+            "preview": "La Rosière de Pessac (The Virgin of Pessac) is the title of two hour-long"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D16\"}",
+      "usage": {
+        "prompt_tokens": 746,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0274944589999677,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 758,
+      "result": {
+        "doc_id": "D16",
+        "text": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans, Louisiana dedicated to the memory of rhythm and blues singer, Ernie K-Doe. It is at the downtown river corner of Claiborne Avenue and Columbus Street in the 7th Ward of New Orleans. The exterior of the building is decorated with colorful murals depicting K-Doe and other prominent figures in New Orleans music, especially people who collaborated with K-Doe."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Orleans saints symbols\"}",
+      "usage": {
+        "prompt_tokens": 874,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.9980897090000553,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 910,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 6.889163866148962,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D10",
+            "score": 2.8496180966317577,
+            "preview": "The fleur - de-lis is used by a number of sports teams, especially when it echoes"
+          },
+          {
+            "doc_id": "D03",
+            "score": 2.675491287353365,
+            "preview": "The Garden of Death () (1896) is a painting by Finnish symbolist painter Hugo Simberg. Like"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.668833571946897,
+            "preview": "Orthodox Christianity includes a large number of traditions regarding the Ever Virgin Mary, the Theotokos"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.2954250479258302,
+            "preview": "The show's theme was called ``There's a New Girl in Town '', with music by David"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D10\"}",
+      "usage": {
+        "prompt_tokens": 1109,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3418262080000432,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1142,
+      "result": {
+        "doc_id": "D10",
+        "text": "The fleur - de-lis is used by a number of sports teams, especially when it echoes a local flag. This is true with the former Quebec Nordiques National Hockey League team and the former Montreal Expos Major League Baseball team, the Serie A team Fiorentina, the Bundesliga side SV Darmstadt 98 (also known as Die Lilien -- The Lilies), the Major League Soccer team the Montreal Impact, the sports teams of New Orleans, Louisiana in the NFL, NBA and the Pacific Coast League, the Rugby League team Wakefield Trinity Wildcats and the NPSL team Detroit City FC. Marc - André Fleury, a Canadian ice hockey goaltender, has a fleur - de-lis logo on his mask. The UFC Welterweight Champion from 2006 to 2013, Georges St - Pierre, has a tattoo of the fleur - de-lis on his right calf. The IT University of Copenhagen's soccer team ITU F.C. has it in their logo. France used the symbol in the official emblem on the 2019 FIFA Women's World Cup"
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The fleur-de-lis\",\"reasoning_note\":\"Ernie K-Doe, born in New Orleans, performed the song; New Orleans sports teams, including the Saints, use the fleur-de-lis.\"}",
+      "usage": {
+        "prompt_tokens": 1367,
+        "completion_tokens": 53,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.309376584000006,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1435,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "The fleur-de-lis",
+  "reasoning_note": "Ernie K-Doe, born in New Orleans, performed the song; New Orleans sports teams, including the Saints, use the fleur-de-lis.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 3,
+    "rounds": 5,
+    "input": 42531,
+    "raw_input": 294755,
+    "output": 1860
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "f57aab4f400b4cae8b0d9e20b3103d5ad8ba9c6397ca86448a97bbb2b0953577",
+  "qid": "Q036",
+  "arm": "DR_none",
+  "sha256": "12711ba281a3da8d130597a0fc44c6ff759c529e3e965cafda8d4ed32ea84262"
+}

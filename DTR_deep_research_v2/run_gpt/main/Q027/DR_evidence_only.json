@@ -1,0 +1,53 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D06\"}",
+      "usage": {
+        "prompt_tokens": 15767,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.784853833000057,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 812,
+      "result": {
+        "doc_id": "D06",
+        "text": "A very powerful blizzard hits the fictional small town of Little Tall Island (also the setting of King's novel Dolores Claiborne) off the coast of Maine. The storm is so powerful that all access off the island is blocked, and no one is able to leave the island until the storm is over. While trying to deal with the storm, tragedy strikes when one of the town's residents is brutally murdered by André Linoge (Colm Feore), a menacing stranger who appears to know the town members' darkest secrets, and who gives no hint of his motives other than the cryptic statement ``Give me what I want, and I'll go away. ''"
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1,335,907\",\"reasoning_note\":\"Maine had an estimated population of 1,335,907 in 2017.\"}",
+      "usage": {
+        "prompt_tokens": 15928,
+        "completion_tokens": 40,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.080672500000105,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1012,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1,335,907",
+  "reasoning_note": "Maine had an estimated population of 1,335,907 in 2017.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 5,
+    "rounds": 10,
+    "input": 46176,
+    "raw_input": 268305,
+    "output": 1944
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "ae22223a1917daf1f50d35aed8c5cc50efd064c3b61b612c8616a0b083d1f3ae",
+  "qid": "Q027",
+  "arm": "DR_evidence_only",
+  "sha256": "64d5c2aca50e8f6372a1a67fa1e7bddc18209870e622a7afbf85d5e1f204d9d5"
+}

@@ -1,0 +1,176 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mama's Broken Heart performer\"}",
+      "usage": {
+        "prompt_tokens": 15211,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.049091999999973,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 223,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D11",
+            "score": 7.60960827204771,
+            "preview": "\"Mama's Broken Heart\" is a song recorded by American country music artist Miranda Lambert. It"
+          },
+          {
+            "doc_id": "D14",
+            "score": 5.084694928658202,
+            "preview": "Caralyn Kozlowski as Regina, Sally and Gillian's mother, who died of a broken heart after"
+          },
+          {
+            "doc_id": "D13",
+            "score": 2.618794679265565,
+            "preview": "Elvis Presley's version was recorded in July 1954. Its catalogue number was Sun 209. The"
+          },
+          {
+            "doc_id": "D20",
+            "score": 2.45875810204996,
+            "preview": "Burning Heart Records is an independent record label formed in 1993 in Fagersta, Sweden and"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.0212784734570572,
+            "preview": "Broken Shadows is an album by the American jazz saxophonist and composer Ornette Coleman recorded"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Miranda Lambert spouse married husband\"}",
+      "usage": {
+        "prompt_tokens": 15435,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.286930208000058,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 462,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D11",
+            "score": 4.121842579735445,
+            "preview": "\"Mama's Broken Heart\" is a song recorded by American country music artist Miranda Lambert. It"
+          },
+          {
+            "doc_id": "D14",
+            "score": 3.359656564768979,
+            "preview": "Caralyn Kozlowski as Regina, Sally and Gillian's mother, who died of a broken heart after"
+          },
+          {
+            "doc_id": "D07",
+            "score": 3.256643439769348,
+            "preview": "Candy Coburn is an American national performing country music artist who has shared the stage"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Soundsigns is an album by the American jazz saxophonist Dewey Redman of performances recorded in"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "It's What's Happenin' (subtitled The Varitone Sound of Clark Terry) is an album by American"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Blake Shelton record label\"}",
+      "usage": {
+        "prompt_tokens": 15650,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.259826458000134,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 698,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 4.211950592666521,
+            "preview": "Pure BS is the fourth studio album by American country music artist Blake Shelton, released"
+          },
+          {
+            "doc_id": "D07",
+            "score": 3.256643439769348,
+            "preview": "Candy Coburn is an American national performing country music artist who has shared the stage"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.089117363953446,
+            "preview": "Signals, Calls, and Marches is an EP and the debut release by American post-punk band"
+          },
+          {
+            "doc_id": "D20",
+            "score": 1.6899007191030782,
+            "preview": "Burning Heart Records is an independent record label formed in 1993 in Fagersta, Sweden and"
+          },
+          {
+            "doc_id": "D02",
+            "score": 1.5775507962804247,
+            "preview": "It's What's Happenin' (subtitled The Varitone Sound of Clark Terry) is an album by American"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D04\"}",
+      "usage": {
+        "prompt_tokens": 15867,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.06544604099986,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 934,
+      "result": {
+        "doc_id": "D04",
+        "text": "Pure BS is the fourth studio album by American country music artist Blake Shelton, released in 2007 on Warner Bros. Records Nashville. It produced the singles \"Don't Make Me\" and \"The More I Drink\". The album was re-released in 2008 with three bonus tracks, one of which — a cover of Michael Bublé's \"Home\" — was released as a single, becoming Shelton's fourth Number One country hit. Of the eleven tracks, Shelton co-wrote three. The album has been certified Gold by RIAA."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Warner Bros. Records Nashville\",\"reasoning_note\":\"Miranda Lambert performed the song, and her former spouse Blake Shelton released Pure BS on this label.\"}",
+      "usage": {
+        "prompt_tokens": 16005,
+        "completion_tokens": 43,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.90459045800003,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1098,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Warner Bros. Records Nashville",
+  "reasoning_note": "Miranda Lambert performed the song, and her former spouse Blake Shelton released Pure BS on this label.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 5,
+    "rounds": 7,
+    "input": 44585,
+    "raw_input": 221832,
+    "output": 1889
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "3e635605a39ab686e8d26338839077c8dd2fa66645d4a197641c7c522e137ecd",
+  "qid": "Q041",
+  "arm": "DR_none",
+  "sha256": "bb423f3577ff3134620ed13636bb354973c8886baa4d80a8a08b7f3e147f2635"
+}

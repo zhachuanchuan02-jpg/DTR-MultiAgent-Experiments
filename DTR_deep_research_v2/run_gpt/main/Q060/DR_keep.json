@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fatimah\",\"reasoning_note\":\"Islam is Lebanon’s largest religion. The collection identifies Ali as its first convert, though this is disputed, and Fatimah as his wife.\"}",
+      "usage": {
+        "prompt_tokens": 16404,
+        "completion_tokens": 49,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.10950320799975,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1511,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Fatimah",
+  "reasoning_note": "Islam is Lebanon’s largest religion. The collection identifies Ali as its first convert, though this is disputed, and Fatimah as his wife.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46489,
+    "raw_input": 283596,
+    "output": 1951
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "2423eaf6c2439313af53c42f089c879989168e409e3e0afcf6c9c4b758638a9f",
+  "qid": "Q060",
+  "arm": "DR_keep",
+  "sha256": "3fe8fc1a7a836b48c0dff1450594557d34513ee30b7a00ebbca2a8ce73622a81"
+}

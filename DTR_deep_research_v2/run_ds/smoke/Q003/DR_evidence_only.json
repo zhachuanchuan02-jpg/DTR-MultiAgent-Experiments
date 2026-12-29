@@ -1,0 +1,201 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlanta Georgia county Fulton County borders\"}",
+      "usage": {
+        "prompt_tokens": 359,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1028292920000098,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 429,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 5.478964050593133,
+            "preview": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the"
+          },
+          {
+            "doc_id": "D20",
+            "score": 4.643800945074502,
+            "preview": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility"
+          },
+          {
+            "doc_id": "D05",
+            "score": 3.933210443176587,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.4076527108704067,
+            "preview": "Sno*Drift is a rally racing event held in Montmorency County, Michigan, annually, with headquarters"
+          },
+          {
+            "doc_id": "D14",
+            "score": 1.9553322305009355,
+            "preview": "Alpena Power Company is a public utility company that provides electricity to most of Alpena"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fulton County Georgia neighboring counties borders\"}",
+      "usage": {
+        "prompt_tokens": 592,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0421694170000109,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 673,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D05",
+            "score": 3.933210443176587,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D20",
+            "score": 3.9226077793404124,
+            "preview": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility"
+          },
+          {
+            "doc_id": "D06",
+            "score": 3.2850129132195707,
+            "preview": "Landover is an unincorporated community and census-designated place in Prince George's County, Maryland, United States"
+          },
+          {
+            "doc_id": "D09",
+            "score": 2.5535526253811014,
+            "preview": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the"
+          },
+          {
+            "doc_id": "D04",
+            "score": 1.6680043106927838,
+            "preview": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fulton County Georgia adjacent counties\"}",
+      "usage": {
+        "prompt_tokens": 846,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.5127675829999987,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 925,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D20",
+            "score": 3.9226077793404124,
+            "preview": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility"
+          },
+          {
+            "doc_id": "D09",
+            "score": 2.5535526253811014,
+            "preview": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the"
+          },
+          {
+            "doc_id": "D04",
+            "score": 1.6680043106927838,
+            "preview": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United"
+          },
+          {
+            "doc_id": "D14",
+            "score": 0.9776661152504678,
+            "preview": "Alpena Power Company is a public utility company that provides electricity to most of Alpena"
+          },
+          {
+            "doc_id": "D12",
+            "score": 0.7550519998061126,
+            "preview": "Fremont Correctional Facility (FCF) is a state prison located in the East Canon prison complex"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlanta Fulton County borders Cobb DeKalb Gwinnett Clayton Fayette Douglas\"}",
+      "usage": {
+        "prompt_tokens": 1101,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3423276249999958,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1170,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D05",
+            "score": 3.933210443176587,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D09",
+            "score": 2.9254114252120322,
+            "preview": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the"
+          },
+          {
+            "doc_id": "D01",
+            "score": 2.8492288360138023,
+            "preview": "Sno*Drift is a rally racing event held in Montmorency County, Michigan, annually, with headquarters"
+          },
+          {
+            "doc_id": "D14",
+            "score": 0.9776661152504678,
+            "preview": "Alpena Power Company is a public utility company that provides electricity to most of Alpena"
+          },
+          {
+            "doc_id": "D12",
+            "score": 0.7550519998061126,
+            "preview": "Fremont Correctional Facility (FCF) is a state prison located in the East Canon prison complex"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Cobb County\",\"reasoning_note\":\"Washington State Prison is in Washington County, Georgia; Georgia's most populous city is Atlanta, in Fulton County; Cobb County borders Fulton County.\"}",
+      "usage": {
+        "prompt_tokens": 1349,
+        "completion_tokens": 46,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.5318926249999976,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1424,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Cobb County",
+  "reasoning_note": "Washington State Prison is in Washington County, Georgia; Georgia's most populous city is Atlanta, in Fulton County; Cobb County borders Fulton County.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 6,
+    "rounds": 7,
+    "input": 43379,
+    "raw_input": 295753,
+    "output": 1882
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "0178b4412d6dd2f2679dd33523624e0dadb3f55984c50e1f2c6860352ccd1d57",
+  "qid": "Q003",
+  "arm": "DR_evidence_only",
+  "sha256": "da3339434e8f8e3de31bd70c84544c47318b7b93bf27d3c756f9cbf9445dfd0d"
+}

@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mao intervene Korea imperialist Americans promised move army border\"}",
+      "usage": {
+        "prompt_tokens": 1095,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3116969169999493,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1231,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 19.358028872559075,
+            "preview": "In April 1950, Stalin gave Kim permission to invade the South under the condition that"
+          },
+          {
+            "doc_id": "D07",
+            "score": 6.815853026611807,
+            "preview": "On 27 June 1950, two days after the KPA invaded and three months before the"
+          },
+          {
+            "doc_id": "D19",
+            "score": 6.272475042268239,
+            "preview": "Trotsky, and others, believed that the revolution could only succeed in Russia as part of"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.40169005008205,
+            "preview": "Korea was ruled by Imperial Japan from 1910 until the closing days of World War"
+          },
+          {
+            "doc_id": "D13",
+            "score": 2.086603504254579,
+            "preview": "A major consideration was the possible Soviet reaction in the event that the US intervened"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Korea\",\"reasoning_note\":\"Nadezhda Tkachenko competed for the USSR, so her country of citizenship was the Soviet Union. The document on the Korean conflict says Mao, the arguer who called the Americans imperialists and feared their intervention, agreed to support the North Korean invasion and sent ethnic Korean veterans to Korea. Thus he declared he would intervene in Korea, though the text does not use that exact verb.\"}",
+      "usage": {
+        "prompt_tokens": 1324,
+        "completion_tokens": 97,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.7979085419999592,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1470,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Korea",
+  "reasoning_note": "Nadezhda Tkachenko competed for the USSR, so her country of citizenship was the Soviet Union. The document on the Korean conflict says Mao, the arguer who called the Americans imperialists and feared their intervention, agreed to support the North Korean invasion and sent ethnic Korean veterans to Korea. Thus he declared he would intervene in Korea, though the text does not use that exact verb.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 45299,
+    "raw_input": 297581,
+    "output": 1883
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "6243ae9b2bc4894dc2ad1b4e890adc97c2d81467c2ffbb5071ba8235e031dea7",
+  "qid": "Q038",
+  "arm": "DR_keep",
+  "sha256": "c6fd2451b7a1b837275a81400a182e8c59e1fc3cb4459801fb5f456cd0e1c5ce"
+}

@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Luigi Nono Venice born\"}",
+      "usage": {
+        "prompt_tokens": 15537,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.22336908300008,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 622,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 5.539489455009519,
+            "preview": "He studied under Giacomo Favretto, Alessandro Milesi, and Luigi Nono at the Academy of Fine"
+          },
+          {
+            "doc_id": "D11",
+            "score": 4.829120478945661,
+            "preview": "Al gran sole carico d'amore (\"In the Bright Sunshine Heavy with Love\") is an opera"
+          },
+          {
+            "doc_id": "D20",
+            "score": 2.375559980107466,
+            "preview": "The Merchant of Venice is a 16th - century play by William Shakespeare in which a"
+          },
+          {
+            "doc_id": "D04",
+            "score": 2.2122897127370913,
+            "preview": "Giovanni Battista Lampugnani (c. 1708 – 2 June 1786) was an Italian composer, born in Milan"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.1117970694491803,
+            "preview": "Alf Heiberg Clausen (born March 28, 1941) is an American film and television composer. He"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The 16th century.\",\"reasoning_note\":\"The opera was composed by Luigi Nono, and the matching play, The Merchant of Venice, is described as a 16th-century play.\"}",
+      "usage": {
+        "prompt_tokens": 15783,
+        "completion_tokens": 51,
+        "reasoning_tokens": 0
+      },
+      "seconds": 19.618763499999886,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 853,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "The 16th century.",
+  "reasoning_note": "The opera was composed by Luigi Nono, and the matching play, The Merchant of Venice, is described as a 16th-century play.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46525,
+    "raw_input": 268680,
+    "output": 1931
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "50bf7c1570291876bca8c83a9e4847c96118e5ca5b763022b0522a71fff50fb1",
+  "qid": "Q045",
+  "arm": "DR_evidence_only",
+  "sha256": "64fed1d5270c25be168af75b1a610a8c5768b4b2e0496e558643c5ab856d6664"
+}

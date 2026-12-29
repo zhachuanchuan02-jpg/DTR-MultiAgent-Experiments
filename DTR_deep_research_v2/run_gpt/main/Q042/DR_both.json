@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Liza Minnelli\",\"reasoning_note\":\"David Gest produced the documentary about Michael Jackson and was married to Liza Minnelli.\"}",
+      "usage": {
+        "prompt_tokens": 15441,
+        "completion_tokens": 38,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.418732916999943,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 518,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Liza Minnelli",
+  "reasoning_note": "David Gest produced the documentary about Michael Jackson and was married to Liza Minnelli.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47482,
+    "raw_input": 284559,
+    "output": 1962
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "2ed6ccd7a8388759d08727abe3d93c4deb8ba826283697b77746bdba500aced2",
+  "qid": "Q042",
+  "arm": "DR_both",
+  "sha256": "8bc3e32f27a313a5bd6edabf797ea3702ccf7ce529176203e45b2e54f4709517"
+}

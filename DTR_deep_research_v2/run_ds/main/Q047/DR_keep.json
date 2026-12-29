@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Prime Minister\",\"reasoning_note\":\"Pakistan's Senate members serve staggered six-year terms, and the head of government there is titled Prime Minister.\"}",
+      "usage": {
+        "prompt_tokens": 1306,
+        "completion_tokens": 38,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.435850083999867,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1454,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Prime Minister",
+  "reasoning_note": "Pakistan's Senate members serve staggered six-year terms, and the head of government there is titled Prime Minister.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46546,
+    "raw_input": 298694,
+    "output": 1962
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "1b6f88d21eb7659335e890ea0c0d821d9483e5f8ae4533d82041710805babb28",
+  "qid": "Q047",
+  "arm": "DR_keep",
+  "sha256": "88cfa1ae9d3ab343c802fde7f5183cb2f593ee8d4c60a5469e650d5d086a6ce4"
+}

@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The Toronto Coach Terminal at 610 Bay Street.\",\"reasoning_note\":\"Danko Jones, the band behind I'm Alive and on Fire, is from Toronto; the Toronto Coach Terminal is the central inter-city bus station there and was leased to Greyhound Canada.\"}",
+      "usage": {
+        "prompt_tokens": 1070,
+        "completion_tokens": 64,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2530303749999803,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1142,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "The Toronto Coach Terminal at 610 Bay Street.",
+  "reasoning_note": "Danko Jones, the band behind I'm Alive and on Fire, is from Toronto; the Toronto Coach Terminal is the central inter-city bus station there and was leased to Greyhound Canada.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46858,
+    "raw_input": 298930,
+    "output": 1936
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "9ae3b416a0049611cd90025e3d754f129eee7989bfadcb6d148e0adf506647ab",
+  "qid": "Q032",
+  "arm": "DR_keep",
+  "sha256": "6c9ee297127a85d351fa2ab9f0acf6d23f4667a129705da274eff56d25e81fab"
+}

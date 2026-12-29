@@ -1,0 +1,217 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Appleton Minnesota county Swift County\"}",
+      "usage": {
+        "prompt_tokens": 429,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1528668749999724,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 493,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D14",
+            "score": 6.664078681765112,
+            "preview": "KRSU (88.5 FM) is a radio station licensed to Appleton, Minnesota. The station is"
+          },
+          {
+            "doc_id": "D16",
+            "score": 4.6830121757465,
+            "preview": "John C. Petersen (November 2, 1842 – July 10, 1887) was an American butcher and farmer"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.5873539505514622,
+            "preview": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms"
+          },
+          {
+            "doc_id": "D20",
+            "score": 2.7274664518151184,
+            "preview": "Born in Green Bay, Wisconsin, Quinn was a realtor and served on the Green Bay"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.690174848220229,
+            "preview": "Pulaski High School is a public high school in Pulaski, Wisconsin, in Brown County, Wisconsin"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Appleton Minnesota Swift County county seat Montevideo Chippewa County\"}",
+      "usage": {
+        "prompt_tokens": 671,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.052978875000008,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 724,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D14",
+            "score": 6.664078681765112,
+            "preview": "KRSU (88.5 FM) is a radio station licensed to Appleton, Minnesota. The station is"
+          },
+          {
+            "doc_id": "D16",
+            "score": 5.910608427975939,
+            "preview": "John C. Petersen (November 2, 1842 – July 10, 1887) was an American butcher and farmer"
+          },
+          {
+            "doc_id": "D15",
+            "score": 5.381030925827194,
+            "preview": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms"
+          },
+          {
+            "doc_id": "D20",
+            "score": 4.091199677722678,
+            "preview": "Born in Green Bay, Wisconsin, Quinn was a realtor and served on the Green Bay"
+          },
+          {
+            "doc_id": "D05",
+            "score": 4.0352622723303435,
+            "preview": "Pulaski High School is a public high school in Pulaski, Wisconsin, in Brown County, Wisconsin"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D14\"}",
+      "usage": {
+        "prompt_tokens": 920,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.9944168330000025,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 965,
+      "result": {
+        "doc_id": "D14",
+        "text": "KRSU (88.5 FM) is a radio station licensed to Appleton, Minnesota. The station is owned by Minnesota Public Radio (MPR), and airs MPR's \"Classical Music Network\", originating from KSJN in Minneapolis/St. Paul."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Swift County Minnesota county seat Appleton Minnesota county\"}",
+      "usage": {
+        "prompt_tokens": 1008,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.149969833,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1052,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D14",
+            "score": 10.85327875295464,
+            "preview": "KRSU (88.5 FM) is a radio station licensed to Appleton, Minnesota. The station is"
+          },
+          {
+            "doc_id": "D16",
+            "score": 5.910608427975939,
+            "preview": "John C. Petersen (November 2, 1842 – July 10, 1887) was an American butcher and farmer"
+          },
+          {
+            "doc_id": "D15",
+            "score": 5.381030925827194,
+            "preview": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms"
+          },
+          {
+            "doc_id": "D20",
+            "score": 4.091199677722678,
+            "preview": "Born in Green Bay, Wisconsin, Quinn was a realtor and served on the Green Bay"
+          },
+          {
+            "doc_id": "D05",
+            "score": 4.0352622723303435,
+            "preview": "Pulaski High School is a public high school in Pulaski, Wisconsin, in Brown County, Wisconsin"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Swift County Minnesota county seat Montevideo\"}",
+      "usage": {
+        "prompt_tokens": 1253,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1574732500000096,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1290,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D14",
+            "score": 4.189200071189529,
+            "preview": "KRSU (88.5 FM) is a radio station licensed to Appleton, Minnesota. The station is"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.5873539505514622,
+            "preview": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms"
+          },
+          {
+            "doc_id": "D20",
+            "score": 2.7274664518151184,
+            "preview": "Born in Green Bay, Wisconsin, Quinn was a realtor and served on the Green Bay"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.690174848220229,
+            "preview": "Pulaski High School is a public high school in Pulaski, Wisconsin, in Brown County, Wisconsin"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.550677124725914,
+            "preview": "Bondary is a village in the administrative district of Gmina Michałowo, within Białystok"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Montevideo\",\"reasoning_note\":\"KRSU is licensed to Appleton, Minnesota, which is in Swift County; the bordering county is Chippewa County, whose county seat is Montevideo.\"}",
+      "usage": {
+        "prompt_tokens": 1492,
+        "completion_tokens": 50,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3717972500000428,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1525,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Montevideo",
+  "reasoning_note": "KRSU is licensed to Appleton, Minnesota, which is in Swift County; the bordering county is Chippewa County, whose county seat is Montevideo.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 5,
+    "rounds": 6,
+    "input": 41951,
+    "raw_input": 294227,
+    "output": 1865
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "a61f6a13375181a0fb75d2d847fe0b3bf114860338bf24a26686a84c9a65e99b",
+  "qid": "Q010",
+  "arm": "DR_both",
+  "sha256": "d0af3ab42e794411793e82c93a809aff48c5ba5f8195dd4a4fb6481e6f22dfe5"
+}

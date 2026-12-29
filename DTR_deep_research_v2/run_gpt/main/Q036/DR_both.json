@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ernie K-Doe born New Orleans\"}",
+      "usage": {
+        "prompt_tokens": 15552,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.001233457999888,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 636,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 16.716046326375366,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D12",
+            "score": 9.543522041053542,
+            "preview": "\"Here Come the Girls\" is a song written by Allen Toussaint and originally recorded by"
+          },
+          {
+            "doc_id": "D10",
+            "score": 2.8496180966317577,
+            "preview": "The fleur - de-lis is used by a number of sports teams, especially when it echoes"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.2954250479258302,
+            "preview": "The show's theme was called ``There's a New Girl in Town '', with music by David"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Auguste Levêque (1866 in Nivelles, Walloon Brabant – 1921 in Saint-Josse-ten-Noode) is a Belgian painter"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fleur-de-lis\",\"reasoning_note\":\"Ernie K-Doe originally performed the song, and the New Orleans Saints use the fleur-de-lis as their symbol.\"}",
+      "usage": {
+        "prompt_tokens": 15781,
+        "completion_tokens": 47,
+        "reasoning_tokens": 0
+      },
+      "seconds": 20.46481441700007,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 864,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Fleur-de-lis",
+  "reasoning_note": "Ernie K-Doe originally performed the song, and the New Orleans Saints use the fleur-de-lis as their symbol.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46500,
+    "raw_input": 268667,
+    "output": 1933
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "0e99cfe8aca9e29529057258ab7ecaf64efd0e91d111392521fbf501f3f2c517",
+  "qid": "Q036",
+  "arm": "DR_both",
+  "sha256": "dbae40e9d6823cda798b90eaefff0a391c89032fb3b358202c2c9a0d95a71b68"
+}

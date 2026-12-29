@@ -1,0 +1,192 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Juicy Lucy city river\"}",
+      "usage": {
+        "prompt_tokens": 282,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.5121623750001163,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 340,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 5.408390721953726,
+            "preview": "A Jucy Lucy (sic) or Juicy Lucy is a cheeseburger that has the cheese inside"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.615952557523273,
+            "preview": "The River Ekulu is a long river and the largest body of water in the"
+          },
+          {
+            "doc_id": "D19",
+            "score": 3.0673647086692917,
+            "preview": "Despite Sue's warning, Henry invites Lucy to have breakfast with him. Eventually she does, but"
+          },
+          {
+            "doc_id": "D15",
+            "score": 2.693339937007184,
+            "preview": "Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence"
+          },
+          {
+            "doc_id": "D11",
+            "score": 2.644790904178951,
+            "preview": "Lucy Fallon Lucy Elizabeth Fallon (1995 - 11 - 13) 13 November 1995 (age 22) Blackpool, Lancashire"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D15\"}",
+      "usage": {
+        "prompt_tokens": 522,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0343005839999933,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 568,
+      "result": {
+        "doc_id": "D15",
+        "text": "Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence with the Minnesota River, and adjoins Saint Paul, the state's capital. The city is abundantly rich in water, with 13 lakes, wetlands, the Mississippi River, creeks and waterfalls; many connected by parkways in the Chain of Lakes and the Grand Rounds National Scenic Byway. It was once the world's flour milling capital and a hub for timber. The city and surrounding region is the primary business center between Chicago and Seattle. As of 2018, Minneapolis was home to 6 Fortune 500 companies, and the Twin Cities were the fifth-largest hub of major corporate headquarters in the United States. As an integral link to the global economy, Minneapolis is categorized as a global city."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ohio River joins Mississippi River Cairo\"}",
+      "usage": {
+        "prompt_tokens": 717,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0544820410000284,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 816,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 9.103571355824187,
+            "preview": "The river then follows a roughly southwest and then west - northwest course until Cincinnati, before"
+          },
+          {
+            "doc_id": "D20",
+            "score": 5.172993466231988,
+            "preview": "The Allegheny River (/ ˌæləˈɡeɪni / AL - ə - GAY - nee) is a principal tributary of the"
+          },
+          {
+            "doc_id": "D03",
+            "score": 3.29339135969967,
+            "preview": "The Hocking River (formerly the Hockhocking River) is a right tributary of the Ohio River"
+          },
+          {
+            "doc_id": "D07",
+            "score": 3.050004538836289,
+            "preview": "Proctorville is a village in Lawrence County, Ohio, United States, along the Ohio River. The"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.0209350699017192,
+            "preview": "Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ohio River Mississippi River confluence Cairo Illinois\"}",
+      "usage": {
+        "prompt_tokens": 963,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.9377082500000142,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1059,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 10.756038223523277,
+            "preview": "The river then follows a roughly southwest and then west - northwest course until Cincinnati, before"
+          },
+          {
+            "doc_id": "D15",
+            "score": 4.689186365928981,
+            "preview": "Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence"
+          },
+          {
+            "doc_id": "D03",
+            "score": 3.29339135969967,
+            "preview": "The Hocking River (formerly the Hockhocking River) is a right tributary of the Ohio River"
+          },
+          {
+            "doc_id": "D20",
+            "score": 3.13907759782205,
+            "preview": "The Allegheny River (/ ˌæləˈɡeɪni / AL - ə - GAY - nee) is a principal tributary of the"
+          },
+          {
+            "doc_id": "D07",
+            "score": 3.050004538836289,
+            "preview": "Proctorville is a village in Lawrence County, Ohio, United States, along the Ohio River. The"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D04\"}",
+      "usage": {
+        "prompt_tokens": 1209,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1749303330000203,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1306,
+      "result": {
+        "doc_id": "D04",
+        "text": "The river then follows a roughly southwest and then west - northwest course until Cincinnati, before bending to a west - southwest course for most of its length. The course forms the northern borders of West Virginia and Kentucky; and the southern borders of Ohio, Indiana and Illinois, until it joins the Mississippi River at the city of Cairo, Illinois."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"At Cairo, Illinois\",\"reasoning_note\":\"Minneapolis, home of the Juicy Lucy, lies on the Mississippi River; the Ohio River joins the Mississippi at Cairo, Illinois.\"}",
+      "usage": {
+        "prompt_tokens": 1309,
+        "completion_tokens": 46,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2330817080000998,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1434,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "At Cairo, Illinois",
+  "reasoning_note": "Minneapolis, home of the Juicy Lucy, lies on the Mississippi River; the Ohio River joins the Mississippi at Cairo, Illinois.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 4,
+    "rounds": 6,
+    "input": 42477,
+    "raw_input": 294998,
+    "output": 1881
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "9846297fde7a04fa3a22ce632f9a46ede392cbf9c6e9fc491428fe33f912e1d6",
+  "qid": "Q053",
+  "arm": "DR_guess_only",
+  "sha256": "3aeb0d67367904ec98c73727d454f7ae69827ef7d7119e66c4ddcc6f1385a385"
+}

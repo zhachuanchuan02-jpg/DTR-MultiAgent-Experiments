@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1905\",\"reasoning_note\":\"Yuma is in Arizona; Tucson is Arizona's second largest city; its wettest year was 1905.\"}",
+      "usage": {
+        "prompt_tokens": 818,
+        "completion_tokens": 40,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.175306957999993,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 888,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1905",
+  "reasoning_note": "Yuma is in Arizona; Tucson is Arizona's second largest city; its wettest year was 1905.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47112,
+    "raw_input": 299182,
+    "output": 1960
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "bdcf4ead9211eed4f93dd70f36142ca3e9b0d930142980909534bb0383766e5d",
+  "qid": "Q017",
+  "arm": "DR_evidence_only",
+  "sha256": "a37b52314a4267baaf90223853dc198e6899dc51afe650ddb13d5029d206d14f"
+}

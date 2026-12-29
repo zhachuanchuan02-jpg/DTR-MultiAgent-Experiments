@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Cannot be determined from the collection.\",\"reasoning_note\":\"The collection identifies Appleton, Minnesota, but does not establish its county or a neighboring county’s capital.\"}",
+      "usage": {
+        "prompt_tokens": 16397,
+        "completion_tokens": 44,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.98178658300003,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1468,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Cannot be determined from the collection.",
+  "reasoning_note": "The collection identifies Appleton, Minnesota, but does not establish its county or a neighboring county’s capital.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46532,
+    "raw_input": 283603,
+    "output": 1956
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "9bed902e1bf5b692c708d99efaa34e5ffbb95bdf1a3093ed6fb637de42d681a8",
+  "qid": "Q010",
+  "arm": "DR_keep",
+  "sha256": "2cb848b93b3c1557d5b6a7f018794e5c5b4cfb5c66660b395d3018c345b9905c"
+}

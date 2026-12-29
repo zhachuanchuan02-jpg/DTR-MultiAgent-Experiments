@@ -1,0 +1,192 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tito final resting place city film titled after city co-official language country first Olympic appearance\"}",
+      "usage": {
+        "prompt_tokens": 252,
+        "completion_tokens": 27,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4319906249999974,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 295,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 10.380468904160573,
+            "preview": "Every year a \"Brotherhood and Unity\" relay race is organized in Montenegro, Macedonia and Serbia"
+          },
+          {
+            "doc_id": "D20",
+            "score": 7.345406868293086,
+            "preview": "Catalan (/ˈkætəlæn/; autonym: català [kətəˈla] or [kataˈla]) is a"
+          },
+          {
+            "doc_id": "D02",
+            "score": 6.261118930120045,
+            "preview": "Silence in Dreamland () is a 2013 Ecuador drama film directed by Tito Molina. It was"
+          },
+          {
+            "doc_id": "D12",
+            "score": 5.777595048557728,
+            "preview": "The White Suit () is a 1999 Serbian language film directed by Lazar Ristovski. It was"
+          },
+          {
+            "doc_id": "D07",
+            "score": 5.512692047351957,
+            "preview": "He was a member of the Australian 4 × 100 m relay team that equalled the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Tito burial place Belgrade film titled Belgrade co-official language country Olympic debut\"}",
+      "usage": {
+        "prompt_tokens": 513,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1329652919999944,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 540,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 11.670021283506202,
+            "preview": "Every year a \"Brotherhood and Unity\" relay race is organized in Montenegro, Macedonia and Serbia"
+          },
+          {
+            "doc_id": "D18",
+            "score": 10.996243503601935,
+            "preview": "Belgrade (also known as Belgrade with Boris Malagurski) is a 2013 Serbian documentary film directed"
+          },
+          {
+            "doc_id": "D02",
+            "score": 6.261118930120045,
+            "preview": "Silence in Dreamland () is a 2013 Ecuador drama film directed by Tito Molina. It was"
+          },
+          {
+            "doc_id": "D12",
+            "score": 5.777595048557728,
+            "preview": "The White Suit () is a 1999 Serbian language film directed by Lazar Ristovski. It was"
+          },
+          {
+            "doc_id": "D16",
+            "score": 4.662933103361498,
+            "preview": "Federal Republic of Yugoslavia, formed as a joint state by only Montenegro and Serbia after"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D18\"}",
+      "usage": {
+        "prompt_tokens": 760,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3647412920000193,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 797,
+      "result": {
+        "doc_id": "D18",
+        "text": "Belgrade (also known as Belgrade with Boris Malagurski) is a 2013 Serbian documentary film directed by Boris Malagurski about Belgrade, the capital of Serbia. The documentary film had its world premiere on 19 October 2013 at Sava Centar in Belgrade and was aired on Radio Television Serbia on 20 October 2014."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Serbia first participated Olympic Games debut 1912 co-official language Vojvodina Hungarian Slovak Romanian Croatian\"}",
+      "usage": {
+        "prompt_tokens": 864,
+        "completion_tokens": 31,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2473357499999906,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 912,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 9.906105065833312,
+            "preview": "Federal Republic of Yugoslavia, formed as a joint state by only Montenegro and Serbia after"
+          },
+          {
+            "doc_id": "D11",
+            "score": 9.51653260832723,
+            "preview": "Kazakhstan first participated at the Olympic Games as an independent nation in 1994, and has"
+          },
+          {
+            "doc_id": "D03",
+            "score": 7.830192235375092,
+            "preview": "Serbian (српски / srpski, pronounced [sr̩̂pskiː]) is the standardized variety of the Serbo-Croatian language mainly used"
+          },
+          {
+            "doc_id": "D09",
+            "score": 6.519112888501716,
+            "preview": "Moldova competed in the Summer Olympic Games as an independent nation for the first time"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.6858857746771045,
+            "preview": "Country Population 2014 / 2015 Speakers Notes (native) (second) Germany 81,083,600 74,430,000"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D16\"}",
+      "usage": {
+        "prompt_tokens": 1135,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.089640041999985,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1183,
+      "result": {
+        "doc_id": "D16",
+        "text": "Federal Republic of Yugoslavia, formed as a joint state by only Montenegro and Serbia after the breakup of Yugoslavia, from 1992–2002 (due to UN ban allowed to compete as Independent Olympic Participants at the 1992 Summer Olympics and was not allowed to compete at 1994 Winter Olympics)Two of the successor nations (Croatia and Slovenia) began to compete as independent teams at the Olympics starting at the 1992 Winter Games and Bosnia and Herzegovina at the 1992 Summer Games and as of the 2008 Summer Olympics, all six successor nations, former socialist republics, have participated independently. Kosovo, a former autonomous province, made its Olympic debut as an independent national team at the 2016 Summer Olympics."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1912\",\"reasoning_note\":\"Tito's final resting place is Belgrade, and the film titled after that city is a Serbian documentary. Serbia has co-official languages in Vojvodina, and its first Olympic appearance as an independent nation was at the 1912 Summer Games. The evidence links the city, film, and country, though the co-official language detail is not directly confirmed in the retrieved passages.\"}",
+      "usage": {
+        "prompt_tokens": 1316,
+        "completion_tokens": 95,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.7473336250000102,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1416,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1912",
+  "reasoning_note": "Tito's final resting place is Belgrade, and the film titled after that city is a Serbian documentary. Serbia has co-official languages in Vojvodina, and its first Olympic appearance as an independent nation was at the 1912 Summer Games. The evidence links the city, film, and country, though the co-official language detail is not directly confirmed in the retrieved passages.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 1,
+    "read": 2,
+    "rounds": 2,
+    "input": 42857,
+    "raw_input": 295160,
+    "output": 1795
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "8b6532af84bed5ff55f45ea9ebfc327b09fb9b74137acc68b99988a438ae8368",
+  "qid": "Q018",
+  "arm": "senior",
+  "sha256": "28fa2801f4892758a8232b8d2a8008b1387ece838d2c0cc2a5eef3c83e25d77b"
+}

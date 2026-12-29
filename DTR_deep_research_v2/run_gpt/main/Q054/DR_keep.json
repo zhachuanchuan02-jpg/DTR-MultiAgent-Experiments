@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Jason Momoa\",\"reasoning_note\":\"The cast listing identifies Jason Momoa as Spyder.\"}",
+      "usage": {
+        "prompt_tokens": 16410,
+        "completion_tokens": 31,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.573224165999818,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1526,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Jason Momoa",
+  "reasoning_note": "The cast listing identifies Jason Momoa as Spyder.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46474,
+    "raw_input": 283590,
+    "output": 1969
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "9fd9682ae43a1904ee40e291a40392d091a609dca6bb33e3b6125a0446807fe9",
+  "qid": "Q054",
+  "arm": "DR_keep",
+  "sha256": "164cbc0e025951a674093b682c61dd81a5613c58b67ac0ecb2bac4fb8aec1ab6"
+}

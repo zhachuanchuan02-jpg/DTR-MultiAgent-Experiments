@@ -1,0 +1,135 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Major League Baseball regular season begins\"}",
+      "usage": {
+        "prompt_tokens": 15426,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.556856374999825,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 505,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 4.930292678939578,
+            "preview": "The Cleveland Indians are an American professional baseball team based in Cleveland, Ohio. The Indians"
+          },
+          {
+            "doc_id": "D03",
+            "score": 4.54156418698058,
+            "preview": "The 2018 Major League Baseball season began on March 29, 2018, and is scheduled to"
+          },
+          {
+            "doc_id": "D05",
+            "score": 3.978892702934842,
+            "preview": "The Milwaukee Brewers' 1998 season was the first season for the franchise as a member"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.0935769160965907,
+            "preview": "The Chicago White Stockings, (today's Chicago Cubs), began spring training in Hot Springs, Arkansas in"
+          },
+          {
+            "doc_id": "D14",
+            "score": 2.706463276877378,
+            "preview": "For the 2013 season, the league's new national broadcast partner was the CBS Sports Network"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"baseball regular season starts early April late March Opening Day\"}",
+      "usage": {
+        "prompt_tokens": 15645,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0
+      },
+      "seconds": 19.569677749999755,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 749,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D03",
+            "score": 4.983361345394954,
+            "preview": "The 2018 Major League Baseball season began on March 29, 2018, and is scheduled to"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.5422924473974193,
+            "preview": "The Chicago White Stockings, (today's Chicago Cubs), began spring training in Hot Springs, Arkansas in"
+          },
+          {
+            "doc_id": "D12",
+            "score": 3.3090611174093576,
+            "preview": "He was released by the Indians following the 1986 season. After a brief tour in"
+          },
+          {
+            "doc_id": "D02",
+            "score": 2.200777886705481,
+            "preview": "The 2017 -- 18 NBA season is the 72nd season of the National Basketball Association (NBA"
+          },
+          {
+            "doc_id": "D08",
+            "score": 2.200777886705481,
+            "preview": "The 2017 -- 18 NBA season will be the 72nd season of the National Basketball Association"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D03\"}",
+      "usage": {
+        "prompt_tokens": 15878,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 9.682580166000207,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 993,
+      "result": {
+        "doc_id": "D03",
+        "text": "The 2018 Major League Baseball season began on March 29, 2018, and is scheduled to end on September 30. The Postseason will begin on October 2. The 2018 World Series is set to begin on October 23, and a potential Game 7 is scheduled on October 31."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"March 29, 2018\",\"reasoning_note\":\"Jim Wilson played for the Cleveland Indians, a Major League Baseball team. The 2018 MLB regular season began on March 29.\"}",
+      "usage": {
+        "prompt_tokens": 15967,
+        "completion_tokens": 51,
+        "reasoning_tokens": 0
+      },
+      "seconds": 20.18064749999985,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1090,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "March 29, 2018",
+  "reasoning_note": "Jim Wilson played for the Cleveland Indians, a Major League Baseball team. The 2018 MLB regular season began on March 29.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 5,
+    "rounds": 8,
+    "input": 44663,
+    "raw_input": 237084,
+    "output": 1892
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "2b047d7f681f1cbf06a03440dd6b516747e1cd3d5302a468c35664608a5ee8c3",
+  "qid": "Q052",
+  "arm": "DR_evidence_only",
+  "sha256": "1cb774ecf89b3afaae9a176909d2cb26650eb204ab0f1965f0fcfffeb736f498"
+}

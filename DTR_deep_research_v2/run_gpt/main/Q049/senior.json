@@ -1,0 +1,233 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Kentucky Tavern manufacturer\"}",
+      "usage": {
+        "prompt_tokens": 15250,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.422792958000173,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 276,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 6.717834989571008,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.043717509601054,
+            "preview": "Pine Mountain State Resort Park is a Kentucky state park located in Bell County, Kentucky"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.857053251973793,
+            "preview": "The Black Tavern is a 1972 Hong Kong \"wuxia\" film directed by Teddy Yip and"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Hardin Bigelow (1809 in Michigan Territory – November 27, 1850 in San Francisco, California) was the"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "Raeanne Presley is an American politician of the Republican Party, having served four terms as"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sazerac Company headquarters\"}",
+      "usage": {
+        "prompt_tokens": 15462,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 19.32765770800006,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 504,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 4.852645114964271,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.474212402582117,
+            "preview": "The Sazerac is a local New Orleans variation of a cognac or whiskey cocktail, named"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.1982400675383684,
+            "preview": "The Dunbar Hospital was the first hospital for the black community in Detroit, Michigan. It"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.5791769804580094,
+            "preview": "Organisations such as Wetherspoons, Punch Taverns and O'Neill's were formed in the UK in the"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Hardin Bigelow (1809 in Michigan Territory – November 27, 1850 in San Francisco, California) was the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D16\"}",
+      "usage": {
+        "prompt_tokens": 15689,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.265886665999915,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 738,
+      "result": {
+        "doc_id": "D16",
+        "text": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at the Barton Distillery located in Bardstown, Kentucky, who acquired the brand from United Distillers in 1995. The brand was originally produced and owned by the R. Monarch Distillery (RD #24, 2nd Dist.) of Owensboro, Kentucky, which entered bankruptcy in 1898 and was purchased by James Thompson in 1901 who renamed the company Glenmore Distillery Company with locations in Owensboro and Louisville, Kentucky. In 1903 The Kentucky Tavern trademark was first registered. Glenmore proved a successful and durable company, its main brand being Kentucky Tavern. It is usually produced as an 80 proof liquor, although a 100 proof is also available."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"first black mayor New Orleans Louisville Bardstown\"}",
+      "usage": {
+        "prompt_tokens": 15870,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.854120667000188,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 974,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 7.454458432544646,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D16",
+            "score": 4.275089324699252,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D10",
+            "score": 4.202832497564491,
+            "preview": "The Sazerac is a local New Orleans variation of a cognac or whiskey cocktail, named"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.1743150362771777,
+            "preview": "James Hannell (1 December 1813 – 31 December 1876) was an auctioneer, publican, and Australian politician"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.646656869795455,
+            "preview": "Hayrat is a town and district of Trabzon Province, located in the Black Sea region"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D10\"}",
+      "usage": {
+        "prompt_tokens": 16091,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.587356624999757,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1216,
+      "result": {
+        "doc_id": "D10",
+        "text": "The Sazerac is a local New Orleans variation of a cognac or whiskey cocktail, named for the \"Sazerac de Forge et Fils\" brand of cognac brandy that served as its original main ingredient. The drink is most traditionally a combination of"
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"elected first black mayor Ernest Morial 1977\"}",
+      "usage": {
+        "prompt_tokens": 16173,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.190732709000258,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1310,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 3.807671038820742,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.646656869795455,
+            "preview": "Hayrat is a town and district of Trabzon Province, located in the Black Sea region"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.596614508670897,
+            "preview": "The Dunbar Hospital was the first hospital for the black community in Detroit, Michigan. It"
+          },
+          {
+            "doc_id": "D04",
+            "score": 2.2926779287664636,
+            "preview": "James Hannell (1 December 1813 – 31 December 1876) was an auctioneer, publican, and Australian politician"
+          },
+          {
+            "doc_id": "D08",
+            "score": 2.101266082351575,
+            "preview": "E. Denise Simmons is the former mayor of Cambridge, Massachusetts, having served her first mayoral"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Cannot be determined from the collection.\",\"reasoning_note\":\"The collection identifies Sazerac Company as Kentucky Tavern’s manufacturer. It does not establish the company’s headquarters city or when that city elected its first Black mayor.\"}",
+      "usage": {
+        "prompt_tokens": 16395,
+        "completion_tokens": 55,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.21964449999996,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1555,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Cannot be determined from the collection.",
+  "reasoning_note": "The collection identifies Sazerac Company as Kentucky Tavern’s manufacturer. It does not establish the company’s headquarters city or when that city elected its first Black mayor.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 0,
+    "read": 2,
+    "rounds": 1,
+    "input": 41427,
+    "raw_input": 189070,
+    "output": 1837
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "4a344dd34c341ae9f1e3333ec9d9df175814a5e4baefb01273d8c4af4196ad97",
+  "qid": "Q049",
+  "arm": "senior",
+  "sha256": "95a34ff852bb8ff2334042ffcf04020d64322eddbb08d22a00e86a2d1f663fdf"
+}

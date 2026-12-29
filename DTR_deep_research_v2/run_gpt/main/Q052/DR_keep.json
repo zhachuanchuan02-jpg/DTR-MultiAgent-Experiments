@@ -1,0 +1,140 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D01\"}",
+      "usage": {
+        "prompt_tokens": 15957,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.437168791999738,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1108,
+      "result": {
+        "error": "Read only a search hit or verified handoff document."
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D03\"}",
+      "usage": {
+        "prompt_tokens": 15994,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.261450832999799,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1145,
+      "result": {
+        "error": "Read only a search hit or verified handoff document."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"regular season opening day baseball spring training\"}",
+      "usage": {
+        "prompt_tokens": 16027,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.347680416999992,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1182,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D01",
+            "score": 6.961669610302999,
+            "preview": "The Chicago White Stockings, (today's Chicago Cubs), began spring training in Hot Springs, Arkansas in"
+          },
+          {
+            "doc_id": "D17",
+            "score": 5.823498526739017,
+            "preview": "The Cleveland Indians are an American professional baseball team based in Cleveland, Ohio. The Indians"
+          },
+          {
+            "doc_id": "D03",
+            "score": 2.27078209349029,
+            "preview": "The 2018 Major League Baseball season began on March 29, 2018, and is scheduled to"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.022012579374726,
+            "preview": "The Milwaukee Brewers' 1998 season was the first season for the franchise as a member"
+          },
+          {
+            "doc_id": "D18",
+            "score": 0.9648680447388133,
+            "preview": "The practice of playing one or two preseason exhibition games by each team before the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D01\"}",
+      "usage": {
+        "prompt_tokens": 16243,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.124544834000062,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1427,
+      "result": {
+        "doc_id": "D01",
+        "text": "The Chicago White Stockings, (today's Chicago Cubs), began spring training in Hot Springs, Arkansas in 1886. President Albert Spalding (founder of Spalding Sporting Goods) and player/manager Cap Anson brought their players to Hot Springs and played at the Hot Springs Baseball Grounds. The concept was for the players to have training and fitness before the start of the regular season. After the White Stockings had a successful season in 1886, winning the National League Pennant, other teams began bringing their players to \"spring training\".  The Chicago Cubs, St. Louis Browns, New York Yankees, St. Louis Cardinals, Cleveland Spiders, Detroit Tigers, Pittsburgh Pirates, Cincinnati Reds, New York Highlanders, Brooklyn Dodgers and Boston Red Sox were among the early squads to arrive. Whittington Park (1894) and later Majestic Park (1909) and Fogel Field (1912) were all built in Hot Springs specifically to host Major League teams."
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D03\"}",
+      "usage": {
+        "prompt_tokens": 16471,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 20.846187499999814,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1722,
+      "result": {
+        "doc_id": "D03",
+        "text": "The 2018 Major League Baseball season began on March 29, 2018, and is scheduled to end on September 30. The Postseason will begin on October 2. The 2018 World Series is set to begin on October 23, and a potential Game 7 is scheduled on October 31."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"March 29, 2018\",\"reasoning_note\":\"Wilson’s Cleveland Indians compete in Major League Baseball, whose 2018 regular season began on March 29.\"}",
+      "usage": {
+        "prompt_tokens": 16565,
+        "completion_tokens": 46,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.48825983400002,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1819,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "March 29, 2018",
+  "reasoning_note": "Wilson’s Cleveland Indians compete in Major League Baseball, whose 2018 regular season began on March 29.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 4,
+    "rounds": 6,
+    "input": 39597,
+    "raw_input": 202743,
+    "output": 1871
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "ff3628caf83a2b9efde4dfe777102a6258d33aba01831e73fc3eb2d4394ba9e6",
+  "qid": "Q052",
+  "arm": "DR_keep",
+  "sha256": "33180849aed82bae8f3c862df84639e65dcd278ccb5db79213570e99ae9c9066"
+}

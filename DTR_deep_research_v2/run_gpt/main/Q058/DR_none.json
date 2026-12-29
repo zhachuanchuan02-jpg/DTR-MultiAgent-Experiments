@@ -1,0 +1,208 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mother-in-Law performer\"}",
+      "usage": {
+        "prompt_tokens": 15212,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 9.56475116699994,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 222,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 3.6345732418564287,
+            "preview": "\"Mother-in-Law\" is a 1961 song recorded by Ernie K-Doe. It was a number-one hit in"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.0358789535616157,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D08",
+            "score": 2.8704032643542585,
+            "preview": "Giovanni Cifolelli was an Italian mandolin virtuoso and dramatic composer whose date and place of"
+          },
+          {
+            "doc_id": "D09",
+            "score": 1.998023076288944,
+            "preview": "Ofra Haza as Yocheved, the mother of Miriam and Aaron and birth mother of Moses"
+          },
+          {
+            "doc_id": "D04",
+            "score": 1.4131700984723512,
+            "preview": "Isabel Roberts House is a classic 1908 Prairie House from the studio of Frank Lloyd"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ernie K-Doe birthplace monuments New Orleans\"}",
+      "usage": {
+        "prompt_tokens": 15444,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.489057791999585,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 450,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D02",
+            "score": 16.30113625175446,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D17",
+            "score": 7.0299847637749036,
+            "preview": "\"Mother-in-Law\" is a 1961 song recorded by Ernie K-Doe. It was a number-one hit in"
+          },
+          {
+            "doc_id": "D11",
+            "score": 2.599663159378322,
+            "preview": "Colosseum Location Regio IV Templum Pacis (``Temple of Peace '') Built in 70 -- 80 AD Built"
+          },
+          {
+            "doc_id": "D15",
+            "score": 1.6513204897730278,
+            "preview": "The Lincoln Memorial is an American national monument built to honor the 16th President of"
+          },
+          {
+            "doc_id": "D06",
+            "score": 1.2579755120591174,
+            "preview": "The monument was dedicated in 1884, at Tivoli Circle (since commonly called Lee Circle) on"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D06\"}",
+      "usage": {
+        "prompt_tokens": 15677,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 9.963432874999853,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 687,
+      "result": {
+        "doc_id": "D06",
+        "text": "The monument was dedicated in 1884, at Tivoli Circle (since commonly called Lee Circle) on St. Charles Avenue. Dignitaries present at the dedication on February 22 -- George Washington's birthday -- included former Confederate President Jefferson Davis, two daughters of General Lee, and Confederate General P.G.T. Beauregard. Efforts raise funds to build the statue began after Lee's death in 1870 by the Robert E. Lee Monument Association, which by 1876 had raised the $36,400 needed. The association's president was Louisiana Supreme Court Justice Charles E. Fenner. New York sculptor Alexander Doyle was hired to sculpt the statue, which was installed in 1884. Base and pedestal designed and built by John Ray (Roy), architect; contract dated 1877. Cost $26,474. John Hagan, a builder, was contracted to ``furnish and set ''the column. Cost $9,350."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"monuments built erected New Orleans Confederate statues\"}",
+      "usage": {
+        "prompt_tokens": 15898,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.297878292000405,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 957,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D02",
+            "score": 7.577897161948357,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D06",
+            "score": 4.137166486041995,
+            "preview": "The monument was dedicated in 1884, at Tivoli Circle (since commonly called Lee Circle) on"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.5879240768977994,
+            "preview": "Colosseum Location Regio IV Templum Pacis (``Temple of Peace '') Built in 70 -- 80 AD Built"
+          },
+          {
+            "doc_id": "D15",
+            "score": 2.364457952569893,
+            "preview": "The Lincoln Memorial is an American national monument built to honor the 16th President of"
+          },
+          {
+            "doc_id": "D19",
+            "score": 0.8685845416088838,
+            "preview": "The Chișinău Water Tower is an architectural monument of Chișinău, Moldova"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D02\"}",
+      "usage": {
+        "prompt_tokens": 16131,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.718723040999976,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1194,
+      "result": {
+        "doc_id": "D02",
+        "text": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans, Louisiana dedicated to the memory of rhythm and blues singer, Ernie K-Doe. It is at the downtown river corner of Claiborne Avenue and Columbus Street in the 7th Ward of New Orleans. The exterior of the building is decorated with colorful murals depicting K-Doe and other prominent figures in New Orleans music, especially people who collaborated with K-Doe."
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D17\"}",
+      "usage": {
+        "prompt_tokens": 16248,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.576810167000076,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1346,
+      "result": {
+        "doc_id": "D17",
+        "text": "\"Mother-in-Law\" is a 1961 song recorded by Ernie K-Doe. It was a number-one hit in the U.S. on both the \"Billboard\" Hot 100 chart and the \"Billboard\" R&B chart. The song was written and produced by Allen Toussaint, who also played the piano solo. It was issued by Minit Records."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1884\",\"reasoning_note\":\"Ernie K-Doe recorded Mother-in-Law, and the New Orleans monument was installed and dedicated in 1884.\"}",
+      "usage": {
+        "prompt_tokens": 16355,
+        "completion_tokens": 44,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.147440791999998,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1453,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1884",
+  "reasoning_note": "Ernie K-Doe recorded Mother-in-Law, and the New Orleans monument was installed and dedicated in 1884.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 3,
+    "rounds": 5,
+    "input": 41691,
+    "raw_input": 189035,
+    "output": 1850
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "1b499affb33bd29c4edb482cf1f2a9c057db9cff101f7411dc6c352a78577199",
+  "qid": "Q058",
+  "arm": "DR_none",
+  "sha256": "453a6907c70a3aecc1b78122b8bcaadd1856142b8d4793815304d42414d9d1ea"
+}

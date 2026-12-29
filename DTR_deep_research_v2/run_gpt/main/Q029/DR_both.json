@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Markus Zusak Australian writer citizenship\"}",
+      "usage": {
+        "prompt_tokens": 15556,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.78425687500021,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 646,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 6.156641511809317,
+            "preview": "The Messenger is a 2002 Novel by Markus Zusak, and winner of the 2003 Children's"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.6318271683467516,
+            "preview": "The Book Thief is a 2013 World War II war drama film directed by Brian"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Democratic Governor Pat Quinn signed legislation on March 9, 2011 to abolish the death penalty"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.0,
+            "preview": "North Korea (Democratic People's Republic of Korea) first participated at the Olympic Games in 1964"
+          },
+          {
+            "doc_id": "D04",
+            "score": 0.0,
+            "preview": "Somalia sent a delegation to compete at the 2008 Summer Olympics in Beijing, China. The"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1989\",\"reasoning_note\":\"Markus Zusak wrote The Book Thief. New Zealand, near Australia, abolished the death penalty altogether in 1989, having abolished it for murder in 1961.\"}",
+      "usage": {
+        "prompt_tokens": 15765,
+        "completion_tokens": 55,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.27675750000003,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 869,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1989",
+  "reasoning_note": "Markus Zusak wrote The Book Thief. New Zealand, near Australia, abolished the death penalty altogether in 1989, having abolished it for murder in 1961.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46485,
+    "raw_input": 268679,
+    "output": 1926
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "69b193adf2abaf9277e1de007f74a45958c986ce49b11793bb21319f1cfb68a2",
+  "qid": "Q029",
+  "arm": "DR_both",
+  "sha256": "338500caef65884f49ddb033d8f4a056d1046f0421722c175cd2097c52becd3d"
+}

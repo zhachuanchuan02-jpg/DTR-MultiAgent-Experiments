@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Cairo, Illinois\",\"reasoning_note\":\"Minneapolis lies on the Mississippi River, which meets the Ohio River at Cairo, Illinois.\"}",
+      "usage": {
+        "prompt_tokens": 15831,
+        "completion_tokens": 39,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.829278790999979,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 899,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Cairo, Illinois",
+  "reasoning_note": "Minneapolis lies on the Mississippi River, which meets the Ohio River at Cairo, Illinois.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47101,
+    "raw_input": 284169,
+    "output": 1961
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "18a44b39e4aa768615bbe6f0911ec122e340f5ea57a189c009ffc98f0524278f",
+  "qid": "Q053",
+  "arm": "DR_keep",
+  "sha256": "3ec1204a64b84c77a555899bc8554879e87d02b3feb7fd9ce0c4cff44373edc2"
+}

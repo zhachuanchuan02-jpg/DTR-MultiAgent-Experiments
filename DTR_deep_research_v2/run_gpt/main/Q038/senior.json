@@ -1,0 +1,208 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nadezhda Tkachenko citizenship\"}",
+      "usage": {
+        "prompt_tokens": 15268,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.14803879100009,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 292,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D15",
+            "score": 7.408939443220875,
+            "preview": "She competed for the USSR in the 1980 Summer Olympics held in Moscow, in the"
+          },
+          {
+            "doc_id": "D06",
+            "score": 4.8613097006154655,
+            "preview": "On October 11, 2017, Sophia was introduced to the United Nations with a brief conversation"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "On 23 September 1946, an 8,000-strong railroad worker strike began in Pusan. Civil disorder"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "The United States has formally declared war against foreign nations five separate times, each upon"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.0,
+            "preview": "Governments of Republic of Turkey since that time have consistently rejected charges of genocide, typically"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Soviet Union imperialist power argued Korean conflict intervene\"}",
+      "usage": {
+        "prompt_tokens": 15478,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.593301125000153,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 521,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D19",
+            "score": 10.845183523322813,
+            "preview": "Trotsky, and others, believed that the revolution could only succeed in Russia as part of"
+          },
+          {
+            "doc_id": "D18",
+            "score": 7.432106961383845,
+            "preview": "Korea was ruled by Imperial Japan from 1910 until the closing days of World War"
+          },
+          {
+            "doc_id": "D17",
+            "score": 5.389196736236279,
+            "preview": "In April 1950, Stalin gave Kim permission to invade the South under the condition that"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.4654283183362424,
+            "preview": "World War II (often abbreviated to WWII or WW2), also known as the Second World"
+          },
+          {
+            "doc_id": "D09",
+            "score": 3.3078295601254766,
+            "preview": "Matthew Arnold contrasted \"culture\" with anarchy; other Europeans, following philosophers Thomas Hobbes and Jean-Jacques Rousseau"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D19\"}",
+      "usage": {
+        "prompt_tokens": 15701,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.570533000000069,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 772,
+      "result": {
+        "doc_id": "D19",
+        "text": "Trotsky, and others, believed that the revolution could only succeed in Russia as part of a world revolution. Lenin wrote extensively on the matter and famously declared that Imperialism was the highest stage of capitalism. However, after Lenin's death, Joseph Stalin established 'socialism in one country' for the Soviet Union, creating the model for subsequent inward looking Stalinist states and purging the early Internationalist elements. The internationalist tendencies of the early revolution would be abandoned until they returned in the framework of a client state in competition with the Americans during the Cold War. With the beginning of the new era, the after Stalin period called the \"thaw\", in the late 1950s, the new political leader Nikita Khrushchev put even more pressure on the Soviet-American relations starting a new wave of anti-imperialist propaganda. In his speech on the UN conference in 1960, he announced the continuation of the war on imperialism, stating that soon the people of different countries will come together and overthrow their imperialist leaders. Although the Soviet Union declared itself anti-imperialist, critics argue that it exhibited tendencies common to historic empires. Some scholars hold that the Soviet Union was a hybrid entity containing elements common to both multinational empires and nation states. It has also been argued that the USSR practiced colonialism as did other imperial powers and was carrying on the old Russian tradition of expansion and control. Mao Zedong once argued that the Soviet Union had itself become an imperialist power while maintaining a socialist façade. Moreover, the ideas of imperialism were widely spread in action on the higher levels of government. Non Russian Marxists within the Russian Federation and later the USSR, like Sultan Galiev and Vasyl Shakhrai, considered the Soviet Regime a renewed version of the Russian imperialism and colonialism."
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D17\"}",
+      "usage": {
+        "prompt_tokens": 16099,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.351770209000051,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1354,
+      "result": {
+        "doc_id": "D17",
+        "text": "In April 1950, Stalin gave Kim permission to invade the South under the condition that Mao would agree to send reinforcements if they became needed. Stalin made it clear that Soviet forces would not openly engage in combat, to avoid a direct war with the Americans. Kim met with Mao in May 1950. Mao was concerned that the Americans would intervene but agreed to support the North Korean invasion. China desperately needed the economic and military aid promised by the Soviets. At that time, the Chinese were in the process of demobilizing half of the PLA's 5.6 million soldiers. However, Mao sent more ethnic Korean PLA veterans to Korea and promised to move an army closer to the Korean border. Once Mao's commitment was secured, preparations for war accelerated."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mao declared intervene Korean conflict Beijing telegram Politburo\"}",
+      "usage": {
+        "prompt_tokens": 16279,
+        "completion_tokens": 67,
+        "reasoning_tokens": 42
+      },
+      "seconds": 25.54907800000001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1599,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 7.665629641470939,
+            "preview": "In April 1950, Stalin gave Kim permission to invade the South under the condition that"
+          },
+          {
+            "doc_id": "D07",
+            "score": 6.5512662626987765,
+            "preview": "On 27 June 1950, two days after the KPA invaded and three months before the"
+          },
+          {
+            "doc_id": "D18",
+            "score": 3.976502153063042,
+            "preview": "Korea was ruled by Imperial Japan from 1910 until the closing days of World War"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.9292901332860044,
+            "preview": "On 23 September 1946, an 8,000-strong railroad worker strike began in Pusan. Civil disorder"
+          },
+          {
+            "doc_id": "D14",
+            "score": 2.90917567516634,
+            "preview": "Eight remaining slave states continued to reject calls for secession. Outgoing Democratic President James Buchanan"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D07\"}",
+      "usage": {
+        "prompt_tokens": 16510,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.471815167000159,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1845,
+      "result": {
+        "doc_id": "D07",
+        "text": "On 27 June 1950, two days after the KPA invaded and three months before the Chinese entered the war, President Truman dispatched the United States Seventh Fleet to the Taiwan Strait, to prevent hostilities between the Nationalist Republic of China (Taiwan) and the People's Republic of China (PRC). On 4 August 1950, with the PRC invasion of Taiwan aborted, Mao Zedong reported to the Politburo that he would intervene in Korea when the People's Liberation Army's (PLA) Taiwan invasion force was reorganized into the PLA North East Frontier Force. China justified its entry into the war as a response to \"American aggression in the guise of the UN\"."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"At the Politburo.\",\"reasoning_note\":\"Tkachenko represented the Soviet Union, which Mao Zedong argued had become imperialist. On 4 August 1950, Mao informed the Politburo of his intention to intervene in Korea.\"}",
+      "usage": {
+        "prompt_tokens": 16674,
+        "completion_tokens": 63,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.47355966699979,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 2057,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "At the Politburo.",
+  "reasoning_note": "Tkachenko represented the Soviet Union, which Mao Zedong argued had become imperialist. On 4 August 1950, Mao informed the Politburo of his intention to intervene in Korea.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 1,
+    "read": 1,
+    "rounds": 1,
+    "input": 39560,
+    "raw_input": 187991,
+    "output": 1737
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "a3b048261c79111c5378e775daedd3b4edcab0793417a90d1ff94e13076e5b85",
+  "qid": "Q038",
+  "arm": "senior",
+  "sha256": "375312ea9fb35764d948523a841a542eb01ca2ae3edd01c9eabc12d651f6c2ad"
+}

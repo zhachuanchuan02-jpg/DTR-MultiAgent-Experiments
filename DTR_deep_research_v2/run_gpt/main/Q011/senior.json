@@ -1,0 +1,224 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"expelled French Jews relocated many France expulsion\"}",
+      "usage": {
+        "prompt_tokens": 15265,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 19.358177584,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 294,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D05",
+            "score": 6.792647563659896,
+            "preview": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some"
+          },
+          {
+            "doc_id": "D15",
+            "score": 5.8593288812990805,
+            "preview": "France's blended Jewish community is typical of the cultural recombination that is going on among"
+          },
+          {
+            "doc_id": "D03",
+            "score": 5.830323182990593,
+            "preview": "By the Middle Ages, large numbers of Jews lived in the Holy Roman Empire and"
+          },
+          {
+            "doc_id": "D07",
+            "score": 3.7614953194312806,
+            "preview": "Since the existence of the earliest Jewish diaspora, many Jews have aspired to return to"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.4363802023621193,
+            "preview": "Historical records show evidence of Jewish communities north of the Alps and Pyrenees as early"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D05\"}",
+      "usage": {
+        "prompt_tokens": 15480,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.517881541000001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 537,
+      "result": {
+        "doc_id": "D05",
+        "text": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some were allowed back into France, most were not, and many Jews emigrated eastwards, settling in Poland and Hungary. The Jews were expelled from Spain in 1492, and dispersed to Turkey, France, Italy, and Holland. The rise of banking in Italy during the 13th century continued throughout the 14th century, fuelled partly by the increasing warfare of the period and the needs of the papacy to move money between kingdoms. Many banking firms loaned money to royalty, at great risk, as some were bankrupted when kings defaulted on their loans.[AE]"
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Marie Antoinette mother Maria Theresa country citizenship Lithuania Poland Hungary between\"}",
+      "usage": {
+        "prompt_tokens": 15650,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.348941708000002,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 744,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D08",
+            "score": 9.17315544904741,
+            "preview": "After having served in the Army, he was appointed in 1756 ambassador in Vienna, to"
+          },
+          {
+            "doc_id": "D01",
+            "score": 7.083376636643271,
+            "preview": "Anne-Antoinette Diderot (born Anne-Antoinette Champion 22 February 1710 – 10 April 1796) was the wife of"
+          },
+          {
+            "doc_id": "D06",
+            "score": 6.845129927394114,
+            "preview": "He was born in Liège, Belgium, to Antoine, comte de Mercy-Argenteau, and entered the"
+          },
+          {
+            "doc_id": "D19",
+            "score": 5.4714204822870665,
+            "preview": "Pierre Goldman was born near the end of World War II, the illegitimate son of"
+          },
+          {
+            "doc_id": "D16",
+            "score": 5.415093429011748,
+            "preview": "Country # France 702 Belgium 471 Italy 268 Netherlands 171 Spain 127 Germany 87 Luxembourg 70"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Lithuania Poland Hungary Austria borders between Slovakia geography\"}",
+      "usage": {
+        "prompt_tokens": 15890,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.663427333000001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 995,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 7.4764885220204125,
+            "preview": "Country # France 702 Belgium 471 Italy 268 Netherlands 171 Spain 127 Germany 87 Luxembourg 70"
+          },
+          {
+            "doc_id": "D12",
+            "score": 3.630641827571936,
+            "preview": "A 2006 study found Ashkenazi Jews to be a clear, homogeneous genetic subgroup. Strikingly, regardless"
+          },
+          {
+            "doc_id": "D06",
+            "score": 3.337120830331209,
+            "preview": "He was born in Liège, Belgium, to Antoine, comte de Mercy-Argenteau, and entered the"
+          },
+          {
+            "doc_id": "D18",
+            "score": 3.239785966129235,
+            "preview": "Kaliningrad (Russian: Калининград, IPA: (kəljɪnjɪnˈɡrat); former German name: Königsberg; Yiddish: קעניגסבערג, Kenigsberg"
+          },
+          {
+            "doc_id": "D14",
+            "score": 3.2114867729471483,
+            "preview": "After the end of World War I, Renault FTs were exported to many countries (Belgium"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D18\"}",
+      "usage": {
+        "prompt_tokens": 16157,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.274390250000003,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1252,
+      "result": {
+        "doc_id": "D18",
+        "text": "Kaliningrad (Russian: Калининград, IPA: (kəljɪnjɪnˈɡrat); former German name: Königsberg; Yiddish: קעניגסבערג, Kenigsberg; Russian: Кёнигсберг, tr. Kyonigsberg; Old Prussian: Twangste, Kunnegsgarbs, Knigsberg) is the administrative center of Kaliningrad Oblast, a Russian exclave between Poland and Lithuania on the Baltic Sea."
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D08\"}",
+      "usage": {
+        "prompt_tokens": 16292,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.24063425,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1372,
+      "result": {
+        "doc_id": "D08",
+        "text": "After having served in the Army, he was appointed in 1756 ambassador in Vienna, to emperor Francis I and to queen Maria Theresa of Hungary. In 1761, he was plenipotentiary to the Augsburg convention."
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D06\"}",
+      "usage": {
+        "prompt_tokens": 16366,
+        "completion_tokens": 30,
+        "reasoning_tokens": 12
+      },
+      "seconds": 11.539341124999993,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1455,
+      "result": {
+        "doc_id": "D06",
+        "text": "He was born in Liège, Belgium, to Antoine, comte de Mercy-Argenteau, and entered the diplomatic service of Austria in Paris in the train of Reichsfürst Kaunitz. He became Austrian minister in Turin at the court of King Charles Emmanuel III of Sardinia, in St. Petersburg at the court of Catherine the Great, and then Paris at the court of King Louis XV of France in 1766. In Paris, his first work was to strengthen the alliance between France and Austria, which was cemented in 1770 by the marriage of the dauphin, afterwards Louis XVI, with Archduchess Maria Antonia of Austria, youngest daughter of Empress Maria Theresa, afterwards known as Queen Marie Antoinette. When Louis and Marie Antoinette ascended the throne of France in 1774, Mercy-Argenteau became one of the most powerful personages at the French court due to his influence over Marie-Antoinette, which made her unpopular with the French nobility and French people. He was in Paris during the turbulent years that led up to the French Revolution, and gave powerful aid to the finance ministers Loménie de Brienne and Necker. In 1792, he became governor-general of the Austrian Netherlands, which had just been reduced to obedience by Austria. There, his ability and experience made him a very successful ruler. Although at first in favor of moderate courses, Mercy-Argenteau supported the action of Austria in making war upon its former ally after the outbreak of the French Revolution, and in July 1794, he was appointed Austrian ambassador to Britain, but he died a few days after his arrival in London."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Russia\",\"reasoning_note\":\"Many expelled French Jews settled in Poland and Hungary. Marie Antoinette’s mother, Maria Theresa, was queen of Hungary, leaving Poland as the relevant geographic clue. Kaliningrad is a Russian exclave situated between Lithuania and Poland.\"}",
+      "usage": {
+        "prompt_tokens": 16737,
+        "completion_tokens": 65,
+        "reasoning_tokens": 0
+      },
+      "seconds": 33.022452125,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1930,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Russia",
+  "reasoning_note": "Many expelled French Jews settled in Poland and Hungary. Marie Antoinette’s mother, Maria Theresa, was queen of Hungary, leaving Poland as the relevant geographic clue. Kaliningrad is a Russian exclave situated between Lithuania and Poland.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 1,
+    "read": 0,
+    "rounds": 0,
+    "input": 39421,
+    "raw_input": 172163,
+    "output": 1777
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "68ab112cf40f6a2e97adce0a48d1c570e2f7c390795e59eb68a5c11e54e203eb",
+  "qid": "Q011",
+  "arm": "senior",
+  "sha256": "b45cbe83560c572b20fbf7a8fcb85f1cc4fdcd05e226543678cf93ab01b14327"
+}

@@ -1,0 +1,192 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Then Came Bronson original network\"}",
+      "usage": {
+        "prompt_tokens": 215,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.7845933339999647,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 244,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D20",
+            "score": 6.808131022687883,
+            "preview": "Then Came Bronson is an American adventure/drama television series starring Michael Parks that aired"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.7476114747079388,
+            "preview": "Mr. Majestyk is a 1974 American action film directed by Richard Fleischer and starring Charles"
+          },
+          {
+            "doc_id": "D03",
+            "score": 2.55271420977588,
+            "preview": "Dancing with the Stars (season 16) Promotional poster Country of origin United States No. of"
+          },
+          {
+            "doc_id": "D01",
+            "score": 2.036557283807544,
+            "preview": "Cannonball Run 2001 is a reality television series broadcast on the USA Network in 2001"
+          },
+          {
+            "doc_id": "D14",
+            "score": 1.7300662438365073,
+            "preview": "The television industry developed in New York and is a significant employer in the city's"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D20\"}",
+      "usage": {
+        "prompt_tokens": 447,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1848021670000435,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 486,
+      "result": {
+        "doc_id": "D20",
+        "text": "Then Came Bronson is an American adventure/drama television series starring Michael Parks that aired on NBC. It was created by Denne Bart Petitclerc, and produced by MGM Television. \"Then Came Bronson\" began with a television film pilot that aired on NBC on March 24, 1969; the pilot was also released in Europe as a theatrical feature film. This was followed by a single season of 26 episodes airing between September 17, 1969 and April 1, 1970."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Celebrity Big Brother network premiere date\"}",
+      "usage": {
+        "prompt_tokens": 586,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.9894925409998905,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 640,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D12",
+            "score": 8.095878066626941,
+            "preview": "Celebrity Big Brother also known as Big Brother: Celebrity Edition is a spin - off series"
+          },
+          {
+            "doc_id": "D15",
+            "score": 5.354169354280314,
+            "preview": "The main television coverage of Celebrity Big Brother was screened on CBS during the winter"
+          },
+          {
+            "doc_id": "D06",
+            "score": 5.121551099110389,
+            "preview": "The series currently has two spin - offs: Big Brother: Over The Top, which was the"
+          },
+          {
+            "doc_id": "D19",
+            "score": 4.996909630804759,
+            "preview": "Bigg Boss is a Hindi (Bollywood) adaption of Big Brother created in Netherlands by John"
+          },
+          {
+            "doc_id": "D09",
+            "score": 4.6772291158321835,
+            "preview": "Big Brother Brasil 2 was the second season of Big Brother Brasil which premiered May"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"NBC CBS New York headquarters network\"}",
+      "usage": {
+        "prompt_tokens": 818,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1870667910000066,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 876,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D14",
+            "score": 7.023747895636619,
+            "preview": "The television industry developed in New York and is a significant employer in the city's"
+          },
+          {
+            "doc_id": "D18",
+            "score": 6.701365664586977,
+            "preview": "The New York Giants Radio Network is a broadcast radio network based in New York"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.4861405343078955,
+            "preview": "The main television coverage of Celebrity Big Brother was screened on CBS during the winter"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.116337502602154,
+            "preview": "Cannonball Run 2001 is a reality television series broadcast on the USA Network in 2001"
+          },
+          {
+            "doc_id": "D13",
+            "score": 2.84939321386525,
+            "preview": "Augustus Kountze (November 19, 1826–April 30, 1892) was an American businessman based in Omaha"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D12\"}",
+      "usage": {
+        "prompt_tokens": 1052,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1655980840000666,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1113,
+      "result": {
+        "doc_id": "D12",
+        "text": "Celebrity Big Brother also known as Big Brother: Celebrity Edition is a spin - off series of the American reality television series Big Brother. This season will air during the winter of the 2017 -- 18 network television season on CBS and will be the second U.S. Big Brother season to air outside the usual summer television season, the first being Big Brother 9 in 2008. Julie Chen will return as host, with Allison Grodner and Rich Meehan returning as executive producers. The season will be produced by Fly on the Wall Entertainment in association with Endemol Shine North America. CBS announced that the series is set to premiere on February 7, 2018 and conclude on February 25, 2018."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"February 7, 2018\",\"reasoning_note\":\"Then Came Bronson aired on NBC; NBC and CBS are both New York-based networks. Celebrity Big Brother premiered on CBS on February 7, 2018.\"}",
+      "usage": {
+        "prompt_tokens": 1238,
+        "completion_tokens": 57,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.385418874999914,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1336,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "February 7, 2018",
+  "reasoning_note": "Then Came Bronson aired on NBC; NBC and CBS are both New York-based networks. Celebrity Big Brother premiered on CBS on February 7, 2018.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 4,
+    "rounds": 6,
+    "input": 43305,
+    "raw_input": 295644,
+    "output": 1867
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "e8b0925dffb44d52292d340c184270da413371e9a52408ee503ffe431606d28a",
+  "qid": "Q057",
+  "arm": "DR_guess_only",
+  "sha256": "4ae01e059fe6f40b98bbc119477e20c9f8f1ac94303b6367ba72126c9e4d3835"
+}

@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Rio Linda, California\",\"reasoning_note\":\"Samuel Brannan sold prospecting supplies and co-founded Sacramento. The collection links Rio Linda to Sacramento but does not explicitly establish a shared border.\"}",
+      "usage": {
+        "prompt_tokens": 16392,
+        "completion_tokens": 49,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.935219875000001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1592,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Rio Linda, California",
+  "reasoning_note": "Samuel Brannan sold prospecting supplies and co-founded Sacramento. The collection links Rio Linda to Sacramento but does not explicitly establish a shared border.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46408,
+    "raw_input": 283608,
+    "output": 1951
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "78ed9d54d21d961ce214539a3eae686932d39d86bbfced570605c416efbdfd68",
+  "qid": "Q014",
+  "arm": "DR_keep",
+  "sha256": "ded44d955ceb5ddb5668257ef2c038f2ae2c0c4894ada3aac41125fc0b322f72"
+}

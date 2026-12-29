@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"4\",\"reasoning_note\":\"New Zealand debuted at the 1952 Winter Olympics, and its flag features four stars representing the Southern Cross.\"}",
+      "usage": {
+        "prompt_tokens": 15936,
+        "completion_tokens": 40,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.540846999999985,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1034,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "4",
+  "reasoning_note": "New Zealand debuted at the 1952 Winter Olympics, and its flag features four stars representing the Southern Cross.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46966,
+    "raw_input": 284064,
+    "output": 1960
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "135334546de224ae1bc87bc5a7fe0749bcbb434b7fe05ffa3b37a48788618d5e",
+  "qid": "Q028",
+  "arm": "DR_keep",
+  "sha256": "b92081b6254dad7228e66f5a8cad9106a67ed24185afcc98f22fecb101fbbcfe"
+}

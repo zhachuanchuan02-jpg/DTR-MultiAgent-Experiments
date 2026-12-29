@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Michael Joseph Savage\",\"reasoning_note\":\"New Zealand, near Australia, was led by Prime Minister Michael Joseph Savage at the outbreak of World War II.\"}",
+      "usage": {
+        "prompt_tokens": 16065,
+        "completion_tokens": 42,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.336192832999927,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1194,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Michael Joseph Savage",
+  "reasoning_note": "New Zealand, near Australia, was led by Prime Minister Michael Joseph Savage at the outbreak of World War II.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46806,
+    "raw_input": 283935,
+    "output": 1958
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "fe9b2e8914620fa56d3d7528a05b76a6ba49fe012ac36105f1578919f5457478",
+  "qid": "Q025",
+  "arm": "DR_keep",
+  "sha256": "a5729950b4ca499e4fdfec629698434a0f1bba39d3631f314f894cdac06e9691"
+}

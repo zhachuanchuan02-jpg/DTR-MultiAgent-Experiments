@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century Stephen King Maine alcohol sales hours\"}",
+      "usage": {
+        "prompt_tokens": 552,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0159394170000269,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 651,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 7.455395658576943,
+            "preview": "Alcohol may be sold between the hours of 5am and 1am each day of the"
+          },
+          {
+            "doc_id": "D06",
+            "score": 7.048402029480532,
+            "preview": "A very powerful blizzard hits the fictional small town of Little Tall Island (also the"
+          },
+          {
+            "doc_id": "D01",
+            "score": 5.755925746645131,
+            "preview": "\"Herman Wouk Is Still Alive\" is a short story by American author Stephen King. It"
+          },
+          {
+            "doc_id": "D08",
+            "score": 3.010922473915778,
+            "preview": "Kathmandu has a larger proportion of tea drinkers than coffee drinkers. Tea is widely served"
+          },
+          {
+            "doc_id": "D10",
+            "score": 2.4433047090563567,
+            "preview": "Margo Tamez (born 28 January 1962 in Austin, Texas, United States) is a Lipan Apache"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5am\",\"reasoning_note\":\"Storm of the Century is set in Maine; the author link runs through Stephen King to Herman Wouk (The Hope). The alcohol sales rule states sales may begin at 5am each day.\"}",
+      "usage": {
+        "prompt_tokens": 793,
+        "completion_tokens": 56,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4086145420000094,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 886,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "5am",
+  "reasoning_note": "Storm of the Century is set in Maine; the author link runs through Stephen King to Herman Wouk (The Hope). The alcohol sales rule states sales may begin at 5am each day.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46463,
+    "raw_input": 298655,
+    "output": 1925
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "d13dd5618b6801c4a9613980a39be847b83f011c3e5c8787998ea7500a4a4853",
+  "qid": "Q020",
+  "arm": "DR_both",
+  "sha256": "ead6065d61c868fb639c929dec35e158adec352c3ce846cb418955b52bd59aac"
+}

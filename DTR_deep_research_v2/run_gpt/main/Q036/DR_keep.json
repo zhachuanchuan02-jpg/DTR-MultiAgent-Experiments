@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fleur-de-lis\"}",
+      "usage": {
+        "prompt_tokens": 16039,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.825553249999984,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1152,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Fleur-de-lis",
+  "reasoning_note": "",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46848,
+    "raw_input": 283961,
+    "output": 1983
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "e207a3e91345acfdff88cb060dfb997bdfec4583690df832da693b6f3affaaf5",
+  "qid": "Q036",
+  "arm": "DR_keep",
+  "sha256": "d7316f90c2caaa715bde598438fb388c57e87d1ff08e7adde6f3d446a6e2618c"
+}

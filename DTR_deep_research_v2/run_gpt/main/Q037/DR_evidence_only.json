@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Warner Bros. Records owner\"}",
+      "usage": {
+        "prompt_tokens": 15458,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 25.664920375000065,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 496,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D15",
+            "score": 5.3726108578915035,
+            "preview": "Warner Bros. Records Parent company Warner Music Group Founded March 19, 1958; 60 years ago"
+          },
+          {
+            "doc_id": "D11",
+            "score": 4.579883941410459,
+            "preview": "Sunset Man is the second studio album from American country music singer James Otto, released"
+          },
+          {
+            "doc_id": "D12",
+            "score": 3.7964263253849175,
+            "preview": "Robert \"Bob\" Shad (born Abraham Shadrinsky; February 12, 1920 – March 13, 1985) was an American"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.3916474179681364,
+            "preview": "Larry David Norman (April 8, 1947 – February 24, 2008) was an American musician, singer, songwriter"
+          },
+          {
+            "doc_id": "D16",
+            "score": 1.1907446555350234,
+            "preview": ", also known as , are a Japanese rock band from Onomichi (formerly Innoshima), Hiroshima Prefecture, Japan"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Warner Music Group\",\"reasoning_note\":\"James Otto released the song on Sunset Man through Warner Bros. Records, whose parent company is Warner Music Group.\"}",
+      "usage": {
+        "prompt_tokens": 15704,
+        "completion_tokens": 43,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.937905,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 744,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Warner Music Group",
+  "reasoning_note": "James Otto released the song on Sunset Man through Warner Bros. Records, whose parent company is Warner Music Group.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46760,
+    "raw_input": 268838,
+    "output": 1939
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "13148a4cb3b516946cc681979109502c379150252d90deeb89e6d74543906fd6",
+  "qid": "Q037",
+  "arm": "DR_evidence_only",
+  "sha256": "bb93d87f304c4b095c86252e519666b8416390098aec16438a425f3ab1ecb09b"
+}

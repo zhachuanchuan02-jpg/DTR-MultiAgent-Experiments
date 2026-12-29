@@ -1,0 +1,94 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"John Kodwo Amissah reform religion sermon Marian devotion Wittenberg district\"}",
+      "usage": {
+        "prompt_tokens": 648,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3241300419999966,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 840,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 9.053740085110984,
+            "preview": "John Kodwo Amissah (November 27, 1922 – September 22, 1991) was a Ghanaian prelate of the"
+          },
+          {
+            "doc_id": "D08",
+            "score": 7.708042073881052,
+            "preview": "Wittenberg is a district () in the east of Saxony-Anhalt, Germany. Neighboring districts are (from west"
+          },
+          {
+            "doc_id": "D14",
+            "score": 4.73170658303215,
+            "preview": "Despite Martin Luther's harsh polemics against his Roman Catholic opponents over issues concerning Mary and"
+          },
+          {
+            "doc_id": "D07",
+            "score": 4.630614604236345,
+            "preview": "From the 16th to the early 20th century, the structure of the rosary remained essentially"
+          },
+          {
+            "doc_id": "D19",
+            "score": 4.403925016859413,
+            "preview": "Soon after the fishing excursion, Norman is again contacted by the police. They tell him"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D08\"}",
+      "usage": {
+        "prompt_tokens": 903,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1359572500000006,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1098,
+      "result": {
+        "doc_id": "D08",
+        "text": "Wittenberg is a district () in the east of Saxony-Anhalt, Germany. Neighboring districts are (from west clockwise) Anhalt-Bitterfeld, the district-free city of Dessau-Roßlau, the districts of Potsdam-Mittelmark, Teltow-Fläming and Elbe-Elster in Brandenburg, and the district of Nordsachsen in the Free State of Saxony."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Wittenberg, in Saxony-Anhalt, Germany\",\"reasoning_note\":\"The reformer is Martin Luther, who preached on Marian devotion at Wittenberg a month before his death; Wittenberg is a district in eastern Saxony-Anhalt, Germany.\"}",
+      "usage": {
+        "prompt_tokens": 1022,
+        "completion_tokens": 63,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.478577792000003,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1215,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Wittenberg, in Saxony-Anhalt, Germany",
+  "reasoning_note": "The reformer is Martin Luther, who preached on Marian devotion at Wittenberg a month before his death; Wittenberg is a district in eastern Saxony-Anhalt, Germany.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 5,
+    "rounds": 9,
+    "input": 44847,
+    "raw_input": 297427,
+    "output": 1899
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "588cd3eda3d7491edad151453531677de0dd32b24620c33d60f066810769ae97",
+  "qid": "Q001",
+  "arm": "DR_evidence_only",
+  "sha256": "0cb8ae0b1f2ed126fa5fb61216369190713b01b0f1b63fbbc81e8f17eaa4b139"
+}

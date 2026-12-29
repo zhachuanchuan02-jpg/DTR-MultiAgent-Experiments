@@ -1,0 +1,233 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sazerac Company headquarters\"}",
+      "usage": {
+        "prompt_tokens": 15264,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.657165874999919,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 305,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 4.852645114964271,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.474212402582117,
+            "preview": "The Sazerac is a local New Orleans variation of a cognac or whiskey cocktail, named"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.1982400675383684,
+            "preview": "The Dunbar Hospital was the first hospital for the black community in Detroit, Michigan. It"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.5791769804580094,
+            "preview": "Organisations such as Wetherspoons, Punch Taverns and O'Neill's were formed in the UK in the"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Hardin Bigelow (1809 in Michigan Territory – November 27, 1850 in San Francisco, California) was the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Orleans first black mayor elected\"}",
+      "usage": {
+        "prompt_tokens": 15482,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.5812034999999,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 539,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 8.443490111272675,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D10",
+            "score": 4.202832497564491,
+            "preview": "The Sazerac is a local New Orleans variation of a cognac or whiskey cocktail, named"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.8940831228368453,
+            "preview": "James Hannell (1 December 1813 – 31 December 1876) was an auctioneer, publican, and Australian politician"
+          },
+          {
+            "doc_id": "D03",
+            "score": 2.9074680899185648,
+            "preview": "This is a list of the Mayors of Willoughby City Council and its predecessors, a"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.646656869795455,
+            "preview": "Hayrat is a town and district of Trabzon Province, located in the Black Sea region"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D16\"}",
+      "usage": {
+        "prompt_tokens": 15706,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.235909584000183,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 775,
+      "result": {
+        "doc_id": "D16",
+        "text": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at the Barton Distillery located in Bardstown, Kentucky, who acquired the brand from United Distillers in 1995. The brand was originally produced and owned by the R. Monarch Distillery (RD #24, 2nd Dist.) of Owensboro, Kentucky, which entered bankruptcy in 1898 and was purchased by James Thompson in 1901 who renamed the company Glenmore Distillery Company with locations in Owensboro and Louisville, Kentucky. In 1903 The Kentucky Tavern trademark was first registered. Glenmore proved a successful and durable company, its main brand being Kentucky Tavern. It is usually produced as an 80 proof liquor, although a 100 proof is also available."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Bardstown Kentucky first black mayor\"}",
+      "usage": {
+        "prompt_tokens": 15889,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.387439125000128,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1010,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 6.139429063984669,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.627487427289306,
+            "preview": "Pine Mountain State Resort Park is a Kentucky state park located in Bell County, Kentucky"
+          },
+          {
+            "doc_id": "D09",
+            "score": 2.8186393600927127,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.646656869795455,
+            "preview": "Hayrat is a town and district of Trabzon Province, located in the Black Sea region"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.596614508670897,
+            "preview": "The Dunbar Hospital was the first hospital for the black community in Detroit, Michigan. It"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sazerac headquartered Louisville New Orleans Ernest Morial 1977\"}",
+      "usage": {
+        "prompt_tokens": 16099,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.656026666999878,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1246,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D10",
+            "score": 7.6770449001466075,
+            "preview": "The Sazerac is a local New Orleans variation of a cognac or whiskey cocktail, named"
+          },
+          {
+            "doc_id": "D09",
+            "score": 4.635819072451934,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.465915158916095,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D04",
+            "score": 1.6014051940703817,
+            "preview": "James Hannell (1 December 1813 – 31 December 1876) was an auctioneer, publican, and Australian politician"
+          },
+          {
+            "doc_id": "D20",
+            "score": 1.425581648533681,
+            "preview": "The 2017 Atlantic City mayoral election was held on November 7, 2017 to elect the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D09\"}",
+      "usage": {
+        "prompt_tokens": 16335,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.601296791000095,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1492,
+      "result": {
+        "doc_id": "D09",
+        "text": "Though Brazilians of at least partial African heritage make up a large percentage of the population, few blacks have been elected as politicians. The city of Salvador, Bahia, for instance, is 80% people of color, but voters have not elected a mayor of color. Journalists like to say that US cities with black majorities, such as Detroit and New Orleans, have not elected white mayors since after the civil rights movement, when the Voting Rights Act of 1965 protected the franchise for minorities, and blacks in the South regained the power to vote for the first time since the turn of the 20th century. New Orleans elected its first black mayor in the 1970s. New Orleans elected a white mayor after the widescale disruption and damage of Hurricane Katrina in 2005."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The 1970s\",\"reasoning_note\":\"The collection states that New Orleans elected its first Black mayor in the 1970s.\"}",
+      "usage": {
+        "prompt_tokens": 16519,
+        "completion_tokens": 40,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.862028582999756,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1737,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "The 1970s",
+  "reasoning_note": "The collection states that New Orleans elected its first Black mayor in the 1970s.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 4,
+    "rounds": 5,
+    "input": 40896,
+    "raw_input": 188706,
+    "output": 1849
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "7d3e0343d5f6e710ec2769cdcd57627e9a42b0944e0137f074f02d67ba3fdbd2",
+  "qid": "Q049",
+  "arm": "DR_guess_only",
+  "sha256": "f8d28d17c90188a40a58cbee084d2561ddedf128c40c61ccbe9a7285e16c2159"
+}

@@ -1,0 +1,217 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"expelled French Jews relocated country\"}",
+      "usage": {
+        "prompt_tokens": 209,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.411219625000001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 246,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D03",
+            "score": 4.563896887206462,
+            "preview": "By the Middle Ages, large numbers of Jews lived in the Holy Roman Empire and"
+          },
+          {
+            "doc_id": "D15",
+            "score": 4.099396586620731,
+            "preview": "France's blended Jewish community is typical of the cultural recombination that is going on among"
+          },
+          {
+            "doc_id": "D05",
+            "score": 3.4491494774787634,
+            "preview": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.4363802023621193,
+            "preview": "Historical records show evidence of Jewish communities north of the Alps and Pyrenees as early"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.89351782596594,
+            "preview": "Since the existence of the earliest Jewish diaspora, many Jews have aspired to return to"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"expelled French Jews 1306 relocated destination\"}",
+      "usage": {
+        "prompt_tokens": 431,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3782428749999998,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 484,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D05",
+            "score": 6.217810411165221,
+            "preview": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some"
+          },
+          {
+            "doc_id": "D03",
+            "score": 4.563896887206462,
+            "preview": "By the Middle Ages, large numbers of Jews lived in the Holy Roman Empire and"
+          },
+          {
+            "doc_id": "D15",
+            "score": 4.099396586620731,
+            "preview": "France's blended Jewish community is typical of the cultural recombination that is going on among"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.4363802023621193,
+            "preview": "Historical records show evidence of Jewish communities north of the Alps and Pyrenees as early"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.89351782596594,
+            "preview": "Since the existence of the earliest Jewish diaspora, many Jews have aspired to return to"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D05\"}",
+      "usage": {
+        "prompt_tokens": 656,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.398268999999999,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 725,
+      "result": {
+        "doc_id": "D05",
+        "text": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some were allowed back into France, most were not, and many Jews emigrated eastwards, settling in Poland and Hungary. The Jews were expelled from Spain in 1492, and dispersed to Turkey, France, Italy, and Holland. The rise of banking in Italy during the 13th century continued throughout the 14th century, fuelled partly by the increasing warfare of the period and the needs of the papacy to move money between kingdoms. Many banking firms loaned money to royalty, at great risk, as some were bankrupted when kings defaulted on their loans.[AE]"
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Marie Antoinette mother citizenship country\"}",
+      "usage": {
+        "prompt_tokens": 827,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1879760000000008,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 932,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D01",
+            "score": 7.083376636643271,
+            "preview": "Anne-Antoinette Diderot (born Anne-Antoinette Champion 22 February 1710 – 10 April 1796) was the wife of"
+          },
+          {
+            "doc_id": "D09",
+            "score": 5.313751420044417,
+            "preview": "The Rohingya people have consistently faced human rights abuses by the Burmese regime that has"
+          },
+          {
+            "doc_id": "D20",
+            "score": 4.467398529639983,
+            "preview": "The most famous passage in Burke's Reflections was his description of the events of 5"
+          },
+          {
+            "doc_id": "D19",
+            "score": 4.1460911104225175,
+            "preview": "Pierre Goldman was born near the end of World War II, the illegitimate son of"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.817565863830656,
+            "preview": "Marie-Jeanne Rose Bertin (2 July 1747, Abbeville, Picardy, France – 22 September 1813, Épinay-sur-Seine) was a"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Marie Antoinette mother Maria Theresa Austria citizenship\"}",
+      "usage": {
+        "prompt_tokens": 1087,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2150694589999986,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1179,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 10.182250757725324,
+            "preview": "He was born in Liège, Belgium, to Antoine, comte de Mercy-Argenteau, and entered the"
+          },
+          {
+            "doc_id": "D01",
+            "score": 7.083376636643271,
+            "preview": "Anne-Antoinette Diderot (born Anne-Antoinette Champion 22 February 1710 – 10 April 1796) was the wife of"
+          },
+          {
+            "doc_id": "D08",
+            "score": 6.4556484288673595,
+            "preview": "After having served in the Army, he was appointed in 1756 ambassador in Vienna, to"
+          },
+          {
+            "doc_id": "D20",
+            "score": 4.467398529639983,
+            "preview": "The most famous passage in Burke's Reflections was his description of the events of 5"
+          },
+          {
+            "doc_id": "D09",
+            "score": 4.272477460577486,
+            "preview": "The Rohingya people have consistently faced human rights abuses by the Burmese regime that has"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Belarus\",\"reasoning_note\":\"Many expelled French Jews settled in Poland; the country between Lithuania and Poland is Belarus. Marie Antoinette's mother was Austrian, which doesn't change that.\"}",
+      "usage": {
+        "prompt_tokens": 1337,
+        "completion_tokens": 49,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.486488541,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1424,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Belarus",
+  "reasoning_note": "Many expelled French Jews settled in Poland; the country between Lithuania and Poland is Belarus. Marie Antoinette's mother was Austrian, which doesn't change that.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 5,
+    "rounds": 6,
+    "input": 43010,
+    "raw_input": 295453,
+    "output": 1870
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "dd682f0580d7ddd655856256d57bd9f20743ad33f341e999131bcad6b07bf76e",
+  "qid": "Q011",
+  "arm": "DR_none",
+  "sha256": "5efbe9beb740f351cf04fce83b11af0a056b005f381fd987fbe92038dc1e819b"
+}

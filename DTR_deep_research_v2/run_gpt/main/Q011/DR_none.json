@@ -1,0 +1,192 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"expelled French Jews relocated\"}",
+      "usage": {
+        "prompt_tokens": 15224,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 24.859986332999995,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 246,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D03",
+            "score": 4.563896887206462,
+            "preview": "By the Middle Ages, large numbers of Jews lived in the Holy Roman Empire and"
+          },
+          {
+            "doc_id": "D15",
+            "score": 4.099396586620731,
+            "preview": "France's blended Jewish community is typical of the cultural recombination that is going on among"
+          },
+          {
+            "doc_id": "D05",
+            "score": 3.4491494774787634,
+            "preview": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.4363802023621193,
+            "preview": "Historical records show evidence of Jewish communities north of the Alps and Pyrenees as early"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.89351782596594,
+            "preview": "Since the existence of the earliest Jewish diaspora, many Jews have aspired to return to"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D05\"}",
+      "usage": {
+        "prompt_tokens": 15434,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.101761291999992,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 482,
+      "result": {
+        "doc_id": "D05",
+        "text": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some were allowed back into France, most were not, and many Jews emigrated eastwards, settling in Poland and Hungary. The Jews were expelled from Spain in 1492, and dispersed to Turkey, France, Italy, and Holland. The rise of banking in Italy during the 13th century continued throughout the 14th century, fuelled partly by the increasing warfare of the period and the needs of the papacy to move money between kingdoms. Many banking firms loaned money to royalty, at great risk, as some were bankrupted when kings defaulted on their loans.[AE]"
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Marie Antoinette mother Maria Theresa citizenship\"}",
+      "usage": {
+        "prompt_tokens": 15600,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.593836458,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 689,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D01",
+            "score": 7.083376636643271,
+            "preview": "Anne-Antoinette Diderot (born Anne-Antoinette Champion 22 February 1710 – 10 April 1796) was the wife of"
+          },
+          {
+            "doc_id": "D06",
+            "score": 6.845129927394114,
+            "preview": "He was born in Liège, Belgium, to Antoine, comte de Mercy-Argenteau, and entered the"
+          },
+          {
+            "doc_id": "D08",
+            "score": 6.4556484288673595,
+            "preview": "After having served in the Army, he was appointed in 1756 ambassador in Vienna, to"
+          },
+          {
+            "doc_id": "D20",
+            "score": 4.467398529639983,
+            "preview": "The most famous passage in Burke's Reflections was his description of the events of 5"
+          },
+          {
+            "doc_id": "D09",
+            "score": 4.272477460577486,
+            "preview": "The Rohingya people have consistently faced human rights abuses by the Burmese regime that has"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"between Lithuania Poland Hungary borders\"}",
+      "usage": {
+        "prompt_tokens": 15840,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.17504925,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 931,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D12",
+            "score": 3.630641827571936,
+            "preview": "A 2006 study found Ashkenazi Jews to be a clear, homogeneous genetic subgroup. Strikingly, regardless"
+          },
+          {
+            "doc_id": "D18",
+            "score": 3.239785966129235,
+            "preview": "Kaliningrad (Russian: Калининград, IPA: (kəljɪnjɪnˈɡrat); former German name: Königsberg; Yiddish: קעניגסבערג, Kenigsberg"
+          },
+          {
+            "doc_id": "D14",
+            "score": 3.2114867729471483,
+            "preview": "After the end of World War I, Renault FTs were exported to many countries (Belgium"
+          },
+          {
+            "doc_id": "D05",
+            "score": 3.110064766380452,
+            "preview": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some"
+          },
+          {
+            "doc_id": "D08",
+            "score": 2.7175070201800517,
+            "preview": "After having served in the Army, he was appointed in 1756 ambassador in Vienna, to"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D18\"}",
+      "usage": {
+        "prompt_tokens": 16091,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 9.739014709000003,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1180,
+      "result": {
+        "doc_id": "D18",
+        "text": "Kaliningrad (Russian: Калининград, IPA: (kəljɪnjɪnˈɡrat); former German name: Königsberg; Yiddish: קעניגסבערג, Kenigsberg; Russian: Кёнигсберг, tr. Kyonigsberg; Old Prussian: Twangste, Kunnegsgarbs, Knigsberg) is the administrative center of Kaliningrad Oblast, a Russian exclave between Poland and Lithuania on the Baltic Sea."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Russia\",\"reasoning_note\":\"Many expelled French Jews settled in Poland and Hungary. Russia’s Kaliningrad exclave lies between Poland and Lithuania.\"}",
+      "usage": {
+        "prompt_tokens": 16228,
+        "completion_tokens": 41,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.755789958999998,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1299,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Russia",
+  "reasoning_note": "Many expelled French Jews settled in Poland and Hungary. Russia’s Kaliningrad exclave lies between Poland and Lithuania.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 4,
+    "rounds": 6,
+    "input": 43173,
+    "raw_input": 205583,
+    "output": 1873
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "76fa2dbef8e1a2ae1b340d3c9e54b6cfb3b2d6a4ea28a0c7caeecd3bff6e4c44",
+  "qid": "Q011",
+  "arm": "DR_none",
+  "sha256": "996d47a3cc8c0b3f2de5abfde5cdcc950c58c15d7790307e50d0d40c0aaef441"
+}

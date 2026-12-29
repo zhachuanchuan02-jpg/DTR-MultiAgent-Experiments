@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"11 February 1929\",\"reasoning_note\":\"St. Peter’s Basilica is in Vatican City, which was established by the Lateran Treaty signed on that date.\"}",
+      "usage": {
+        "prompt_tokens": 15395,
+        "completion_tokens": 59,
+        "reasoning_tokens": 12
+      },
+      "seconds": 13.951250832999904,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 441,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "11 February 1929",
+  "reasoning_note": "St. Peter’s Basilica is in Vatican City, which was established by the Lateran Treaty signed on that date.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47559,
+    "raw_input": 284605,
+    "output": 1929
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "e9d0505b10f04b2cc6641c5ba4c7931b2e92ae907831cc4b268d41c1246c4dc5",
+  "qid": "Q033",
+  "arm": "DR_both",
+  "sha256": "9004753f473de7badec6abca239c10271defc9e7027827f96d0e820bda02a8f8"
+}

@@ -1,0 +1,176 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Longest Night film country production\"}",
+      "usage": {
+        "prompt_tokens": 244,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2728542500001367,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 280,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 8.253110006519949,
+            "preview": "The Longest Night in Shanghai () is a 2007 film produced by Japan's Movie Eye Entertainment"
+          },
+          {
+            "doc_id": "D10",
+            "score": 4.832934242664306,
+            "preview": "``There Ai n't Nothin 'Wrong with the Radio ''is a song co-written and recorded by"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.128231705849268,
+            "preview": "Marmande is a railway station in Marmande, Nouvelle-Aquitaine, France. The station is located on the"
+          },
+          {
+            "doc_id": "D05",
+            "score": 1.7373320047749126,
+            "preview": "The Republic of the Congo's sparse population is concentrated in the southwestern portion of the"
+          },
+          {
+            "doc_id": "D17",
+            "score": 1.4924727040318397,
+            "preview": "The North east Gorakhpur Railway Station is located in the city of Gorakhpur in the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D18\"}",
+      "usage": {
+        "prompt_tokens": 483,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3437346670000352,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 521,
+      "result": {
+        "doc_id": "D18",
+        "text": "The Longest Night in Shanghai () is a 2007 film produced by Japan's Movie Eye Entertainment and directed by Chinese director Zhang Yibai. It is a rare collaboration between China and Japan."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"You Wenhui born city\"}",
+      "usage": {
+        "prompt_tokens": 556,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0746025830001145,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 602,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 7.4264929878620345,
+            "preview": "You Wenhui (; born October 20, 1979 in Shanghai) is a female Chinese beach volleyball player"
+          },
+          {
+            "doc_id": "D12",
+            "score": 1.1586937943688638,
+            "preview": "Kranj railway station () is the railway station in Kranj, the third largest municipality and fourth"
+          },
+          {
+            "doc_id": "D04",
+            "score": 1.1283791311440972,
+            "preview": "Kassel-Wilhelmshöhe is a railway station in the city of Kassel, in the German state"
+          },
+          {
+            "doc_id": "D14",
+            "score": 1.0812323707898868,
+            "preview": "The City & Brixton Railway (C&BR) was an authorised underground railway line in London planned"
+          },
+          {
+            "doc_id": "D19",
+            "score": 1.0056021272372264,
+            "preview": "Dinmore railway station is located on the Main line in Queensland, Australia. It serves the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Shanghai railway line\"}",
+      "usage": {
+        "prompt_tokens": 802,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.056638416999931,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 840,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D15",
+            "score": 3.613276668220606,
+            "preview": "The Shanghai–Hangzhou high-speed railway (), also known as the Huhang high-speed railway or Huhang passenger"
+          },
+          {
+            "doc_id": "D16",
+            "score": 2.1674603591216166,
+            "preview": "You Wenhui (; born October 20, 1979 in Shanghai) is a female Chinese beach volleyball player"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.0155355675944002,
+            "preview": "The Longest Night in Shanghai () is a 2007 film produced by Japan's Movie Eye Entertainment"
+          },
+          {
+            "doc_id": "D03",
+            "score": 1.8533302477373483,
+            "preview": "The Beijing -- Shanghai High - Speed Railway (or Jinghu High - Speed Railway from its Chinese name"
+          },
+          {
+            "doc_id": "D13",
+            "score": 1.0392339794111596,
+            "preview": "Luino railway station is a border railway station in Italy. It divides the Swiss network"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Shanghai–Hangzhou high-speed railway\",\"reasoning_note\":\"The film was produced by Japan's Movie Eye Entertainment, so the country is Japan. You Wenhui was born in Shanghai, and the local collection lists the Shanghai–Hangzhou high-speed railway as a line serving that city. The question's phrasing is somewhat ambiguous, but this is the clearest match in the available documents.\"}",
+      "usage": {
+        "prompt_tokens": 1045,
+        "completion_tokens": 91,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.5340585409999221,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1083,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Shanghai–Hangzhou high-speed railway",
+  "reasoning_note": "The film was produced by Japan's Movie Eye Entertainment, so the country is Japan. You Wenhui was born in Shanghai, and the local collection lists the Shanghai–Hangzhou high-speed railway as a line serving that city. The question's phrasing is somewhat ambiguous, but this is the clearest match in the available documents.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 1,
+    "read": 3,
+    "rounds": 3,
+    "input": 44674,
+    "raw_input": 296870,
+    "output": 1851
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "69238c2b0c981bf92bdc5d5ecd31cedae0eafbf02c153fb384cd180f3f627852",
+  "qid": "Q044",
+  "arm": "senior",
+  "sha256": "6813a22c11dfe69c34425dcd38eb7a983f6d174e1c012129ba6b64774098aa2f"
+}

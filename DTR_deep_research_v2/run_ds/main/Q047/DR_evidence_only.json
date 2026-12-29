@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Prime Minister\",\"reasoning_note\":\"Senators in Pakistan serve six-year terms, and the head of government there is the Prime Minister.\"}",
+      "usage": {
+        "prompt_tokens": 469,
+        "completion_tokens": 37,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1986608749998595,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 573,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Prime Minister",
+  "reasoning_note": "Senators in Pakistan serve six-year terms, and the head of government there is the Prime Minister.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47427,
+    "raw_input": 299531,
+    "output": 1963
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "5b3336ab8cae3f1c05a6e9f37440adc06136f472f1b20cd4ff1e4344654cfff7",
+  "qid": "Q047",
+  "arm": "DR_evidence_only",
+  "sha256": "04153af55d27691720df055a7280e078b2db2a70036251b9852b016107f3b084"
+}

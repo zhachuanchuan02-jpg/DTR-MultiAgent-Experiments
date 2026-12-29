@@ -1,0 +1,119 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ignacio Esparza birthplace\"}",
+      "usage": {
+        "prompt_tokens": 15679,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.144130207999979,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 824,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D02",
+            "score": 7.247225024382509,
+            "preview": "Ignacio Esparza Lozano (born June 4, 1977 in Guadalajara, Jalisco, Mexico) is a Mexican professional"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Explorers flying the flag of Spain reached the New World beginning in 1492 with the"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.0,
+            "preview": "Vicente Yáñez Pinzón (; Palos de la Frontera, Spain, c. 1462 – after 1514) was"
+          },
+          {
+            "doc_id": "D04",
+            "score": 0.0,
+            "preview": "John Cabot (Italian: Giovanni Caboto; c. 1450 -- c. 1500) was a Venetian navigator and explorer"
+          },
+          {
+            "doc_id": "D05",
+            "score": 0.0,
+            "preview": "Notable Greek seafarers include people such as Pytheas of Marseilles, Scylax of Caryanda who sailed"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"navigator father explored east coast Mexico\"}",
+      "usage": {
+        "prompt_tokens": 15910,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.772968417000016,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1046,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 5.428427593319745,
+            "preview": "The first known landing in Australia by Europeans was by Dutch navigator Willem Janszoon in"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.6236125121912544,
+            "preview": "Ignacio Esparza Lozano (born June 4, 1977 in Guadalajara, Jalisco, Mexico) is a Mexican professional"
+          },
+          {
+            "doc_id": "D08",
+            "score": 2.9447680949723596,
+            "preview": "Pennell Coast is that portion of the coast of Antarctica between Cape Williams and Cape"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.2761463984801504,
+            "preview": "His fleet of 13 ships sailed far into the western Atlantic Ocean, perhaps intentionally, where"
+          },
+          {
+            "doc_id": "D01",
+            "score": 2.1532118649091263,
+            "preview": "Explorers flying the flag of Spain reached the New World beginning in 1492 with the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Sebastian Cabot\",\"reasoning_note\":\"Ignacio Esparza was born in Mexico, North America. Sebastian Cabot’s father, John Cabot, explored North America’s eastern coast in 1497.\"}",
+      "usage": {
+        "prompt_tokens": 16136,
+        "completion_tokens": 55,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.748435208999922,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1289,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Sebastian Cabot",
+  "reasoning_note": "Ignacio Esparza was born in Mexico, North America. Sebastian Cabot’s father, John Cabot, explored North America’s eastern coast in 1497.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 6,
+    "rounds": 9,
+    "input": 44841,
+    "raw_input": 252275,
+    "output": 1909
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "8307b77f97b8b3d097b8e293d8dca2283503ac7c41f1cc3c679417bbf82acf4c",
+  "qid": "Q002",
+  "arm": "DR_both",
+  "sha256": "35cc34c8dd5eae317022c8bf1fbf21aee310e9dd59fffe1b2dafcfa9762859fa"
+}

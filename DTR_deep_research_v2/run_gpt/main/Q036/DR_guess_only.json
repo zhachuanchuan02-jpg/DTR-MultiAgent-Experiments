@@ -1,0 +1,94 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Here Come the Girls Ernie K-Doe born New Orleans\"}",
+      "usage": {
+        "prompt_tokens": 15275,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.138703208000152,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 306,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 16.716046326375366,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D12",
+            "score": 14.47761948351436,
+            "preview": "\"Here Come the Girls\" is a song written by Allen Toussaint and originally recorded by"
+          },
+          {
+            "doc_id": "D10",
+            "score": 2.8496180966317577,
+            "preview": "The fleur - de-lis is used by a number of sports teams, especially when it echoes"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.2954250479258302,
+            "preview": "The show's theme was called ``There's a New Girl in Town '', with music by David"
+          },
+          {
+            "doc_id": "D13",
+            "score": 2.0840865534422286,
+            "preview": "The Bellas are left in disgrace after the incident with no hopes of winning the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D10\"}",
+      "usage": {
+        "prompt_tokens": 15497,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 25.738350416000003,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 537,
+      "result": {
+        "doc_id": "D10",
+        "text": "The fleur - de-lis is used by a number of sports teams, especially when it echoes a local flag. This is true with the former Quebec Nordiques National Hockey League team and the former Montreal Expos Major League Baseball team, the Serie A team Fiorentina, the Bundesliga side SV Darmstadt 98 (also known as Die Lilien -- The Lilies), the Major League Soccer team the Montreal Impact, the sports teams of New Orleans, Louisiana in the NFL, NBA and the Pacific Coast League, the Rugby League team Wakefield Trinity Wildcats and the NPSL team Detroit City FC. Marc - André Fleury, a Canadian ice hockey goaltender, has a fleur - de-lis logo on his mask. The UFC Welterweight Champion from 2006 to 2013, Georges St - Pierre, has a tattoo of the fleur - de-lis on his right calf. The IT University of Copenhagen's soccer team ITU F.C. has it in their logo. France used the symbol in the official emblem on the 2019 FIFA Women's World Cup"
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fleur-de-lis\",\"reasoning_note\":\"The New Orleans Saints use the fleur-de-lis as their symbol.\"}",
+      "usage": {
+        "prompt_tokens": 15739,
+        "completion_tokens": 36,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.346107000000075,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 830,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Fleur-de-lis",
+  "reasoning_note": "The New Orleans Saints use the fleur-de-lis as their symbol.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 5,
+    "rounds": 9,
+    "input": 46327,
+    "raw_input": 253489,
+    "output": 1924
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "9cf3ac6cafae61616b4920329171a5efefbd90e76146f582351da72d6ae5a23b",
+  "qid": "Q036",
+  "arm": "DR_guess_only",
+  "sha256": "79fad9533e8a3283c7fe798e5b46d11d921cb29c39f92f524227fe89b4a08621"
+}

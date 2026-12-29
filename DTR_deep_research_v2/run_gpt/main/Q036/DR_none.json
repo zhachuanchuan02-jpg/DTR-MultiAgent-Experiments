@@ -1,0 +1,208 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Here Come the Girls performer born\"}",
+      "usage": {
+        "prompt_tokens": 15218,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.283204707999857,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 230,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D12",
+            "score": 4.934097442460816,
+            "preview": "\"Here Come the Girls\" is a song written by Allen Toussaint and originally recorded by"
+          },
+          {
+            "doc_id": "D08",
+            "score": 3.317672071516325,
+            "preview": "Giovanni Cifolelli was an Italian mandolin virtuoso and dramatic composer whose date and place of"
+          },
+          {
+            "doc_id": "D13",
+            "score": 2.0840865534422286,
+            "preview": "The Bellas are left in disgrace after the incident with no hopes of winning the"
+          },
+          {
+            "doc_id": "D14",
+            "score": 1.7742938613246841,
+            "preview": "The Reed Dance today is not an ancient ceremony but a development of the old"
+          },
+          {
+            "doc_id": "D07",
+            "score": 1.3598385391417502,
+            "preview": "La Rosière de Pessac (The Virgin of Pessac) is the title of two hour-long"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D12\"}",
+      "usage": {
+        "prompt_tokens": 15437,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.122142332999829,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 458,
+      "result": {
+        "doc_id": "D12",
+        "text": "\"Here Come the Girls\" is a song written by Allen Toussaint and originally recorded by Ernie K-Doe and released in 1970. It failed to chart at that time."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ernie K-Doe born\"}",
+      "usage": {
+        "prompt_tokens": 15507,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.608484125000132,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 528,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 9.826882460226402,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D12",
+            "score": 9.543522041053542,
+            "preview": "\"Here Come the Girls\" is a song written by Allen Toussaint and originally recorded by"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Auguste Levêque (1866 in Nivelles, Walloon Brabant – 1921 in Saint-Josse-ten-Noode) is a Belgian painter"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "Foot binding was the custom of applying tight binding to the feet of young girls"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.0,
+            "preview": "The Garden of Death () (1896) is a painting by Finnish symbolist painter Hugo Simberg. Like"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D16\"}",
+      "usage": {
+        "prompt_tokens": 15723,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.469335083000033,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 746,
+      "result": {
+        "doc_id": "D16",
+        "text": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans, Louisiana dedicated to the memory of rhythm and blues singer, Ernie K-Doe. It is at the downtown river corner of Claiborne Avenue and Columbus Street in the 7th Ward of New Orleans. The exterior of the building is decorated with colorful murals depicting K-Doe and other prominent figures in New Orleans music, especially people who collaborated with K-Doe."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Orleans Saints symbol\"}",
+      "usage": {
+        "prompt_tokens": 15838,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.243991040999845,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 898,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 6.889163866148962,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.9694369608829145,
+            "preview": "The fleur - de-lis is used by a number of sports teams, especially when it echoes"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.668833571946897,
+            "preview": "Orthodox Christianity includes a large number of traditions regarding the Ever Virgin Mary, the Theotokos"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.2954250479258302,
+            "preview": "The show's theme was called ``There's a New Girl in Town '', with music by David"
+          },
+          {
+            "doc_id": "D04",
+            "score": 2.181320654822762,
+            "preview": "Horton Park is a small arboretum in Saint Paul, Minnesota, United States. Known primarily for"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D10\"}",
+      "usage": {
+        "prompt_tokens": 16056,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.04185454200001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1131,
+      "result": {
+        "doc_id": "D10",
+        "text": "The fleur - de-lis is used by a number of sports teams, especially when it echoes a local flag. This is true with the former Quebec Nordiques National Hockey League team and the former Montreal Expos Major League Baseball team, the Serie A team Fiorentina, the Bundesliga side SV Darmstadt 98 (also known as Die Lilien -- The Lilies), the Major League Soccer team the Montreal Impact, the sports teams of New Orleans, Louisiana in the NFL, NBA and the Pacific Coast League, the Rugby League team Wakefield Trinity Wildcats and the NPSL team Detroit City FC. Marc - André Fleury, a Canadian ice hockey goaltender, has a fleur - de-lis logo on his mask. The UFC Welterweight Champion from 2006 to 2013, Georges St - Pierre, has a tattoo of the fleur - de-lis on his right calf. The IT University of Copenhagen's soccer team ITU F.C. has it in their logo. France used the symbol in the official emblem on the 2019 FIFA Women's World Cup"
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fleur-de-lis\",\"reasoning_note\":\"Ernie K-Doe recorded the song, and New Orleans’ NFL team uses the fleur-de-lis.\"}",
+      "usage": {
+        "prompt_tokens": 16300,
+        "completion_tokens": 44,
+        "reasoning_tokens": 0
+      },
+      "seconds": 24.26007079199985,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1424,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Fleur-de-lis",
+  "reasoning_note": "Ernie K-Doe recorded the song, and New Orleans’ NFL team uses the fleur-de-lis.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 3,
+    "rounds": 5,
+    "input": 42585,
+    "raw_input": 189921,
+    "output": 1856
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "d3f911891e92e1c2a76e514475cc017ad649db6fc830a1537a48f6351191ec74",
+  "qid": "Q036",
+  "arm": "DR_none",
+  "sha256": "4226ed27a6f30812c9f96fe5346dbe2c21e241b326fcece7dda96c219bc1eb7e"
+}

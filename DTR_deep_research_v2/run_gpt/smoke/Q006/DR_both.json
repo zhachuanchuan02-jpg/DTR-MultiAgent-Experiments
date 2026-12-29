@@ -1,0 +1,135 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Columbia South Carolina shares a border capital\"}",
+      "usage": {
+        "prompt_tokens": 15498,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.789621584000088,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 627,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 6.298786374302667,
+            "preview": "Forest Acres is a city in Richland County, South Carolina, United States. The population was"
+          },
+          {
+            "doc_id": "D12",
+            "score": 5.983399400677767,
+            "preview": "WWNQ is a radio station licensed to Forest Acres, South Carolina, serving the Columbia, South"
+          },
+          {
+            "doc_id": "D11",
+            "score": 4.293309651318538,
+            "preview": "Although the city lost the status of state capital to Columbia in 1786, Charleston became"
+          },
+          {
+            "doc_id": "D06",
+            "score": 3.8028869055610013,
+            "preview": "The United States shares land borders with Canada (to the north) and Mexico (to the"
+          },
+          {
+            "doc_id": "D13",
+            "score": 3.7648648526789175,
+            "preview": "Virginia is located in Lempira Honduras and shares a border with El Salvador. Many Virginians"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D18\"}",
+      "usage": {
+        "prompt_tokens": 15715,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.723743708000256,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 870,
+      "result": {
+        "doc_id": "D18",
+        "text": "Forest Acres is a city in Richland County, South Carolina, United States. The population was 10,361 at the 2010 census. It is part of the Columbia, South Carolina, Metropolitan Statistical Area."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"shares a border\\\" \\\"Columbia\\\"\"}",
+      "usage": {
+        "prompt_tokens": 15784,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.383997041999919,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 951,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D13",
+            "score": 3.7648648526789175,
+            "preview": "Virginia is located in Lempira Honduras and shares a border with El Salvador. Many Virginians"
+          },
+          {
+            "doc_id": "D06",
+            "score": 2.671986465125301,
+            "preview": "The United States shares land borders with Canada (to the north) and Mexico (to the"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.4892071263194473,
+            "preview": "Forest Acres is a city in Richland County, South Carolina, United States. The population was"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.3320216210615974,
+            "preview": "WWNQ is a radio station licensed to Forest Acres, South Carolina, serving the Columbia, South"
+          },
+          {
+            "doc_id": "D17",
+            "score": 1.781244515946727,
+            "preview": "Namangan (also in ) is a city in eastern Uzbekistan. It is the administrative, economic, and"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Richland County\",\"reasoning_note\":\"Thomas Tucker represented South Carolina, whose capital became Columbia. Forest Acres is in Richland County within Columbia’s metropolitan area, although the shared border is not explicitly confirmed.\"}",
+      "usage": {
+        "prompt_tokens": 16010,
+        "completion_tokens": 53,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.613833875000182,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1193,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Richland County",
+  "reasoning_note": "Thomas Tucker represented South Carolina, whose capital became Columbia. Forest Acres is in Richland County within Columbia’s metropolitan area, although the shared border is not explicitly confirmed.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 5,
+    "rounds": 8,
+    "input": 44359,
+    "raw_input": 236993,
+    "output": 1890
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "c74e5dde73d8c07b2d88c7695951e73255317a5ff43b9d912ede551b4d753de2",
+  "qid": "Q006",
+  "arm": "DR_both",
+  "sha256": "69e8a7bf7cd2cbb6f00bc865f7fb9d72a4ef9430f2e72cc89c333db4ddba94ea"
+}

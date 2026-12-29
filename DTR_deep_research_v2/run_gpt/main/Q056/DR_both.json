@@ -1,0 +1,135 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Paul Kane died Toronto\"}",
+      "usage": {
+        "prompt_tokens": 15613,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.305767541000023,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 728,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 6.650423014949322,
+            "preview": "A largely self-educated artist, Paul Kane grew up in Toronto (then known as York) and"
+          },
+          {
+            "doc_id": "D19",
+            "score": 3.7117546300610273,
+            "preview": "Scene in the Northwest: Portrait of John Henry Lefroy, also known as The Surveyor, is"
+          },
+          {
+            "doc_id": "D08",
+            "score": 1.9169519539552793,
+            "preview": "Casa Loma (Spanish for ``Hill House '') is a Gothic Revival style mansion and garden in"
+          },
+          {
+            "doc_id": "D01",
+            "score": 1.752850697143649,
+            "preview": "Born in 1888 in Kraków, Poland, Jean Lambert-Rucki was the youngest of a large"
+          },
+          {
+            "doc_id": "D06",
+            "score": 1.539507587071395,
+            "preview": "Sir William St. John, 1621 -- 1623 William Greenhill, 1660 Henry Nurse, 1685 John Bloome, 1691"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D18\"}",
+      "usage": {
+        "prompt_tokens": 15842,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.618349584000043,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 957,
+      "result": {
+        "doc_id": "D18",
+        "text": "A largely self-educated artist, Paul Kane grew up in Toronto (then known as York) and trained himself by copying European masters on a \"Grand Tour\" study trip through Europe. He undertook two voyages through the Canadian northwest in 1845 and from 1846 to 1848. The first trip took him from Toronto to Sault Ste. Marie and back. Having secured the support of the Hudson's Bay Company, he set out on a second, much longer voyage from Toronto across the Rocky Mountains to Fort Vancouver and Fort Victoria."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Paul Kane death 1871 died Toronto Ontario\"}",
+      "usage": {
+        "prompt_tokens": 15985,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.197623042000032,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1128,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 6.650423014949322,
+            "preview": "A largely self-educated artist, Paul Kane grew up in Toronto (then known as York) and"
+          },
+          {
+            "doc_id": "D19",
+            "score": 5.5676319450915415,
+            "preview": "Scene in the Northwest: Portrait of John Henry Lefroy, also known as The Surveyor, is"
+          },
+          {
+            "doc_id": "D08",
+            "score": 3.8339039079105586,
+            "preview": "Casa Loma (Spanish for ``Hill House '') is a Gothic Revival style mansion and garden in"
+          },
+          {
+            "doc_id": "D05",
+            "score": 3.662810341977042,
+            "preview": "Thomas Prichard Rossiter (1818 – 1871) was a 19th-century American artist known for his portraits and"
+          },
+          {
+            "doc_id": "D03",
+            "score": 2.921961744828341,
+            "preview": "The Punisher is a 2004 American action film based on the Marvel Comics character of"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Casa Loma\",\"reasoning_note\":\"Paul Kane painted the portrait. His biography connects him to Toronto, where Casa Loma is located, although it does not explicitly confirm his place of death.\"}",
+      "usage": {
+        "prompt_tokens": 16211,
+        "completion_tokens": 51,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.448426124999969,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1366,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Casa Loma",
+  "reasoning_note": "Paul Kane painted the portrait. His biography connects him to Toronto, where Casa Loma is located, although it does not explicitly confirm his place of death.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 5,
+    "rounds": 8,
+    "input": 43821,
+    "raw_input": 236349,
+    "output": 1896
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "62df7b58a000c0dbb9ebeb542b4819667376cf43871b813cb1efaea4983146b9",
+  "qid": "Q056",
+  "arm": "DR_both",
+  "sha256": "7109b48536d906aaea74205e0d676e6e77ae61d9edb795fbbd91115d4d96737d"
+}

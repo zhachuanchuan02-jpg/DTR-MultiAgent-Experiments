@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"4\",\"reasoning_note\":\"New Zealand first participated in the 1952 Winter Olympics, and its flag features four stars.\"}",
+      "usage": {
+        "prompt_tokens": 15389,
+        "completion_tokens": 37,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.284513958000161,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 431,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "4",
+  "reasoning_note": "New Zealand first participated in the 1952 Winter Olympics, and its flag features four stars.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47569,
+    "raw_input": 284611,
+    "output": 1963
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "a690e0c9e9bcba59289ff0cd1dedd27f9ff7a4b1a744f753cb39e50abff3de8b",
+  "qid": "Q028",
+  "arm": "DR_evidence_only",
+  "sha256": "10f59c31857a379853013a7c5af44bccc2e373244358932115c263ad493dde11"
+}

@@ -1,0 +1,217 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Owensboro Kentucky first black mayor elected\"}",
+      "usage": {
+        "prompt_tokens": 370,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.8049617920000856,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 448,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 7.19356688096897,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.627487427289306,
+            "preview": "Pine Mountain State Resort Park is a Kentucky state park located in Bell County, Kentucky"
+          },
+          {
+            "doc_id": "D09",
+            "score": 3.807671038820742,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.646656869795455,
+            "preview": "Hayrat is a town and district of Trabzon Province, located in the Black Sea region"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.596614508670897,
+            "preview": "The Dunbar Hospital was the first hospital for the black community in Detroit, Michigan. It"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Owensboro first black mayor elected\"}",
+      "usage": {
+        "prompt_tokens": 595,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.046414458000072,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 686,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 3.807671038820742,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.4105793030653753,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.646656869795455,
+            "preview": "Hayrat is a town and district of Trabzon Province, located in the Black Sea region"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.596614508670897,
+            "preview": "The Dunbar Hospital was the first hospital for the black community in Detroit, Michigan. It"
+          },
+          {
+            "doc_id": "D04",
+            "score": 2.2926779287664636,
+            "preview": "James Hannell (1 December 1813 – 31 December 1876) was an auctioneer, publican, and Australian politician"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Owensboro Kentucky mayor history first African American mayor\"}",
+      "usage": {
+        "prompt_tokens": 833,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0443260829999872,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 926,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D08",
+            "score": 7.251410909641028,
+            "preview": "E. Denise Simmons is the former mayor of Cambridge, Massachusetts, having served her first mayoral"
+          },
+          {
+            "doc_id": "D16",
+            "score": 7.19356688096897,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.627487427289306,
+            "preview": "Pine Mountain State Resort Park is a Kentucky state park located in Bell County, Kentucky"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.615519941683016,
+            "preview": "Raeanne Presley is an American politician of the Republican Party, having served four terms as"
+          },
+          {
+            "doc_id": "D14",
+            "score": 3.5412682413826597,
+            "preview": "Néria Lúcio Buzatto (born January 13, 1980, in Monte Santo de Minas) is"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D16\"}",
+      "usage": {
+        "prompt_tokens": 1073,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0515855419998843,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1169,
+      "result": {
+        "doc_id": "D16",
+        "text": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at the Barton Distillery located in Bardstown, Kentucky, who acquired the brand from United Distillers in 1995. The brand was originally produced and owned by the R. Monarch Distillery (RD #24, 2nd Dist.) of Owensboro, Kentucky, which entered bankruptcy in 1898 and was purchased by James Thompson in 1901 who renamed the company Glenmore Distillery Company with locations in Owensboro and Louisville, Kentucky. In 1903 The Kentucky Tavern trademark was first registered. Glenmore proved a successful and durable company, its main brand being Kentucky Tavern. It is usually produced as an 80 proof liquor, although a 100 proof is also available."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Owensboro Kentucky elected first black mayor year\"}",
+      "usage": {
+        "prompt_tokens": 1266,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0899240829999144,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1405,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 7.19356688096897,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.627487427289306,
+            "preview": "Pine Mountain State Resort Park is a Kentucky state park located in Bell County, Kentucky"
+          },
+          {
+            "doc_id": "D14",
+            "score": 4.25396648891582,
+            "preview": "Néria Lúcio Buzatto (born January 13, 1980, in Monte Santo de Minas) is"
+          },
+          {
+            "doc_id": "D09",
+            "score": 3.807671038820742,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.646656869795455,
+            "preview": "Hayrat is a town and district of Trabzon Province, located in the Black Sea region"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2005\",\"reasoning_note\":\"Kentucky Tavern's original producer was in Owensboro, Kentucky; Owensboro elected its first Black mayor in 2005.\"}",
+      "usage": {
+        "prompt_tokens": 1500,
+        "completion_tokens": 43,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2741182500001287,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1638,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "2005",
+  "reasoning_note": "Kentucky Tavern's original producer was in Owensboro, Kentucky; Owensboro elected its first Black mayor in 2005.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 5,
+    "rounds": 6,
+    "input": 41728,
+    "raw_input": 294363,
+    "output": 1873
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "b9dd46f594bbf5eb98c8095b01a4a5ef033a11727f424ade0a62136f98c42d7a",
+  "qid": "Q049",
+  "arm": "DR_evidence_only",
+  "sha256": "da9d86737159301ad57ce9df74fbfe8a8d0b86453dd4e0b05d75b872fa4ab59b"
+}

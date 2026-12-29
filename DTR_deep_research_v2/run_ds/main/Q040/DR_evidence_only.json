@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"In the 15th century\",\"reasoning_note\":\"The Palau de la Generalitat in Barcelona was built in the 15th century for the kings of Aragon.\"}",
+      "usage": {
+        "prompt_tokens": 452,
+        "completion_tokens": 45,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.19465091699999,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 520,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "In the 15th century",
+  "reasoning_note": "The Palau de la Generalitat in Barcelona was built in the 15th century for the kings of Aragon.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47480,
+    "raw_input": 299548,
+    "output": 1955
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "30485bad204793d48a0e33ab58509ddb0b17ddc661f633d671265ddf59666987",
+  "qid": "Q040",
+  "arm": "DR_evidence_only",
+  "sha256": "46919efbe5b2b0f6b9cee0aeda22a9c6aa309bc80c56d33df6f95e4dfb92b5e1"
+}

@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Casa Loma\",\"reasoning_note\":\"The painting is by Paul Kane, who is associated with Toronto; Casa Loma is the castle-like landmark in Toronto.\"}",
+      "usage": {
+        "prompt_tokens": 1682,
+        "completion_tokens": 43,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4177003749998676,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1744,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Casa Loma",
+  "reasoning_note": "The painting is by Paul Kane, who is associated with Toronto; Casa Loma is the castle-like landmark in Toronto.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46256,
+    "raw_input": 298318,
+    "output": 1957
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "b363c17330cd19ef563b478fa36c4873fbe10bc24fd3ad3bb8b5537ebf7bd9ef",
+  "qid": "Q056",
+  "arm": "DR_keep",
+  "sha256": "9a2a9920c170114df65ceb7d9faca03cd8e79151a769afcd331453a88a27015a"
+}

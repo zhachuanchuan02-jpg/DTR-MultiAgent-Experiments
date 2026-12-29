@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Markus Zusak Australian writer\"}",
+      "usage": {
+        "prompt_tokens": 15492,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.1340912080002,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 561,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 6.156641511809317,
+            "preview": "The Messenger is a 2002 Novel by Markus Zusak, and winner of the 2003 Children's"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.6318271683467516,
+            "preview": "The Book Thief is a 2013 World War II war drama film directed by Brian"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Democratic Governor Pat Quinn signed legislation on March 9, 2011 to abolish the death penalty"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.0,
+            "preview": "North Korea (Democratic People's Republic of Korea) first participated at the Olympic Games in 1964"
+          },
+          {
+            "doc_id": "D04",
+            "score": 0.0,
+            "preview": "Somalia sent a delegation to compete at the 2008 Summer Olympics in Beijing, China. The"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1989\",\"reasoning_note\":\"New Zealand abolished the death penalty for murder in 1961 and for all crimes in 1989.\"}",
+      "usage": {
+        "prompt_tokens": 15702,
+        "completion_tokens": 40,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.59966370799998,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 780,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1989",
+  "reasoning_note": "New Zealand abolished the death penalty for murder in 1961 and for all crimes in 1989.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46659,
+    "raw_input": 268806,
+    "output": 1942
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "356ed2556ac683ab94acef8a56706efd286e8f2b3db174dbdc4650194063ed06",
+  "qid": "Q029",
+  "arm": "DR_evidence_only",
+  "sha256": "9c0cca853f9d5719ee3a629d08e4ecc9709d64aecae936e4f43ad4b0512afc88"
+}

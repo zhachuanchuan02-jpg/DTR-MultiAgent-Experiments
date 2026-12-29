@@ -1,0 +1,151 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Williamsburg Main Street station\"}",
+      "usage": {
+        "prompt_tokens": 15267,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.978970624999988,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 288,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 5.827531678228565,
+            "preview": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular"
+          },
+          {
+            "doc_id": "D16",
+            "score": 5.1005089087098066,
+            "preview": "Metropolitan Avenue/Lorimer Street is an underground New York City Subway station complex shared by"
+          },
+          {
+            "doc_id": "D04",
+            "score": 4.330052930421508,
+            "preview": "The Dallas Municipal Building is a Dallas Landmark located along S. Harwood Street between Main"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.441879268033684,
+            "preview": "The interchange consists of a National Rail station, a London Underground station and two bus"
+          },
+          {
+            "doc_id": "D19",
+            "score": 2.358405407015141,
+            "preview": "Booval railway station is located on the Main line in Queensland, Australia. It serves the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D07\"}",
+      "usage": {
+        "prompt_tokens": 15472,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.488902541000016,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 532,
+      "result": {
+        "doc_id": "D07",
+        "text": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular service from north of Richmond including Washington, D.C., Philadelphia, and New York. The suburban Staples Mill Road Station is located on a major north-south freight line and receives all service to and from all points south including, Raleigh, Durham, Savannah, Newport News, Williamsburg and Florida. Richmond's only railway station located within the city limits, the historic Main Street Station, was renovated in 2004. As of 2010, the station only receives trains headed to and from Newport News and Williamsburg due to track layout. As a result, the Staples Mill Road station receives more trains and serves more passengers overall."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Virginia Atlantic Ocean began opening million years ago\"}",
+      "usage": {
+        "prompt_tokens": 15640,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.09955754100008,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 769,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D20",
+            "score": 16.705179730291725,
+            "preview": "Rocks from the North Atlantic Igneous Province have been found in Greenland, the Irminger Basin"
+          },
+          {
+            "doc_id": "D15",
+            "score": 7.106223590091565,
+            "preview": "Virginia has a total area of , including of water, making it the 35th-largest state by"
+          },
+          {
+            "doc_id": "D17",
+            "score": 5.488581504582302,
+            "preview": "Newport News is included in the Hampton Roads metropolitan area. It is at the southeastern"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.780920593765992,
+            "preview": "San Juan is located along the north - eastern coast of Puerto Rico. It lies south"
+          },
+          {
+            "doc_id": "D01",
+            "score": 1.51561187536265,
+            "preview": "Tanum Tunnel () is double-track railway tunnel on the Asker Line, between Jong in Bærum"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D20\"}",
+      "usage": {
+        "prompt_tokens": 15861,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 23.263006790999952,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1010,
+      "result": {
+        "doc_id": "D20",
+        "text": "Rocks from the North Atlantic Igneous Province have been found in Greenland, the Irminger Basin, Faroe Islands, Vøring Plateau (off Norway), Faroe - Shetland Basin, Hebrides, Outer Moray Firth and Denmark. The supercontinent known as Pangea existed during the late Paleozoic and early Mesozoic eras and began to rift around 200 million years ago. Pangea had three major phases of breakup. The first major phase began in the Early - Middle Jurassic, taking place between North America and Africa. The second major phase of breakup began in the Early Cretaceous. The South Atlantic Ocean opened around 140 million years ago as Africa separated from South America, and about the same time, India separated from Antarctica and Australia, forming the central Indian Ocean. The final major phase of breakup occurred in the early Cenozoic, as Laurentia separated from Eurasia. As the two plates broke free from each other, the Atlantic Ocean continued to expand."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"About 200 million years ago.\",\"reasoning_note\":\"The stations are in Virginia, which borders the Atlantic Ocean. Pangea began splitting around 200 million years ago, initiating the opening of the Atlantic between North America and Africa.\"}",
+      "usage": {
+        "prompt_tokens": 16095,
+        "completion_tokens": 59,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.676053292000006,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1309,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "About 200 million years ago.",
+  "reasoning_note": "The stations are in Virginia, which borders the Atlantic Ocean. Pangea began splitting around 200 million years ago, initiating the opening of the Atlantic between North America and Africa.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 2,
+    "rounds": 3,
+    "input": 44092,
+    "raw_input": 221665,
+    "output": 1872
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "6bd825f312637d15cf79eb4cd55aa09a3a455050ab8eb110195b58f25e58c87e",
+  "qid": "Q024",
+  "arm": "senior",
+  "sha256": "aeb3c4d77e4146bc6a226d32658be71be29c422f3715eea7472452f1a3e65cc2"
+}

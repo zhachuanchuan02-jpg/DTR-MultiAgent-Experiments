@@ -1,0 +1,94 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mao Zedong imperialist power Korean conflict intervene Politburo\"}",
+      "usage": {
+        "prompt_tokens": 15282,
+        "completion_tokens": 26,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.23236520799992,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 313,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 8.886218731342396,
+            "preview": "On 27 June 1950, two days after the KPA invaded and three months before the"
+          },
+          {
+            "doc_id": "D17",
+            "score": 7.6656296414709395,
+            "preview": "In April 1950, Stalin gave Kim permission to invade the South under the condition that"
+          },
+          {
+            "doc_id": "D19",
+            "score": 7.177967330254841,
+            "preview": "Trotsky, and others, believed that the revolution could only succeed in Russia as part of"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.8436719502908003,
+            "preview": "Cultural imperialism is when a country's influence is felt in social and cultural circles, i"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.7643623218222046,
+            "preview": "Korea was ruled by Imperial Japan from 1910 until the closing days of World War"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D07\"}",
+      "usage": {
+        "prompt_tokens": 15509,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.92938991699998,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 552,
+      "result": {
+        "doc_id": "D07",
+        "text": "On 27 June 1950, two days after the KPA invaded and three months before the Chinese entered the war, President Truman dispatched the United States Seventh Fleet to the Taiwan Strait, to prevent hostilities between the Nationalist Republic of China (Taiwan) and the People's Republic of China (PRC). On 4 August 1950, with the PRC invasion of Taiwan aborted, Mao Zedong reported to the Politburo that he would intervene in Korea when the People's Liberation Army's (PLA) Taiwan invasion force was reorganized into the PLA North East Frontier Force. China justified its entry into the war as a response to \"American aggression in the guise of the UN\"."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"At the Politburo\",\"reasoning_note\":\"Mao Zedong informed the Politburo on 4 August 1950 that he would intervene in Korea.\"}",
+      "usage": {
+        "prompt_tokens": 15679,
+        "completion_tokens": 46,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.172764166999968,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 764,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "At the Politburo",
+  "reasoning_note": "Mao Zedong informed the Politburo on 4 August 1950 that he would intervene in Korea.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 5,
+    "rounds": 9,
+    "input": 46371,
+    "raw_input": 253530,
+    "output": 1912
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "52694f689fe821a55ec92768f5960735c3694042d7bce80f972471d24f105f62",
+  "qid": "Q038",
+  "arm": "DR_guess_only",
+  "sha256": "dbdd3eb923918596d664f3338ff03355c969a0e3b31491ba2fa21a5d6afb4e4a"
+}

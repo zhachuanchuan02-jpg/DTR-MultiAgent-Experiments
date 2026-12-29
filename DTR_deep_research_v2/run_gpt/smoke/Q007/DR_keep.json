@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The first Sunday in April.\",\"reasoning_note\":\"New Zealand, near Australia, ends daylight saving time on the first Sunday in April.\"}",
+      "usage": {
+        "prompt_tokens": 15871,
+        "completion_tokens": 39,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.660570875000303,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 964,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "The first Sunday in April.",
+  "reasoning_note": "New Zealand, near Australia, ends daylight saving time on the first Sunday in April.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47036,
+    "raw_input": 284129,
+    "output": 1961
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "d51c1dadfa7ae8e262e1d11099119f064c657df223436adddfecf641ad5dbe84",
+  "qid": "Q007",
+  "arm": "DR_keep",
+  "sha256": "d3023c274be1edb980cd4794e5b20f8e25011263d6b8719bf34b48d66c41df63"
+}

@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Around 200 million years ago\",\"reasoning_note\":\"The line is in Virginia, which borders the Atlantic Ocean. Pangea began to rift around 200 million years ago, initiating the breakup that opened the Atlantic.\"}",
+      "usage": {
+        "prompt_tokens": 1534,
+        "completion_tokens": 54,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.5554613329999825,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1787,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Around 200 million years ago",
+  "reasoning_note": "The line is in Virginia, which borders the Atlantic Ocean. Pangea began to rift around 200 million years ago, initiating the breakup that opened the Atlantic.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46213,
+    "raw_input": 298466,
+    "output": 1946
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "c968a00443dac8fd7681d24ab16e74a76c2c466c4b7e7385e99741308c8f469e",
+  "qid": "Q024",
+  "arm": "DR_keep",
+  "sha256": "43e119a0dfde204538d81cfc049830ea005ae08829ecb35c682571851e673ac3"
+}

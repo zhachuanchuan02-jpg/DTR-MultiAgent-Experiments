@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"At Cairo, Illinois, where the Mississippi River joins the Ohio River.\",\"reasoning_note\":\"Minneapolis, home of the Juicy Lucy, lies on the Mississippi River; the Ohio River joins the Mississippi at Cairo, Illinois.\"}",
+      "usage": {
+        "prompt_tokens": 1325,
+        "completion_tokens": 56,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2265372919998754,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1466,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "At Cairo, Illinois, where the Mississippi River joins the Ohio River.",
+  "reasoning_note": "Minneapolis, home of the Juicy Lucy, lies on the Mississippi River; the Ohio River joins the Mississippi at Cairo, Illinois.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46534,
+    "raw_input": 298675,
+    "output": 1944
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "5caf43fe418e0d8ca36f1ad90cd20678dee07161bfd37f3845de71cd5c59f3d0",
+  "qid": "Q053",
+  "arm": "DR_keep",
+  "sha256": "e3ced307cd40d1684532578e59e3a2ea60a1741b7610bd3ae11e15a80f9f7984"
+}

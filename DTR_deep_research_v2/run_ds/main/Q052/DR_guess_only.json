@@ -1,0 +1,249 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Jim Wilson Cleveland team sport regular season\"}",
+      "usage": {
+        "prompt_tokens": 279,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2176475419998951,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 347,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 4.7295604857704285,
+            "preview": "West Dallas Kings were an American soccer team, founded in 2001 by Michael Gordon, Reagan"
+          },
+          {
+            "doc_id": "D12",
+            "score": 4.001553070715588,
+            "preview": "He was released by the Indians following the 1986 season. After a brief tour in"
+          },
+          {
+            "doc_id": "D16",
+            "score": 2.886019133836861,
+            "preview": "After attending Ohio State University, he joined the Akron Pros of the National Football League"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.3627386300360067,
+            "preview": "The practice of playing one or two preseason exhibition games by each team before the"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.2326117709835023,
+            "preview": "The Cleveland Indians are an American professional baseball team based in Cleveland, Ohio. The Indians"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D07\"}",
+      "usage": {
+        "prompt_tokens": 503,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0262426659999164,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 589,
+      "result": {
+        "doc_id": "D07",
+        "text": "West Dallas Kings were an American soccer team, founded in 2001 by Michael Gordon, Reagan Angell, and David Angell, who were members of the United Soccer Leagues Premier Development League (PDL), the fourth tier of the American Soccer Pyramid, for only one season. Coached by Jim Benedek."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Jim Wilson Cleveland soccer team\"}",
+      "usage": {
+        "prompt_tokens": 600,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.9734070419999625,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 698,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 9.375750591944112,
+            "preview": "West Dallas Kings were an American soccer team, founded in 2001 by Michael Gordon, Reagan"
+          },
+          {
+            "doc_id": "D12",
+            "score": 3.577592587465005,
+            "preview": "He was released by the Indians following the 1986 season. After a brief tour in"
+          },
+          {
+            "doc_id": "D16",
+            "score": 2.886019133836861,
+            "preview": "After attending Ohio State University, he joined the Akron Pros of the National Football League"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.2326117709835023,
+            "preview": "The Cleveland Indians are an American professional baseball team based in Cleveland, Ohio. The Indians"
+          },
+          {
+            "doc_id": "D06",
+            "score": 1.4346319561705863,
+            "preview": "The 2017 NBA Finals was the championship series of the National Basketball Association (NBA)'s"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Jim Wilson Cleveland team member league regular season starts\"}",
+      "usage": {
+        "prompt_tokens": 826,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0841395420000026,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 938,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 5.281701518149967,
+            "preview": "West Dallas Kings were an American soccer team, founded in 2001 by Michael Gordon, Reagan"
+          },
+          {
+            "doc_id": "D17",
+            "score": 4.418968965960442,
+            "preview": "The Cleveland Indians are an American professional baseball team based in Cleveland, Ohio. The Indians"
+          },
+          {
+            "doc_id": "D12",
+            "score": 4.001553070715588,
+            "preview": "He was released by the Indians following the 1986 season. After a brief tour in"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.987827452389453,
+            "preview": "Inter Club d'Escaldes was founded in Escaldes-Engordany in 1991 and being founder member of Primera"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.5488618434372703,
+            "preview": "After attending Ohio State University, he joined the Akron Pros of the National Football League"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D17\"}",
+      "usage": {
+        "prompt_tokens": 1064,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1254702080000243,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1188,
+      "result": {
+        "doc_id": "D17",
+        "text": "The Cleveland Indians are an American professional baseball team based in Cleveland, Ohio. The Indians compete in Major League Baseball (MLB) as a member club of the American League (AL) Central division. Since , they have played at Progressive Field. The team's spring training facility is at Goodyear Ballpark in Goodyear, Arizona. Since their establishment as a major league franchise in 1901, the Indians have won two World Series championships: in 1920 and 1948, along with 10 Central Division titles and six American League pennants. The Indians' current World Series championship drought is the longest active drought among all 30 current Major League teams."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Major League Baseball regular season begins March April\"}",
+      "usage": {
+        "prompt_tokens": 1231,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.401365749999968,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1405,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D03",
+            "score": 7.254143438885244,
+            "preview": "The 2018 Major League Baseball season began on March 29, 2018, and is scheduled to"
+          },
+          {
+            "doc_id": "D17",
+            "score": 4.930292678939578,
+            "preview": "The Cleveland Indians are an American professional baseball team based in Cleveland, Ohio. The Indians"
+          },
+          {
+            "doc_id": "D05",
+            "score": 3.978892702934842,
+            "preview": "The Milwaukee Brewers' 1998 season was the first season for the franchise as a member"
+          },
+          {
+            "doc_id": "D12",
+            "score": 3.3090611174093576,
+            "preview": "He was released by the Indians following the 1986 season. After a brief tour in"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.0935769160965907,
+            "preview": "The Chicago White Stockings, (today's Chicago Cubs), began spring training in Hot Springs, Arkansas in"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D03\"}",
+      "usage": {
+        "prompt_tokens": 1467,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0773205419998249,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1650,
+      "result": {
+        "doc_id": "D03",
+        "text": "The 2018 Major League Baseball season began on March 29, 2018, and is scheduled to end on September 30. The Postseason will begin on October 2. The 2018 World Series is set to begin on October 23, and a potential Game 7 is scheduled on October 31."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"March 29\",\"reasoning_note\":\"Jim Wilson's Cleveland team is the Cleveland Indians (MLB); the 2018 MLB regular season began March 29, 2018.\"}",
+      "usage": {
+        "prompt_tokens": 1566,
+        "completion_tokens": 47,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.5134934999998677,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1746,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "March 29",
+  "reasoning_note": "Jim Wilson's Cleveland team is the Cleveland Indians (MLB); the 2018 MLB regular season began March 29, 2018.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 3,
+    "rounds": 4,
+    "input": 39439,
+    "raw_input": 292464,
+    "output": 1846
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "18a81af32695aa136d7354cd05c81c0175d87ac96ec4a5305461f4326bca55a0",
+  "qid": "Q052",
+  "arm": "DR_guess_only",
+  "sha256": "e5ca4f5431b0f8f11ffebcc65e34b3058673c44d44c44d6f7473106ee11d99ee"
+}

@@ -1,0 +1,192 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Washington State Prison county Georgia\"}",
+      "usage": {
+        "prompt_tokens": 245,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2252009159999915,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 289,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D20",
+            "score": 9.72974536438958,
+            "preview": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility"
+          },
+          {
+            "doc_id": "D12",
+            "score": 6.169000253346324,
+            "preview": "Fremont Correctional Facility (FCF) is a state prison located in the East Canon prison complex"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.4789661224724098,
+            "preview": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United"
+          },
+          {
+            "doc_id": "D09",
+            "score": 2.5535526253811014,
+            "preview": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the"
+          },
+          {
+            "doc_id": "D15",
+            "score": 1.9612179582629667,
+            "preview": "Detroit (/dᵻˈtrɔɪt/) is the most populous city in the U.S. state of"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D20\"}",
+      "usage": {
+        "prompt_tokens": 502,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4430500419999959,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 526,
+      "result": {
+        "doc_id": "D20",
+        "text": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility for a maximum of 1548 adult male inmates at minimum and medium security. It is a part of the Georgia Department of Corrections."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"most populous city Georgia Atlanta county\"}",
+      "usage": {
+        "prompt_tokens": 581,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.5346656250000024,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 616,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 5.478964050593134,
+            "preview": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the"
+          },
+          {
+            "doc_id": "D20",
+            "score": 3.9226077793404124,
+            "preview": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.864529460824495,
+            "preview": "Detroit (/dᵻˈtrɔɪt/) is the most populous city in the U.S. state of"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.805886277163487,
+            "preview": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United"
+          },
+          {
+            "doc_id": "D16",
+            "score": 2.984784695354688,
+            "preview": "Mexico (Spanish: México [ˈmexiko] (listen); Nahuatl languages: Mēxihco), officially the United Mexican States"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D09\"}",
+      "usage": {
+        "prompt_tokens": 847,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.149343916999996,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 859,
+      "result": {
+        "doc_id": "D09",
+        "text": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the smallest municipality by population is Edge Hill with 24 residents. The largest municipality by land area is Augusta, a consolidated city - county, which spans 302.47 sq mi (783.4 km), while Edge Hill and Santa Claus are tied for the smallest at 0.18 sq mi (0.47 km) each."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlanta county Fulton neighboring counties\"}",
+      "usage": {
+        "prompt_tokens": 965,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3939834170000012,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 989,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 3.2850129132195707,
+            "preview": "Landover is an unincorporated community and census-designated place in Prince George's County, Maryland, United States"
+          },
+          {
+            "doc_id": "D09",
+            "score": 2.9254114252120322,
+            "preview": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the"
+          },
+          {
+            "doc_id": "D01",
+            "score": 2.8492288360138023,
+            "preview": "Sno*Drift is a rally racing event held in Montmorency County, Michigan, annually, with headquarters"
+          },
+          {
+            "doc_id": "D14",
+            "score": 0.9776661152504678,
+            "preview": "Alpena Power Company is a public utility company that provides electricity to most of Alpena"
+          },
+          {
+            "doc_id": "D12",
+            "score": 0.7550519998061126,
+            "preview": "Fremont Correctional Facility (FCF) is a state prison located in the East Canon prison complex"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fulton County\",\"reasoning_note\":\"Washington State Prison is in Washington County, Georgia, and the state's most populous city is Atlanta. Atlanta is located in Fulton County, so the county sharing a border with it is Fulton County. The local documents do not explicitly list Fulton's neighbors, so this relies on the identified county.\"}",
+      "usage": {
+        "prompt_tokens": 1209,
+        "completion_tokens": 76,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.7338921670000076,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1244,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Fulton County",
+  "reasoning_note": "Washington State Prison is in Washington County, Georgia, and the state's most populous city is Atlanta. Atlanta is located in Fulton County, so the county sharing a border with it is Fulton County. The local documents do not explicitly list Fulton's neighbors, so this relies on the identified county.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 1,
+    "read": 2,
+    "rounds": 2,
+    "input": 43477,
+    "raw_input": 295651,
+    "output": 1852
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "27578a613bc7143ca6cb040586df37c1e85c8ca1930dd2fbef35eab4148a25f6",
+  "qid": "Q003",
+  "arm": "senior",
+  "sha256": "ceb7b847cead8ed533b3a3e74749cb141032ef0d22215f6f9c2f6861625377cd"
+}

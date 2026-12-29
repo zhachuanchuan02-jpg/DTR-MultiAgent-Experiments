@@ -1,0 +1,110 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Michael Jackson documentary producer David Gest\"}",
+      "usage": {
+        "prompt_tokens": 15263,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.256664416000149,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 297,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 13.013059607985868,
+            "preview": "Michael Jackson: The Life of an Icon is a documentary film about pop singer Michael"
+          },
+          {
+            "doc_id": "D13",
+            "score": 6.92153883267536,
+            "preview": "Liza and David was a reality television series slated to air on VH1 in 2002"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.5368391985318977,
+            "preview": "``She's Out of My Life ''is a song written by American songwriter Tom Bahler and"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Apur Panchali is a 2013 Bengali film directed by Kaushik Ganguly and produced by Shree"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "Sunbaker is a 1937 black-and-white photograph by Australian modernist photographer Max Dupain, depicting the head"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D06\"}",
+      "usage": {
+        "prompt_tokens": 15477,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.963295000000016,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 527,
+      "result": {
+        "doc_id": "D06",
+        "text": "Michael Jackson: The Life of an Icon is a documentary film about pop singer Michael Jackson produced by his friend, David Gest. The film features footage of the beginning of The Jackson 5, Jackson's solo career and the child molestation accusations made against him. It also has interviews with Jackson's mother, Katherine, and siblings, Tito and Rebbie Jackson, as well as other artists—who were inspired by him and had met him before his death—including Whitney Houston, Smokey Robinson and Dionne Warwick. The film was released on DVD and Blu-ray on November 2, 2011."
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D13\"}",
+      "usage": {
+        "prompt_tokens": 15627,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.523572415999979,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 716,
+      "result": {
+        "doc_id": "D13",
+        "text": "Liza and David was a reality television series slated to air on VH1 in 2002, featuring Liza Minnelli and her then-husband, David Gest."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Liza Minnelli\",\"reasoning_note\":\"David Gest produced a documentary about Michael Jackson, the singer of She's Out of My Life. Gest was married to Liza Minnelli.\"}",
+      "usage": {
+        "prompt_tokens": 15689,
+        "completion_tokens": 48,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.345632957999896,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 780,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Liza Minnelli",
+  "reasoning_note": "David Gest produced a documentary about Michael Jackson, the singer of She's Out of My Life. Gest was married to Liza Minnelli.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 4,
+    "rounds": 8,
+    "input": 45680,
+    "raw_input": 237944,
+    "output": 1902
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "81dbcf5fed62e8058d0a602bdd7e109db5e2bd573716a3c97c7e73de7b7d33a7",
+  "qid": "Q042",
+  "arm": "DR_guess_only",
+  "sha256": "1f8e10bc119238e933ea433fd8671baa1fd5f71aefb36ce0893caa50883a127d"
+}

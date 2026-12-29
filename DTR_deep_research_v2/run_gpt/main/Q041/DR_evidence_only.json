@@ -1,0 +1,119 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Miranda Lambert married Blake Shelton record label\"}",
+      "usage": {
+        "prompt_tokens": 15531,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.077200582999922,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 619,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 6.513286879538696,
+            "preview": "Candy Coburn is an American national performing country music artist who has shared the stage"
+          },
+          {
+            "doc_id": "D11",
+            "score": 5.30044550702429,
+            "preview": "\"Mama's Broken Heart\" is a song recorded by American country music artist Miranda Lambert. It"
+          },
+          {
+            "doc_id": "D04",
+            "score": 4.211950592666521,
+            "preview": "Pure BS is the fourth studio album by American country music artist Blake Shelton, released"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.089117363953446,
+            "preview": "Signals, Calls, and Marches is an EP and the debut release by American post-punk band"
+          },
+          {
+            "doc_id": "D20",
+            "score": 1.6899007191030782,
+            "preview": "Burning Heart Records is an independent record label formed in 1993 in Fagersta, Sweden and"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Miranda Lambert husband spouse married divorce\"}",
+      "usage": {
+        "prompt_tokens": 15745,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.100015999999869,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 863,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D11",
+            "score": 4.121842579735445,
+            "preview": "\"Mama's Broken Heart\" is a song recorded by American country music artist Miranda Lambert. It"
+          },
+          {
+            "doc_id": "D14",
+            "score": 3.359656564768979,
+            "preview": "Caralyn Kozlowski as Regina, Sally and Gillian's mother, who died of a broken heart after"
+          },
+          {
+            "doc_id": "D07",
+            "score": 3.256643439769348,
+            "preview": "Candy Coburn is an American national performing country music artist who has shared the stage"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Soundsigns is an album by the American jazz saxophonist Dewey Redman of performances recorded in"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "It's What's Happenin' (subtitled The Varitone Sound of Clark Terry) is an album by American"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Warner Bros. Records Nashville\",\"reasoning_note\":\"Miranda Lambert performed the song, and Blake Shelton released his album Pure BS on this label. The supplied evidence does not independently confirm their marriage.\"}",
+      "usage": {
+        "prompt_tokens": 15961,
+        "completion_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.491722041999992,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1100,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Warner Bros. Records Nashville",
+  "reasoning_note": "Miranda Lambert performed the song, and Blake Shelton released his album Pure BS on this label. The supplied evidence does not independently confirm their marriage.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 6,
+    "rounds": 9,
+    "input": 45418,
+    "raw_input": 252763,
+    "output": 1909
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "e78e21f21ca99daf47b566ee58eac4b30388ae752091188e7f657c2ab0ca7850",
+  "qid": "Q041",
+  "arm": "DR_evidence_only",
+  "sha256": "3ab33ecefef8ea06327bdee46beec78c35dbd2cacd9ff2e4b17e262b07c3672e"
+}

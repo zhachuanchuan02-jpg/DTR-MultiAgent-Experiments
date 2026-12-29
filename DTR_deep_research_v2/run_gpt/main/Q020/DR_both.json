@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century filming locations filmed Maine\"}",
+      "usage": {
+        "prompt_tokens": 15494,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 25.123091292000026,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 568,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 5.309930984247922,
+            "preview": "A very powerful blizzard hits the fictional small town of Little Tall Island (also the"
+          },
+          {
+            "doc_id": "D10",
+            "score": 2.4433047090563567,
+            "preview": "Margo Tamez (born 28 January 1962 in Austin, Texas, United States) is a Lipan Apache"
+          },
+          {
+            "doc_id": "D16",
+            "score": 1.860951439881429,
+            "preview": "Rodrigo Dosma was a Spanish humanist from Badajoz, active during the late 16th-century and early"
+          },
+          {
+            "doc_id": "D11",
+            "score": 1.4930856700494441,
+            "preview": "Harlan Eugene Tarbell (February 23, 1890 – June 16, 1960) was an American stage magician and"
+          },
+          {
+            "doc_id": "D03",
+            "score": 1.4730158156241662,
+            "preview": "Stefano Porcari (early 15th century - 9 January 1453) was an Italian politician and humanist from"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5 a.m. every day\",\"reasoning_note\":\"The Maine alcohol sales rules specify that sales begin at 5 a.m. each day of the week.\"}",
+      "usage": {
+        "prompt_tokens": 15743,
+        "completion_tokens": 44,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.77709233400003,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 813,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "5 a.m. every day",
+  "reasoning_note": "The Maine alcohol sales rules specify that sales begin at 5 a.m. each day of the week.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46619,
+    "raw_input": 268763,
+    "output": 1936
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "c3ec7d0a640add8c1f849d7c0cd9a9403f12c7d2394cb162d23779a4ce556d2f",
+  "qid": "Q020",
+  "arm": "DR_both",
+  "sha256": "f2482a4f72971f23905f582110f44054ed194be20c4c8cdca372bf508d815758"
+}

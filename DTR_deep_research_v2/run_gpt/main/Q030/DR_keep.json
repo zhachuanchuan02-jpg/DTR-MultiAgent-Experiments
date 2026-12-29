@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Mario Andretti\",\"reasoning_note\":\"Charles Mingus was born in Arizona. Phoenix is its largest city, and Mario Andretti won the race there in 1993.\"}",
+      "usage": {
+        "prompt_tokens": 16460,
+        "completion_tokens": 47,
+        "reasoning_tokens": 0
+      },
+      "seconds": 20.866893124999933,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1547,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Mario Andretti",
+  "reasoning_note": "Charles Mingus was born in Arizona. Phoenix is its largest city, and Mario Andretti won the race there in 1993.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46453,
+    "raw_input": 283540,
+    "output": 1953
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "837b4625542d80094034fcdcf5edf6aae12d5e0aaad38b115bc6d57ba7394b4b",
+  "qid": "Q030",
+  "arm": "DR_keep",
+  "sha256": "b7b840bc1a87cacfc230a4e97f82894300455c9fc5b76470e49d7c548b4a1455"
+}

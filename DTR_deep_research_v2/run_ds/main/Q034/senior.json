@@ -1,0 +1,151 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"San Pietro in Ciel d'Oro basilica saint named after governorship end\"}",
+      "usage": {
+        "prompt_tokens": 256,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0397540000000163,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 294,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 12.712174954564826,
+            "preview": "San Pietro in Ciel d'Oro (Italian for \"Saint Peter in Golden Sky\") is a Roman"
+          },
+          {
+            "doc_id": "D20",
+            "score": 6.1464340413722205,
+            "preview": "In the following century Ravenna, the capital of the Western Roman Empire, became the center"
+          },
+          {
+            "doc_id": "D07",
+            "score": 4.740300751658593,
+            "preview": "Sant'Eustachio is a Roman Catholic titular church and minor basilica in Rome, named for the"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.7732450975624734,
+            "preview": "Old St. Peter's Basilica was the 4th - century church begun by the Emperor Constantine the"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.9579458273281634,
+            "preview": "The Monastery and Church of San Pietro (St Peter) is a building complex located on"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D06\"}",
+      "usage": {
+        "prompt_tokens": 502,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0916155419999996,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 539,
+      "result": {
+        "doc_id": "D06",
+        "text": "San Pietro in Ciel d'Oro (Italian for \"Saint Peter in Golden Sky\") is a Roman Catholic basilica (and a former cathedral) of the Augustinians in Pavia, Italy, in the Lombardy region. Its name refers to the mosaics of gold leaf behind glass tesserae that decorates the ceiling of the apse. The plain exterior is of brick, with sandstone quoins and window framing. The paving of the church floor is now lower than the modern street level of Piazza San Pietro in Ciel d'Oro, which lies before its façade."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"head of Catholicism pope governorship end basilica Saint Peter\"}",
+      "usage": {
+        "prompt_tokens": 653,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.232952833000013,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 708,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D01",
+            "score": 5.699344451842245,
+            "preview": "Old St. Peter's Basilica was the 4th - century church begun by the Emperor Constantine the"
+          },
+          {
+            "doc_id": "D02",
+            "score": 4.534348866098123,
+            "preview": "Alatri Cathedral, otherwise the Basilica of Saint Paul (; \"Basilica concattedrale di San Paolo apostolo\"), is"
+          },
+          {
+            "doc_id": "D19",
+            "score": 2.7339124205692307,
+            "preview": "The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro"
+          },
+          {
+            "doc_id": "D06",
+            "score": 2.5501473094719858,
+            "preview": "San Pietro in Ciel d'Oro (Italian for \"Saint Peter in Golden Sky\") is a Roman"
+          },
+          {
+            "doc_id": "D15",
+            "score": 2.4040619980044093,
+            "preview": "The post of Governor of Vatican City (Governatore dello Stato della Città del Vaticano in"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D15\"}",
+      "usage": {
+        "prompt_tokens": 909,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1157514999999876,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 957,
+      "result": {
+        "doc_id": "D15",
+        "text": "The post of Governor of Vatican City (Governatore dello Stato della Città del Vaticano in Italian) was held by Marchese Camillo Serafini from the foundation of the state in 1929 until his death in 1952. No successor was appointed, and the post itself was not mentioned in the Fundamental Law of Vatican City State issued by Pope John Paul II on 26 November 2000, which entered into force on 22 February 2001."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"22 February 2001\",\"reasoning_note\":\"San Pietro in Ciel d'Oro is named for Saint Peter, and the head of Catholicism is the Pope, whose basilica is St. Peter's in Vatican City. The governorship of Vatican City ended when the post was omitted from the Fundamental Law that took effect on 22 February 2001. The earlier governor's death in 1952 left the post vacant rather than formally abolished.\"}",
+      "usage": {
+        "prompt_tokens": 1039,
+        "completion_tokens": 100,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.6079220829999485,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1100,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "22 February 2001",
+  "reasoning_note": "San Pietro in Ciel d'Oro is named for Saint Peter, and the head of Catholicism is the Pope, whose basilica is St. Peter's in Vatican City. The governorship of Vatican City ended when the post was omitted from the Fundamental Law that took effect on 22 February 2001. The earlier governor's death in 1952 left the post vacant rather than formally abolished.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 2,
+    "rounds": 3,
+    "input": 44402,
+    "raw_input": 296641,
+    "output": 1827
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "c30945a5e8929bdf02fab56735207df2f7308187a7bc2e987e8576cc493bea5c",
+  "qid": "Q034",
+  "arm": "senior",
+  "sha256": "5f61632aa9a214cd0baa4424f18bc42e60996b00f43d6fd5626aae671bc7f5bf"
+}

@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Jason Momoa\",\"reasoning_note\":\"The film’s cast listing directly identifies Jason Momoa as Spyder.\"}",
+      "usage": {
+        "prompt_tokens": 15665,
+        "completion_tokens": 34,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.08097054200016,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 769,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Jason Momoa",
+  "reasoning_note": "The film’s cast listing directly identifies Jason Momoa as Spyder.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47231,
+    "raw_input": 284335,
+    "output": 1966
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "1dd5fee033aca024081b57c5f3f5d08d29d1578df988ec67db7cf263cc24bd69",
+  "qid": "Q054",
+  "arm": "DR_both",
+  "sha256": "922211a8804c9e4c4025850ca163f221409994584d8ff5ba8036dde5205df374"
+}

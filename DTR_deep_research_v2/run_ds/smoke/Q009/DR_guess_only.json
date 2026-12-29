@@ -1,0 +1,233 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"palitaw Philippines embassy Bandar Seri Begawan Brunei\"}",
+      "usage": {
+        "prompt_tokens": 308,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1720438749999857,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 366,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D11",
+            "score": 19.599013848700736,
+            "preview": "The Embassy of the Philippines in Bandar Seri Begawan is the diplomatic mission of the"
+          },
+          {
+            "doc_id": "D09",
+            "score": 9.491542791673682,
+            "preview": "The sultan was born on 15 July 1946, in Istana Darussalam, Brunei Town (now called"
+          },
+          {
+            "doc_id": "D16",
+            "score": 4.980057230355028,
+            "preview": "Palitaw (from \"litaw\", the Tagalog word for \"float\" or \"rise\") is a small, flat, sweet"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.01772834464622,
+            "preview": "The Biggest Loser Brunei (season 3): Lose It All is the third season of The"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.5906109331880165,
+            "preview": "The show's creators and executive producers were Michael G. Moye and Ron Leavitt, who just"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D10\"}",
+      "usage": {
+        "prompt_tokens": 561,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2982545000000414,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 602,
+      "result": {
+        "doc_id": "D10",
+        "text": "The Biggest Loser Brunei (season 3): Lose It All is the third season of The Biggest Loser Brunei, which is the Bruneian version of the NBC reality television series The Biggest Loser. This season called Lose It All because this is the biggest show of this Brunei's series and to prove to people for keep losing weight weather on the ranch or outside the ranch. This season premiered March 13, 2012. This season introduce the new trainer, Cristine Phoebe for replacing Juliana Mikael which not return for her third season."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Biggest Loser creator radio division Brunei prominent figure\"}",
+      "usage": {
+        "prompt_tokens": 707,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3546107079999956,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 778,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D10",
+            "score": 6.932825890431223,
+            "preview": "The Biggest Loser Brunei (season 3): Lose It All is the third season of The"
+          },
+          {
+            "doc_id": "D04",
+            "score": 5.44886734014746,
+            "preview": "Johnny Dare (born John William Caprefoli) is an American radio personality. He is host of"
+          },
+          {
+            "doc_id": "D19",
+            "score": 4.620372948356238,
+            "preview": "Randy Marsh and Sharon Marsh (née Kimble) are fictional characters in the animated television"
+          },
+          {
+            "doc_id": "D03",
+            "score": 4.585528985183439,
+            "preview": "United had finished third in the First Division that season, and were strong favourites, while"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.813990663372681,
+            "preview": "Alison \"Ali\" Vincent is the winner of the of the fitness reality television show \"The"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dave Broome radio division prominent figure\"}",
+      "usage": {
+        "prompt_tokens": 940,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2737688330000196,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1021,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 4.427348854348994,
+            "preview": "Johnny Dare (born John William Caprefoli) is an American radio personality. He is host of"
+          },
+          {
+            "doc_id": "D08",
+            "score": 3.6666164220624093,
+            "preview": "NCAA Division I Women's Basketball Tournament Current season, competition or edition: 2018 NCAA Division I"
+          },
+          {
+            "doc_id": "D03",
+            "score": 3.4845707078663786,
+            "preview": "United had finished third in the First Division that season, and were strong favourites, while"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.992350493565025,
+            "preview": "KAGH-FM (104.9 FM, \"Today's Country 104.9\") is a radio station licensed to serve"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.520517907782585,
+            "preview": "Soft rock reached its commercial peak in the mid-to-late 1970s with acts such as Toto"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D04\"}",
+      "usage": {
+        "prompt_tokens": 1187,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3270098749999875,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1264,
+      "result": {
+        "doc_id": "D04",
+        "text": "Johnny Dare (born John William Caprefoli) is an American radio personality. He is host of \"The Johnny Dare Morning Show\" the morning show for 98.9 The Rock in Kansas City, Missouri. He is one of the station's more prominent figures, and hosts the station's annual concert festival, Rockfest, which has grown to become the biggest one-day concert event in the country."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dave Broome The Biggest Loser creator radio\"}",
+      "usage": {
+        "prompt_tokens": 1302,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.553467875000024,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1396,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D10",
+            "score": 3.9150975457850037,
+            "preview": "The Biggest Loser Brunei (season 3): Lose It All is the third season of The"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.813990663372681,
+            "preview": "Alison \"Ali\" Vincent is the winner of the of the fitness reality television show \"The"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.633193863988498,
+            "preview": "The Biggest Loser (season 1) is the first season of the NBC reality television series"
+          },
+          {
+            "doc_id": "D07",
+            "score": 3.158302885668645,
+            "preview": "The Biggest Loser: Glory Days is the sixteenth season of The Biggest Loser which premiered"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.045182284786309,
+            "preview": "Johnny Dare (born John William Caprefoli) is an American radio personality. He is host of"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Johnny Dare\",\"reasoning_note\":\"Palitaw is Filipino, so Country A is Brunei. The Biggest Loser was created by Dave Broome; the local collection's radio-division hit identifies Johnny Dare as a prominent radio figure.\"}",
+      "usage": {
+        "prompt_tokens": 1538,
+        "completion_tokens": 58,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3600887090000242,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1630,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Johnny Dare",
+  "reasoning_note": "Palitaw is Filipino, so Country A is Brunei. The Biggest Loser was created by Dave Broome; the local collection's radio-division hit identifies Johnny Dare as a prominent radio figure.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 4,
+    "rounds": 5,
+    "input": 40943,
+    "raw_input": 293457,
+    "output": 1840
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "184c23ce68363402a79592aac498fa88a21c715691955c7edc0365193ae8ddc8",
+  "qid": "Q009",
+  "arm": "DR_guess_only",
+  "sha256": "c8742d4f398ddacc18086eb9b39f3c1baae1d262065dd7e70d1e6a88ce732218"
+}

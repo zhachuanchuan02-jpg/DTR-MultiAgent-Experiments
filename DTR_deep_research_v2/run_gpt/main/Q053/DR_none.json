@@ -1,0 +1,135 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Juicy Lucy city river\"}",
+      "usage": {
+        "prompt_tokens": 15216,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.455903708999813,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 226,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 5.408390721953726,
+            "preview": "A Jucy Lucy (sic) or Juicy Lucy is a cheeseburger that has the cheese inside"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.615952557523273,
+            "preview": "The River Ekulu is a long river and the largest body of water in the"
+          },
+          {
+            "doc_id": "D19",
+            "score": 3.0673647086692917,
+            "preview": "Despite Sue's warning, Henry invites Lucy to have breakfast with him. Eventually she does, but"
+          },
+          {
+            "doc_id": "D15",
+            "score": 2.693339937007184,
+            "preview": "Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence"
+          },
+          {
+            "doc_id": "D11",
+            "score": 2.644790904178951,
+            "preview": "Lucy Fallon Lucy Elizabeth Fallon (1995 - 11 - 13) 13 November 1995 (age 22) Blackpool, Lancashire"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ohio River Mississippi River confluence Cairo\"}",
+      "usage": {
+        "prompt_tokens": 15445,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 9.848661666000226,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 454,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 6.934251664530237,
+            "preview": "The river then follows a roughly southwest and then west - northwest course until Cincinnati, before"
+          },
+          {
+            "doc_id": "D15",
+            "score": 4.689186365928981,
+            "preview": "Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence"
+          },
+          {
+            "doc_id": "D03",
+            "score": 3.29339135969967,
+            "preview": "The Hocking River (formerly the Hockhocking River) is a right tributary of the Ohio River"
+          },
+          {
+            "doc_id": "D20",
+            "score": 3.13907759782205,
+            "preview": "The Allegheny River (/ ˌæləˈɡeɪni / AL - ə - GAY - nee) is a principal tributary of the"
+          },
+          {
+            "doc_id": "D07",
+            "score": 3.050004538836289,
+            "preview": "Proctorville is a village in Lawrence County, Ohio, United States, along the Ohio River. The"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D04\"}",
+      "usage": {
+        "prompt_tokens": 15678,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.134343292000267,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 698,
+      "result": {
+        "doc_id": "D04",
+        "text": "The river then follows a roughly southwest and then west - northwest course until Cincinnati, before bending to a west - southwest course for most of its length. The course forms the northern borders of West Virginia and Kentucky; and the southern borders of Ohio, Indiana and Illinois, until it joins the Mississippi River at the city of Cairo, Illinois."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Cairo, Illinois\",\"reasoning_note\":\"Minneapolis lies on the Mississippi River, which meets the Ohio River at Cairo, Illinois.\"}",
+      "usage": {
+        "prompt_tokens": 15774,
+        "completion_tokens": 39,
+        "reasoning_tokens": 0
+      },
+      "seconds": 24.842994666999857,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 826,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Cairo, Illinois",
+  "reasoning_note": "Minneapolis lies on the Mississippi River, which meets the Ohio River at Cairo, Illinois.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 5,
+    "rounds": 8,
+    "input": 45796,
+    "raw_input": 237887,
+    "output": 1909
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "b79c4a63b1628a3e6104ac4eb2bc92aedf503cdb4016350ad3f062040ed5c101",
+  "qid": "Q053",
+  "arm": "DR_none",
+  "sha256": "0eb6eaf3f31f0e229f85aa6da8b76885e40c1a02bb40ec62ea287215b0148bc6"
+}

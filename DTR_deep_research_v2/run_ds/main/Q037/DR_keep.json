@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Access Industries (Len Blavatnik)\",\"reasoning_note\":\"James Otto recorded the song; his album Sunset Man was released on Warner Bros. Records, whose parent company is Warner Music Group. The local documents do not name Warner Music Group's ultimate owner, so this rests on outside knowledge.\"}",
+      "usage": {
+        "prompt_tokens": 1770,
+        "completion_tokens": 69,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1597450829999616,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1819,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Access Industries (Len Blavatnik)",
+  "reasoning_note": "James Otto recorded the song; his album Sunset Man was released on Warner Bros. Records, whose parent company is Warner Music Group. The local documents do not name Warner Music Group's ultimate owner, so this rests on outside knowledge.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46181,
+    "raw_input": 298230,
+    "output": 1931
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "7dd9b28de7cd23eb43c58698b73f189a2a38e8d27769114b32d7ac7285207f33",
+  "qid": "Q037",
+  "arm": "DR_keep",
+  "sha256": "f403a9786050affb628938596c833a8f96e70c94394eff506cf30ad198a77a5a"
+}

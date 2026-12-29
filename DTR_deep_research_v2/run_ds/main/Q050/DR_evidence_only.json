@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"December 8, 1941\",\"reasoning_note\":\"The Longest Night in Shanghai was produced by Japan's Movie Eye Entertainment; the US declared war on Japan on December 8, 1941.\"}",
+      "usage": {
+        "prompt_tokens": 444,
+        "completion_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3709473750000143,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 548,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "December 8, 1941",
+  "reasoning_note": "The Longest Night in Shanghai was produced by Japan's Movie Eye Entertainment; the US declared war on Japan on December 8, 1941.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47452,
+    "raw_input": 299556,
+    "output": 1948
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "7d6f64a74b7fc0aaff8134a25c2dc4a261553c2a9d63eea18a08e94d2a761c4f",
+  "qid": "Q050",
+  "arm": "DR_evidence_only",
+  "sha256": "588d2c2890c377306f6b8cec5f3f3704d74a9d494ddd3dad194e77e5049451de"
+}

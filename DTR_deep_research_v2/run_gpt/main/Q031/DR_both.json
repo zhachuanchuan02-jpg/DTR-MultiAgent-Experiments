@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"48%\",\"reasoning_note\":\"Islam is the most widely practiced religion in Southeast Asia, and recent estimates place Eritrea’s Muslim population at 48%.\"}",
+      "usage": {
+        "prompt_tokens": 15601,
+        "completion_tokens": 44,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.50788875000012,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 781,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "48%",
+  "reasoning_note": "Islam is the most widely practiced religion in Southeast Asia, and recent estimates place Eritrea’s Muslim population at 48%.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47219,
+    "raw_input": 284399,
+    "output": 1956
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "70a2d62fdea5f439cd8a799cd59424062437dfa23c1a4fb0960d3f8c8a44b7fd",
+  "qid": "Q031",
+  "arm": "DR_both",
+  "sha256": "c16d7919c69853909aa570851334eafbdf3d314d451844c8c962d44187041af1"
+}

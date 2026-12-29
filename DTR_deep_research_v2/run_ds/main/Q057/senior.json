@@ -1,0 +1,223 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Then Came Bronson original network\"}",
+      "usage": {
+        "prompt_tokens": 250,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.306585165999877,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 289,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D20",
+            "score": 6.808131022687883,
+            "preview": "Then Came Bronson is an American adventure/drama television series starring Michael Parks that aired"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.7476114747079388,
+            "preview": "Mr. Majestyk is a 1974 American action film directed by Richard Fleischer and starring Charles"
+          },
+          {
+            "doc_id": "D03",
+            "score": 2.55271420977588,
+            "preview": "Dancing with the Stars (season 16) Promotional poster Country of origin United States No. of"
+          },
+          {
+            "doc_id": "D01",
+            "score": 2.036557283807544,
+            "preview": "Cannonball Run 2001 is a reality television series broadcast on the USA Network in 2001"
+          },
+          {
+            "doc_id": "D14",
+            "score": 1.7300662438365073,
+            "preview": "The television industry developed in New York and is a significant employer in the city's"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D20\"}",
+      "usage": {
+        "prompt_tokens": 482,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0291138339998724,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 531,
+      "result": {
+        "doc_id": "D20",
+        "text": "Then Came Bronson is an American adventure/drama television series starring Michael Parks that aired on NBC. It was created by Denne Bart Petitclerc, and produced by MGM Television. \"Then Came Bronson\" began with a television film pilot that aired on NBC on March 24, 1969; the pilot was also released in Europe as a theatrical feature film. This was followed by a single season of 26 episodes airing between September 17, 1969 and April 1, 1970."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Celebrity Big Brother network premiere date\"}",
+      "usage": {
+        "prompt_tokens": 621,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0476020420001078,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 685,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D12",
+            "score": 8.095878066626941,
+            "preview": "Celebrity Big Brother also known as Big Brother: Celebrity Edition is a spin - off series"
+          },
+          {
+            "doc_id": "D15",
+            "score": 5.354169354280314,
+            "preview": "The main television coverage of Celebrity Big Brother was screened on CBS during the winter"
+          },
+          {
+            "doc_id": "D06",
+            "score": 5.121551099110389,
+            "preview": "The series currently has two spin - offs: Big Brother: Over The Top, which was the"
+          },
+          {
+            "doc_id": "D19",
+            "score": 4.996909630804759,
+            "preview": "Bigg Boss is a Hindi (Bollywood) adaption of Big Brother created in Netherlands by John"
+          },
+          {
+            "doc_id": "D09",
+            "score": 4.6772291158321835,
+            "preview": "Big Brother Brasil 2 was the second season of Big Brother Brasil which premiered May"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D15\"}",
+      "usage": {
+        "prompt_tokens": 853,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3788198330000796,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 922,
+      "result": {
+        "doc_id": "D15",
+        "text": "The main television coverage of Celebrity Big Brother was screened on CBS during the winter of the 2017 -- 18 network television season. CBS decided to schedule the spin - off during the February 2018 sweeps period to counterprogram NBC's coverage of the 2018 Winter Olympics. Episodes aired on Sundays, Mondays, Wednesdays, and Fridays with two special episodes on Thursday, February 8 and Saturday, February 24. All episodes aired for one hour and aired from 8: 00 - 9: 00 p.m. EST; the Friday episodes and the season finale, however, ran for two hours each (from 8: 00 - 10: 00 p.m. EST). The live Internet feeds returned for the American version of Celebrity Big Brother as part of CBS All Access. Alongside the weekly shows on CBS, the companion series Big Brother: After Dark returned on Pop under the title Celebrity Big Brother: After Dark. The show provided live coverage nightly from inside the House."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"CBS New York headquarters network\"}",
+      "usage": {
+        "prompt_tokens": 1097,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4244269999999233,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1208,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 6.701365664586977,
+            "preview": "The New York Giants Radio Network is a broadcast radio network based in New York"
+          },
+          {
+            "doc_id": "D14",
+            "score": 5.427484872746838,
+            "preview": "The television industry developed in New York and is a significant employer in the city's"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.116337502602154,
+            "preview": "Cannonball Run 2001 is a reality television series broadcast on the USA Network in 2001"
+          },
+          {
+            "doc_id": "D13",
+            "score": 2.84939321386525,
+            "preview": "Augustus Kountze (November 19, 1826–April 30, 1892) was an American businessman based in Omaha"
+          },
+          {
+            "doc_id": "D10",
+            "score": 2.6686812125161117,
+            "preview": "Barney Miller is an American sitcom set in a New York City Police Department police"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"February 2018\",\"reasoning_note\":\"Then Came Bronson aired on NBC, and the network based in New York alongside NBC and ABC is CBS. Celebrity Big Brother was screened on CBS during the winter of the 2017–18 season, with episodes airing in February 2018.\"}",
+      "usage": {
+        "prompt_tokens": 1331,
+        "completion_tokens": 71,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.513763334000032,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1441,
+      "result": {
+        "answer_saved": true,
+        "error": "Invalid note. Rewrite only the note."
+      }
+    },
+    {
+      "text": "{\"reasoning_note\":\"Then Came Bronson aired on NBC, so the New York-based network grouped with NBC and ABC is CBS. Celebrity Big Brother was screened on CBS during the winter of the 2017–18 season, with episodes airing in February 2018. The exact premiere date is not stated in the available evidence.\"}",
+      "usage": {
+        "prompt_tokens": 1341,
+        "completion_tokens": 72,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4482421669999894,
+      "retries": 0,
+      "turn": "rewrite",
+      "input_estimate": 1438,
+      "result": {
+        "error": "Invalid note. The saved answer cannot be changed."
+      }
+    },
+    {
+      "text": "{\"reasoning_note\":\"Then Came Bronson aired on NBC, so the New York-based network grouped with NBC and ABC is CBS. Celebrity Big Brother was screened on CBS during the winter of the 2017–18 season, with episodes airing in February 2018. The exact premiere date is not stated in the available evidence.\"}",
+      "usage": {
+        "prompt_tokens": 1433,
+        "completion_tokens": 72,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3788612920000105,
+      "retries": 0,
+      "turn": "rewrite",
+      "input_estimate": 1549,
+      "result": {
+        "error": "Invalid note. The saved answer cannot be changed."
+      }
+    }
+  ],
+  "answer": "February 2018",
+  "reasoning_note": "",
+  "rewrites": 2,
+  "final_used": false,
+  "remaining": {
+    "search": 1,
+    "read": 2,
+    "rounds": 2,
+    "input": 39937,
+    "raw_input": 292592,
+    "output": 1710
+  },
+  "status": "invalid_note",
+  "complete": true,
+  "identity": "782f2d024517611d30c3c7ec6b30a7e7a6709162a2a92029bf56f019ebd2fc1c",
+  "qid": "Q057",
+  "arm": "senior",
+  "sha256": "5c49d734f3576f299faa719af680416309b83e9abfb6a9531373bf2e0efba517"
+}

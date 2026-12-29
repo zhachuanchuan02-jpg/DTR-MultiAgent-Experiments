@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1884\",\"reasoning_note\":\"The Robert E. Lee monument in New Orleans was installed and dedicated in 1884.\"}",
+      "usage": {
+        "prompt_tokens": 16427,
+        "completion_tokens": 37,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.067934417000288,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1552,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1884",
+  "reasoning_note": "The Robert E. Lee monument in New Orleans was installed and dedicated in 1884.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46448,
+    "raw_input": 283573,
+    "output": 1963
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "c4855249b687781f34efcfe8437b41ae2f975ba47a8dfd8434daef61b9e7d719",
+  "qid": "Q058",
+  "arm": "DR_keep",
+  "sha256": "9902474c7244a6a4d66a1a93656d556ff77e086908779fa5da2b8789a239c2bb"
+}

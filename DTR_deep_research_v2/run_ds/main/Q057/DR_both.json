@@ -1,0 +1,135 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Then Came Bronson network NBC New York based network ABC\"}",
+      "usage": {
+        "prompt_tokens": 554,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1683760829998846,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 652,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D20",
+            "score": 9.366929773277517,
+            "preview": "Then Came Bronson is an American adventure/drama television series starring Michael Parks that aired"
+          },
+          {
+            "doc_id": "D14",
+            "score": 7.990588731279192,
+            "preview": "The television industry developed in New York and is a significant employer in the city's"
+          },
+          {
+            "doc_id": "D18",
+            "score": 7.417805449195608,
+            "preview": "The New York Giants Radio Network is a broadcast radio network based in New York"
+          },
+          {
+            "doc_id": "D13",
+            "score": 4.087596262428459,
+            "preview": "Augustus Kountze (November 19, 1826–April 30, 1892) was an American businessman based in Omaha"
+          },
+          {
+            "doc_id": "D16",
+            "score": 4.006188485791123,
+            "preview": "999 ABC Broken Hill is an ABC Local Radio station based in Broken Hill and"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"CBS network New York headquarters Then Came Bronson NBC ABC\"}",
+      "usage": {
+        "prompt_tokens": 785,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2948656250000568,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 893,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D20",
+            "score": 9.366929773277517,
+            "preview": "Then Came Bronson is an American adventure/drama television series starring Michael Parks that aired"
+          },
+          {
+            "doc_id": "D14",
+            "score": 7.7304302152177735,
+            "preview": "The television industry developed in New York and is a significant employer in the city's"
+          },
+          {
+            "doc_id": "D18",
+            "score": 6.7013656645869775,
+            "preview": "The New York Giants Radio Network is a broadcast radio network based in New York"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.562107935063688,
+            "preview": "Barney Miller is an American sitcom set in a New York City Police Department police"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.4861405343078955,
+            "preview": "The main television coverage of Celebrity Big Brother was screened on CBS during the winter"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D14\"}",
+      "usage": {
+        "prompt_tokens": 1010,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3047441250000702,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1137,
+      "result": {
+        "doc_id": "D14",
+        "text": "The television industry developed in New York and is a significant employer in the city's economy. The three major American broadcast networks are all headquartered in New York: ABC, CBS, and NBC. Many cable networks are based in the city as well, including MTV, Fox News, HBO, Showtime, Bravo, Food Network, AMC, and Comedy Central. The City of New York operates a public broadcast service, NYCTV, that has produced several original Emmy Award-winning shows covering music and culture in city neighborhoods and city government."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"During the winter of the 2017–18 network television season, beginning February 2018\",\"reasoning_note\":\"Then Came Bronson aired on NBC; ABC, CBS, and NBC are all headquartered in New York. Celebrity Big Brother aired on CBS during the winter 2017–18 season, starting in February 2018.\"}",
+      "usage": {
+        "prompt_tokens": 1149,
+        "completion_tokens": 79,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4901600839998537,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1314,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "During the winter of the 2017–18 network television season, beginning February 2018",
+  "reasoning_note": "Then Came Bronson aired on NBC; ABC, CBS, and NBC are all headquartered in New York. Celebrity Big Brother aired on CBS during the winter 2017–18 season, starting in February 2018.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 5,
+    "rounds": 8,
+    "input": 44004,
+    "raw_input": 296502,
+    "output": 1866
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "97ff44309733a3290b8b7b575494660acb81d11d614962d454bc26ca281c7223",
+  "qid": "Q057",
+  "arm": "DR_both",
+  "sha256": "e1329db0eb0751191fb204222abfcd962f57a654cd46bbab4ba955e16b692daa"
+}

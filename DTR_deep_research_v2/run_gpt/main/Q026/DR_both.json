@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Francisco Guterres\",\"reasoning_note\":\"East Timor jointly established the commission with Indonesia, and its country profile identifies Francisco Guterres as president.\"}",
+      "usage": {
+        "prompt_tokens": 15974,
+        "completion_tokens": 44,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.955629958999907,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1073,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Francisco Guterres",
+  "reasoning_note": "East Timor jointly established the commission with Indonesia, and its country profile identifies Francisco Guterres as president.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46927,
+    "raw_input": 284026,
+    "output": 1956
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "d73f909c3c213b539264ead4a0a90843374db62807d72b272a9170bd367692f2",
+  "qid": "Q026",
+  "arm": "DR_both",
+  "sha256": "7cd32254762f275b7ddd8afefb7af70fae6853a336bd63ca84728021bb8745f9"
+}

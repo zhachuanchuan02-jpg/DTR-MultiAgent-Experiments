@@ -1,0 +1,151 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Here Come the Girl's performer born place Saints symbols\"}",
+      "usage": {
+        "prompt_tokens": 240,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.287689582999974,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 278,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D08",
+            "score": 5.001959820126036,
+            "preview": "Giovanni Cifolelli was an Italian mandolin virtuoso and dramatic composer whose date and place of"
+          },
+          {
+            "doc_id": "D17",
+            "score": 4.548371765067833,
+            "preview": "Orthodox Christianity includes a large number of traditions regarding the Ever Virgin Mary, the Theotokos"
+          },
+          {
+            "doc_id": "D07",
+            "score": 3.4242370163648834,
+            "preview": "La Rosière de Pessac (The Virgin of Pessac) is the title of two hour-long"
+          },
+          {
+            "doc_id": "D03",
+            "score": 3.32768919907529,
+            "preview": "The Garden of Death () (1896) is a painting by Finnish symbolist painter Hugo Simberg. Like"
+          },
+          {
+            "doc_id": "D12",
+            "score": 3.1811740136845144,
+            "preview": "\"Here Come the Girls\" is a song written by Allen Toussaint and originally recorded by"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D12\"}",
+      "usage": {
+        "prompt_tokens": 483,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1263914170000362,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 524,
+      "result": {
+        "doc_id": "D12",
+        "text": "\"Here Come the Girls\" is a song written by Allen Toussaint and originally recorded by Ernie K-Doe and released in 1970. It failed to chart at that time."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ernie K-Doe born place New Orleans saints symbols\"}",
+      "usage": {
+        "prompt_tokens": 555,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3325960000000805,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 594,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 16.716046326375366,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D12",
+            "score": 9.543522041053542,
+            "preview": "\"Here Come the Girls\" is a song written by Allen Toussaint and originally recorded by"
+          },
+          {
+            "doc_id": "D17",
+            "score": 4.0237244687599745,
+            "preview": "Orthodox Christianity includes a large number of traditions regarding the Ever Virgin Mary, the Theotokos"
+          },
+          {
+            "doc_id": "D10",
+            "score": 2.8496180966317577,
+            "preview": "The fleur - de-lis is used by a number of sports teams, especially when it echoes"
+          },
+          {
+            "doc_id": "D03",
+            "score": 2.675491287353365,
+            "preview": "The Garden of Death () (1896) is a painting by Finnish symbolist painter Hugo Simberg. Like"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D10\"}",
+      "usage": {
+        "prompt_tokens": 797,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3751037909999013,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 835,
+      "result": {
+        "doc_id": "D10",
+        "text": "The fleur - de-lis is used by a number of sports teams, especially when it echoes a local flag. This is true with the former Quebec Nordiques National Hockey League team and the former Montreal Expos Major League Baseball team, the Serie A team Fiorentina, the Bundesliga side SV Darmstadt 98 (also known as Die Lilien -- The Lilies), the Major League Soccer team the Montreal Impact, the sports teams of New Orleans, Louisiana in the NFL, NBA and the Pacific Coast League, the Rugby League team Wakefield Trinity Wildcats and the NPSL team Detroit City FC. Marc - André Fleury, a Canadian ice hockey goaltender, has a fleur - de-lis logo on his mask. The UFC Welterweight Champion from 2006 to 2013, Georges St - Pierre, has a tattoo of the fleur - de-lis on his right calf. The IT University of Copenhagen's soccer team ITU F.C. has it in their logo. France used the symbol in the official emblem on the 2019 FIFA Women's World Cup"
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The fleur-de-lis\",\"reasoning_note\":\"The song was originally recorded by Ernie K-Doe, who was from New Orleans. The local collection notes that New Orleans sports teams use the fleur-de-lis, echoing a local flag. Thus the Saints' symbol is the fleur-de-lis.\"}",
+      "usage": {
+        "prompt_tokens": 1055,
+        "completion_tokens": 74,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.5490757089999079,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1128,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "The fleur-de-lis",
+  "reasoning_note": "The song was originally recorded by Ernie K-Doe, who was from New Orleans. The local collection notes that New Orleans sports teams use the fleur-de-lis, echoing a local flag. Thus the Saints' symbol is the fleur-de-lis.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 2,
+    "rounds": 3,
+    "input": 44641,
+    "raw_input": 296870,
+    "output": 1859
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "ff3b81c400f0d9e3e2a14377c3e838a1ec4da687f30caf94cacec256b54a8208",
+  "qid": "Q036",
+  "arm": "senior",
+  "sha256": "f2542dc9dd2f521b0a769e3fc9ae867da5d6f32bc031541bbcf905052a6378d8"
+}

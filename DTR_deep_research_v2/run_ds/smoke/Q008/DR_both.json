@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2\",\"reasoning_note\":\"BMG's partner from 2005 to 2007 was Sony, headquartered in Tokyo, Japan; the only group larger than Japan is China. The passage describes two ethnic minorities, Japanese and Chinese, viewed differently.\"}",
+      "usage": {
+        "prompt_tokens": 492,
+        "completion_tokens": 60,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.297830208999983,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 615,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "2",
+  "reasoning_note": "BMG's partner from 2005 to 2007 was Sony, headquartered in Tokyo, Japan; the only group larger than Japan is China. The passage describes two ethnic minorities, Japanese and Chinese, viewed differently.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47385,
+    "raw_input": 299508,
+    "output": 1940
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "76d16d162be00ca12d9dae5e2f445af2fadf384ea864049f1c9bb46718f7bae2",
+  "qid": "Q008",
+  "arm": "DR_both",
+  "sha256": "845f8b3580d4b509f7589f302ce9bebeca92c15fd586220d191c8b9f4246f4d6"
+}

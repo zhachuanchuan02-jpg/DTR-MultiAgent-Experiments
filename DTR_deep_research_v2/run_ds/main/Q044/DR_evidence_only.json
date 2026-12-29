@@ -1,0 +1,119 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"You Wenhui born city\"}",
+      "usage": {
+        "prompt_tokens": 258,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.151533083000004,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 298,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 7.4264929878620345,
+            "preview": "You Wenhui (; born October 20, 1979 in Shanghai) is a female Chinese beach volleyball player"
+          },
+          {
+            "doc_id": "D12",
+            "score": 1.1586937943688638,
+            "preview": "Kranj railway station () is the railway station in Kranj, the third largest municipality and fourth"
+          },
+          {
+            "doc_id": "D04",
+            "score": 1.1283791311440972,
+            "preview": "Kassel-Wilhelmshöhe is a railway station in the city of Kassel, in the German state"
+          },
+          {
+            "doc_id": "D14",
+            "score": 1.0812323707898868,
+            "preview": "The City & Brixton Railway (C&BR) was an authorised underground railway line in London planned"
+          },
+          {
+            "doc_id": "D19",
+            "score": 1.0056021272372264,
+            "preview": "Dinmore railway station is located on the Main line in Queensland, Australia. It serves the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"railway line Shanghai\"}",
+      "usage": {
+        "prompt_tokens": 503,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1648179580001852,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 536,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D15",
+            "score": 3.613276668220606,
+            "preview": "The Shanghai–Hangzhou high-speed railway (), also known as the Huhang high-speed railway or Huhang passenger"
+          },
+          {
+            "doc_id": "D16",
+            "score": 2.1674603591216166,
+            "preview": "You Wenhui (; born October 20, 1979 in Shanghai) is a female Chinese beach volleyball player"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.0155355675944002,
+            "preview": "The Longest Night in Shanghai () is a 2007 film produced by Japan's Movie Eye Entertainment"
+          },
+          {
+            "doc_id": "D03",
+            "score": 1.8533302477373481,
+            "preview": "The Beijing -- Shanghai High - Speed Railway (or Jinghu High - Speed Railway from its Chinese name"
+          },
+          {
+            "doc_id": "D13",
+            "score": 1.0392339794111596,
+            "preview": "Luino railway station is a border railway station in Italy. It divides the Swiss network"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Shanghai–Hangzhou high-speed railway\",\"reasoning_note\":\"You Wenhui was born in Shanghai; The Longest Night in Shanghai was produced by Japan's Movie Eye Entertainment; the Shanghai–Hangzhou high-speed railway is a railway line in China.\"}",
+      "usage": {
+        "prompt_tokens": 746,
+        "completion_tokens": 64,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.592825208000022,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 779,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Shanghai–Hangzhou high-speed railway",
+  "reasoning_note": "You Wenhui was born in Shanghai; The Longest Night in Shanghai was produced by Japan's Movie Eye Entertainment; the Shanghai–Hangzhou high-speed railway is a railway line in China.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 6,
+    "rounds": 9,
+    "input": 46387,
+    "raw_input": 298493,
+    "output": 1908
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "93f8a62e2da8a6a25e7cbc6037cccb76397391584ca18ebc9355d2a17bbfe631",
+  "qid": "Q044",
+  "arm": "DR_evidence_only",
+  "sha256": "e233ed607a08890fe5e30f0564f7b6edf241d8447b74b08bd12d1bc580eea5e1"
+}

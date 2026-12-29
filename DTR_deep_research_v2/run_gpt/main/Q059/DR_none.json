@@ -1,0 +1,151 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"People's Socialist Republic of Albania member Warsaw Pact political military functions effective control\"}",
+      "usage": {
+        "prompt_tokens": 15228,
+        "completion_tokens": 26,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.238008541999989,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 251,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 9.997350361906575,
+            "preview": "Hero of Socialist Labour () was an honorary title in Albania and other Warsaw Pact countries"
+          },
+          {
+            "doc_id": "D17",
+            "score": 8.87928154356536,
+            "preview": "The Warsaw Treaty's organization was two-fold: the Political Consultative Committee handled political matters, and the"
+          },
+          {
+            "doc_id": "D02",
+            "score": 6.31880743802798,
+            "preview": "Vangjush Dako is the current mayor of the city of Durrës, Albania. He was"
+          },
+          {
+            "doc_id": "D12",
+            "score": 5.0758958938478305,
+            "preview": "Florjon Prokop Mima is a member of the Assembly of the Republic of Albania for"
+          },
+          {
+            "doc_id": "D07",
+            "score": 4.951905547555124,
+            "preview": "Văn Tiến Dũng (; 2 May 1917 – 17 March 2002), born Co Nhue"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D17\"}",
+      "usage": {
+        "prompt_tokens": 15461,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 9.708328624999922,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 500,
+      "result": {
+        "doc_id": "D17",
+        "text": "The Warsaw Treaty's organization was two-fold: the Political Consultative Committee handled political matters, and the Combined Command of Pact Armed Forces controlled the assigned multi-national forces, with headquarters in Warsaw, Poland. Furthermore, the Supreme Commander of the Unified Armed Forces of the Warsaw Treaty Organization which commands and controls all the military forces of the member countries was also a First Deputy Minister of Defense of the USSR, and the Chief of Combined Staff of the Unified Armed Forces of the Warsaw Treaty Organization was also a First Deputy Chief of the General Staff of the Armed Forces of the USSR. Therefore, although ostensibly an international collective security alliance, the USSR dominated the Warsaw Treaty armed forces."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"United States Soviet Union became allies World War II\"}",
+      "usage": {
+        "prompt_tokens": 15621,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 9.949970750000375,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 748,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D05",
+            "score": 13.552761190713024,
+            "preview": "At the start of the war on 1 September 1939, the Allies consisted of France"
+          },
+          {
+            "doc_id": "D03",
+            "score": 6.8904835087331975,
+            "preview": "The Transcaucasian Socialist Federative Soviet Republic (Transcaucasian SFSR or TSFSR), also known as the Transcaucasian"
+          },
+          {
+            "doc_id": "D20",
+            "score": 5.6093121140232665,
+            "preview": "The phrase \"51st state\" can be used in a positive sense, meaning that a region"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.1285706944246696,
+            "preview": "Pan-Slavism, a movement which came into prominence in the mid-19th century, emphasized the common heritage"
+          },
+          {
+            "doc_id": "D13",
+            "score": 2.755015977282148,
+            "preview": "The son of an impoverished Bedouin goat herder, Gaddafi became involved in politics while at"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D05\"}",
+      "usage": {
+        "prompt_tokens": 15864,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 9.44625858299969,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1000,
+      "result": {
+        "doc_id": "D05",
+        "text": "At the start of the war on 1 September 1939, the Allies consisted of France, Poland and the United Kingdom, as well as their dependent states, such as British India. Within days they were joined by the independent Dominions of the British Commonwealth: Australia, Canada, New Zealand and South Africa. After the start of the German invasion of North Europe until the Balkan Campaign, the Netherlands, Belgium, Greece, and Yugoslavia joined the Allies. After first having cooperated with Germany in invading Poland whilst remaining neutral in the Allied - Axis conflict, the Soviet Union perforce joined the Allies in June 1941 after being invaded by Germany. The United States provided war materiel and money all along, and officially joined in December 1941 after the Japanese attack on Pearl Harbor. China had already been in a prolonged war with Japan since the Marco Polo Bridge Incident of 1937, but officially joined the Allies in 1941."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"December 1941\",\"reasoning_note\":\"The Soviet Union dominated the Warsaw Pact and joined the Allies in June 1941. The United States officially joined in December 1941.\"}",
+      "usage": {
+        "prompt_tokens": 16078,
+        "completion_tokens": 49,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.806416917000206,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1295,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "December 1941",
+  "reasoning_note": "The Soviet Union dominated the Warsaw Pact and joined the Allies in June 1941. The United States officially joined in December 1941.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 4,
+    "rounds": 7,
+    "input": 44206,
+    "raw_input": 221748,
+    "output": 1872
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "eeaa92fb4b80a08a8e8cd52159afc8da373c5c9937b8bf753ec2e9ec91ba730c",
+  "qid": "Q059",
+  "arm": "DR_none",
+  "sha256": "3f756498665b006dc4e9d62c3cb180009078553865df6732c58b7fbbd0519987"
+}

@@ -1,0 +1,208 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Belgrade film language Tito\"}",
+      "usage": {
+        "prompt_tokens": 15275,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.039557084000023,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 313,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 6.767802211980415,
+            "preview": "Belgrade (also known as Belgrade with Boris Malagurski) is a 2013 Serbian documentary film directed"
+          },
+          {
+            "doc_id": "D04",
+            "score": 6.291388194822939,
+            "preview": "Every year a \"Brotherhood and Unity\" relay race is organized in Montenegro, Macedonia and Serbia"
+          },
+          {
+            "doc_id": "D02",
+            "score": 6.261118930120046,
+            "preview": "Silence in Dreamland () is a 2013 Ecuador drama film directed by Tito Molina. It was"
+          },
+          {
+            "doc_id": "D05",
+            "score": 3.3092222128762843,
+            "preview": "The Lost Language of Cranes is a novel by David Leavitt, first published in 1986"
+          },
+          {
+            "doc_id": "D12",
+            "score": 3.1932113330680254,
+            "preview": "The White Suit () is a 1999 Serbian language film directed by Lazar Ristovski. It was"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D18\"}",
+      "usage": {
+        "prompt_tokens": 15501,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 19.094278583999994,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 549,
+      "result": {
+        "doc_id": "D18",
+        "text": "Belgrade (also known as Belgrade with Boris Malagurski) is a 2013 Serbian documentary film directed by Boris Malagurski about Belgrade, the capital of Serbia. The documentary film had its world premiere on 19 October 2013 at Sava Centar in Belgrade and was aired on Radio Television Serbia on 20 October 2014."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Serbian co-official language Kosovo Olympics first participated\"}",
+      "usage": {
+        "prompt_tokens": 15608,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 23.050055833999977,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 663,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D03",
+            "score": 7.176683290076616,
+            "preview": "Serbian (српски / srpski, pronounced [sr̩̂pskiː]) is the standardized variety of the Serbo-Croatian language mainly used"
+          },
+          {
+            "doc_id": "D11",
+            "score": 6.605748505611986,
+            "preview": "Kazakhstan first participated at the Olympic Games as an independent nation in 1994, and has"
+          },
+          {
+            "doc_id": "D16",
+            "score": 6.273594775736036,
+            "preview": "Federal Republic of Yugoslavia, formed as a joint state by only Montenegro and Serbia after"
+          },
+          {
+            "doc_id": "D12",
+            "score": 5.452015540803259,
+            "preview": "The White Suit () is a 1999 Serbian language film directed by Lazar Ristovski. It was"
+          },
+          {
+            "doc_id": "D09",
+            "score": 4.745970411587504,
+            "preview": "Moldova competed in the Summer Olympic Games as an independent nation for the first time"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D03\"}",
+      "usage": {
+        "prompt_tokens": 15847,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.597777624999992,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 917,
+      "result": {
+        "doc_id": "D03",
+        "text": "Serbian (српски / srpski, pronounced [sr̩̂pskiː]) is the standardized variety of the Serbo-Croatian language mainly used by Serbs. It is the official language of Serbia, co-official in the territory of Kosovo, and one of the three official languages of Bosnia and Herzegovina. In addition, it is a recognized minority language in Montenegro, where it is spoken by the relative majority of the population, as well as in Croatia, North Macedonia, Romania, Hungary, Slovakia, and the Czech Republic."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Kosovo first attended Olympic Games debut Rio 2016\"}",
+      "usage": {
+        "prompt_tokens": 15990,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.906925,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1085,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 10.57812990418207,
+            "preview": "Federal Republic of Yugoslavia, formed as a joint state by only Montenegro and Serbia after"
+          },
+          {
+            "doc_id": "D11",
+            "score": 6.817696992007422,
+            "preview": "Kazakhstan first participated at the Olympic Games as an independent nation in 1994, and has"
+          },
+          {
+            "doc_id": "D09",
+            "score": 6.519112888501716,
+            "preview": "Moldova competed in the Summer Olympic Games as an independent nation for the first time"
+          },
+          {
+            "doc_id": "D01",
+            "score": 2.3205692664087745,
+            "preview": "There are other language groupings in Southern Europe. Albanian is spoken in Albania, Kosovo, Macedoonia"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.1809846962549253,
+            "preview": "The Lost Language of Cranes is a novel by David Leavitt, first published in 1986"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D16\"}",
+      "usage": {
+        "prompt_tokens": 16209,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 20.36777320799996,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1330,
+      "result": {
+        "doc_id": "D16",
+        "text": "Federal Republic of Yugoslavia, formed as a joint state by only Montenegro and Serbia after the breakup of Yugoslavia, from 1992–2002 (due to UN ban allowed to compete as Independent Olympic Participants at the 1992 Summer Olympics and was not allowed to compete at 1994 Winter Olympics)Two of the successor nations (Croatia and Slovenia) began to compete as independent teams at the Olympics starting at the 1992 Winter Games and Bosnia and Herzegovina at the 1992 Summer Games and as of the 2008 Summer Olympics, all six successor nations, former socialist republics, have participated independently. Kosovo, a former autonomous province, made its Olympic debut as an independent national team at the 2016 Summer Olympics."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2016 Summer Olympics\",\"reasoning_note\":\"Serbian is co-official in Kosovo, which made its independent Olympic debut at the 2016 Summer Olympics.\"}",
+      "usage": {
+        "prompt_tokens": 16393,
+        "completion_tokens": 44,
+        "reasoning_tokens": 0
+      },
+      "seconds": 26.851132749999977,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1563,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "2016 Summer Olympics",
+  "reasoning_note": "Serbian is co-official in Kosovo, which made its independent Olympic debut at the 2016 Summer Olympics.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 3,
+    "rounds": 5,
+    "input": 41580,
+    "raw_input": 189177,
+    "output": 1846
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "457c2c5e17c0a32e04ccc6905bbc1355ef998f4c62d371414b820e3a614f0b99",
+  "qid": "Q018",
+  "arm": "DR_guess_only",
+  "sha256": "9970724e95fde93632656051f6fd4efaafbdc515c6cf634c1918715851bfb7c9"
+}

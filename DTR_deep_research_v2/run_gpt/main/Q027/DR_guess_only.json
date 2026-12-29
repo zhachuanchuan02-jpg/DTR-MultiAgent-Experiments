@@ -1,0 +1,151 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century filming locations filmed Stephen King\"}",
+      "usage": {
+        "prompt_tokens": 15300,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.50457320800001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 334,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 4.8743737331969275,
+            "preview": "A very powerful blizzard hits the fictional small town of Little Tall Island (also the"
+          },
+          {
+            "doc_id": "D14",
+            "score": 4.814811137022402,
+            "preview": "\"Herman Wouk Is Still Alive\" is a short story by American author Stephen King. It"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.678485867826712,
+            "preview": "Margo Tamez (born 28 January 1962 in Austin, Texas, United States) is a Lipan Apache"
+          },
+          {
+            "doc_id": "D09",
+            "score": 2.138720352500565,
+            "preview": "In the first centuries, Sunday, being made a festival in honor of Christ's resurrection, received"
+          },
+          {
+            "doc_id": "D16",
+            "score": 2.048089089311011,
+            "preview": "Stephen Hawking and co-author Leonard Mlodinow state in their book, The Grand Design, that it"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D06\"}",
+      "usage": {
+        "prompt_tokens": 15533,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.293364500000052,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 577,
+      "result": {
+        "doc_id": "D06",
+        "text": "A very powerful blizzard hits the fictional small town of Little Tall Island (also the setting of King's novel Dolores Claiborne) off the coast of Maine. The storm is so powerful that all access off the island is blocked, and no one is able to leave the island until the storm is over. While trying to deal with the storm, tragedy strikes when one of the town's residents is brutally murdered by André Linoge (Colm Feore), a menacing stranger who appears to know the town members' darkest secrets, and who gives no hint of his motives other than the cryptic statement ``Give me what I want, and I'll go away. ''"
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Maine population census residents inhabitants\"}",
+      "usage": {
+        "prompt_tokens": 15689,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 20.313441624999996,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 778,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D11",
+            "score": 4.079289097249332,
+            "preview": "State of Maine État de Maine (French) Flag Seal Nickname (s): ``The Pine Tree State"
+          },
+          {
+            "doc_id": "D06",
+            "score": 4.00198910450961,
+            "preview": "A very powerful blizzard hits the fictional small town of Little Tall Island (also the"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.3336986524211283,
+            "preview": "The Third (1919–23) and Fourth Aliyahs (1924–29) brought an additional 100,000 Jews"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.064283784271298,
+            "preview": "The genome-wide genetic study carried out in 2010 by Behar et al. examined the genetic"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Robert Garvey (1908–1983) was a Jewish author. He served as Executive Secretary of the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D11\"}",
+      "usage": {
+        "prompt_tokens": 15917,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.336725957999988,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1008,
+      "result": {
+        "doc_id": "D11",
+        "text": "State of Maine État de Maine (French) Flag Seal Nickname (s): ``The Pine Tree State ''`` Vacationland'' Motto (s): ``Dirigo ''(Latin for`` I lead'', ``I guide '', or`` I direct'') State song (s): ``State of Maine Song ''Official language None Spoken languages English: 92% French: 5% Other: ≤ 3% Demonym Mainer Capital Augusta Largest city Portland Largest metro Greater Portland Area Ranked 39th Total 35,385 sq mi (91,646 km) Width 210 miles (338 km) Length 320 miles (515 km)% water 13.5 Latitude 42 ° 58 ′ N to 47 ° 28 ′ N Longitude 66 ° 57 ′ W to 71 ° 5 ′ W Population Ranked 42nd Total 1,335,907 (2017 est.) Density 43.0 / sq mi (16.6 / km) Ranked 38th Median household income $50,756 (40th) Elevation Highest point Mount Katahdin 5,270 ft (1606.4 m) Mean 600 ft (180 m) Lowest point Atlantic Ocean Sea level Before statehood District of Maine (Massachusetts) Admission to Union March 15, 1820 (23rd) Governor Paul LePage (R) President of the Senate Michael Thibodeau (R) Legislature Maine Legislature Upper house Senate Lower house House of Representatives U.S. Senators Susan Collins (R) Angus King (I) U.S. House delegation Chellie Pingree (D) Bruce Poliquin (R) (list) Time zone Eastern: UTC − 5 / − 4 ISO 3166 US - ME Abbreviations ME, Me. Website www.maine.gov"
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1,335,907\",\"reasoning_note\":\"Maine, the setting of Storm of the Century, had an estimated population of 1,335,907 in 2017.\"}",
+      "usage": {
+        "prompt_tokens": 16319,
+        "completion_tokens": 49,
+        "reasoning_tokens": 0
+      },
+      "seconds": 19.940595125000073,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1397,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1,335,907",
+  "reasoning_note": "Maine, the setting of Storm of the Century, had an estimated population of 1,335,907 in 2017.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 4,
+    "rounds": 7,
+    "input": 43906,
+    "raw_input": 221242,
+    "output": 1880
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "a84c21c296a161b23dff36c8a027a976b9b1a7909f6d5ad66e6c09bf9260ffae",
+  "qid": "Q027",
+  "arm": "DR_guess_only",
+  "sha256": "16556bafd372d893c7fb384b163fbd0497c3cad2b14d79651aa785527b5daddf"
+}

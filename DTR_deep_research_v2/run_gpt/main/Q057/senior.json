@@ -1,0 +1,94 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Celebrity Big Brother CBS coming premiere date\"}",
+      "usage": {
+        "prompt_tokens": 15264,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.528675167000074,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 289,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D12",
+            "score": 9.230226622997137,
+            "preview": "Celebrity Big Brother also known as Big Brother: Celebrity Edition is a spin - off series"
+          },
+          {
+            "doc_id": "D06",
+            "score": 7.543271195840411,
+            "preview": "The series currently has two spin - offs: Big Brother: Over The Top, which was the"
+          },
+          {
+            "doc_id": "D15",
+            "score": 6.912523144514208,
+            "preview": "The main television coverage of Celebrity Big Brother was screened on CBS during the winter"
+          },
+          {
+            "doc_id": "D19",
+            "score": 4.996909630804759,
+            "preview": "Bigg Boss is a Hindi (Bollywood) adaption of Big Brother created in Netherlands by John"
+          },
+          {
+            "doc_id": "D09",
+            "score": 3.8811905041322787,
+            "preview": "Big Brother Brasil 2 was the second season of Big Brother Brasil which premiered May"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D12\"}",
+      "usage": {
+        "prompt_tokens": 15480,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.987743083000169,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 526,
+      "result": {
+        "doc_id": "D12",
+        "text": "Celebrity Big Brother also known as Big Brother: Celebrity Edition is a spin - off series of the American reality television series Big Brother. This season will air during the winter of the 2017 -- 18 network television season on CBS and will be the second U.S. Big Brother season to air outside the usual summer television season, the first being Big Brother 9 in 2008. Julie Chen will return as host, with Allison Grodner and Rich Meehan returning as executive producers. The season will be produced by Fly on the Wall Entertainment in association with Endemol Shine North America. CBS announced that the series is set to premiere on February 7, 2018 and conclude on February 25, 2018."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"February 7, 2018\",\"reasoning_note\":\"Then Came Bronson originally aired on NBC. The other New York-based network alongside NBC and ABC is CBS, which announced February 7, 2018 as the premiere date for Celebrity Big Brother.\"}",
+      "usage": {
+        "prompt_tokens": 15651,
+        "completion_tokens": 64,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.697333083000103,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 749,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "February 7, 2018",
+  "reasoning_note": "Then Came Bronson originally aired on NBC. The other New York-based network alongside NBC and ABC is CBS, which announced February 7, 2018 as the premiere date for Celebrity Big Brother.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 3,
+    "rounds": 5,
+    "input": 46436,
+    "raw_input": 253605,
+    "output": 1901
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "8fc5b2961f12b2cac1349c7373f4e771aaded6d035e045cb96dc37ee2f05641e",
+  "qid": "Q057",
+  "arm": "senior",
+  "sha256": "39a1bc8ab2d2ffc9386e029dc390b67c2b604a18783a4912bf6190347b53a534"
+}

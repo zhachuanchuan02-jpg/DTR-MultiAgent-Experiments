@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2016 Summer Olympics\",\"reasoning_note\":\"Serbian, used in Belgrade, is co-official in Kosovo, which made its Olympic debut at the 2016 Summer Olympics.\"}",
+      "usage": {
+        "prompt_tokens": 15652,
+        "completion_tokens": 49,
+        "reasoning_tokens": 0
+      },
+      "seconds": 23.753681416000006,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 778,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "2016 Summer Olympics",
+  "reasoning_note": "Serbian, used in Belgrade, is co-official in Kosovo, which made its Olympic debut at the 2016 Summer Olympics.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47222,
+    "raw_input": 284348,
+    "output": 1951
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "9383cb0322508896376f2714403bc9b0339a26de8c724fed3a975f7c22ac157a",
+  "qid": "Q018",
+  "arm": "DR_both",
+  "sha256": "de97187ec5640cf17474b5682fea9a985d47d22ff1bf2251cdf8160a40ff45a1"
+}

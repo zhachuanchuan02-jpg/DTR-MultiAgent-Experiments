@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Soviet Union entered World War II Allies 1941 Operation Barbarossa United States alliance\"}",
+      "usage": {
+        "prompt_tokens": 1364,
+        "completion_tokens": 27,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1593889999999192,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1586,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D05",
+            "score": 17.117500938777205,
+            "preview": "At the start of the war on 1 September 1939, the Allies consisted of France"
+          },
+          {
+            "doc_id": "D03",
+            "score": 6.890483508733197,
+            "preview": "The Transcaucasian Socialist Federative Soviet Republic (Transcaucasian SFSR or TSFSR), also known as the Transcaucasian"
+          },
+          {
+            "doc_id": "D20",
+            "score": 5.6093121140232665,
+            "preview": "The phrase \"51st state\" can be used in a positive sense, meaning that a region"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.1285706944246696,
+            "preview": "Pan-Slavism, a movement which came into prominence in the mid-19th century, emphasized the common heritage"
+          },
+          {
+            "doc_id": "D10",
+            "score": 2.116171373526138,
+            "preview": "On October 11, 1944, the Tuvan People's Republic joined the Russian SFSR as the Tuvan"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1941\",\"reasoning_note\":\"Albania was in the Warsaw Pact, whose military functions were effectively controlled by the USSR; the U.S. and USSR became allies in 1941 after Operation Barbarossa.\"}",
+      "usage": {
+        "prompt_tokens": 1629,
+        "completion_tokens": 54,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.557160500000009,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1845,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1941",
+  "reasoning_note": "Albania was in the Warsaw Pact, whose military functions were effectively controlled by the USSR; the U.S. and USSR became allies in 1941 after Operation Barbarossa.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 44569,
+    "raw_input": 297007,
+    "output": 1919
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "10aafafce4ee9cbaa36762d3a12e8a98d777793a4e24d6728e1c64852f917914",
+  "qid": "Q059",
+  "arm": "DR_keep",
+  "sha256": "e1b86634962d6c698f7e89e7b47aa477df8159f69153be521c8cf324a8e586db"
+}

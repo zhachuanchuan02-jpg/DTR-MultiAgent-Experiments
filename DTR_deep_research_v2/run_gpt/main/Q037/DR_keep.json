@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Warner Music Group\",\"reasoning_note\":\"James Otto recorded the song for Sunset Man, released by Warner Bros. Records, whose parent company is Warner Music Group.\"}",
+      "usage": {
+        "prompt_tokens": 16022,
+        "completion_tokens": 45,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.19646812499991,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1104,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Warner Music Group",
+  "reasoning_note": "James Otto recorded the song for Sunset Man, released by Warner Bros. Records, whose parent company is Warner Music Group.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46896,
+    "raw_input": 283978,
+    "output": 1955
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "5e17486a7e489018232111e22d1fac3bea058a2cb23937edc83010322f9ac288",
+  "qid": "Q037",
+  "arm": "DR_keep",
+  "sha256": "68950fdfd7ef18d31657e57f1767fa1a43b1308930af8da1314cef632dd00fc5"
+}

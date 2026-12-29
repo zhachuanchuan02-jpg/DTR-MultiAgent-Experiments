@@ -1,0 +1,167 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"San Pietro in Montorio basilica saint\"}",
+      "usage": {
+        "prompt_tokens": 210,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1973623339999904,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 240,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D10",
+            "score": 6.307769724807672,
+            "preview": "The Church of San Pietro in Montorio was built on the site of an earlier"
+          },
+          {
+            "doc_id": "D01",
+            "score": 5.319833190448531,
+            "preview": "Antonio Tosti (4 October 1776 – 20 March 1866) was Catholic Cardinal-Priest of San Pietro in"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.463050259711231,
+            "preview": "The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.1623534598448844,
+            "preview": "The Monastery and Church of San Pietro (St Peter) is a building complex located on"
+          },
+          {
+            "doc_id": "D14",
+            "score": 2.978208859512101,
+            "preview": "Alatri Cathedral, otherwise the Basilica of Saint Paul (; \"Basilica concattedrale di San Paolo apostolo\"), is"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D10\"}",
+      "usage": {
+        "prompt_tokens": 458,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.8793224589999227,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 477,
+      "result": {
+        "doc_id": "D10",
+        "text": "The Church of San Pietro in Montorio was built on the site of an earlier 9th-century church dedicated to Saint Peter on Rome's Janiculum hill. It serves as a shrine, marking the supposed site of St. Peter's crucifixion."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Basilica named after Saint Peter country Vatican City became a country\"}",
+      "usage": {
+        "prompt_tokens": 542,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3137770829999909,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 566,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 8.530457372905587,
+            "preview": "The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro"
+          },
+          {
+            "doc_id": "D15",
+            "score": 5.835255649722464,
+            "preview": "The Basílica Minore del Santo Niño de Cebú (Minor Basilica of the Holy"
+          },
+          {
+            "doc_id": "D05",
+            "score": 5.484294132360807,
+            "preview": "The name Vatican city was first used in the Lateran Treaty, signed on 11 February"
+          },
+          {
+            "doc_id": "D16",
+            "score": 5.19850455505716,
+            "preview": "Sunni Islam is the dominant religion, representing as much as 99% of the population. A"
+          },
+          {
+            "doc_id": "D08",
+            "score": 3.7877309540327286,
+            "preview": "Sant'Eustachio is a Roman Catholic titular church and minor basilica in Rome, named for the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D17\"}",
+      "usage": {
+        "prompt_tokens": 786,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1644841670000687,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 804,
+      "result": {
+        "doc_id": "D17",
+        "text": "The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro in Vaticano), or simply St. Peter's Basilica (Latin: Basilica Sancti Petri), is an Italian Renaissance church in Vatican City, the papal enclave within the city of Rome."
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D05\"}",
+      "usage": {
+        "prompt_tokens": 881,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.085621041999957,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 903,
+      "result": {
+        "doc_id": "D05",
+        "text": "The name Vatican city was first used in the Lateran Treaty, signed on 11 February 1929, which established the modern city - state. The name is taken from Vatican Hill, the geographic location of the state. ``Vatican ''is derived from the name of an Etruscan settlement, Vatica or Vaticum meaning garden, located in the general area the Romans called vaticanus ager,`` Vatican territory''."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1929\",\"reasoning_note\":\"San Pietro in Montorio is dedicated to Saint Peter; St. Peter's Basilica is in Vatican City, which became a city-state via the Lateran Treaty in 1929.\"}",
+      "usage": {
+        "prompt_tokens": 1004,
+        "completion_tokens": 54,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0749684999999545,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1040,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1929",
+  "reasoning_note": "San Pietro in Montorio is dedicated to Saint Peter; St. Peter's Basilica is in Vatican City, which became a city-state via the Lateran Treaty in 1929.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 3,
+    "rounds": 6,
+    "input": 43970,
+    "raw_input": 296119,
+    "output": 1865
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "88447eb5f54b8efd871f7d8ea044f8044ce00f7f342d5bbdab986b39a41037e2",
+  "qid": "Q033",
+  "arm": "DR_none",
+  "sha256": "81fb4479be310acf4f34a672eeeb7df75e3219e63eb84d3104fe5d8f6a6d5b7b"
+}

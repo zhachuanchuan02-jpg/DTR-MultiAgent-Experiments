@@ -1,0 +1,160 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ernie K-Doe birthplace New Orleans monuments built\"}",
+      "usage": {
+        "prompt_tokens": 15611,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 9.963164374999906,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 699,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D02",
+            "score": 16.30113625175446,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D17",
+            "score": 7.0299847637749036,
+            "preview": "\"Mother-in-Law\" is a 1961 song recorded by Ernie K-Doe. It was a number-one hit in"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.5879240768977994,
+            "preview": "Colosseum Location Regio IV Templum Pacis (``Temple of Peace '') Built in 70 -- 80 AD Built"
+          },
+          {
+            "doc_id": "D15",
+            "score": 2.364457952569893,
+            "preview": "The Lincoln Memorial is an American national monument built to honor the 16th President of"
+          },
+          {
+            "doc_id": "D06",
+            "score": 1.6139150970413199,
+            "preview": "The monument was dedicated in 1884, at Tivoli Circle (since commonly called Lee Circle) on"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"monuments erected New Orleans Confederate monuments erected between\"}",
+      "usage": {
+        "prompt_tokens": 15852,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.111791667000034,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 938,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D02",
+            "score": 7.577897161948357,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D11",
+            "score": 5.199326318756644,
+            "preview": "Colosseum Location Regio IV Templum Pacis (``Temple of Peace '') Built in 70 -- 80 AD Built"
+          },
+          {
+            "doc_id": "D06",
+            "score": 3.7812269010597928,
+            "preview": "The monument was dedicated in 1884, at Tivoli Circle (since commonly called Lee Circle) on"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.3026409795460556,
+            "preview": "The Lincoln Memorial is an American national monument built to honor the 16th President of"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "The Gumti Water Fountain is a monument in Faisalabad, Pakistan preserved from the British Raj"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ernie K-Doe born Ernest Kador Jr birthplace\"}",
+      "usage": {
+        "prompt_tokens": 16074,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.583144042000185,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1180,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D02",
+            "score": 8.723239089806103,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D17",
+            "score": 7.0299847637749036,
+            "preview": "\"Mother-in-Law\" is a 1961 song recorded by Ernie K-Doe. It was a number-one hit in"
+          },
+          {
+            "doc_id": "D20",
+            "score": 3.4235660094093863,
+            "preview": "Yang Meng was the third son of Yang Xingmi, a major warlord at the end"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.750077614115737,
+            "preview": "Christian Friedrich August Bloedner was a German-born carpenter from Cincinnati, who served with the 32nd"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "The Gumti Water Fountain is a monument in Faisalabad, Pakistan preserved from the British Raj"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1884\",\"reasoning_note\":\"Ernie K-Doe performed Mother-in-Law, and the New Orleans monument was installed and dedicated in 1884.\"}",
+      "usage": {
+        "prompt_tokens": 16299,
+        "completion_tokens": 44,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.518254499999784,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1412,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1884",
+  "reasoning_note": "Ernie K-Doe performed Mother-in-Law, and the New Orleans monument was installed and dedicated in 1884.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 6,
+    "rounds": 8,
+    "input": 43771,
+    "raw_input": 236164,
+    "output": 1890
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "86dac970b9245112610b7f64d9f3f708f8f3b39fa8a87bc95a4f6517d0d3b91f",
+  "qid": "Q058",
+  "arm": "DR_evidence_only",
+  "sha256": "9f96ddbb28b9a282b2a39a28b7672648c621949cbb5aa6067f26a5f91788a32b"
+}

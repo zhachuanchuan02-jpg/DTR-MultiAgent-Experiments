@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ralph Rapson died Minneapolis\"}",
+      "usage": {
+        "prompt_tokens": 15681,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 21.386593500000004,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 882,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 6.885724690983332,
+            "preview": "Riverside Plaza is a modernist and brutalist apartment complex designed by Ralph Rapson that opened"
+          },
+          {
+            "doc_id": "D18",
+            "score": 5.066649316564232,
+            "preview": "Southeast Library's building was designed by master architect Ralph Rapson and originally functioned as a"
+          },
+          {
+            "doc_id": "D06",
+            "score": 2.815811767800946,
+            "preview": "Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence"
+          },
+          {
+            "doc_id": "D14",
+            "score": 2.3527594145329678,
+            "preview": "Linden Hills Library is a public library in the Linden Hills neighborhood of southwest Minneapolis"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.278013655856819,
+            "preview": "That evening, Eisenhower's body was placed onto a train en route to Abilene, Kansas, the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Treaty of Paris\",\"reasoning_note\":\"Ralph Rapson designed Southeast Library. Minneapolis lies on the Mississippi River, the western boundary of the territory ceded to the United States under the Treaty of Paris.\"}",
+      "usage": {
+        "prompt_tokens": 15906,
+        "completion_tokens": 54,
+        "reasoning_tokens": 0
+      },
+      "seconds": 23.165766958999995,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1128,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Treaty of Paris",
+  "reasoning_note": "Ralph Rapson designed Southeast Library. Minneapolis lies on the Mississippi River, the western boundary of the territory ceded to the United States under the Treaty of Paris.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 45990,
+    "raw_input": 268413,
+    "output": 1928
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "f9d507bce3a3555fd514838a724b67b87d06fdf9b2efa9a5286f4912ccc6d67e",
+  "qid": "Q013",
+  "arm": "DR_both",
+  "sha256": "c25147c523db8efabd16eaf3a8c82292a8153ab8b8ff6fe18032cc8aba5da8e9"
+}

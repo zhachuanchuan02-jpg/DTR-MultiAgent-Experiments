@@ -1,0 +1,151 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century filmed Stephen King\"}",
+      "usage": {
+        "prompt_tokens": 15238,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.094104000000016,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 254,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 4.8743737331969275,
+            "preview": "A very powerful blizzard hits the fictional small town of Little Tall Island (also the"
+          },
+          {
+            "doc_id": "D14",
+            "score": 4.814811137022402,
+            "preview": "\"Herman Wouk Is Still Alive\" is a short story by American author Stephen King. It"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.678485867826712,
+            "preview": "Margo Tamez (born 28 January 1962 in Austin, Texas, United States) is a Lipan Apache"
+          },
+          {
+            "doc_id": "D09",
+            "score": 2.138720352500565,
+            "preview": "In the first centuries, Sunday, being made a festival in honor of Christ's resurrection, received"
+          },
+          {
+            "doc_id": "D16",
+            "score": 2.048089089311011,
+            "preview": "Stephen Hawking and co-author Leonard Mlodinow state in their book, The Grand Design, that it"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D06\"}",
+      "usage": {
+        "prompt_tokens": 15463,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.39360612500002,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 492,
+      "result": {
+        "doc_id": "D06",
+        "text": "A very powerful blizzard hits the fictional small town of Little Tall Island (also the setting of King's novel Dolores Claiborne) off the coast of Maine. The storm is so powerful that all access off the island is blocked, and no one is able to leave the island until the storm is over. While trying to deal with the storm, tragedy strikes when one of the town's residents is brutally murdered by André Linoge (Colm Feore), a menacing stranger who appears to know the town members' darkest secrets, and who gives no hint of his motives other than the cryptic statement ``Give me what I want, and I'll go away. ''"
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"filming locations filmed Maine population Storm of the Century\"}",
+      "usage": {
+        "prompt_tokens": 15625,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.372388874999956,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 693,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 5.427019345572962,
+            "preview": "A very powerful blizzard hits the fictional small town of Little Tall Island (also the"
+          },
+          {
+            "doc_id": "D11",
+            "score": 4.079289097249332,
+            "preview": "State of Maine État de Maine (French) Flag Seal Nickname (s): ``The Pine Tree State"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.678485867826712,
+            "preview": "Margo Tamez (born 28 January 1962 in Austin, Texas, United States) is a Lipan Apache"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.3336986524211283,
+            "preview": "The Third (1919–23) and Fourth Aliyahs (1924–29) brought an additional 100,000 Jews"
+          },
+          {
+            "doc_id": "D09",
+            "score": 2.138720352500565,
+            "preview": "In the first centuries, Sunday, being made a festival in honor of Christ's resurrection, received"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D11\"}",
+      "usage": {
+        "prompt_tokens": 15860,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 20.63293416600004,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 934,
+      "result": {
+        "doc_id": "D11",
+        "text": "State of Maine État de Maine (French) Flag Seal Nickname (s): ``The Pine Tree State ''`` Vacationland'' Motto (s): ``Dirigo ''(Latin for`` I lead'', ``I guide '', or`` I direct'') State song (s): ``State of Maine Song ''Official language None Spoken languages English: 92% French: 5% Other: ≤ 3% Demonym Mainer Capital Augusta Largest city Portland Largest metro Greater Portland Area Ranked 39th Total 35,385 sq mi (91,646 km) Width 210 miles (338 km) Length 320 miles (515 km)% water 13.5 Latitude 42 ° 58 ′ N to 47 ° 28 ′ N Longitude 66 ° 57 ′ W to 71 ° 5 ′ W Population Ranked 42nd Total 1,335,907 (2017 est.) Density 43.0 / sq mi (16.6 / km) Ranked 38th Median household income $50,756 (40th) Elevation Highest point Mount Katahdin 5,270 ft (1606.4 m) Mean 600 ft (180 m) Lowest point Atlantic Ocean Sea level Before statehood District of Maine (Massachusetts) Admission to Union March 15, 1820 (23rd) Governor Paul LePage (R) President of the Senate Michael Thibodeau (R) Legislature Maine Legislature Upper house Senate Lower house House of Representatives U.S. Senators Susan Collins (R) Angus King (I) U.S. House delegation Chellie Pingree (D) Bruce Poliquin (R) (list) Time zone Eastern: UTC − 5 / − 4 ISO 3166 US - ME Abbreviations ME, Me. Website www.maine.gov"
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1,335,907\",\"reasoning_note\":\"The story is set off the coast of Maine, whose estimated 2017 population was 1,335,907.\"}",
+      "usage": {
+        "prompt_tokens": 16262,
+        "completion_tokens": 46,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.174134957999968,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1324,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1,335,907",
+  "reasoning_note": "The story is set off the coast of Maine, whose estimated 2017 population was 1,335,907.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 4,
+    "rounds": 7,
+    "input": 44303,
+    "raw_input": 221552,
+    "output": 1881
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "7bb88b6bdc7c1ccdc1df5854c66db7d7a928b5ed872aa6ec820a61d73dac7fe3",
+  "qid": "Q027",
+  "arm": "DR_none",
+  "sha256": "4c6267de12a214e7d25566a298072cbecd20bf9efd0d95409e4712a3e361a0cf"
+}

@@ -1,0 +1,119 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Book Thief author citizenship\"}",
+      "usage": {
+        "prompt_tokens": 15218,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.07158449999997,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 231,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D01",
+            "score": 3.234011556129081,
+            "preview": "The Book Thief is a 2013 World War II war drama film directed by Brian"
+          },
+          {
+            "doc_id": "D08",
+            "score": 3.100570751051232,
+            "preview": "Beyond the Grave is the fourth book in \"The 39 Clues\" series first published in"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.706174244539625,
+            "preview": "The Book Thief Theatrical release poster Directed by Brian Percival Produced by Karen Rosenfelt Ken"
+          },
+          {
+            "doc_id": "D13",
+            "score": 1.898101257430733,
+            "preview": "The Black Mask (published in some countries as Raffles: Further Adventures of the Amateur Cracksman"
+          },
+          {
+            "doc_id": "D06",
+            "score": 1.8800382065968182,
+            "preview": "The Messenger is a 2002 Novel by Markus Zusak, and winner of the 2003 Children's"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Markus Zusak Australia New Zealand discovered Dutch\"}",
+      "usage": {
+        "prompt_tokens": 15436,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.246607499999982,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 463,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D11",
+            "score": 9.477309881294733,
+            "preview": "During his voyage, Cook also visited New Zealand, first discovered by Dutch explorer Abel Tasman"
+          },
+          {
+            "doc_id": "D06",
+            "score": 8.214593000324633,
+            "preview": "The Messenger is a 2002 Novel by Markus Zusak, and winner of the 2003 Children's"
+          },
+          {
+            "doc_id": "D09",
+            "score": 7.1812842959040015,
+            "preview": "Thirty nations sent competitors, which was the highest number of participants at a Winter Games"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.0128866408667596,
+            "preview": "The Book Thief is a 2013 World War II war drama film directed by Brian"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.389955916454809,
+            "preview": "The Book Thief Theatrical release poster Directed by Brian Percival Produced by Karen Rosenfelt Ken"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Abel Tasman\",\"reasoning_note\":\"Markus Zusak is Australian. Nearby New Zealand was discovered for the Dutch by Abel Tasman.\"}",
+      "usage": {
+        "prompt_tokens": 15654,
+        "completion_tokens": 41,
+        "reasoning_tokens": 0
+      },
+      "seconds": 20.202356209000072,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 704,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Abel Tasman",
+  "reasoning_note": "Markus Zusak is Australian. Nearby New Zealand was discovered for the Dutch by Abel Tasman.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 6,
+    "rounds": 9,
+    "input": 46602,
+    "raw_input": 253692,
+    "output": 1920
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "fef1f6a422481378245645b3a7e61ea7a4a18780858e58793555e7e3a95cacba",
+  "qid": "Q023",
+  "arm": "DR_none",
+  "sha256": "20df49f6e0556dcbd005f089d788b62c0c03a9719087e025cb8e161a74a4e18d"
+}

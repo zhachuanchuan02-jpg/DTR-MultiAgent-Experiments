@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Late March or early April.\",\"reasoning_note\":\"Jim Wilson played for the Seattle Mariners in Major League Baseball, whose regular season begins in late March or early April.\"}",
+      "usage": {
+        "prompt_tokens": 16018,
+        "completion_tokens": 45,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.26937450000014,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1184,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Late March or early April.",
+  "reasoning_note": "Jim Wilson played for the Seattle Mariners in Major League Baseball, whose regular season begins in late March or early April.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46816,
+    "raw_input": 283982,
+    "output": 1955
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "3c9d67fb94e3282aa185bd24bea16dbe2a075e31bc368b8c1388c794105cfa67",
+  "qid": "Q051",
+  "arm": "DR_keep",
+  "sha256": "94d7fae718cbc4c5a570dc6251b3bceb70b767107f32791ea0a3e9f66b41f4bd"
+}

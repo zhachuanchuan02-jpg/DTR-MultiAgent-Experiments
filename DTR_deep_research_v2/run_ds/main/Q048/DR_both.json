@@ -1,0 +1,119 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ágnes Konkoly Hungarian\"}",
+      "usage": {
+        "prompt_tokens": 763,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.9179249159999472,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 923,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D13",
+            "score": 11.348476578338676,
+            "preview": "Ágnes Konkoly (born 23 July 1987) is a Hungarian model, wedding planner and beauty pageant"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "The original Regensburg Synagogue, erected between 1210 and 1227, was an edifice in Old Romanesque"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "The United States presidential election of 1788 -- 89 was the first quadrennial presidential election. It"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.0,
+            "preview": "Jean-Pierre Bel (born 30 December 1951) is a French retired politician who served as President"
+          },
+          {
+            "doc_id": "D04",
+            "score": 0.0,
+            "preview": "Historical records show evidence of Jewish communities north of the Alps and Pyrenees as early"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"first elected president Poland Gabriel Narutowicz\"}",
+      "usage": {
+        "prompt_tokens": 995,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0685127499998543,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1151,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 9.500585932904428,
+            "preview": "The first president of Poland, Gabriel Narutowicz, was sworn in as president of the Second"
+          },
+          {
+            "doc_id": "D02",
+            "score": 2.8218048750344593,
+            "preview": "The United States presidential election of 1788 -- 89 was the first quadrennial presidential election. It"
+          },
+          {
+            "doc_id": "D10",
+            "score": 2.8108894933935247,
+            "preview": "9 December 1946: The first meeting of the Constituent Assembly was held in the constitution"
+          },
+          {
+            "doc_id": "D09",
+            "score": 2.668847050714457,
+            "preview": "The United States presidential election of 1796 was the third quadrennial presidential election. It was"
+          },
+          {
+            "doc_id": "D16",
+            "score": 2.647037608906211,
+            "preview": "René Souchon (born 12 March 1943 in Le Malzieu-Ville, Lozère) is the regional president"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Gabriel Narutowicz\",\"reasoning_note\":\"Ágnes Konkoly is Hungarian; many expelled French Jews relocated to Poland and Hungary. Poland's first president was Gabriel Narutowicz, elected by the National Assembly in 1922.\"}",
+      "usage": {
+        "prompt_tokens": 1243,
+        "completion_tokens": 59,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2502154159999463,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1402,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Gabriel Narutowicz",
+  "reasoning_note": "Ágnes Konkoly is Hungarian; many expelled French Jews relocated to Poland and Hungary. Poland's first president was Gabriel Narutowicz, elected by the National Assembly in 1922.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 6,
+    "rounds": 9,
+    "input": 44524,
+    "raw_input": 296999,
+    "output": 1908
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "a22347988f4ed3daec0db8ea5569394779a3adf2337fa3682c04dfdb60dec21c",
+  "qid": "Q048",
+  "arm": "DR_both",
+  "sha256": "343348f3629f01b0ebbf708e5346bae8259847349745ba30c0783d2d5e0b4973"
+}

@@ -1,0 +1,347 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"valley girl accent originated\"}",
+      "usage": {
+        "prompt_tokens": 15216,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.58186304200001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 241,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D01",
+            "score": 4.848347071661013,
+            "preview": "The Philadelphia dialect, which is spread throughout the Delaware Valley and South Jersey, is part"
+          },
+          {
+            "doc_id": "D05",
+            "score": 4.082348836419175,
+            "preview": "Valley girl is a socio - economic stereotype depicting a class of women characterized by the"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.3134928007012037,
+            "preview": "\"Valley Girls\" is the twenty-fourth episode of the second season of The CW television series"
+          },
+          {
+            "doc_id": "D20",
+            "score": 2.143485565152493,
+            "preview": "Gossip Girl follows the lives of a group of young adults coming from a wealthy"
+          },
+          {
+            "doc_id": "D14",
+            "score": 1.8851068596392573,
+            "preview": "The Book Thief is a 2013 World War II war drama film directed by Brian"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"former newspaper publisher selling supplies California founded city\"}",
+      "usage": {
+        "prompt_tokens": 15428,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 25.39186270900001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 473,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D13",
+            "score": 8.672520553152616,
+            "preview": "Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.241448977261258,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.294551813647022,
+            "preview": "The discovery of gold in Victoria in mid 1851 led to the Victorian gold rush"
+          },
+          {
+            "doc_id": "D11",
+            "score": 2.0400565529652726,
+            "preview": "\"Valley Girls\" is the twenty-fourth episode of the second season of The CW television series"
+          },
+          {
+            "doc_id": "D05",
+            "score": 1.8989616784470573,
+            "preview": "Valley girl is a socio - economic stereotype depicting a class of women characterized by the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D13\"}",
+      "usage": {
+        "prompt_tokens": 15641,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.221295624999982,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 716,
+      "result": {
+        "doc_id": "D13",
+        "text": "Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper publisher and merchant Samuel Brannan. Brannan hurriedly set up a store to sell gold prospecting supplies, and walked through the streets of San Francisco, holding aloft a vial of gold, shouting ``Gold! Gold! Gold from the American River! ''"
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Samuel Brannan founded city Calistoga borders\"}",
+      "usage": {
+        "prompt_tokens": 15740,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.921545291000001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 836,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 6.981980920608816,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D13",
+            "score": 5.573302275855521,
+            "preview": "Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper"
+          },
+          {
+            "doc_id": "D17",
+            "score": 5.193435818603218,
+            "preview": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.294551813647022,
+            "preview": "The discovery of gold in Victoria in mid 1851 led to the Victorian gold rush"
+          },
+          {
+            "doc_id": "D11",
+            "score": 1.1672524912113116,
+            "preview": "\"Valley Girls\" is the twenty-fourth episode of the second season of The CW television series"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D17\"}",
+      "usage": {
+        "prompt_tokens": 15955,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.54309670799998,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1073,
+      "result": {
+        "doc_id": "D17",
+        "text": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus Sutter, Jr. in 1848 around an embarcadero that his father, John Sutter, Sr. constructed at the confluence of the American and Sacramento Rivers a few years prior."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sacramento California borders adjacent neighboring city\"}",
+      "usage": {
+        "prompt_tokens": 16038,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.442613375000008,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1174,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 6.981980920608816,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D17",
+            "score": 5.12478887821492,
+            "preview": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.5642769581859586,
+            "preview": "Rio Linda High School is a high school located in Rio Linda, Sacramento, CA. It"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.294551813647022,
+            "preview": "The discovery of gold in Victoria in mid 1851 led to the Victorian gold rush"
+          },
+          {
+            "doc_id": "D11",
+            "score": 2.0400565529652726,
+            "preview": "\"Valley Girls\" is the twenty-fourth episode of the second season of The CW television series"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D12\"}",
+      "usage": {
+        "prompt_tokens": 16252,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 22.042776833999994,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1412,
+      "result": {
+        "doc_id": "D12",
+        "text": "Rio Linda High School is a high school located in Rio Linda, Sacramento, CA. It has an enrollment of 2,035 students. It is part of the Twin Rivers Unified School District, and was formerly part of the Grant Unified School District."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sacramento\"}",
+      "usage": {
+        "prompt_tokens": 16327,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 19.225175750000005,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1505,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 3.4900909138053366,
+            "preview": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.5642769581859586,
+            "preview": "Rio Linda High School is a high school located in Rio Linda, Sacramento, CA. It"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "The Philadelphia dialect, which is spread throughout the Delaware Valley and South Jersey, is part"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "The Klondike Gold Rush was a migration by an estimated 100,000 prospectors to the"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.0,
+            "preview": "A group of Cherokee crossed the South Platte and Cache la Poudre River valleys on"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D05\"}",
+      "usage": {
+        "prompt_tokens": 16523,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.757017458000007,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1721,
+      "result": {
+        "doc_id": "D05",
+        "text": "Valley girl is a socio - economic stereotype depicting a class of women characterized by the colloquial California English dialect Valleyspeak and materialism."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Rio Linda bordering Sacramento River American River West Sacramento\"}",
+      "usage": {
+        "prompt_tokens": 16583,
+        "completion_tokens": 36,
+        "reasoning_tokens": 13
+      },
+      "seconds": 26.956108958000016,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1793,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D12",
+            "score": 13.711175730182498,
+            "preview": "Rio Linda High School is a high school located in Rio Linda, Sacramento, CA. It"
+          },
+          {
+            "doc_id": "D17",
+            "score": 8.85972399171262,
+            "preview": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus"
+          },
+          {
+            "doc_id": "D18",
+            "score": 6.9579778958927685,
+            "preview": "Aniak is a Yup'ik word meaning \"the place where it comes out,\" which refers to"
+          },
+          {
+            "doc_id": "D13",
+            "score": 5.612822733621944,
+            "preview": "Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper"
+          },
+          {
+            "doc_id": "D03",
+            "score": 3.525039028309047,
+            "preview": "A group of Cherokee crossed the South Platte and Cache la Poudre River valleys on"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Rio Linda\",\"reasoning_note\":\"Samuel Brannan sold prospecting supplies in California and co-founded Sacramento. Rio Linda is the neighboring location identified in the collection, although the border is not explicitly confirmed.\"}",
+      "usage": {
+        "prompt_tokens": 16798,
+        "completion_tokens": 62,
+        "reasoning_tokens": 8
+      },
+      "seconds": 21.255101083,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 2034,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Rio Linda",
+  "reasoning_note": "Samuel Brannan sold prospecting supplies in California and co-founded Sacramento. Rio Linda is the neighboring location identified in the collection, although the border is not explicitly confirmed.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 0,
+    "read": 2,
+    "rounds": 1,
+    "input": 35022,
+    "raw_input": 123499,
+    "output": 1726
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "9e8911f95668c5b83ecc874706003727acdf373b69007b7993aaa7fb63cc0a5f",
+  "qid": "Q014",
+  "arm": "DR_none",
+  "sha256": "b43ce6bc579abfbf90463b8d74c7f17db4e37d29f17955d013662118cc39917a"
+}

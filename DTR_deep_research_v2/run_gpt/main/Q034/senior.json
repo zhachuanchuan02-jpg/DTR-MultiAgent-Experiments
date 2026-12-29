@@ -1,0 +1,94 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Vatican City governor governorship end Pope St Peter's Basilica\"}",
+      "usage": {
+        "prompt_tokens": 15276,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.446290166000153,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 294,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D19",
+            "score": 11.010426910255676,
+            "preview": "The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro"
+          },
+          {
+            "doc_id": "D15",
+            "score": 10.17932672192398,
+            "preview": "The post of Governor of Vatican City (Governatore dello Stato della Città del Vaticano in"
+          },
+          {
+            "doc_id": "D01",
+            "score": 8.640598747808564,
+            "preview": "Old St. Peter's Basilica was the 4th - century church begun by the Emperor Constantine the"
+          },
+          {
+            "doc_id": "D18",
+            "score": 5.607548394327244,
+            "preview": "St. Peter's Basilica Basilica Sancti Petri 19th - century drawing of St. Peter's Basilica as it"
+          },
+          {
+            "doc_id": "D13",
+            "score": 3.570698663194167,
+            "preview": "The Đakovo Cathedral or Cathedral basilica of St. Peter () is the cathedral of the Roman"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D15\"}",
+      "usage": {
+        "prompt_tokens": 15503,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.588499917000036,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 540,
+      "result": {
+        "doc_id": "D15",
+        "text": "The post of Governor of Vatican City (Governatore dello Stato della Città del Vaticano in Italian) was held by Marchese Camillo Serafini from the foundation of the state in 1929 until his death in 1952. No successor was appointed, and the post itself was not mentioned in the Fundamental Law of Vatican City State issued by Pope John Paul II on 26 November 2000, which entered into force on 22 February 2001."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1952\",\"reasoning_note\":\"Saint Peter links San Pietro in Ciel d’Oro to St. Peter’s Basilica in Vatican City, the seat of the Pope. Vatican City’s governor, Camillo Serafini, died in 1952 and had no successor.\"}",
+      "usage": {
+        "prompt_tokens": 15629,
+        "completion_tokens": 67,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.227044834000026,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 683,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1952",
+  "reasoning_note": "Saint Peter links San Pietro in Ciel d’Oro to St. Peter’s Basilica in Vatican City, the seat of the Pope. Vatican City’s governor, Camillo Serafini, died in 1952 and had no successor.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 3,
+    "rounds": 5,
+    "input": 46483,
+    "raw_input": 253592,
+    "output": 1892
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "b793d80a5a6f64b4ec648ede2beba343d75715eabb65a92941b5b10a15b7e11c",
+  "qid": "Q034",
+  "arm": "senior",
+  "sha256": "d7495a74872bdb4210ec1a038b16962625a8365052068f5504cf032d66308cd7"
+}

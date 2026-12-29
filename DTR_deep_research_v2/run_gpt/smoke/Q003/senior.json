@@ -1,0 +1,233 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Washington State Prison state\"}",
+      "usage": {
+        "prompt_tokens": 15264,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.579058916000008,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 289,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D20",
+            "score": 7.238447088753915,
+            "preview": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility"
+          },
+          {
+            "doc_id": "D12",
+            "score": 6.912455386526874,
+            "preview": "Fremont Correctional Facility (FCF) is a state prison located in the East Canon prison complex"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.621923623559252,
+            "preview": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.175940490807553,
+            "preview": "A Nigerian State is a federated political entity, which shares sovereignty with the Federal Government"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.076453198324425,
+            "preview": "Mexico (Spanish: México [ˈmexiko] (listen); Nahuatl languages: Mēxihco), officially the United Mexican States"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Georgia most populous city Atlanta county\"}",
+      "usage": {
+        "prompt_tokens": 15508,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.546346624999956,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 538,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 5.478964050593134,
+            "preview": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the"
+          },
+          {
+            "doc_id": "D20",
+            "score": 3.9226077793404124,
+            "preview": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.864529460824495,
+            "preview": "Detroit (/dᵻˈtrɔɪt/) is the most populous city in the U.S. state of"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.805886277163487,
+            "preview": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United"
+          },
+          {
+            "doc_id": "D16",
+            "score": 2.984784695354688,
+            "preview": "Mexico (Spanish: México [ˈmexiko] (listen); Nahuatl languages: Mēxihco), officially the United Mexican States"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlanta Fulton County adjacent counties border\"}",
+      "usage": {
+        "prompt_tokens": 15762,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.767539334000048,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 780,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 2.9254114252120322,
+            "preview": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the"
+          },
+          {
+            "doc_id": "D01",
+            "score": 2.8492288360138023,
+            "preview": "Sno*Drift is a rally racing event held in Montmorency County, Michigan, annually, with headquarters"
+          },
+          {
+            "doc_id": "D11",
+            "score": 1.8019016025411778,
+            "preview": "Blaine is a city in Whatcom County, Washington, United States. The city's northern boundary is"
+          },
+          {
+            "doc_id": "D08",
+            "score": 1.7521204677024664,
+            "preview": "Warren is a town in Washington County, Vermont, United States. The population was 1,705"
+          },
+          {
+            "doc_id": "D06",
+            "score": 1.7050947623796544,
+            "preview": "Landover is an unincorporated community and census-designated place in Prince George's County, Maryland, United States"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D09\"}",
+      "usage": {
+        "prompt_tokens": 15993,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.365287082999998,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1035,
+      "result": {
+        "doc_id": "D09",
+        "text": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the smallest municipality by population is Edge Hill with 24 residents. The largest municipality by land area is Augusta, a consolidated city - county, which spans 302.47 sq mi (783.4 km), while Edge Hill and Santa Claus are tied for the smallest at 0.18 sq mi (0.47 km) each."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fulton DeKalb Cobb Clayton Gwinnett Georgia\"}",
+      "usage": {
+        "prompt_tokens": 16107,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.78319395799997,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1166,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D20",
+            "score": 3.201414613606323,
+            "preview": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility"
+          },
+          {
+            "doc_id": "D09",
+            "score": 1.980197630875925,
+            "preview": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the"
+          },
+          {
+            "doc_id": "D04",
+            "score": 1.6680043106927838,
+            "preview": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Sno*Drift is a rally racing event held in Montmorency County, Michigan, annually, with headquarters"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "A Nigerian State is a federated political entity, which shares sovereignty with the Federal Government"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D20\"}",
+      "usage": {
+        "prompt_tokens": 16343,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.848500208000019,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1408,
+      "result": {
+        "doc_id": "D20",
+        "text": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility for a maximum of 1548 adult male inmates at minimum and medium security. It is a part of the Georgia Department of Corrections."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Cannot be determined from the collection.\",\"reasoning_note\":\"The prison is in Georgia, and Atlanta is the state's most populous city. The available evidence does not identify Atlanta's county or establish which counties border it.\"}",
+      "usage": {
+        "prompt_tokens": 16416,
+        "completion_tokens": 54,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.165784791000078,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1498,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Cannot be determined from the collection.",
+  "reasoning_note": "The prison is in Georgia, and Atlanta is the state's most populous city. The available evidence does not identify Atlanta's county or establish which counties border it.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 0,
+    "read": 2,
+    "rounds": 1,
+    "input": 41286,
+    "raw_input": 188607,
+    "output": 1839
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "395eeb083068ccce8fe2dac786a26b6c9c2583dcd799cd06e395b69136eebd91",
+  "qid": "Q003",
+  "arm": "senior",
+  "sha256": "feff93113324c556485084f804b3f1ccd2e0bf02abb50b7bfb4eb9aeeca50390"
+}

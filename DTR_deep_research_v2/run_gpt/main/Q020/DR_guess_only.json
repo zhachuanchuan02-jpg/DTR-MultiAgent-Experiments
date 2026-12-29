@@ -1,0 +1,151 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century filmed filming locations\"}",
+      "usage": {
+        "prompt_tokens": 15302,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.18349862499997,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 337,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 3.154186033340795,
+            "preview": "A very powerful blizzard hits the fictional small town of Little Tall Island (also the"
+          },
+          {
+            "doc_id": "D10",
+            "score": 2.4433047090563567,
+            "preview": "Margo Tamez (born 28 January 1962 in Austin, Texas, United States) is a Lipan Apache"
+          },
+          {
+            "doc_id": "D16",
+            "score": 1.860951439881429,
+            "preview": "Rodrigo Dosma was a Spanish humanist from Badajoz, active during the late 16th-century and early"
+          },
+          {
+            "doc_id": "D11",
+            "score": 1.4930856700494441,
+            "preview": "Harlan Eugene Tarbell (February 23, 1890 – June 16, 1960) was an American stage magician and"
+          },
+          {
+            "doc_id": "D03",
+            "score": 1.4730158156241662,
+            "preview": "Stefano Porcari (early 15th century - 9 January 1453) was an Italian politician and humanist from"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D06\"}",
+      "usage": {
+        "prompt_tokens": 15550,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.990282667000088,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 581,
+      "result": {
+        "doc_id": "D06",
+        "text": "A very powerful blizzard hits the fictional small town of Little Tall Island (also the setting of King's novel Dolores Claiborne) off the coast of Maine. The storm is so powerful that all access off the island is blocked, and no one is able to leave the island until the storm is over. While trying to deal with the storm, tragedy strikes when one of the town's residents is brutally murdered by André Linoge (Colm Feore), a menacing stranger who appears to know the town members' darkest secrets, and who gives no hint of his motives other than the cryptic statement ``Give me what I want, and I'll go away. ''"
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Maine alcohol sales starting hours Sunday\"}",
+      "usage": {
+        "prompt_tokens": 15712,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 20.77714108400005,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 782,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 7.455395658576943,
+            "preview": "Alcohol may be sold between the hours of 5am and 1am each day of the"
+          },
+          {
+            "doc_id": "D08",
+            "score": 3.010922473915778,
+            "preview": "Kathmandu has a larger proportion of tea drinkers than coffee drinkers. Tea is widely served"
+          },
+          {
+            "doc_id": "D06",
+            "score": 2.1557449509071267,
+            "preview": "A very powerful blizzard hits the fictional small town of Little Tall Island (also the"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "\"Herman Wouk Is Still Alive\" is a short story by American author Stephen King. It"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "It authorized the Secretary of the Interior to list endangered domestic fish and wildlife and"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D09\"}",
+      "usage": {
+        "prompt_tokens": 15911,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 21.71304900000007,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1006,
+      "result": {
+        "doc_id": "D09",
+        "text": "Alcohol may be sold between the hours of 5am and 1am each day of the week. On New Year's Day, alcohol may be sold until 2 a.m."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5 a.m. every day\",\"reasoning_note\":\"The Maine alcohol sales passage specifies that sales begin at 5 a.m. each day of the week.\"}",
+      "usage": {
+        "prompt_tokens": 15980,
+        "completion_tokens": 44,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.155708167000057,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1068,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "5 a.m. every day",
+  "reasoning_note": "The Maine alcohol sales passage specifies that sales begin at 5 a.m. each day of the week.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 4,
+    "rounds": 7,
+    "input": 44226,
+    "raw_input": 221545,
+    "output": 1886
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "b1b654eea5a865574bd43f8dbae51b9421ddb89a5215285befb202f8cb78b285",
+  "qid": "Q020",
+  "arm": "DR_guess_only",
+  "sha256": "b53f51ff89d0bd706018846fed2ba093cfe828e1e66ace623d940167160406d9"
+}

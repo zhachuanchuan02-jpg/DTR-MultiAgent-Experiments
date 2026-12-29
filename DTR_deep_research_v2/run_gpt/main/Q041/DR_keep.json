@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Warner Bros. Records Nashville\",\"reasoning_note\":\"The collection identifies Miranda Lambert as the performer and Warner Bros. Records Nashville as Blake Shelton’s label, though it does not explicitly establish their marriage.\"}",
+      "usage": {
+        "prompt_tokens": 16302,
+        "completion_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.014809166000077,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1500,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Warner Bros. Records Nashville",
+  "reasoning_note": "The collection identifies Miranda Lambert as the performer and Warner Bros. Records Nashville as Blake Shelton’s label, though it does not explicitly establish their marriage.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46500,
+    "raw_input": 283698,
+    "output": 1948
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "2dc83aef644f7368a82e9cd968f9f3e250d76254c7ff2c80656daf5034431b07",
+  "qid": "Q041",
+  "arm": "DR_keep",
+  "sha256": "68a36f85887ae38a2438842f36066d2d3aa3c91dab26b055b1353ebdda9e93fd"
+}

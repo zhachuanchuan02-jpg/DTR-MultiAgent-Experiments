@@ -1,0 +1,192 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Jim Wilson Cleveland\"}",
+      "usage": {
+        "prompt_tokens": 15275,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.04169341700026,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 294,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D12",
+            "score": 3.577592587465005,
+            "preview": "He was released by the Indians following the 1986 season. After a brief tour in"
+          },
+          {
+            "doc_id": "D07",
+            "score": 3.297926265009677,
+            "preview": "West Dallas Kings were an American soccer team, founded in 2001 by Michael Gordon, Reagan"
+          },
+          {
+            "doc_id": "D10",
+            "score": 1.2720867541517766,
+            "preview": "Jason Sudeikis plays Holt Richter, one of Cleveland's drinking buddies with a short stature, and"
+          },
+          {
+            "doc_id": "D16",
+            "score": 1.1900139667289047,
+            "preview": "After attending Ohio State University, he joined the Akron Pros of the National Football League"
+          },
+          {
+            "doc_id": "D13",
+            "score": 1.185802280178692,
+            "preview": "The 2017 -- 18 NBA season is the 72nd season of the National Basketball Association (NBA"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D12\"}",
+      "usage": {
+        "prompt_tokens": 15488,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 22.286939667000297,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 528,
+      "result": {
+        "doc_id": "D12",
+        "text": "He was released by the Indians following the 1986 season. After a brief tour in the Minnesota Twins organization, Wilson signed as a free agent with the Seattle Mariners on March 1, 1988, playing five games for them in the 1989 season."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Major League Baseball regular season begins Cleveland Indians\"}",
+      "usage": {
+        "prompt_tokens": 15565,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.89200795800025,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 622,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 9.641550196384362,
+            "preview": "The Cleveland Indians are an American professional baseball team based in Cleveland, Ohio. The Indians"
+          },
+          {
+            "doc_id": "D03",
+            "score": 4.54156418698058,
+            "preview": "The 2018 Major League Baseball season began on March 29, 2018, and is scheduled to"
+          },
+          {
+            "doc_id": "D05",
+            "score": 3.978892702934842,
+            "preview": "The Milwaukee Brewers' 1998 season was the first season for the franchise as a member"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.6721444301953734,
+            "preview": "The Chicago White Stockings, (today's Chicago Cubs), began spring training in Hot Springs, Arkansas in"
+          },
+          {
+            "doc_id": "D12",
+            "score": 3.3090611174093576,
+            "preview": "He was released by the Indians following the 1986 season. After a brief tour in"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D03\"}",
+      "usage": {
+        "prompt_tokens": 15792,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.683477250000124,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 868,
+      "result": {
+        "doc_id": "D03",
+        "text": "The 2018 Major League Baseball season began on March 29, 2018, and is scheduled to end on September 30. The Postseason will begin on October 2. The 2018 World Series is set to begin on October 23, and a potential Game 7 is scheduled on October 31."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"regular season starts begins April March\"}",
+      "usage": {
+        "prompt_tokens": 15881,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.65549533400008,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 964,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D12",
+            "score": 3.3090611174093576,
+            "preview": "He was released by the Indians following the 1986 season. After a brief tour in"
+          },
+          {
+            "doc_id": "D03",
+            "score": 3.0199570575591004,
+            "preview": "The 2018 Major League Baseball season began on March 29, 2018, and is scheduled to"
+          },
+          {
+            "doc_id": "D02",
+            "score": 2.200777886705481,
+            "preview": "The 2017 -- 18 NBA season is the 72nd season of the National Basketball Association (NBA"
+          },
+          {
+            "doc_id": "D08",
+            "score": 2.200777886705481,
+            "preview": "The 2017 -- 18 NBA season will be the 72nd season of the National Basketball Association"
+          },
+          {
+            "doc_id": "D20",
+            "score": 2.1898473049955443,
+            "preview": "The 2005–06 Southern Professional Hockey League season was the second season of the Southern"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"March 29, 2018\",\"reasoning_note\":\"Jim Wilson played for the Cleveland Indians, a Major League Baseball team. The 2018 MLB regular season began on March 29.\"}",
+      "usage": {
+        "prompt_tokens": 16106,
+        "completion_tokens": 51,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.304805665999993,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1199,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "March 29, 2018",
+  "reasoning_note": "Jim Wilson played for the Cleveland Indians, a Major League Baseball team. The 2018 MLB regular season began on March 29.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 4,
+    "rounds": 6,
+    "input": 43525,
+    "raw_input": 205893,
+    "output": 1864
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "da2892fbfdb42bb3f4456f24e5b253c8ee1bac9fced22c5ab535f63eba57dada",
+  "qid": "Q052",
+  "arm": "DR_guess_only",
+  "sha256": "aa42f885f707021a1ad5b25e475f88458d308c758379a2edb620d62f7b8fb71f"
+}

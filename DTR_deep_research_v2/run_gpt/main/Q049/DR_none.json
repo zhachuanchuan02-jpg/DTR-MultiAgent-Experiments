@@ -1,0 +1,315 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Kentucky Tavern manufacturer\"}",
+      "usage": {
+        "prompt_tokens": 15211,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.15323033300001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 227,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 6.717834989571008,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.043717509601054,
+            "preview": "Pine Mountain State Resort Park is a Kentucky state park located in Bell County, Kentucky"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.857053251973793,
+            "preview": "The Black Tavern is a 1972 Hong Kong \"wuxia\" film directed by Teddy Yip and"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Hardin Bigelow (1809 in Michigan Territory – November 27, 1850 in San Francisco, California) was the"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "Raeanne Presley is an American politician of the Republican Party, having served four terms as"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sazerac Company headquarters\"}",
+      "usage": {
+        "prompt_tokens": 15425,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.767695999999887,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 455,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 4.852645114964271,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.474212402582117,
+            "preview": "The Sazerac is a local New Orleans variation of a cognac or whiskey cocktail, named"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.1982400675383684,
+            "preview": "The Dunbar Hospital was the first hospital for the black community in Detroit, Michigan. It"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.5791769804580094,
+            "preview": "Organisations such as Wetherspoons, Punch Taverns and O'Neill's were formed in the UK in the"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Hardin Bigelow (1809 in Michigan Territory – November 27, 1850 in San Francisco, California) was the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D16\"}",
+      "usage": {
+        "prompt_tokens": 15644,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.40143366700022,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 690,
+      "result": {
+        "doc_id": "D16",
+        "text": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at the Barton Distillery located in Bardstown, Kentucky, who acquired the brand from United Distillers in 1995. The brand was originally produced and owned by the R. Monarch Distillery (RD #24, 2nd Dist.) of Owensboro, Kentucky, which entered bankruptcy in 1898 and was purchased by James Thompson in 1901 who renamed the company Glenmore Distillery Company with locations in Owensboro and Louisville, Kentucky. In 1903 The Kentucky Tavern trademark was first registered. Glenmore proved a successful and durable company, its main brand being Kentucky Tavern. It is usually produced as an 80 proof liquor, although a 100 proof is also available."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"first black mayor New Orleans Louisville Bardstown\"}",
+      "usage": {
+        "prompt_tokens": 15829,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.311991249999664,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 925,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 7.454458432544646,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D16",
+            "score": 4.275089324699252,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D10",
+            "score": 4.202832497564491,
+            "preview": "The Sazerac is a local New Orleans variation of a cognac or whiskey cocktail, named"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.1743150362771777,
+            "preview": "James Hannell (1 December 1813 – 31 December 1876) was an auctioneer, publican, and Australian politician"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.646656869795455,
+            "preview": "Hayrat is a town and district of Trabzon Province, located in the Black Sea region"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D10\"}",
+      "usage": {
+        "prompt_tokens": 16050,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.799678834000133,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1167,
+      "result": {
+        "doc_id": "D10",
+        "text": "The Sazerac is a local New Orleans variation of a cognac or whiskey cocktail, named for the \"Sazerac de Forge et Fils\" brand of cognac brandy that served as its original main ingredient. The drink is most traditionally a combination of"
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"elected first African American mayor Ernest Morial 1977\"}",
+      "usage": {
+        "prompt_tokens": 16132,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.09711091600002,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1261,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D08",
+            "score": 7.0977232732356,
+            "preview": "E. Denise Simmons is the former mayor of Cambridge, Massachusetts, having served her first mayoral"
+          },
+          {
+            "doc_id": "D14",
+            "score": 3.4996383682422105,
+            "preview": "Néria Lúcio Buzatto (born January 13, 1980, in Monte Santo de Minas) is"
+          },
+          {
+            "doc_id": "D09",
+            "score": 3.377749524438536,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D02",
+            "score": 2.9683448191163784,
+            "preview": "Raeanne Presley is an American politician of the Republican Party, having served four terms as"
+          },
+          {
+            "doc_id": "D04",
+            "score": 2.2926779287664636,
+            "preview": "James Hannell (1 December 1813 – 31 December 1876) was an auctioneer, publican, and Australian politician"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"black mayor elected city history Louisiana Orleans Morial\"}",
+      "usage": {
+        "prompt_tokens": 16370,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.787852792000194,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1508,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 6.811520237077682,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D08",
+            "score": 2.970509583364824,
+            "preview": "E. Denise Simmons is the former mayor of Cambridge, Massachusetts, having served her first mayoral"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.646656869795455,
+            "preview": "Hayrat is a town and district of Trabzon Province, located in the Black Sea region"
+          },
+          {
+            "doc_id": "D10",
+            "score": 2.5791769804580094,
+            "preview": "The Sazerac is a local New Orleans variation of a cognac or whiskey cocktail, named"
+          },
+          {
+            "doc_id": "D20",
+            "score": 2.416248332254194,
+            "preview": "The 2017 Atlantic City mayoral election was held on November 7, 2017 to elect the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"first black mayor\\\" \\\"1977\\\" \\\"New Orleans\\\" Sazerac headquartered\"}",
+      "usage": {
+        "prompt_tokens": 16584,
+        "completion_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.794333457999983,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1748,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D10",
+            "score": 7.677044900146608,
+            "preview": "The Sazerac is a local New Orleans variation of a cognac or whiskey cocktail, named"
+          },
+          {
+            "doc_id": "D09",
+            "score": 7.454458432544646,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.1743150362771777,
+            "preview": "James Hannell (1 December 1813 – 31 December 1876) was an auctioneer, publican, and Australian politician"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.646656869795455,
+            "preview": "Hayrat is a town and district of Trabzon Province, located in the Black Sea region"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.596614508670897,
+            "preview": "The Dunbar Hospital was the first hospital for the black community in Detroit, Michigan. It"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The collection does not establish the election date.\",\"reasoning_note\":\"It identifies Sazerac as the manufacturer but does not establish its headquarters city or the relevant mayoral election date.\"}",
+      "usage": {
+        "prompt_tokens": 16825,
+        "completion_tokens": 48,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.007339208999838,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1999,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "The collection does not establish the election date.",
+  "reasoning_note": "It identifies Sazerac as the manufacturer but does not establish its headquarters city or the relevant mayoral election date.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 0,
+    "read": 4,
+    "rounds": 3,
+    "input": 38020,
+    "raw_input": 155930,
+    "output": 1793
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "96426576184f838b040fe598cd424c114a3573fa6d39bbf6e4cd2d4cd4734aa2",
+  "qid": "Q049",
+  "arm": "DR_none",
+  "sha256": "83dc8caf331a7bfd847c304e2cde79e5fa17bb848347c97c246cb0586a46eca3"
+}

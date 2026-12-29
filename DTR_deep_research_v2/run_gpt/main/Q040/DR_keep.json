@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"15th century\"}",
+      "usage": {
+        "prompt_tokens": 16058,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 9.792481209000016,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1146,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "15th century",
+  "reasoning_note": "",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46854,
+    "raw_input": 283942,
+    "output": 1985
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "0e2c8c923b48e12222f45e02c6dd17bdb429e60071721031f006d92fde968507",
+  "qid": "Q040",
+  "arm": "DR_keep",
+  "sha256": "e00d1eee5885f7eb935b91e1098019c6bca1352d3672d592ea10688ebfa573ae"
+}

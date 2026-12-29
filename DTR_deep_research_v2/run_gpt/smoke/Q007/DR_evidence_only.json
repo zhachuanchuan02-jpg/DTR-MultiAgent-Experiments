@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Book Thief author Markus Zusak Australian\"}",
+      "usage": {
+        "prompt_tokens": 15337,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.99805679200017,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 368,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D11",
+            "score": 8.264543083549286,
+            "preview": "The Messenger is a 2002 Novel by Markus Zusak, and winner of the 2003 Children's"
+          },
+          {
+            "doc_id": "D13",
+            "score": 7.926733883878613,
+            "preview": "The Book Thief is a 2013 World War II war drama film directed by Brian"
+          },
+          {
+            "doc_id": "D05",
+            "score": 6.625592761600583,
+            "preview": "The Book Thief Theatrical release poster Directed by Brian Percival Produced by Karen Rosenfelt Ken"
+          },
+          {
+            "doc_id": "D02",
+            "score": 5.772281813259061,
+            "preview": "Demon Thief is a book in Darren Shan's \"Demonata\" series. Though it is the second"
+          },
+          {
+            "doc_id": "D09",
+            "score": 2.6137366797894286,
+            "preview": "Australia Oceania Austral / South First Sunday October First Sunday April Main article: Daylight saving time"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The first Sunday in April.\",\"reasoning_note\":\"The Book Thief author Markus Zusak is Australian. In nearby New Zealand, daylight saving ends on the first Sunday in April.\"}",
+      "usage": {
+        "prompt_tokens": 15561,
+        "completion_tokens": 48,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.544212792000053,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 606,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "The first Sunday in April.",
+  "reasoning_note": "The Book Thief author Markus Zusak is Australian. In nearby New Zealand, daylight saving ends on the first Sunday in April.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 47026,
+    "raw_input": 269102,
+    "output": 1931
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "3a9a3c341be48c6079f3f913ba600d94b6941ebc71ebc3fd7b551a58bfb7a4ad",
+  "qid": "Q007",
+  "arm": "DR_evidence_only",
+  "sha256": "5c90cfbbf12b1ac193fec64e3d56db0f2e649cf298c14b9dd990a877f6f5962f"
+}

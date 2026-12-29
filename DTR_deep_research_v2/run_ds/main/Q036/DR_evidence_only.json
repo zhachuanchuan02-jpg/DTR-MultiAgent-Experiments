@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Here Come the Girls performer born New Orleans Saints symbol fleur-de-lis\"}",
+      "usage": {
+        "prompt_tokens": 487,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1264308749999827,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 560,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D10",
+            "score": 14.182176677972988,
+            "preview": "The fleur - de-lis is used by a number of sports teams, especially when it echoes"
+          },
+          {
+            "doc_id": "D16",
+            "score": 6.889163866148962,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D12",
+            "score": 4.934097442460816,
+            "preview": "\"Here Come the Girls\" is a song written by Allen Toussaint and originally recorded by"
+          },
+          {
+            "doc_id": "D07",
+            "score": 3.827649141995238,
+            "preview": "La Rosière de Pessac (The Virgin of Pessac) is the title of two hour-long"
+          },
+          {
+            "doc_id": "D08",
+            "score": 3.317672071516325,
+            "preview": "Giovanni Cifolelli was an Italian mandolin virtuoso and dramatic composer whose date and place of"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"fleur-de-lis\",\"reasoning_note\":\"Ernie K-Doe, born in New Orleans, recorded the song; New Orleans Saints use the fleur-de-lis.\"}",
+      "usage": {
+        "prompt_tokens": 730,
+        "completion_tokens": 46,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4594447090000813,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 800,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "fleur-de-lis",
+  "reasoning_note": "Ernie K-Doe, born in New Orleans, recorded the song; New Orleans Saints use the fleur-de-lis.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46640,
+    "raw_input": 298783,
+    "output": 1930
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "cff76e52ca92282e881470b5a19363980ab85d027fbc1e12490c5f35024e4260",
+  "qid": "Q036",
+  "arm": "DR_evidence_only",
+  "sha256": "c71edd48be6b40089d27b7d3fa4fcc61a2ebb175cccb742e0af6653f19a28e68"
+}

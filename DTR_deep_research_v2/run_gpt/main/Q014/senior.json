@@ -1,0 +1,249 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"\\\"newspaper publisher\\\" \\\"supplies\\\" California founded city\"}",
+      "usage": {
+        "prompt_tokens": 15261,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.279845458999999,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 289,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D13",
+            "score": 8.672520553152616,
+            "preview": "Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.241448977261258,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.294551813647022,
+            "preview": "The discovery of gold in Victoria in mid 1851 led to the Victorian gold rush"
+          },
+          {
+            "doc_id": "D11",
+            "score": 2.0400565529652726,
+            "preview": "\"Valley Girls\" is the twenty-fourth episode of the second season of The CW television series"
+          },
+          {
+            "doc_id": "D05",
+            "score": 1.8989616784470573,
+            "preview": "Valley girl is a socio - economic stereotype depicting a class of women characterized by the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D13\"}",
+      "usage": {
+        "prompt_tokens": 15483,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.830960957999999,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 532,
+      "result": {
+        "doc_id": "D13",
+        "text": "Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper publisher and merchant Samuel Brannan. Brannan hurriedly set up a store to sell gold prospecting supplies, and walked through the streets of San Francisco, holding aloft a vial of gold, shouting ``Gold! Gold! Gold from the American River! ''"
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Samuel Brannan founded Calistoga borders\"}",
+      "usage": {
+        "prompt_tokens": 15574,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.725922958000002,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 652,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D13",
+            "score": 5.573302275855521,
+            "preview": "Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper"
+          },
+          {
+            "doc_id": "D17",
+            "score": 5.193435818603218,
+            "preview": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.7405319433475577,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "The Philadelphia dialect, which is spread throughout the Delaware Valley and South Jersey, is part"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "The Klondike Gold Rush was a migration by an estimated 100,000 prospectors to the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D17\"}",
+      "usage": {
+        "prompt_tokens": 15780,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.825511040999999,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 883,
+      "result": {
+        "doc_id": "D17",
+        "text": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus Sutter, Jr. in 1848 around an embarcadero that his father, John Sutter, Sr. constructed at the confluence of the American and Sacramento Rivers a few years prior."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sacramento California borders bordering city neighboring West Sacramento\"}",
+      "usage": {
+        "prompt_tokens": 15867,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.822710666999996,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 984,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 8.614879792020258,
+            "preview": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus"
+          },
+          {
+            "doc_id": "D16",
+            "score": 6.981980920608816,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D12",
+            "score": 5.128553916371917,
+            "preview": "Rio Linda High School is a high school located in Rio Linda, Sacramento, CA. It"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.028426443820788,
+            "preview": "Notogawa Station (Location: N35.179899,E136.165913) is the only Japan Railway station in Higashiomi"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.294551813647022,
+            "preview": "The discovery of gold in Victoria in mid 1851 led to the Victorian gold rush"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D12\"}",
+      "usage": {
+        "prompt_tokens": 16091,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.15176308400001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1228,
+      "result": {
+        "doc_id": "D12",
+        "text": "Rio Linda High School is a high school located in Rio Linda, Sacramento, CA. It has an enrollment of 2,035 students. It is part of the Twin Rivers Unified School District, and was formerly part of the Grant Unified School District."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sacramento\"}",
+      "usage": {
+        "prompt_tokens": 16168,
+        "completion_tokens": 28,
+        "reasoning_tokens": 12
+      },
+      "seconds": 19.920768459,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1320,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 3.4900909138053366,
+            "preview": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.5642769581859586,
+            "preview": "Rio Linda High School is a high school located in Rio Linda, Sacramento, CA. It"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "The Philadelphia dialect, which is spread throughout the Delaware Valley and South Jersey, is part"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "The Klondike Gold Rush was a migration by an estimated 100,000 prospectors to the"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.0,
+            "preview": "A group of Cherokee crossed the South Platte and Cache la Poudre River valleys on"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Rio Linda, California\",\"reasoning_note\":\"Samuel Brannan sold prospecting supplies and co-founded Sacramento, California. Rio Linda is the location linked to Sacramento in the collection, although the available passage does not explicitly confirm their shared border.\"}",
+      "usage": {
+        "prompt_tokens": 16366,
+        "completion_tokens": 69,
+        "reasoning_tokens": 8
+      },
+      "seconds": 17.03392395799999,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1537,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Rio Linda, California",
+  "reasoning_note": "Samuel Brannan sold prospecting supplies and co-founded Sacramento, California. Rio Linda is the location linked to Sacramento in the collection, although the available passage does not explicitly confirm their shared border.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 0,
+    "read": 1,
+    "rounds": 0,
+    "input": 40575,
+    "raw_input": 173410,
+    "output": 1770
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "d209970bfe3ccd58c72d737a4ec19db9c195adc65819e5fbaf70e62484b513d8",
+  "qid": "Q014",
+  "arm": "senior",
+  "sha256": "1d2742175b7d20ea891861b52f756e406634c132fc982a676a6f6f4a891c84b0"
+}

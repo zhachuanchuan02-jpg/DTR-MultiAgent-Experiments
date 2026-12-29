@@ -1,0 +1,192 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Williamsburg Main Street station line state ocean\"}",
+      "usage": {
+        "prompt_tokens": 286,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1235984999999573,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 355,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 6.372948438269167,
+            "preview": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular"
+          },
+          {
+            "doc_id": "D16",
+            "score": 6.148777702420925,
+            "preview": "Metropolitan Avenue/Lorimer Street is an underground New York City Subway station complex shared by"
+          },
+          {
+            "doc_id": "D04",
+            "score": 4.330052930421508,
+            "preview": "The Dallas Municipal Building is a Dallas Landmark located along S. Harwood Street between Main"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.912429261566266,
+            "preview": "The Montclair-Boonton Line is a commuter rail line of New Jersey Transit Rail Operations in"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.668522228328816,
+            "preview": "Virginia has a total area of , including of water, making it the 35th-largest state by"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Williamsburg Main Street station line Virginia\"}",
+      "usage": {
+        "prompt_tokens": 517,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1145013749999748,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 602,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 6.372948438269167,
+            "preview": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular"
+          },
+          {
+            "doc_id": "D16",
+            "score": 6.148777702420925,
+            "preview": "Metropolitan Avenue/Lorimer Street is an underground New York City Subway station complex shared by"
+          },
+          {
+            "doc_id": "D04",
+            "score": 4.330052930421508,
+            "preview": "The Dallas Municipal Building is a Dallas Landmark located along S. Harwood Street between Main"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.7525887745478266,
+            "preview": "Virginia has a total area of , including of water, making it the 35th-largest state by"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.4563475886829744,
+            "preview": "Newport News is included in the Hampton Roads metropolitan area. It is at the southeastern"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D07\"}",
+      "usage": {
+        "prompt_tokens": 746,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4150345839999545,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 849,
+      "result": {
+        "doc_id": "D07",
+        "text": "The Richmond area also has two railroad stations served by Amtrak. Each station receives regular service from north of Richmond including Washington, D.C., Philadelphia, and New York. The suburban Staples Mill Road Station is located on a major north-south freight line and receives all service to and from all points south including, Raleigh, Durham, Savannah, Newport News, Williamsburg and Florida. Richmond's only railway station located within the city limits, the historic Main Street Station, was renovated in 2004. As of 2010, the station only receives trains headed to and from Newport News and Williamsburg due to track layout. As a result, the Staples Mill Road station receives more trains and serves more passengers overall."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic Ocean began to open rift time\"}",
+      "usage": {
+        "prompt_tokens": 924,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0610899999999788,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1086,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D20",
+            "score": 13.032781135046795,
+            "preview": "Rocks from the North Atlantic Igneous Province have been found in Greenland, the Irminger Basin"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.780920593765992,
+            "preview": "San Juan is located along the north - eastern coast of Puerto Rico. It lies south"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.3536348155437388,
+            "preview": "Virginia has a total area of , including of water, making it the 35th-largest state by"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Tanum Tunnel () is double-track railway tunnel on the Asker Line, between Jong in Bærum"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.0,
+            "preview": "The Monongahela City Bridge spans the Monongahela River from the City of Monongahela in Washington"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D20\"}",
+      "usage": {
+        "prompt_tokens": 1156,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0344189589999928,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1317,
+      "result": {
+        "doc_id": "D20",
+        "text": "Rocks from the North Atlantic Igneous Province have been found in Greenland, the Irminger Basin, Faroe Islands, Vøring Plateau (off Norway), Faroe - Shetland Basin, Hebrides, Outer Moray Firth and Denmark. The supercontinent known as Pangea existed during the late Paleozoic and early Mesozoic eras and began to rift around 200 million years ago. Pangea had three major phases of breakup. The first major phase began in the Early - Middle Jurassic, taking place between North America and Africa. The second major phase of breakup began in the Early Cretaceous. The South Atlantic Ocean opened around 140 million years ago as Africa separated from South America, and about the same time, India separated from Antarctica and Australia, forming the central Indian Ocean. The final major phase of breakup occurred in the early Cenozoic, as Laurentia separated from Eurasia. As the two plates broke free from each other, the Atlantic Ocean continued to expand."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Around 140 million years ago\",\"reasoning_note\":\"Williamsburg and Main Street Station are in Virginia, which borders the Atlantic Ocean; the South Atlantic opened about 140 million years ago.\"}",
+      "usage": {
+        "prompt_tokens": 1390,
+        "completion_tokens": 48,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.5674985829999741,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1616,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Around 140 million years ago",
+  "reasoning_note": "Williamsburg and Main Street Station are in Virginia, which borders the Atlantic Ocean; the South Atlantic opened about 140 million years ago.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 4,
+    "rounds": 6,
+    "input": 42175,
+    "raw_input": 294981,
+    "output": 1875
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "dd32779c0d195ee679d27aa0faf397cac4ab4a9a942aaa7f3d073c424219e5cc",
+  "qid": "Q024",
+  "arm": "DR_guess_only",
+  "sha256": "78f3019d22e5fe78e744ffce2ffeb586d061ce93a2be436b55569d849787a88d"
+}

@@ -1,0 +1,94 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"San Pietro in Montorio Saint Peter Basilica Vatican City\"}",
+      "usage": {
+        "prompt_tokens": 15224,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.523411417000034,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 240,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 10.800364100965798,
+            "preview": "The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro"
+          },
+          {
+            "doc_id": "D10",
+            "score": 8.587395608937543,
+            "preview": "The Church of San Pietro in Montorio was built on the site of an earlier"
+          },
+          {
+            "doc_id": "D01",
+            "score": 7.710688479121523,
+            "preview": "Antonio Tosti (4 October 1776 – 20 March 1866) was Catholic Cardinal-Priest of San Pietro in"
+          },
+          {
+            "doc_id": "D05",
+            "score": 5.484294132360807,
+            "preview": "The name Vatican city was first used in the Lateran Treaty, signed on 11 February"
+          },
+          {
+            "doc_id": "D04",
+            "score": 4.890128053724158,
+            "preview": "The Monastery and Church of San Pietro (St Peter) is a building complex located on"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D05\"}",
+      "usage": {
+        "prompt_tokens": 15450,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.534984540999858,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 474,
+      "result": {
+        "doc_id": "D05",
+        "text": "The name Vatican city was first used in the Lateran Treaty, signed on 11 February 1929, which established the modern city - state. The name is taken from Vatican Hill, the geographic location of the state. ``Vatican ''is derived from the name of an Etruscan settlement, Vatica or Vaticum meaning garden, located in the general area the Romans called vaticanus ager,`` Vatican territory''."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"11 February 1929\",\"reasoning_note\":\"The Lateran Treaty established Vatican City, where St. Peter’s Basilica is located, as a city-state.\"}",
+      "usage": {
+        "prompt_tokens": 15567,
+        "completion_tokens": 44,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.407384541000056,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 611,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "11 February 1929",
+  "reasoning_note": "The Lateran Treaty established Vatican City, where St. Peter’s Basilica is located, as a city-state.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 5,
+    "rounds": 9,
+    "input": 46675,
+    "raw_input": 253759,
+    "output": 1918
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "8ef3a4bd794822c1012ad247d1ae4de4d14776fc5c9ce70c0d35d7fd0a88a5db",
+  "qid": "Q033",
+  "arm": "DR_none",
+  "sha256": "3f9b8cb8ef6f82895afba23fd74f4b854bd8ff17dbe8684c75cf35ecab6e611f"
+}

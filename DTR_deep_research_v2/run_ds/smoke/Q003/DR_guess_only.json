@@ -1,0 +1,217 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Washington State Prison county Georgia most populous city\"}",
+      "usage": {
+        "prompt_tokens": 280,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3097608330000128,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 346,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D20",
+            "score": 9.72974536438958,
+            "preview": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility"
+          },
+          {
+            "doc_id": "D12",
+            "score": 6.924052253152436,
+            "preview": "Fremont Correctional Facility (FCF) is a state prison located in the East Canon prison complex"
+          },
+          {
+            "doc_id": "D04",
+            "score": 5.616848088943113,
+            "preview": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United"
+          },
+          {
+            "doc_id": "D15",
+            "score": 5.168643942238833,
+            "preview": "Detroit (/dᵻˈtrɔɪt/) is the most populous city in the U.S. state of"
+          },
+          {
+            "doc_id": "D16",
+            "score": 4.5230112945169,
+            "preview": "Mexico (Spanish: México [ˈmexiko] (listen); Nahuatl languages: Mēxihco), officially the United Mexican States"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D20\"}",
+      "usage": {
+        "prompt_tokens": 549,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3536169999999998,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 592,
+      "result": {
+        "doc_id": "D20",
+        "text": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility for a maximum of 1548 adult male inmates at minimum and medium security. It is a part of the Georgia Department of Corrections."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlanta Fulton County Georgia neighboring counties border\"}",
+      "usage": {
+        "prompt_tokens": 628,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2717197090000099,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 682,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 4.9056090560879575,
+            "preview": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the"
+          },
+          {
+            "doc_id": "D06",
+            "score": 4.450422856945862,
+            "preview": "Landover is an unincorporated community and census-designated place in Prince George's County, Maryland, United States"
+          },
+          {
+            "doc_id": "D20",
+            "score": 3.9226077793404124,
+            "preview": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility"
+          },
+          {
+            "doc_id": "D01",
+            "score": 2.8492288360138023,
+            "preview": "Sno*Drift is a rally racing event held in Montmorency County, Michigan, annually, with headquarters"
+          },
+          {
+            "doc_id": "D04",
+            "score": 2.406447248008843,
+            "preview": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fulton County Georgia borders neighboring counties\"}",
+      "usage": {
+        "prompt_tokens": 889,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1249104159999916,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 941,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D05",
+            "score": 3.933210443176587,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D20",
+            "score": 3.9226077793404124,
+            "preview": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility"
+          },
+          {
+            "doc_id": "D06",
+            "score": 3.2850129132195707,
+            "preview": "Landover is an unincorporated community and census-designated place in Prince George's County, Maryland, United States"
+          },
+          {
+            "doc_id": "D09",
+            "score": 2.5535526253811014,
+            "preview": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the"
+          },
+          {
+            "doc_id": "D04",
+            "score": 1.6680043106927838,
+            "preview": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Fulton County Georgia neighboring counties border Cobb DeKalb Clayton\"}",
+      "usage": {
+        "prompt_tokens": 1143,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4901978329999963,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1193,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 4.450422856945862,
+            "preview": "Landover is an unincorporated community and census-designated place in Prince George's County, Maryland, United States"
+          },
+          {
+            "doc_id": "D20",
+            "score": 3.9226077793404124,
+            "preview": "Washington State Prison is located in Davisboro in Washington County, Georgia. It is a facility"
+          },
+          {
+            "doc_id": "D09",
+            "score": 2.5535526253811014,
+            "preview": "The largest municipality by population in Georgia is Atlanta with 420,003 residents, and the"
+          },
+          {
+            "doc_id": "D04",
+            "score": 2.406447248008843,
+            "preview": "Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United"
+          },
+          {
+            "doc_id": "D11",
+            "score": 1.8019016025411778,
+            "preview": "Blaine is a city in Whatcom County, Washington, United States. The city's northern boundary is"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Fulton County\",\"reasoning_note\":\"Washington State Prison is in Washington County, Georgia; Georgia's most populous city is Atlanta, located in Fulton County.\"}",
+      "usage": {
+        "prompt_tokens": 1405,
+        "completion_tokens": 41,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.5938543749999923,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1454,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Fulton County",
+  "reasoning_note": "Washington State Prison is in Washington County, Georgia; Georgia's most populous city is Atlanta, located in Fulton County.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 5,
+    "rounds": 6,
+    "input": 42792,
+    "raw_input": 295106,
+    "output": 1874
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "598e4218702cb9df0c8e67badcbc65cc8f9fe3e6946469b69d746bfc67df911d",
+  "qid": "Q003",
+  "arm": "DR_guess_only",
+  "sha256": "10cb8768417fe4ef97bac613f6c4f1cc346674fcb706410554c292b9fe72f06f"
+}

@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Dutch East Indies\",\"reasoning_note\":\"Atika Suri studied in Jakarta, Indonesia, formerly known as the Dutch East Indies.\"}",
+      "usage": {
+        "prompt_tokens": 16052,
+        "completion_tokens": 38,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.324914875000104,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1173,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Dutch East Indies",
+  "reasoning_note": "Atika Suri studied in Jakarta, Indonesia, formerly known as the Dutch East Indies.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46827,
+    "raw_input": 283948,
+    "output": 1962
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "774df323b9290158b1ab4a246816d73dc7ab9c50d6f545f28ae436c06feea485",
+  "qid": "Q055",
+  "arm": "DR_keep",
+  "sha256": "a2ab462f147ab1255ade76aeeeb4150d9c1ce29108f66255c6f48b72baa99839"
+}

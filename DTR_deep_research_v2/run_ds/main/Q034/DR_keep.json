@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"22 February 2001\",\"reasoning_note\":\"San Pietro in Ciel d'Oro is named for Saint Peter; the basilica named for him is St. Peter's in Vatican City, where the Pope (head of Catholicism) is. The governorship of Vatican City ended when the post was omitted from the Fundamental Law that entered into force on 22 February 2001.\"}",
+      "usage": {
+        "prompt_tokens": 1120,
+        "completion_tokens": 87,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.5041077500000029,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1191,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "22 February 2001",
+  "reasoning_note": "San Pietro in Ciel d'Oro is named for Saint Peter; the basilica named for him is St. Peter's in Vatican City, where the Pope (head of Catholicism) is. The governorship of Vatican City ended when the post was omitted from the Fundamental Law that entered into force on 22 February 2001.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46809,
+    "raw_input": 298880,
+    "output": 1913
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "0c5f1c6a755d627941c6de1852a28b1f65220bc19da7f864a5dbda315b441825",
+  "qid": "Q034",
+  "arm": "DR_keep",
+  "sha256": "5fc6152094553e556a4c4a74df53a2da4628cd2f085ca1552222bd904878f44c"
+}

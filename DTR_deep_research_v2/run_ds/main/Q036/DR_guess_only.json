@@ -1,0 +1,94 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Here Come the Girl's performer born New Orleans Saints symbol\"}",
+      "usage": {
+        "prompt_tokens": 273,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1844972500000495,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 312,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 6.889163866148962,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D10",
+            "score": 4.553789290445263,
+            "preview": "The fleur - de-lis is used by a number of sports teams, especially when it echoes"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.3330056163984505,
+            "preview": "The show's theme was called ``There's a New Girl in Town '', with music by David"
+          },
+          {
+            "doc_id": "D08",
+            "score": 3.317672071516325,
+            "preview": "Giovanni Cifolelli was an Italian mandolin virtuoso and dramatic composer whose date and place of"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.1934808682547557,
+            "preview": "Orthodox Christianity includes a large number of traditions regarding the Ever Virgin Mary, the Theotokos"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D10\"}",
+      "usage": {
+        "prompt_tokens": 514,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0980837920000113,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 556,
+      "result": {
+        "doc_id": "D10",
+        "text": "The fleur - de-lis is used by a number of sports teams, especially when it echoes a local flag. This is true with the former Quebec Nordiques National Hockey League team and the former Montreal Expos Major League Baseball team, the Serie A team Fiorentina, the Bundesliga side SV Darmstadt 98 (also known as Die Lilien -- The Lilies), the Major League Soccer team the Montreal Impact, the sports teams of New Orleans, Louisiana in the NFL, NBA and the Pacific Coast League, the Rugby League team Wakefield Trinity Wildcats and the NPSL team Detroit City FC. Marc - André Fleury, a Canadian ice hockey goaltender, has a fleur - de-lis logo on his mask. The UFC Welterweight Champion from 2006 to 2013, Georges St - Pierre, has a tattoo of the fleur - de-lis on his right calf. The IT University of Copenhagen's soccer team ITU F.C. has it in their logo. France used the symbol in the official emblem on the 2019 FIFA Women's World Cup"
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The fleur-de-lis\",\"reasoning_note\":\"The performer was born in New Orleans, and the local collection says New Orleans sports teams use the fleur-de-lis.\"}",
+      "usage": {
+        "prompt_tokens": 772,
+        "completion_tokens": 46,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2186410829999659,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 849,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "The fleur-de-lis",
+  "reasoning_note": "The performer was born in New Orleans, and the local collection says New Orleans sports teams use the fleur-de-lis.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 5,
+    "rounds": 9,
+    "input": 46283,
+    "raw_input": 298441,
+    "output": 1920
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "8443df0946d512479bda74142b868cf1a5af71f3bb990ecb7574431aa8f0a82b",
+  "qid": "Q036",
+  "arm": "DR_guess_only",
+  "sha256": "8fb12d18c761c0b734669d08d6093f5bd7de2f1def047ca69ee4589d1311d920"
+}

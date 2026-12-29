@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"December 8, 1941\",\"reasoning_note\":\"The film was produced by Japan's Movie Eye Entertainment, and You Wenhui was born in Shanghai; the US declared war on Japan on December 8, 1941.\"}",
+      "usage": {
+        "prompt_tokens": 1324,
+        "completion_tokens": 58,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.5686775420001595,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1407,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "December 8, 1941",
+  "reasoning_note": "The film was produced by Japan's Movie Eye Entertainment, and You Wenhui was born in Shanghai; the US declared war on Japan on December 8, 1941.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46593,
+    "raw_input": 298676,
+    "output": 1942
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "e3d6afe6efebde9c4ccb4e7b917062247f46e896ce89231be7c30e55ed08134a",
+  "qid": "Q050",
+  "arm": "DR_keep",
+  "sha256": "7fa6c815e33954e270f13781721bcfe1a2e3510b8225005838d95152221bd40e"
+}

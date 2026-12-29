@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Around 140 million years ago\",\"reasoning_note\":\"Williamsburg and Main Street stations are in Virginia, which borders the Atlantic Ocean; the evidence says the South Atlantic opened around 140 million years ago.\"}",
+      "usage": {
+        "prompt_tokens": 654,
+        "completion_tokens": 51,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0396322920000216,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 858,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Around 140 million years ago",
+  "reasoning_note": "Williamsburg and Main Street stations are in Virginia, which borders the Atlantic Ocean; the evidence says the South Atlantic opened around 140 million years ago.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47142,
+    "raw_input": 299346,
+    "output": 1949
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "34a583fda79cb0350a00a3c831b2294d02b235d6f6154114afdc48a07baa37cb",
+  "qid": "Q024",
+  "arm": "DR_both",
+  "sha256": "9df1c042f26f09fed214200b3d62c4555a7faee7660c0e12ab4e8ba8dd3c3b49"
+}

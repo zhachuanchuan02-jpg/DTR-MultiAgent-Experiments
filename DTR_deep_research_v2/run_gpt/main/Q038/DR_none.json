@@ -1,0 +1,192 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Nadezhda Tkachenko citizenship\"}",
+      "usage": {
+        "prompt_tokens": 15233,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 19.66658058400003,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 244,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D15",
+            "score": 7.408939443220875,
+            "preview": "She competed for the USSR in the 1980 Summer Olympics held in Moscow, in the"
+          },
+          {
+            "doc_id": "D06",
+            "score": 4.8613097006154655,
+            "preview": "On October 11, 2017, Sophia was introduced to the United Nations with a brief conversation"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "On 23 September 1946, an 8,000-strong railroad worker strike began in Pusan. Civil disorder"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "The United States has formally declared war against foreign nations five separate times, each upon"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.0,
+            "preview": "Governments of Republic of Turkey since that time have consistently rejected charges of genocide, typically"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Soviet Union had become an imperialist power\"}",
+      "usage": {
+        "prompt_tokens": 15435,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.664846417000035,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 473,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D19",
+            "score": 10.119078781120768,
+            "preview": "Trotsky, and others, believed that the revolution could only succeed in Russia as part of"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.66774463956164,
+            "preview": "Korea was ruled by Imperial Japan from 1910 until the closing days of World War"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.9694607878946426,
+            "preview": "World War II (often abbreviated to WWII or WW2), also known as the Second World"
+          },
+          {
+            "doc_id": "D12",
+            "score": 3.22668026178943,
+            "preview": "Cultural imperialism is when a country's influence is felt in social and cultural circles, i"
+          },
+          {
+            "doc_id": "D20",
+            "score": 2.4989983941681233,
+            "preview": "The Revolution permanently ended any chance of Catholicism becoming re-established in England. For British Catholics"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D19\"}",
+      "usage": {
+        "prompt_tokens": 15654,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.107303666000007,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 716,
+      "result": {
+        "doc_id": "D19",
+        "text": "Trotsky, and others, believed that the revolution could only succeed in Russia as part of a world revolution. Lenin wrote extensively on the matter and famously declared that Imperialism was the highest stage of capitalism. However, after Lenin's death, Joseph Stalin established 'socialism in one country' for the Soviet Union, creating the model for subsequent inward looking Stalinist states and purging the early Internationalist elements. The internationalist tendencies of the early revolution would be abandoned until they returned in the framework of a client state in competition with the Americans during the Cold War. With the beginning of the new era, the after Stalin period called the \"thaw\", in the late 1950s, the new political leader Nikita Khrushchev put even more pressure on the Soviet-American relations starting a new wave of anti-imperialist propaganda. In his speech on the UN conference in 1960, he announced the continuation of the war on imperialism, stating that soon the people of different countries will come together and overthrow their imperialist leaders. Although the Soviet Union declared itself anti-imperialist, critics argue that it exhibited tendencies common to historic empires. Some scholars hold that the Soviet Union was a hybrid entity containing elements common to both multinational empires and nation states. It has also been argued that the USSR practiced colonialism as did other imperial powers and was carrying on the old Russian tradition of expansion and control. Mao Zedong once argued that the Soviet Union had itself become an imperialist power while maintaining a socialist façade. Moreover, the ideas of imperialism were widely spread in action on the higher levels of government. Non Russian Marxists within the Russian Federation and later the USSR, like Sultan Galiev and Vasyl Shakhrai, considered the Soviet Regime a renewed version of the Russian imperialism and colonialism."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mao Zedong declared intervene Korean conflict\"}",
+      "usage": {
+        "prompt_tokens": 16052,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.798551791999898,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1297,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 7.665629641470939,
+            "preview": "In April 1950, Stalin gave Kim permission to invade the South under the condition that"
+          },
+          {
+            "doc_id": "D07",
+            "score": 5.990822797835138,
+            "preview": "On 27 June 1950, two days after the KPA invaded and three months before the"
+          },
+          {
+            "doc_id": "D19",
+            "score": 4.002184802103163,
+            "preview": "Trotsky, and others, believed that the revolution could only succeed in Russia as part of"
+          },
+          {
+            "doc_id": "D18",
+            "score": 3.976502153063042,
+            "preview": "Korea was ruled by Imperial Japan from 1910 until the closing days of World War"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.9292901332860044,
+            "preview": "On 23 September 1946, an 8,000-strong railroad worker strike began in Pusan. Civil disorder"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D07\"}",
+      "usage": {
+        "prompt_tokens": 16275,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 33.892822042000034,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1530,
+      "result": {
+        "doc_id": "D07",
+        "text": "On 27 June 1950, two days after the KPA invaded and three months before the Chinese entered the war, President Truman dispatched the United States Seventh Fleet to the Taiwan Strait, to prevent hostilities between the Nationalist Republic of China (Taiwan) and the People's Republic of China (PRC). On 4 August 1950, with the PRC invasion of Taiwan aborted, Mao Zedong reported to the Politburo that he would intervene in Korea when the People's Liberation Army's (PLA) Taiwan invasion force was reorganized into the PLA North East Frontier Force. China justified its entry into the war as a response to \"American aggression in the guise of the UN\"."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"At the Politburo.\",\"reasoning_note\":\"Mao Zedong argued that the Soviet Union had become an imperialist power and announced his intention to intervene in Korea to the Politburo.\"}",
+      "usage": {
+        "prompt_tokens": 16445,
+        "completion_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.905086917000062,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1742,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "At the Politburo.",
+  "reasoning_note": "Mao Zedong argued that the Soviet Union had become an imperialist power and announced his intention to intervene in Korea to the Politburo.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 4,
+    "rounds": 6,
+    "input": 41998,
+    "raw_input": 204906,
+    "output": 1853
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "ddc1a64782431947d6cf47beffe5018018e8026e2d0ed8c31b9cdbfa5811354c",
+  "qid": "Q038",
+  "arm": "DR_none",
+  "sha256": "3f98df4a3a1b396569d1d3267a8e0d52da2386396360b8c01ba601afb2a62851"
+}

@@ -1,0 +1,94 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Vatican City governorship ended governor Serafini\"}",
+      "usage": {
+        "prompt_tokens": 15296,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.447970124999983,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 314,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D15",
+            "score": 10.756358097937929,
+            "preview": "The post of Governor of Vatican City (Governatore dello Stato della Città del Vaticano in"
+          },
+          {
+            "doc_id": "D19",
+            "score": 5.217601596703086,
+            "preview": "The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro"
+          },
+          {
+            "doc_id": "D08",
+            "score": 2.1354803872666466,
+            "preview": "Antonio Tosti (4 October 1776 – 20 March 1866) was Catholic Cardinal-Priest of San Pietro in"
+          },
+          {
+            "doc_id": "D10",
+            "score": 1.9538614127091094,
+            "preview": "Foligno Cathedral () is a Roman Catholic cathedral situated on the Piazza della Repubblica in the"
+          },
+          {
+            "doc_id": "D16",
+            "score": 1.7400950153956944,
+            "preview": "The Church of St. Leodegar (German: St. Leodegar im Hof or Hofkirche St. Leodegar) is"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D15\"}",
+      "usage": {
+        "prompt_tokens": 15538,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.370519291999926,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 558,
+      "result": {
+        "doc_id": "D15",
+        "text": "The post of Governor of Vatican City (Governatore dello Stato della Città del Vaticano in Italian) was held by Marchese Camillo Serafini from the foundation of the state in 1929 until his death in 1952. No successor was appointed, and the post itself was not mentioned in the Fundamental Law of Vatican City State issued by Pope John Paul II on 26 November 2000, which entered into force on 22 February 2001."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1952\",\"reasoning_note\":\"Vatican City’s sole governor, Camillo Serafini, died in 1952, and no successor was appointed.\"}",
+      "usage": {
+        "prompt_tokens": 15660,
+        "completion_tokens": 45,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.269438000000036,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 700,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1952",
+  "reasoning_note": "Vatican City’s sole governor, Camillo Serafini, died in 1952, and no successor was appointed.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 5,
+    "rounds": 9,
+    "input": 46428,
+    "raw_input": 253506,
+    "output": 1916
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "be8952946f9023b14861b8d6f366722f195289a1ab5f6b6ca2ff33d02983f600",
+  "qid": "Q034",
+  "arm": "DR_guess_only",
+  "sha256": "1c4651c1797e00b5f495ae8af1da20d8000192c42becd01520c516a97bb8f19e"
+}

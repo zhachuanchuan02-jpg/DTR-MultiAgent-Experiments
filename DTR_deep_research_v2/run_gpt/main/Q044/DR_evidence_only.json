@@ -1,0 +1,119 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"You Wenhui born\"}",
+      "usage": {
+        "prompt_tokens": 15351,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.687262417000056,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 437,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 7.4264929878620345,
+            "preview": "You Wenhui (; born October 20, 1979 in Shanghai) is a female Chinese beach volleyball player"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Rail is the primary mode of transportation in Tokyo, which has the most extensive urban"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "The world's first underground railway, the Metropolitan Railway, which opened in 1863, is now part"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.0,
+            "preview": "The Beijing -- Shanghai High - Speed Railway (or Jinghu High - Speed Railway from its Chinese name"
+          },
+          {
+            "doc_id": "D04",
+            "score": 0.0,
+            "preview": "Kassel-Wilhelmshöhe is a railway station in the city of Kassel, in the German state"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Longest Night film China\"}",
+      "usage": {
+        "prompt_tokens": 15563,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.762515582999868,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 656,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 10.597468190556656,
+            "preview": "The Longest Night in Shanghai () is a 2007 film produced by Japan's Movie Eye Entertainment"
+          },
+          {
+            "doc_id": "D03",
+            "score": 2.980466900709862,
+            "preview": "The Beijing -- Shanghai High - Speed Railway (or Jinghu High - Speed Railway from its Chinese name"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.128231705849268,
+            "preview": "Marmande is a railway station in Marmande, Nouvelle-Aquitaine, France. The station is located on the"
+          },
+          {
+            "doc_id": "D10",
+            "score": 1.646277142996953,
+            "preview": "``There Ai n't Nothin 'Wrong with the Radio ''is a song co-written and recorded by"
+          },
+          {
+            "doc_id": "D17",
+            "score": 1.4924727040318397,
+            "preview": "The North east Gorakhpur Railway Station is located in the city of Gorakhpur in the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Yamanote Line\",\"reasoning_note\":\"You Wenhui was born in Shanghai. The Longest Night in Shanghai was produced by a Japanese company, and the Yamanote Line operates in Tokyo, Japan.\"}",
+      "usage": {
+        "prompt_tokens": 15790,
+        "completion_tokens": 55,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.803441333000137,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 894,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Yamanote Line",
+  "reasoning_note": "You Wenhui was born in Shanghai. The Longest Night in Shanghai was produced by a Japanese company, and the Yamanote Line operates in Tokyo, Japan.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 6,
+    "rounds": 9,
+    "input": 46013,
+    "raw_input": 253296,
+    "output": 1910
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "f21c33419d2f13a22696f89508309dbbe6711589a7482eac4995a53f5e050ee5",
+  "qid": "Q044",
+  "arm": "DR_evidence_only",
+  "sha256": "d74b3ab40502b178f890cbb26737b95018d7f8f34e31d2e972e879506ae2da02"
+}

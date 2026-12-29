@@ -1,0 +1,94 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Dutch arrive New Zealand Abel Tasman\"}",
+      "usage": {
+        "prompt_tokens": 289,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3532303749999812,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 339,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 11.467708513968518,
+            "preview": "The history of New Zealand dates back at least 700 years to when it was"
+          },
+          {
+            "doc_id": "D01",
+            "score": 4.0955388963072545,
+            "preview": "Thirty nations sent competitors, which was the highest number of participants at a Winter Games"
+          },
+          {
+            "doc_id": "D10",
+            "score": 1.489671920070965,
+            "preview": "Upon its theatrical release, the film received generally positive reviews, particularly for its color and"
+          },
+          {
+            "doc_id": "D19",
+            "score": 1.3962941468612036,
+            "preview": "Demon Thief is a book in Darren Shan's \"Demonata\" series. Though it is the second"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "Albania first participated at the Summer Olympic Games in 1972. They missed the next four"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D09\"}",
+      "usage": {
+        "prompt_tokens": 512,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3286688329999947,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 572,
+      "result": {
+        "doc_id": "D09",
+        "text": "The history of New Zealand dates back at least 700 years to when it was discovered and settled by Polynesians, who developed a distinct Māori culture centred on kinship links and land. The first European explorer to sight New Zealand was Dutch navigator Abel Tasman on 13 December 1642. The Dutch were also the first non-natives to explore and chart New Zealand's coastline. Captain James Cook, who reached New Zealand in October 1769 on the first of his three voyages, was the first European explorer to circumnavigate and map New Zealand. From the late 18th century, the country was regularly visited by explorers and other sailors, missionaries, traders and adventurers. In 1840 the Treaty of Waitangi was signed between the British Crown and various Māori chiefs, bringing New Zealand into the British Empire and giving Māori the same rights as British subjects. There was extensive British settlement throughout the rest of the century and into the early part of the next century. War and the imposition of a European economic and legal system led to most of New Zealand's land passing from Māori to Pākehā (European) ownership, and most Māori subsequently became impoverished."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"13 December 1642\",\"reasoning_note\":\"The Book Thief author Markus Zusak is Australian; the nearby country is New Zealand, where Dutch navigator Abel Tasman arrived on 13 December 1642.\"}",
+      "usage": {
+        "prompt_tokens": 781,
+        "completion_tokens": 55,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3652121249999993,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 936,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "13 December 1642",
+  "reasoning_note": "The Book Thief author Markus Zusak is Australian; the nearby country is New Zealand, where Dutch navigator Abel Tasman arrived on 13 December 1642.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 5,
+    "rounds": 9,
+    "input": 46153,
+    "raw_input": 298418,
+    "output": 1915
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "d9bef3c397f21cad4f7b622529b43a4b0a108df892086abe7952521fe9f6b1d5",
+  "qid": "Q015",
+  "arm": "DR_guess_only",
+  "sha256": "5dae7810d711c5b93c492fcc168c23226ea4fa7ef1a36deca009cfb8a99394bd"
+}

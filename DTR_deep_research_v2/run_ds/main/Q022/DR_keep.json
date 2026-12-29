@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1930\",\"reasoning_note\":\"The country that secured southern Lebanon is Israel; the region immediately north of it is Saudi Arabia, which borders the Persian Gulf. The local history document states the Kingdom of Saudi Arabia was established in 1930.\"}",
+      "usage": {
+        "prompt_tokens": 1447,
+        "completion_tokens": 59,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3022664580000196,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1591,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1930",
+  "reasoning_note": "The country that secured southern Lebanon is Israel; the region immediately north of it is Saudi Arabia, which borders the Persian Gulf. The local history document states the Kingdom of Saudi Arabia was established in 1930.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46409,
+    "raw_input": 298553,
+    "output": 1941
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "3cbcae8007c12b286080ef436105f07de31534b9280bbf0dbc8c4eb4aba5cda7",
+  "qid": "Q022",
+  "arm": "DR_keep",
+  "sha256": "5613c8b1bab75bedf48198202b89b3b799ac08fe2fc1f6b9515a10428fe84dad"
+}

@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"February 7, 2018\",\"reasoning_note\":\"CBS announced that Celebrity Big Brother would premiere on February 7, 2018.\"}",
+      "usage": {
+        "prompt_tokens": 15451,
+        "completion_tokens": 41,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.342366083999877,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 522,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "February 7, 2018",
+  "reasoning_note": "CBS announced that Celebrity Big Brother would premiere on February 7, 2018.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47478,
+    "raw_input": 284549,
+    "output": 1959
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "740a789ccecdddf0073fa78dea53b5d217eab4fa65a3d8718bb2b32931a8c1b1",
+  "qid": "Q057",
+  "arm": "DR_both",
+  "sha256": "6e3b11edf30bc9af0884a9e2a8b667f80039cd600db03a9b538ef9261dd7ec0f"
+}

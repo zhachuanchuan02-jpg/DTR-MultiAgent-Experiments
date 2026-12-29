@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Late March or early April\",\"reasoning_note\":\"Jim Wilson plays in Major League Baseball, whose season begins with Opening Day in late March or early April.\"}",
+      "usage": {
+        "prompt_tokens": 1004,
+        "completion_tokens": 41,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1199399160000212,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1120,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Late March or early April",
+  "reasoning_note": "Jim Wilson plays in Major League Baseball, whose season begins with Opening Day in late March or early April.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46880,
+    "raw_input": 298996,
+    "output": 1959
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "e9297a3164f00a053a4c140da5c2d33670c0dfb07e011107b22c47a300187d89",
+  "qid": "Q051",
+  "arm": "DR_keep",
+  "sha256": "382de07d6138e3597f8ad4815486fd18700e3859f7ed3a02e3c6d2911739b2f6"
+}

@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"In the 15th century\",\"reasoning_note\":\"The collection states the Palau de la Generalitat in Barcelona was built in the 15th century for the kings of Aragon; Martin the Humane was King of Aragon.\"}",
+      "usage": {
+        "prompt_tokens": 541,
+        "completion_tokens": 58,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.274135708000017,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 632,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "In the 15th century",
+  "reasoning_note": "The collection states the Palau de la Generalitat in Barcelona was built in the 15th century for the kings of Aragon; Martin the Humane was King of Aragon.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47368,
+    "raw_input": 299459,
+    "output": 1942
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "7e42d9da67a162e117ed5c4c8040a1d32ddda419cba79f6f330d43db4d4560f9",
+  "qid": "Q040",
+  "arm": "DR_both",
+  "sha256": "583018d8a51b2b13d6543e30bae7bee74fca1f555a4889f29954fca9caedcac1"
+}

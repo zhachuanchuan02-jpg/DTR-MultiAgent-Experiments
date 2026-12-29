@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Cairo, Illinois\",\"reasoning_note\":\"Minneapolis, home of the Juicy Lucy, lies along the Mississippi River, which meets the Ohio River at Cairo, Illinois.\"}",
+      "usage": {
+        "prompt_tokens": 15341,
+        "completion_tokens": 47,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.803573457999846,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 394,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Cairo, Illinois",
+  "reasoning_note": "Minneapolis, home of the Juicy Lucy, lies along the Mississippi River, which meets the Ohio River at Cairo, Illinois.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47606,
+    "raw_input": 284659,
+    "output": 1953
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "c2737c1da28b40ee6dd60cb695e1637bc28ba0adda9f6a7cc597b669a63b5301",
+  "qid": "Q053",
+  "arm": "DR_both",
+  "sha256": "8d371200a94a8b6e83735a9a2b36b880b5f61168a8379d29a7d875518a12173e"
+}

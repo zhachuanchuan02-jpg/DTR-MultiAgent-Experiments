@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Vatican City became a country date Lateran Treaty\"}",
+      "usage": {
+        "prompt_tokens": 345,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.404294875000005,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 395,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D05",
+            "score": 11.369655627990065,
+            "preview": "The name Vatican city was first used in the Lateran Treaty, signed on 11 February"
+          },
+          {
+            "doc_id": "D17",
+            "score": 5.138774957983003,
+            "preview": "The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro"
+          },
+          {
+            "doc_id": "D16",
+            "score": 2.59925227752858,
+            "preview": "Sunni Islam is the dominant religion, representing as much as 99% of the population. A"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.4417272769966245,
+            "preview": "The Roman Catholic Diocese of San Luis, is located in the city of San Luis"
+          },
+          {
+            "doc_id": "D01",
+            "score": 2.3908552886729924,
+            "preview": "Antonio Tosti (4 October 1776 – 20 March 1866) was Catholic Cardinal-Priest of San Pietro in"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"11 February 1929\",\"reasoning_note\":\"San Pietro in Montorio is dedicated to Saint Peter, as is St. Peter's Basilica in Vatican City; Vatican City became a country via the Lateran Treaty signed 11 February 1929.\"}",
+      "usage": {
+        "prompt_tokens": 590,
+        "completion_tokens": 61,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.45754737499999,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 629,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "11 February 1929",
+  "reasoning_note": "San Pietro in Montorio is dedicated to Saint Peter, as is St. Peter's Basilica in Vatican City; Vatican City became a country via the Lateran Treaty signed 11 February 1929.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46976,
+    "raw_input": 299065,
+    "output": 1919
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "6ea297a17aea92aecff07f27d44b629591250352d06924e88d95e5c82def9bc0",
+  "qid": "Q033",
+  "arm": "DR_evidence_only",
+  "sha256": "411d3d3742e9b3950ef2fea22168a19130b13e00336c95a025d706194fd306aa"
+}

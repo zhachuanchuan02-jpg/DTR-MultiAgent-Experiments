@@ -1,0 +1,217 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"secured southern Lebanon country\"}",
+      "usage": {
+        "prompt_tokens": 655,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1034075420000136,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 836,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 3.821577902777045,
+            "preview": "On 11 March 1978, a PLO guerilla raid from Lebanon led to the Coastal Road"
+          },
+          {
+            "doc_id": "D03",
+            "score": 3.3423557675535607,
+            "preview": "Beaverdell is an unincorporated settlement in the Monashee Country of the Southern Interior of British"
+          },
+          {
+            "doc_id": "D18",
+            "score": 3.080194248168133,
+            "preview": "Israel (/ˈɪzreɪəl/ or /ˈɪzriːəl/; Hebrew: יִשְׂרָאֵל‎ Yisrā'el; Arabic: إِسْرَائِيل‎ Isrāʼīl), officially the State"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.476958675734213,
+            "preview": "The Kingdom of Saudi Arabia is a country situated in Southwest Asia, the largest country"
+          },
+          {
+            "doc_id": "D09",
+            "score": 0.7509532328026486,
+            "preview": "Wiechert is a lunar impact crater that is located in the southern region of the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Israel secured southern Lebanon 1978\"}",
+      "usage": {
+        "prompt_tokens": 925,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2933160000000044,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1077,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 9.699713111319241,
+            "preview": "On 11 March 1978, a PLO guerilla raid from Lebanon led to the Coastal Road"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.324080984296339,
+            "preview": "Israel (/ˈɪzreɪəl/ or /ˈɪzriːəl/; Hebrew: יִשְׂרָאֵל‎ Yisrā'el; Arabic: إِسْرَائِيل‎ Isrāʼīl), officially the State"
+          },
+          {
+            "doc_id": "D09",
+            "score": 0.7509532328026486,
+            "preview": "Wiechert is a lunar impact crater that is located in the southern region of the"
+          },
+          {
+            "doc_id": "D07",
+            "score": 0.6525551871731512,
+            "preview": "Before the modern era, it was divided into four distinct regions: Hejaz (Tihamah), Najd (Al"
+          },
+          {
+            "doc_id": "D15",
+            "score": 0.5761526856113158,
+            "preview": "Bibice is a village in the administrative district of Gmina Zielonki, within Kraków County"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D04\"}",
+      "usage": {
+        "prompt_tokens": 1210,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0511015420000263,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1316,
+      "result": {
+        "doc_id": "D04",
+        "text": "On 11 March 1978, a PLO guerilla raid from Lebanon led to the Coastal Road Massacre. Israel responded by launching an invasion of southern Lebanon to destroy the PLO bases south of the Litani River. Most PLO fighters withdrew, but Israel was able to secure southern Lebanon until a UN force and the Lebanese army could take over. The PLO soon resumed its policy of attacks against Israel. In the next few years, the PLO infiltrated the south and kept up a sporadic shelling across the border. Israel carried out numerous retaliatory attacks by air and on the ground."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"region immediately north of Israel borders Persian Gulf created\"}",
+      "usage": {
+        "prompt_tokens": 1365,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0382593330000418,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1504,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 5.1063508057980185,
+            "preview": "Israel (/ˈɪzreɪəl/ or /ˈɪzriːəl/; Hebrew: יִשְׂרָאֵל‎ Yisrā'el; Arabic: إِسْرَائِيل‎ Isrāʼīl), officially the State"
+          },
+          {
+            "doc_id": "D20",
+            "score": 4.422998591849961,
+            "preview": "The Arabian Sea is a region of the northern Indian Ocean bounded on the northeast"
+          },
+          {
+            "doc_id": "D17",
+            "score": 4.263378484649433,
+            "preview": "Iran has an area of 1,648,195 km2 (636,372 sq mi). Iran lies"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.6053819736804016,
+            "preview": "On 11 March 1978, a PLO guerilla raid from Lebanon led to the Coastal Road"
+          },
+          {
+            "doc_id": "D05",
+            "score": 3.3225310399163046,
+            "preview": "The Kingdom of Saudi Arabia is a country situated in Southwest Asia, the largest country"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Saudi Arabia established kingdom 1932 date\"}",
+      "usage": {
+        "prompt_tokens": 1642,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2257625409999946,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1742,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D12",
+            "score": 6.607017174142712,
+            "preview": "For much of the region's history a patchwork of tribal rulers controlled most of the"
+          },
+          {
+            "doc_id": "D07",
+            "score": 6.285422001063212,
+            "preview": "Before the modern era, it was divided into four distinct regions: Hejaz (Tihamah), Najd (Al"
+          },
+          {
+            "doc_id": "D05",
+            "score": 5.456696406467481,
+            "preview": "The Kingdom of Saudi Arabia is a country situated in Southwest Asia, the largest country"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Gmina Bobrowniki is a rural gmina (administrative district) in Będzin County, Silesian Voivodeship, in"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "Wariri (Aymara \"wari\" vicuña, \"-(i)ri\" a suffix, Hispanicized spelling \"Huarire\", also \"Huairire\") is"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1930\",\"reasoning_note\":\"Israel secured southern Lebanon; the region immediately north of Israel bordering the Persian Gulf is Saudi Arabia, and the local history document says Abdulaziz established the Kingdom of Saudi Arabia in 1930.\"}",
+      "usage": {
+        "prompt_tokens": 1898,
+        "completion_tokens": 56,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4598176250000279,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1982,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1930",
+  "reasoning_note": "Israel secured southern Lebanon; the region immediately north of Israel bordering the Persian Gulf is Saudi Arabia, and the local history document says Abdulaziz established the Kingdom of Saudi Arabia in 1930.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 5,
+    "rounds": 6,
+    "input": 39543,
+    "raw_input": 292305,
+    "output": 1865
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "2b261e398aa2ddbe2d349592388278d6090ffbe1dcc09cb0648d61d54c432648",
+  "qid": "Q022",
+  "arm": "DR_both",
+  "sha256": "2b2f5c6e34c81e52080cca3b93557330c26ce3401157e0f4b38537f9d7502f1f"
+}

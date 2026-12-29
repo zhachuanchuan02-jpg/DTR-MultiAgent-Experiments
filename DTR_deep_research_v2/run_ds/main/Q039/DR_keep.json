@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Rialto Bridge\",\"reasoning_note\":\"Vivaldi composed the motet and was born in Venice; the Rialto Bridge is the famous bridge spanning the Grand Canal there.\"}",
+      "usage": {
+        "prompt_tokens": 1146,
+        "completion_tokens": 47,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1121257500000183,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1188,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Rialto Bridge",
+  "reasoning_note": "Vivaldi composed the motet and was born in Venice; the Rialto Bridge is the famous bridge spanning the Grand Canal there.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46812,
+    "raw_input": 298854,
+    "output": 1953
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "73ab4fac01190a4d23853ad3cd9b9ae564ef1c8b8f4cb055a66fdc1799816a92",
+  "qid": "Q039",
+  "arm": "DR_keep",
+  "sha256": "d999c3cb586bfdd1d5b5936c276df8ab7b6ff4d4072babf8ec89fc11aeeec16b"
+}

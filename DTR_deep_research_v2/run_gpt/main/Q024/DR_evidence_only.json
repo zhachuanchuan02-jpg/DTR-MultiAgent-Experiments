@@ -1,0 +1,135 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Virginia Atlantic Ocean began to open million years ago\"}",
+      "usage": {
+        "prompt_tokens": 15597,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 20.439946374999977,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 742,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D20",
+            "score": 16.705179730291725,
+            "preview": "Rocks from the North Atlantic Igneous Province have been found in Greenland, the Irminger Basin"
+          },
+          {
+            "doc_id": "D15",
+            "score": 7.106223590091565,
+            "preview": "Virginia has a total area of , including of water, making it the 35th-largest state by"
+          },
+          {
+            "doc_id": "D17",
+            "score": 5.488581504582302,
+            "preview": "Newport News is included in the Hampton Roads metropolitan area. It is at the southeastern"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.780920593765992,
+            "preview": "San Juan is located along the north - eastern coast of Puerto Rico. It lies south"
+          },
+          {
+            "doc_id": "D01",
+            "score": 1.51561187536265,
+            "preview": "Tanum Tunnel () is double-track railway tunnel on the Asker Line, between Jong in Bærum"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D20\"}",
+      "usage": {
+        "prompt_tokens": 15815,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 19.70111529099995,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 983,
+      "result": {
+        "doc_id": "D20",
+        "text": "Rocks from the North Atlantic Igneous Province have been found in Greenland, the Irminger Basin, Faroe Islands, Vøring Plateau (off Norway), Faroe - Shetland Basin, Hebrides, Outer Moray Firth and Denmark. The supercontinent known as Pangea existed during the late Paleozoic and early Mesozoic eras and began to rift around 200 million years ago. Pangea had three major phases of breakup. The first major phase began in the Early - Middle Jurassic, taking place between North America and Africa. The second major phase of breakup began in the Early Cretaceous. The South Atlantic Ocean opened around 140 million years ago as Africa separated from South America, and about the same time, India separated from Antarctica and Australia, forming the central Indian Ocean. The final major phase of breakup occurred in the early Cenozoic, as Laurentia separated from Eurasia. As the two plates broke free from each other, the Atlantic Ocean continued to expand."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic Ocean started opening Jurassic Pangaea million years ago\"}",
+      "usage": {
+        "prompt_tokens": 16049,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.482987124999909,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1282,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D20",
+            "score": 14.962557995547089,
+            "preview": "Rocks from the North Atlantic Igneous Province have been found in Greenland, the Irminger Basin"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.780920593765992,
+            "preview": "San Juan is located along the north - eastern coast of Puerto Rico. It lies south"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.747935296681562,
+            "preview": "Tanum Tunnel () is double-track railway tunnel on the Asker Line, between Jong in Bærum"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.3536348155437388,
+            "preview": "Virginia has a total area of , including of water, making it the 35th-largest state by"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.0322339158993277,
+            "preview": "Newport News is included in the Hampton Roads metropolitan area. It is at the southeastern"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Around 200 million years ago.\",\"reasoning_note\":\"Virginia borders the Atlantic Ocean, which began opening as Pangea started to split apart.\"}",
+      "usage": {
+        "prompt_tokens": 16275,
+        "completion_tokens": 41,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.722758250000084,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1527,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Around 200 million years ago.",
+  "reasoning_note": "Virginia borders the Atlantic Ocean, which began opening as Pangea started to split apart.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 5,
+    "rounds": 8,
+    "input": 43466,
+    "raw_input": 236264,
+    "output": 1899
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "9f46857a6087c5b0701b997a289d5527000200dcdbf6f036c4fa33c8b2a625cb",
+  "qid": "Q024",
+  "arm": "DR_evidence_only",
+  "sha256": "dd4f458bd66fd48039dfa5158351cfc9f25826c80b4601701139f2d2651da6db"
+}

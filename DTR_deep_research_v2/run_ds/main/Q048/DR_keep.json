@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Gabriel Narutowicz\",\"reasoning_note\":\"Ágnes Konkoly is Hungarian; the expulsion source says many French Jews emigrated eastward to Poland and Hungary. The Poland document names Gabriel Narutowicz as the first president, sworn in 1922.\"}",
+      "usage": {
+        "prompt_tokens": 1537,
+        "completion_tokens": 64,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3812666670000908,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1687,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Gabriel Narutowicz",
+  "reasoning_note": "Ágnes Konkoly is Hungarian; the expulsion source says many French Jews emigrated eastward to Poland and Hungary. The Poland document names Gabriel Narutowicz as the first president, sworn in 1922.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46313,
+    "raw_input": 298463,
+    "output": 1936
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "63015db47e268f91eb4857c181935b5b8515a6047ee96af905f6217bfd48754b",
+  "qid": "Q048",
+  "arm": "DR_keep",
+  "sha256": "0d82571e911b5bc6939d91fc14eb6634bee491802d4fa026de462aace0b99d4d"
+}

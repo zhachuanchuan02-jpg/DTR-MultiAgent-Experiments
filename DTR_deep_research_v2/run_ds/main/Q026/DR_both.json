@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Susilo Bambang Yudhoyono\",\"reasoning_note\":\"The commission was bilateral between Indonesia and East Timor; the Lion Air airport is Juanda International in Indonesia, and the document names Susilo Bambang Yudhoyono as the Indonesian president who endorsed the commission.\"}",
+      "usage": {
+        "prompt_tokens": 581,
+        "completion_tokens": 67,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3806120830000737,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 763,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Susilo Bambang Yudhoyono",
+  "reasoning_note": "The commission was bilateral between Indonesia and East Timor; the Lion Air airport is Juanda International in Indonesia, and the document names Susilo Bambang Yudhoyono as the Indonesian president who endorsed the commission.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47237,
+    "raw_input": 299419,
+    "output": 1933
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "4a9c31d68f85a3cd3aad1dbf62c13319c401a8be7aacc1e4b1f460554656000e",
+  "qid": "Q026",
+  "arm": "DR_both",
+  "sha256": "7243042189f1a295a8c2d4f8789a5ad247380386de447f00da636ad7463c4cde"
+}

@@ -1,0 +1,264 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mother-in-Law performer birthplace monuments built\"}",
+      "usage": {
+        "prompt_tokens": 195,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2659232080000038,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 222,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 3.6345732418564287,
+            "preview": "\"Mother-in-Law\" is a 1961 song recorded by Ernie K-Doe. It was a number-one hit in"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.5879240768977994,
+            "preview": "Colosseum Location Regio IV Templum Pacis (``Temple of Peace '') Built in 70 -- 80 AD Built"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.0358789535616157,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D08",
+            "score": 2.8704032643542585,
+            "preview": "Giovanni Cifolelli was an Italian mandolin virtuoso and dramatic composer whose date and place of"
+          },
+          {
+            "doc_id": "D15",
+            "score": 2.364457952569893,
+            "preview": "The Lincoln Memorial is an American national monument built to honor the 16th President of"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D17\"}",
+      "usage": {
+        "prompt_tokens": 448,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0936557079999147,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 463,
+      "result": {
+        "doc_id": "D17",
+        "text": "\"Mother-in-Law\" is a 1961 song recorded by Ernie K-Doe. It was a number-one hit in the U.S. on both the \"Billboard\" Hot 100 chart and the \"Billboard\" R&B chart. The song was written and produced by Allen Toussaint, who also played the piano solo. It was issued by Minit Records."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ernie K-Doe birthplace\"}",
+      "usage": {
+        "prompt_tokens": 560,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.9992410840000048,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 570,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D02",
+            "score": 8.723239089806103,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D17",
+            "score": 7.0299847637749036,
+            "preview": "\"Mother-in-Law\" is a 1961 song recorded by Ernie K-Doe. It was a number-one hit in"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "The Gumti Water Fountain is a monument in Faisalabad, Pakistan preserved from the British Raj"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.0,
+            "preview": "The 'Tell Monument' () is a memorial to William Tell in the market place of Altdorf"
+          },
+          {
+            "doc_id": "D04",
+            "score": 0.0,
+            "preview": "Isabel Roberts House is a classic 1908 Prairie House from the studio of Frank Lloyd"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D02\"}",
+      "usage": {
+        "prompt_tokens": 788,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0455432910000582,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 785,
+      "result": {
+        "doc_id": "D02",
+        "text": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans, Louisiana dedicated to the memory of rhythm and blues singer, Ernie K-Doe. It is at the downtown river corner of Claiborne Avenue and Columbus Street in the 7th Ward of New Orleans. The exterior of the building is decorated with colorful murals depicting K-Doe and other prominent figures in New Orleans music, especially people who collaborated with K-Doe."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ernie K-Doe born New Orleans birthplace\"}",
+      "usage": {
+        "prompt_tokens": 916,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.111725750000005,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 937,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D02",
+            "score": 16.30113625175446,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D17",
+            "score": 7.0299847637749036,
+            "preview": "\"Mother-in-Law\" is a 1961 song recorded by Ernie K-Doe. It was a number-one hit in"
+          },
+          {
+            "doc_id": "D20",
+            "score": 3.4235660094093863,
+            "preview": "Yang Meng was the third son of Yang Xingmi, a major warlord at the end"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.750077614115737,
+            "preview": "Christian Friedrich August Bloedner was a German-born carpenter from Cincinnati, who served with the 32nd"
+          },
+          {
+            "doc_id": "D06",
+            "score": 1.2579755120591174,
+            "preview": "The monument was dedicated in 1884, at Tivoli Circle (since commonly called Lee Circle) on"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Orleans monuments built date\"}\n\n{\"action\":\"search\",\"query\":\"New Orleans monuments built date\"}",
+      "usage": {
+        "prompt_tokens": 1164,
+        "completion_tokens": 28,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.076009749999912,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1171,
+      "result": {
+        "error": "Invalid action. Return one JSON object."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"New Orleans monuments built date Tivoli Circle Lee Circle\"}",
+      "usage": {
+        "prompt_tokens": 1219,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0575954159999128,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1233,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 11.87074927599169,
+            "preview": "The monument was dedicated in 1884, at Tivoli Circle (since commonly called Lee Circle) on"
+          },
+          {
+            "doc_id": "D02",
+            "score": 7.577897161948357,
+            "preview": "The Mother-in-Law Lounge is a live music venue, pub and a shrine in New Orleans"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.5879240768977994,
+            "preview": "Colosseum Location Regio IV Templum Pacis (``Temple of Peace '') Built in 70 -- 80 AD Built"
+          },
+          {
+            "doc_id": "D15",
+            "score": 2.364457952569893,
+            "preview": "The Lincoln Memorial is an American national monument built to honor the 16th President of"
+          },
+          {
+            "doc_id": "D08",
+            "score": 2.3147974722711195,
+            "preview": "Giovanni Cifolelli was an Italian mandolin virtuoso and dramatic composer whose date and place of"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D06\"}",
+      "usage": {
+        "prompt_tokens": 1469,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.9871593340001255,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1478,
+      "result": {
+        "doc_id": "D06",
+        "text": "The monument was dedicated in 1884, at Tivoli Circle (since commonly called Lee Circle) on St. Charles Avenue. Dignitaries present at the dedication on February 22 -- George Washington's birthday -- included former Confederate President Jefferson Davis, two daughters of General Lee, and Confederate General P.G.T. Beauregard. Efforts raise funds to build the statue began after Lee's death in 1870 by the Robert E. Lee Monument Association, which by 1876 had raised the $36,400 needed. The association's president was Louisiana Supreme Court Justice Charles E. Fenner. New York sculptor Alexander Doyle was hired to sculpt the statue, which was installed in 1884. Base and pedestal designed and built by John Ray (Roy), architect; contract dated 1877. Cost $26,474. John Hagan, a builder, was contracted to ``furnish and set ''the column. Cost $9,350."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1884\",\"reasoning_note\":\"Ernie K-Doe, performer of \\\"Mother-in-Law,\\\" was from New Orleans; the Lee Circle monument there was dedicated in 1884.\"}",
+      "usage": {
+        "prompt_tokens": 1698,
+        "completion_tokens": 49,
+        "reasoning_tokens": 0
+      },
+      "seconds": 2.077560249999806,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1747,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1884",
+  "reasoning_note": "Ernie K-Doe, performer of \"Mother-in-Law,\" was from New Orleans; the Lee Circle monument there was dedicated in 1884.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 3,
+    "rounds": 3,
+    "input": 39394,
+    "raw_input": 291543,
+    "output": 1811
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "66e963776abfbe23086862a3b76fda8a6e0c345e3d9f214e406055be25600bea",
+  "qid": "Q058",
+  "arm": "DR_none",
+  "sha256": "844bfd49a5077e97385aa3a592dc5889fd850e83e2a4fb3ecee83cb049d2b4b2"
+}

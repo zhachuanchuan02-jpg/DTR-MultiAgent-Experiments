@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Storm of the Century filmed Maine Stephen King\"}",
+      "usage": {
+        "prompt_tokens": 818,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.046906292000017,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 885,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 6.875368285451732,
+            "preview": "A very powerful blizzard hits the fictional small town of Little Tall Island (also the"
+          },
+          {
+            "doc_id": "D14",
+            "score": 4.814811137022402,
+            "preview": "\"Herman Wouk Is Still Alive\" is a short story by American author Stephen King. It"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.804580572123627,
+            "preview": "State of Maine État de Maine (French) Flag Seal Nickname (s): ``The Pine Tree State"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.678485867826712,
+            "preview": "Margo Tamez (born 28 January 1962 in Austin, Texas, United States) is a Lipan Apache"
+          },
+          {
+            "doc_id": "D09",
+            "score": 2.138720352500565,
+            "preview": "In the first centuries, Sunday, being made a festival in honor of Christ's resurrection, received"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1,335,907\",\"reasoning_note\":\"Storm of the Century is set in Maine and based on a Stephen King book; King wrote a short story featuring Herman Wouk, author of This Is My God. Maine's population is 1,335,907.\"}",
+      "usage": {
+        "prompt_tokens": 1058,
+        "completion_tokens": 64,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.7920961250000573,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1121,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1,335,907",
+  "reasoning_note": "Storm of the Century is set in Maine and based on a Stephen King book; King wrote a short story featuring Herman Wouk, author of This Is My God. Maine's population is 1,335,907.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 45994,
+    "raw_input": 298124,
+    "output": 1919
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "26de8ff8db8fa4d8de44113f0e6b7bb7a5d84a685ba6c53cc65678c8f0876523",
+  "qid": "Q027",
+  "arm": "DR_evidence_only",
+  "sha256": "4bf91614d3c1e5df6dedd1d092345a8a6c47b0e51c00576520c688959628e75a"
+}

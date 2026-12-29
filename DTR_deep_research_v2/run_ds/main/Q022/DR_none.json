@@ -1,0 +1,233 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"country secured southern Lebanon\"}",
+      "usage": {
+        "prompt_tokens": 204,
+        "completion_tokens": 13,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1300634590000413,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 241,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 3.821577902777045,
+            "preview": "On 11 March 1978, a PLO guerilla raid from Lebanon led to the Coastal Road"
+          },
+          {
+            "doc_id": "D03",
+            "score": 3.3423557675535607,
+            "preview": "Beaverdell is an unincorporated settlement in the Monashee Country of the Southern Interior of British"
+          },
+          {
+            "doc_id": "D18",
+            "score": 3.080194248168133,
+            "preview": "Israel (/ˈɪzreɪəl/ or /ˈɪzriːəl/; Hebrew: יִשְׂרָאֵל‎ Yisrā'el; Arabic: إِسْرَائِيل‎ Isrāʼīl), officially the State"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.476958675734213,
+            "preview": "The Kingdom of Saudi Arabia is a country situated in Southwest Asia, the largest country"
+          },
+          {
+            "doc_id": "D09",
+            "score": 0.7509532328026486,
+            "preview": "Wiechert is a lunar impact crater that is located in the southern region of the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Israel secured southern Lebanon 1982 invasion\"}",
+      "usage": {
+        "prompt_tokens": 474,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.9563862089999589,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 481,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 9.699713111319241,
+            "preview": "On 11 March 1978, a PLO guerilla raid from Lebanon led to the Coastal Road"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.324080984296339,
+            "preview": "Israel (/ˈɪzreɪəl/ or /ˈɪzriːəl/; Hebrew: יִשְׂרָאֵל‎ Yisrā'el; Arabic: إِسْرَائِيل‎ Isrāʼīl), officially the State"
+          },
+          {
+            "doc_id": "D09",
+            "score": 0.7509532328026486,
+            "preview": "Wiechert is a lunar impact crater that is located in the southern region of the"
+          },
+          {
+            "doc_id": "D07",
+            "score": 0.6525551871731512,
+            "preview": "Before the modern era, it was divided into four distinct regions: Hejaz (Tihamah), Najd (Al"
+          },
+          {
+            "doc_id": "D15",
+            "score": 0.5761526856113158,
+            "preview": "Bibice is a village in the administrative district of Gmina Zielonki, within Kraków County"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D18\"}",
+      "usage": {
+        "prompt_tokens": 760,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0454473749999806,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 723,
+      "result": {
+        "doc_id": "D18",
+        "text": "Israel (/ˈɪzreɪəl/ or /ˈɪzriːəl/; Hebrew: יִשְׂרָאֵל‎ Yisrā'el; Arabic: إِسْرَائِيل‎ Isrāʼīl), officially the State of Israel (Hebrew: מְדִינַת יִשְׂרָאֵל‎ Medīnat Yisrā'el [mediˈnat jisʁaˈʔel] ( listen); Arabic: دولة إِسْرَائِيل‎ Dawlat Isrāʼīl [dawlat ʔisraːˈʔiːl]), is a sovereign state in Western Asia. The country is situated in the Middle East at the southeastern shore of the Mediterranean Sea and the northern shore of the Gulf of Aqaba in the Red Sea. It shares land borders with Lebanon to the north, Syria in the northeast, Jordan on the east, the Palestinian territories (which are claimed by the State of Palestine and are partially controlled by Israel) comprising the West Bank and Gaza Strip to the east and west, respectively, and Egypt to the southwest. It contains geographically diverse features within its relatively small area. Israel's financial and technology center is Tel Aviv while Jerusalem is both the self-designated capital and most populous individual city under the country's governmental administration. Israeli sovereignty over Jerusalem is internationally unrecognized.[note 1]"
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"region immediately north of Israel Persian Gulf created\"}",
+      "usage": {
+        "prompt_tokens": 1093,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1251774170000317,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1067,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D20",
+            "score": 4.422998591849961,
+            "preview": "The Arabian Sea is a region of the northern Indian Ocean bounded on the northeast"
+          },
+          {
+            "doc_id": "D18",
+            "score": 3.7962503119569497,
+            "preview": "Israel (/ˈɪzreɪəl/ or /ˈɪzriːəl/; Hebrew: יִשְׂרָאֵל‎ Yisrā'el; Arabic: إِسْرَائِيل‎ Isrāʼīl), officially the State"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.6053819736804016,
+            "preview": "On 11 March 1978, a PLO guerilla raid from Lebanon led to the Coastal Road"
+          },
+          {
+            "doc_id": "D05",
+            "score": 3.3225310399163046,
+            "preview": "The Kingdom of Saudi Arabia is a country situated in Southwest Asia, the largest country"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.6935302189877106,
+            "preview": "Before the modern era, it was divided into four distinct regions: Hejaz (Tihamah), Najd (Al"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"region north of Israel bordering Persian Gulf creation date\"}",
+      "usage": {
+        "prompt_tokens": 1373,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.058523292000018,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1312,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D05",
+            "score": 4.880891704753954,
+            "preview": "The Kingdom of Saudi Arabia is a country situated in Southwest Asia, the largest country"
+          },
+          {
+            "doc_id": "D20",
+            "score": 4.422998591849961,
+            "preview": "The Arabian Sea is a region of the northern Indian Ocean bounded on the northeast"
+          },
+          {
+            "doc_id": "D18",
+            "score": 3.7962503119569497,
+            "preview": "Israel (/ˈɪzreɪəl/ or /ˈɪzriːəl/; Hebrew: יִשְׂרָאֵל‎ Yisrā'el; Arabic: إِسْرَائِيل‎ Isrāʼīl), officially the State"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.6053819736804016,
+            "preview": "On 11 March 1978, a PLO guerilla raid from Lebanon led to the Coastal Road"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.6935302189877106,
+            "preview": "Before the modern era, it was divided into four distinct regions: Hejaz (Tihamah), Najd (Al"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D05\"}",
+      "usage": {
+        "prompt_tokens": 1653,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1318883750000168,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1558,
+      "result": {
+        "doc_id": "D05",
+        "text": "The Kingdom of Saudi Arabia is a country situated in Southwest Asia, the largest country of Arabia, bordering the Persian Gulf and the Red Sea, north of Yemen. Its extensive coastlines on the Persian Gulf and Red Sea provide great leverage on shipping (especially crude oil) through the Persian Gulf and Suez Canal. The kingdom occupies 80% of the Arabian Peninsula. Most of the country's boundaries with the United Arab Emirates (UAE), Oman, and the Republic of Yemen (formerly two separate countries: the Yemen Arab Republic or North Yemen; and the People's Democratic Republic of Yemen or South Yemen) are undefined, so the exact size of the country remains unknown. The Saudi government estimate is at 2,217,949 square kilometres, while other reputable estimates vary between 2,149,690 and 2,240,000 sq. kilometres. Less than 1% of the total area is suitable for cultivation, and in the early 1990s, population distribution varied greatly among the towns of the eastern and western coastal areas, the densely populated interior oases, and the vast, almost empty deserts."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1946\",\"reasoning_note\":\"Israel secured southern Lebanon; the region immediately north of Israel is Lebanon, which gained independence in 1946.\"}",
+      "usage": {
+        "prompt_tokens": 1911,
+        "completion_tokens": 39,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1607510830000365,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1891,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1946",
+  "reasoning_note": "Israel secured southern Lebanon; the region immediately north of Israel is Lebanon, which gained independence in 1946.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 4,
+    "rounds": 5,
+    "input": 40727,
+    "raw_input": 292532,
+    "output": 1868
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "be98c0431d39cea74ecc99d805347c835b153ec1798f88968d279b3a702f3022",
+  "qid": "Q022",
+  "arm": "DR_none",
+  "sha256": "96f04dec73ac4bb3520b6e52e5e112dce8074b51078c43ba4b9cb225b4e0d961"
+}

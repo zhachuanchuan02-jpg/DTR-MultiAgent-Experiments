@@ -1,0 +1,94 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Vatican City end governorship governor St Peter Basilica\"}",
+      "usage": {
+        "prompt_tokens": 15235,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.502628749999985,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 246,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D19",
+            "score": 9.294879518538613,
+            "preview": "The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro"
+          },
+          {
+            "doc_id": "D15",
+            "score": 7.7752647239195705,
+            "preview": "The post of Governor of Vatican City (Governatore dello Stato della Città del Vaticano in"
+          },
+          {
+            "doc_id": "D01",
+            "score": 7.002162415204923,
+            "preview": "Old St. Peter's Basilica was the 4th - century church begun by the Emperor Constantine the"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.0472983130143385,
+            "preview": "St. Peter's Basilica Basilica Sancti Petri 19th - century drawing of St. Peter's Basilica as it"
+          },
+          {
+            "doc_id": "D13",
+            "score": 3.570698663194167,
+            "preview": "The Đakovo Cathedral or Cathedral basilica of St. Peter () is the cathedral of the Roman"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D15\"}",
+      "usage": {
+        "prompt_tokens": 15468,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.81504341699997,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 490,
+      "result": {
+        "doc_id": "D15",
+        "text": "The post of Governor of Vatican City (Governatore dello Stato della Città del Vaticano in Italian) was held by Marchese Camillo Serafini from the foundation of the state in 1929 until his death in 1952. No successor was appointed, and the post itself was not mentioned in the Fundamental Law of Vatican City State issued by Pope John Paul II on 26 November 2000, which entered into force on 22 February 2001."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1952\",\"reasoning_note\":\"Vatican City's only governor died in 1952, and no successor was appointed.\"}",
+      "usage": {
+        "prompt_tokens": 15590,
+        "completion_tokens": 37,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.00820012500003,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 633,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1952",
+  "reasoning_note": "Vatican City's only governor died in 1952, and no successor was appointed.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 5,
+    "rounds": 9,
+    "input": 46631,
+    "raw_input": 253707,
+    "output": 1924
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "c9940a9dfb7be3dc3c1b791b4fad149962b60c16d181cb6002f3ff6515b4b903",
+  "qid": "Q034",
+  "arm": "DR_none",
+  "sha256": "6908ff432a796f8ccff240e52500526c5469d8029c24e29953dbba3f6131bcd8"
+}

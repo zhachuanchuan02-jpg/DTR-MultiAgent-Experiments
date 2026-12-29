@@ -1,0 +1,151 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"expelled French Jews relocated Poland Hungary\"}",
+      "usage": {
+        "prompt_tokens": 15283,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.002231707999982,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 331,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D05",
+            "score": 6.559214243859215,
+            "preview": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some"
+          },
+          {
+            "doc_id": "D03",
+            "score": 4.563896887206462,
+            "preview": "By the Middle Ages, large numbers of Jews lived in the Holy Roman Empire and"
+          },
+          {
+            "doc_id": "D15",
+            "score": 4.099396586620731,
+            "preview": "France's blended Jewish community is typical of the cultural recombination that is going on among"
+          },
+          {
+            "doc_id": "D12",
+            "score": 4.092760090942758,
+            "preview": "A 2006 study found Ashkenazi Jews to be a clear, homogeneous genetic subgroup. Strikingly, regardless"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.4363802023621193,
+            "preview": "Historical records show evidence of Jewish communities north of the Alps and Pyrenees as early"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D05\"}",
+      "usage": {
+        "prompt_tokens": 15507,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.77219112499995,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 575,
+      "result": {
+        "doc_id": "D05",
+        "text": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some were allowed back into France, most were not, and many Jews emigrated eastwards, settling in Poland and Hungary. The Jews were expelled from Spain in 1492, and dispersed to Turkey, France, Italy, and Holland. The rise of banking in Italy during the 13th century continued throughout the 14th century, fuelled partly by the increasing warfare of the period and the needs of the papacy to move money between kingdoms. Many banking firms loaned money to royalty, at great risk, as some were bankrupted when kings defaulted on their loans.[AE]"
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"between Lithuania Poland Kaliningrad Russia\"}",
+      "usage": {
+        "prompt_tokens": 15667,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.13087116700001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 782,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 7.729839905480455,
+            "preview": "Kaliningrad (Russian: Калининград, IPA: (kəljɪnjɪnˈɡrat); former German name: Königsberg; Yiddish: קעניגסבערג, Kenigsberg"
+          },
+          {
+            "doc_id": "D16",
+            "score": 4.766122004998308,
+            "preview": "Country # France 702 Belgium 471 Italy 268 Netherlands 171 Spain 127 Germany 87 Luxembourg 70"
+          },
+          {
+            "doc_id": "D12",
+            "score": 3.9144564339255004,
+            "preview": "A 2006 study found Ashkenazi Jews to be a clear, homogeneous genetic subgroup. Strikingly, regardless"
+          },
+          {
+            "doc_id": "D14",
+            "score": 3.2114867729471483,
+            "preview": "After the end of World War I, Renault FTs were exported to many countries (Belgium"
+          },
+          {
+            "doc_id": "D04",
+            "score": 2.0319949478939847,
+            "preview": "Kaunas County () is one of ten counties of Lithuania. It is in the centre of"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D18\"}",
+      "usage": {
+        "prompt_tokens": 15929,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.010549125000011,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1030,
+      "result": {
+        "doc_id": "D18",
+        "text": "Kaliningrad (Russian: Калининград, IPA: (kəljɪnjɪnˈɡrat); former German name: Königsberg; Yiddish: קעניגסבערג, Kenigsberg; Russian: Кёнигсберг, tr. Kyonigsberg; Old Prussian: Twangste, Kunnegsgarbs, Knigsberg) is the administrative center of Kaliningrad Oblast, a Russian exclave between Poland and Lithuania on the Baltic Sea."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Russia\",\"reasoning_note\":\"Many expelled French Jews settled in Poland and Hungary. Kaliningrad is a Russian exclave between Poland and Lithuania.\"}",
+      "usage": {
+        "prompt_tokens": 16060,
+        "completion_tokens": 41,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.983168458999955,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1150,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Russia",
+  "reasoning_note": "Many expelled French Jews settled in Poland and Hungary. Kaliningrad is a Russian exclave between Poland and Lithuania.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 4,
+    "rounds": 7,
+    "input": 44132,
+    "raw_input": 221554,
+    "output": 1889
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "46f42e0ee1221c0fd4b004a8422002befe01fd4943ab18be885eba776b5ba8a2",
+  "qid": "Q011",
+  "arm": "DR_guess_only",
+  "sha256": "e3b7e018737f9ace28c75df50d628d919796030fab6ffac7fd192c5807b1664b"
+}

@@ -1,0 +1,217 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Kentucky Tavern manufacturer headquarters city\"}",
+      "usage": {
+        "prompt_tokens": 201,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2989090829998986,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 230,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 6.717834989571008,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.043717509601054,
+            "preview": "Pine Mountain State Resort Park is a Kentucky state park located in Bell County, Kentucky"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.1982400675383684,
+            "preview": "The Dunbar Hospital was the first hospital for the black community in Detroit, Michigan. It"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.857053251973793,
+            "preview": "The Black Tavern is a 1972 Hong Kong \"wuxia\" film directed by Teddy Yip and"
+          },
+          {
+            "doc_id": "D20",
+            "score": 2.022153552433032,
+            "preview": "The 2017 Atlantic City mayoral election was held on November 7, 2017 to elect the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D16\"}",
+      "usage": {
+        "prompt_tokens": 437,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2034065000000282,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 466,
+      "result": {
+        "doc_id": "D16",
+        "text": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at the Barton Distillery located in Bardstown, Kentucky, who acquired the brand from United Distillers in 1995. The brand was originally produced and owned by the R. Monarch Distillery (RD #24, 2nd Dist.) of Owensboro, Kentucky, which entered bankruptcy in 1898 and was purchased by James Thompson in 1901 who renamed the company Glenmore Distillery Company with locations in Owensboro and Louisville, Kentucky. In 1903 The Kentucky Tavern trademark was first registered. Glenmore proved a successful and durable company, its main brand being Kentucky Tavern. It is usually produced as an 80 proof liquor, although a 100 proof is also available."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Owensboro Kentucky first black mayor elected\"}",
+      "usage": {
+        "prompt_tokens": 630,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2157858749999377,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 701,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 7.19356688096897,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.627487427289306,
+            "preview": "Pine Mountain State Resort Park is a Kentucky state park located in Bell County, Kentucky"
+          },
+          {
+            "doc_id": "D09",
+            "score": 3.807671038820742,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.646656869795455,
+            "preview": "Hayrat is a town and district of Trabzon Province, located in the Black Sea region"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.596614508670897,
+            "preview": "The Dunbar Hospital was the first hospital for the black community in Detroit, Michigan. It"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Owensboro mayor first African American elected history\"}",
+      "usage": {
+        "prompt_tokens": 856,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2566493330000412,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 938,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D08",
+            "score": 7.0977232732356,
+            "preview": "E. Denise Simmons is the former mayor of Cambridge, Massachusetts, having served her first mayoral"
+          },
+          {
+            "doc_id": "D14",
+            "score": 3.499638368242211,
+            "preview": "Néria Lúcio Buzatto (born January 13, 1980, in Monte Santo de Minas) is"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.4105793030653753,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D09",
+            "score": 3.377749524438536,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D02",
+            "score": 2.9683448191163784,
+            "preview": "Raeanne Presley is an American politician of the Republican Party, having served four terms as"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Owensboro Kentucky mayor election first black mayor\"}",
+      "usage": {
+        "prompt_tokens": 1095,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1903584579999915,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1180,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 7.19356688096897,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.627487427289306,
+            "preview": "Pine Mountain State Resort Park is a Kentucky state park located in Bell County, Kentucky"
+          },
+          {
+            "doc_id": "D13",
+            "score": 3.7538197284505244,
+            "preview": "This was the first election to not feature either of the two previous holders of"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.329122407079052,
+            "preview": "Raeanne Presley is an American politician of the Republican Party, having served four terms as"
+          },
+          {
+            "doc_id": "D09",
+            "score": 3.3137324615198085,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2007\",\"reasoning_note\":\"Kentucky Tavern was made by Glenmore Distillery in Owensboro, Kentucky; Owensboro elected its first Black mayor in 2007.\"}",
+      "usage": {
+        "prompt_tokens": 1322,
+        "completion_tokens": 46,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1942714169999817,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1420,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "2007",
+  "reasoning_note": "Kentucky Tavern was made by Glenmore Distillery in Owensboro, Kentucky; Owensboro elected its first Black mayor in 2007.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 5,
+    "rounds": 6,
+    "input": 43065,
+    "raw_input": 295459,
+    "output": 1871
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "29b67613306853ac8ed07d9b3f0445995d3b82be6651f7c1c7c02fc73e1e6c9a",
+  "qid": "Q049",
+  "arm": "DR_guess_only",
+  "sha256": "517de9c9036c34a92bfa8b354aa934720059c7c5fb4b5d1b9ea4b111042b05eb"
+}

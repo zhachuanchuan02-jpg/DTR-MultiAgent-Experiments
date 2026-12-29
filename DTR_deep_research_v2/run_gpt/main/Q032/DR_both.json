@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"I'm Alive and on Fire Danko Jones formed Toronto\"}",
+      "usage": {
+        "prompt_tokens": 15435,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.558455542000047,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 512,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 13.200239188599442,
+            "preview": "I'm Alive and on Fire is a 2001 album by Canadian rock band Danko Jones"
+          },
+          {
+            "doc_id": "D06",
+            "score": 9.099252834905869,
+            "preview": "Danko Jones is a Canadian rock trio from Toronto, Ontario. The band consists of Danko"
+          },
+          {
+            "doc_id": "D11",
+            "score": 5.507568793143131,
+            "preview": "Cerberus Shoal was a United States rock band formed in 1994 in Boston but largely"
+          },
+          {
+            "doc_id": "D10",
+            "score": 4.094023010264213,
+            "preview": "Usher Josh Kaufman ``Signed, Sealed, Delivered I'm Yours ''`` Every Breath You Take'' 9 ``Set Fire"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.407350271110072,
+            "preview": "The Toronto Coach Terminal is the central bus station for inter-city services in Toronto, Ontario"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Toronto Coach Terminal, 610 Bay Street, Toronto\",\"reasoning_note\":\"Danko Jones recorded the album and formed in Toronto. Greyhound Canada operated from the Toronto Coach Terminal at 610 Bay Street.\"}",
+      "usage": {
+        "prompt_tokens": 15660,
+        "completion_tokens": 53,
+        "reasoning_tokens": 0
+      },
+      "seconds": 20.176253250000173,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 750,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Toronto Coach Terminal, 610 Bay Street, Toronto",
+  "reasoning_note": "Danko Jones recorded the album and formed in Toronto. Greyhound Canada operated from the Toronto Coach Terminal at 610 Bay Street.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46738,
+    "raw_input": 268905,
+    "output": 1925
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "504bea314962dd5fa25e4fe601eb8169d169ecad558e29ddb7de4f931051c696",
+  "qid": "Q032",
+  "arm": "DR_both",
+  "sha256": "2c9e0c83ff08b1578e834704b52627bf676e29c4d0203c112bdbb2f2fe34592a"
+}

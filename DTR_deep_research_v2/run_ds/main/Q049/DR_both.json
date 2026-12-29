@@ -1,0 +1,217 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Owensboro Kentucky first black mayor elected\"}",
+      "usage": {
+        "prompt_tokens": 374,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3901512919999277,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 451,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 7.19356688096897,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.627487427289306,
+            "preview": "Pine Mountain State Resort Park is a Kentucky state park located in Bell County, Kentucky"
+          },
+          {
+            "doc_id": "D09",
+            "score": 3.807671038820742,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.646656869795455,
+            "preview": "Hayrat is a town and district of Trabzon Province, located in the Black Sea region"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.596614508670897,
+            "preview": "The Dunbar Hospital was the first hospital for the black community in Detroit, Michigan. It"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Owensboro Kentucky first black mayor\"}",
+      "usage": {
+        "prompt_tokens": 599,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.9723696670000663,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 689,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 7.19356688096897,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D18",
+            "score": 4.627487427289306,
+            "preview": "Pine Mountain State Resort Park is a Kentucky state park located in Bell County, Kentucky"
+          },
+          {
+            "doc_id": "D09",
+            "score": 2.8186393600927127,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.646656869795455,
+            "preview": "Hayrat is a town and district of Trabzon Province, located in the Black Sea region"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.596614508670897,
+            "preview": "The Dunbar Hospital was the first hospital for the black community in Detroit, Michigan. It"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Owensboro first African American mayor elected year\"}",
+      "usage": {
+        "prompt_tokens": 825,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0047720830000344,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 924,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D08",
+            "score": 7.097723273235599,
+            "preview": "E. Denise Simmons is the former mayor of Cambridge, Massachusetts, having served her first mayoral"
+          },
+          {
+            "doc_id": "D14",
+            "score": 5.84912518848375,
+            "preview": "Néria Lúcio Buzatto (born January 13, 1980, in Monte Santo de Minas) is"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.4105793030653753,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D09",
+            "score": 3.377749524438536,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D02",
+            "score": 2.9683448191163784,
+            "preview": "Raeanne Presley is an American politician of the Republican Party, having served four terms as"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Owensboro elected first black mayor Ron Payne 2002\"}",
+      "usage": {
+        "prompt_tokens": 1064,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2444227080000019,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1165,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 3.807671038820742,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.4105793030653753,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.646656869795455,
+            "preview": "Hayrat is a town and district of Trabzon Province, located in the Black Sea region"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.596614508670897,
+            "preview": "The Dunbar Hospital was the first hospital for the black community in Detroit, Michigan. It"
+          },
+          {
+            "doc_id": "D04",
+            "score": 2.2926779287664636,
+            "preview": "James Hannell (1 December 1813 – 31 December 1876) was an auctioneer, publican, and Australian politician"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D16\"}",
+      "usage": {
+        "prompt_tokens": 1307,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.9925505410001279,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1410,
+      "result": {
+        "doc_id": "D16",
+        "text": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at the Barton Distillery located in Bardstown, Kentucky, who acquired the brand from United Distillers in 1995. The brand was originally produced and owned by the R. Monarch Distillery (RD #24, 2nd Dist.) of Owensboro, Kentucky, which entered bankruptcy in 1898 and was purchased by James Thompson in 1901 who renamed the company Glenmore Distillery Company with locations in Owensboro and Louisville, Kentucky. In 1903 The Kentucky Tavern trademark was first registered. Glenmore proved a successful and durable company, its main brand being Kentucky Tavern. It is usually produced as an 80 proof liquor, although a 100 proof is also available."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2002\",\"reasoning_note\":\"Kentucky Tavern's original producer was in Owensboro, Kentucky; Owensboro elected its first black mayor, Ron Payne, in 2002.\"}",
+      "usage": {
+        "prompt_tokens": 1500,
+        "completion_tokens": 47,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1877756660001069,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1645,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "2002",
+  "reasoning_note": "Kentucky Tavern's original producer was in Owensboro, Kentucky; Owensboro elected its first black mayor, Ron Payne, in 2002.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 5,
+    "rounds": 6,
+    "input": 41716,
+    "raw_input": 294331,
+    "output": 1867
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "7559f153596186a03337626891e90ca17b2df5bc9cc48c1a6a57c29b938b2364",
+  "qid": "Q049",
+  "arm": "DR_both",
+  "sha256": "77ce617fc680936f3594aa042092a708b91ffd9c92fb9c83904a963a632820b4"
+}

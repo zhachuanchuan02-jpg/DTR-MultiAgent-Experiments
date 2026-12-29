@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The fleur-de-lis\",\"reasoning_note\":\"Ernie K-Doe, original performer of \\\"Here Come the Girls,\\\" was from New Orleans; the New Orleans Saints' symbol is the fleur-de-lis.\"}",
+      "usage": {
+        "prompt_tokens": 558,
+        "completion_tokens": 56,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2738566660000288,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 642,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "The fleur-de-lis",
+  "reasoning_note": "Ernie K-Doe, original performer of \"Here Come the Girls,\" was from New Orleans; the New Orleans Saints' symbol is the fleur-de-lis.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47358,
+    "raw_input": 299442,
+    "output": 1944
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "2997524a4d951f2a7e277ea5aa94c612439de67c5d073edf08cbac366812d6b0",
+  "qid": "Q036",
+  "arm": "DR_both",
+  "sha256": "a2b208f4150a1c253a7e7177417f201d2c470fab824eb59bfb3a9ad84c736b07"
+}

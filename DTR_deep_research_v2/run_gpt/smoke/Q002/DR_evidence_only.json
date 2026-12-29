@@ -1,0 +1,119 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ignacio Esparza born\"}",
+      "usage": {
+        "prompt_tokens": 15626,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.417726374999972,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 759,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D02",
+            "score": 9.7074376005445,
+            "preview": "Ignacio Esparza Lozano (born June 4, 1977 in Guadalajara, Jalisco, Mexico) is a Mexican professional"
+          },
+          {
+            "doc_id": "D13",
+            "score": 2.4343019645120494,
+            "preview": "Sebastian Cabot (Italian and , ; , \"Gaboto\" or \"Cabot\"; 1474 – December 1557) was an Italian explorer, likely"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.3840842860280462,
+            "preview": "Paula Santiago (born 1969 in Guadalajara) is a Mexican mixed media artist whose works have"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Explorers flying the flag of Spain reached the New World beginning in 1492 with the"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.0,
+            "preview": "Vicente Yáñez Pinzón (; Palos de la Frontera, Spain, c. 1462 – after 1514) was"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"navigator explored east coast of Mexico\"}",
+      "usage": {
+        "prompt_tokens": 15874,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.064000416999988,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 989,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 5.428427593319745,
+            "preview": "The first known landing in Australia by Europeans was by Dutch navigator Willem Janszoon in"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.6236125121912544,
+            "preview": "Ignacio Esparza Lozano (born June 4, 1977 in Guadalajara, Jalisco, Mexico) is a Mexican professional"
+          },
+          {
+            "doc_id": "D08",
+            "score": 2.9447680949723596,
+            "preview": "Pennell Coast is that portion of the coast of Antarctica between Cape Williams and Cape"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.2761463984801504,
+            "preview": "His fleet of 13 ships sailed far into the western Atlantic Ocean, perhaps intentionally, where"
+          },
+          {
+            "doc_id": "D01",
+            "score": 2.1532118649091263,
+            "preview": "Explorers flying the flag of Spain reached the New World beginning in 1492 with the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Sebastian Cabot\",\"reasoning_note\":\"Ignacio Esparza was born in Mexico, North America. Sebastian Cabot’s father, navigator John Cabot, explored the eastern coast of North America.\"}",
+      "usage": {
+        "prompt_tokens": 16096,
+        "completion_tokens": 53,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.184363292000057,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1231,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Sebastian Cabot",
+  "reasoning_note": "Ignacio Esparza was born in Mexico, North America. Sebastian Cabot’s father, navigator John Cabot, explored the eastern coast of North America.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 6,
+    "rounds": 9,
+    "input": 45021,
+    "raw_input": 252404,
+    "output": 1911
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "8c29f4b2d685c883c35a92b218aaca8d7ac28748671a0b66b7cbd1d698e83ab0",
+  "qid": "Q002",
+  "arm": "DR_evidence_only",
+  "sha256": "ca895b96abba42314e58985096bbb3785f181fecbe2097a2230aab0edd5b2860"
+}

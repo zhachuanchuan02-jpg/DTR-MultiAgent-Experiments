@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1952\",\"reasoning_note\":\"The sole Governor of Vatican City died in 1952, and no successor was appointed.\"}",
+      "usage": {
+        "prompt_tokens": 15344,
+        "completion_tokens": 37,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.303780040999982,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 374,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1952",
+  "reasoning_note": "The sole Governor of Vatican City died in 1952, and no successor was appointed.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47626,
+    "raw_input": 284656,
+    "output": 1963
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "2d493594175ad506756e1a4563d436bdb983453774c36a4e4b9c36acb6183c0d",
+  "qid": "Q034",
+  "arm": "DR_evidence_only",
+  "sha256": "72a4aecf594f0628980f0d4e6730db961a5b24aa03a4399474e130e0b1a9fbc8"
+}

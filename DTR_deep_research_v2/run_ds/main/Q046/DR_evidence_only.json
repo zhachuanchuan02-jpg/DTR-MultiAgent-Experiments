@@ -1,0 +1,233 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Roncalli leave city Titian painter Venus with a Mirror died\"}",
+      "usage": {
+        "prompt_tokens": 426,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1650233749999188,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 485,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D12",
+            "score": 6.98184802592462,
+            "preview": "Venus with a Mirror (about 1555) is a painting by Titian, now in the National"
+          },
+          {
+            "doc_id": "D16",
+            "score": 6.0641269872393755,
+            "preview": "In February 1939, he received news from his sisters that his mother was dying. On"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.4540223367630754,
+            "preview": "The two standard sex symbols are the Mars symbol ♂ (often considered to represent a shield"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.3954822708663026,
+            "preview": "Roncalli High School is a Catholic high school located in Indianapolis, Indiana. It is located"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.2883112229496225,
+            "preview": "The Battle of Osijek () was the artillery bombardment of the Croatian city of Osijek by"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D12\"}",
+      "usage": {
+        "prompt_tokens": 669,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.9280966670000907,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 725,
+      "result": {
+        "doc_id": "D12",
+        "text": "Venus with a Mirror (about 1555) is a painting by Titian, now in the National Gallery of Art in Washington, DC, and it is considered to be one of the collection's highlights."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Roncalli Istanbul left city 1944 Vatican diplomatic post\"}",
+      "usage": {
+        "prompt_tokens": 745,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0782284169999912,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 801,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D03",
+            "score": 7.54371042195387,
+            "preview": "Following the death of Pope Pius XII on 9 October 1958, Roncalli watched the live"
+          },
+          {
+            "doc_id": "D16",
+            "score": 4.95948946596463,
+            "preview": "In February 1939, he received news from his sisters that his mother was dying. On"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.3954822708663026,
+            "preview": "Roncalli High School is a Catholic high school located in Indianapolis, Indiana. It is located"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.2883112229496225,
+            "preview": "The Battle of Osijek () was the artillery bombardment of the Croatian city of Osijek by"
+          },
+          {
+            "doc_id": "D11",
+            "score": 1.9403783442359834,
+            "preview": "More than 4,400 athletes including 300 para-athletes from 71 Commonwealth Games Associations took part"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Roncalli Venice leave city 1953 cardinal patriarch\"}",
+      "usage": {
+        "prompt_tokens": 989,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3134050840001237,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1044,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D03",
+            "score": 5.9475753839360195,
+            "preview": "Following the death of Pope Pius XII on 9 October 1958, Roncalli watched the live"
+          },
+          {
+            "doc_id": "D16",
+            "score": 4.95948946596463,
+            "preview": "In February 1939, he received news from his sisters that his mother was dying. On"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.3954822708663026,
+            "preview": "Roncalli High School is a Catholic high school located in Indianapolis, Indiana. It is located"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.2883112229496225,
+            "preview": "The Battle of Osijek () was the artillery bombardment of the Croatian city of Osijek by"
+          },
+          {
+            "doc_id": "D08",
+            "score": 2.8828179070057542,
+            "preview": "The Martyrdom of Saint Lawrence is a 1558 painting by Titian, now in the church"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Roncalli left Venice because elected pope 1958\"}",
+      "usage": {
+        "prompt_tokens": 1233,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.271164916999851,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1280,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D03",
+            "score": 14.76623300200809,
+            "preview": "Following the death of Pope Pius XII on 9 October 1958, Roncalli watched the live"
+          },
+          {
+            "doc_id": "D16",
+            "score": 6.797322288554478,
+            "preview": "In February 1939, he received news from his sisters that his mother was dying. On"
+          },
+          {
+            "doc_id": "D02",
+            "score": 5.683610618748479,
+            "preview": "Roncalli High School is a Catholic high school located in Indianapolis, Indiana. It is located"
+          },
+          {
+            "doc_id": "D08",
+            "score": 2.8828179070057542,
+            "preview": "The Martyrdom of Saint Lawrence is a 1558 painting by Titian, now in the church"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "The Mirror Crack'd from Side to Side is a work of detective fiction by Agatha"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D03\"}",
+      "usage": {
+        "prompt_tokens": 1467,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.078092917000049,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1507,
+      "result": {
+        "doc_id": "D03",
+        "text": "Following the death of Pope Pius XII on 9 October 1958, Roncalli watched the live funeral on his last full day in Venice on 11 October. His journal was specifically concerned with the funeral and the abused state of the late pontiff's corpse. Roncalli left Venice for the conclave in Rome well aware that he was papabile,[b] and after eleven ballots, was elected to succeed the late Pius XII, so it came as no surprise to him, though he had arrived at the Vatican with a return train ticket to Venice.[citation needed]"
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"He left Venice to attend the conclave in Rome after Pope Pius XII died.\",\"reasoning_note\":\"Titian, painter of Venus with a Mirror, died in Venice; Roncalli left Venice for the conclave following Pius XII's death.\"}",
+      "usage": {
+        "prompt_tokens": 1616,
+        "completion_tokens": 60,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3153078329999062,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1681,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "He left Venice to attend the conclave in Rome after Pope Pius XII died.",
+  "reasoning_note": "Titian, painter of Venus with a Mirror, died in Venice; Roncalli left Venice for the conclave following Pius XII's death.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 4,
+    "rounds": 5,
+    "input": 40477,
+    "raw_input": 292855,
+    "output": 1829
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "a7fdbe4fb2cb65249bf4fbfaaf1f106e8cbd810ade7e69bd532c98bebc908722",
+  "qid": "Q046",
+  "arm": "DR_evidence_only",
+  "sha256": "afe5803bee280c2d1f16e780dd3b2962eb1dca454a734d15c7c41e8db10f946d"
+}

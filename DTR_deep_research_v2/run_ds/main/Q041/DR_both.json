@@ -1,0 +1,119 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Miranda Lambert spouse Blake Shelton record label\"}",
+      "usage": {
+        "prompt_tokens": 503,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.5551898339999752,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 604,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D07",
+            "score": 6.513286879538696,
+            "preview": "Candy Coburn is an American national performing country music artist who has shared the stage"
+          },
+          {
+            "doc_id": "D11",
+            "score": 5.30044550702429,
+            "preview": "\"Mama's Broken Heart\" is a song recorded by American country music artist Miranda Lambert. It"
+          },
+          {
+            "doc_id": "D04",
+            "score": 4.211950592666521,
+            "preview": "Pure BS is the fourth studio album by American country music artist Blake Shelton, released"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.089117363953446,
+            "preview": "Signals, Calls, and Marches is an EP and the debut release by American post-punk band"
+          },
+          {
+            "doc_id": "D20",
+            "score": 1.6899007191030782,
+            "preview": "Burning Heart Records is an independent record label formed in 1993 in Fagersta, Sweden and"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Blake Shelton record label Warner Bros Nashville\"}",
+      "usage": {
+        "prompt_tokens": 737,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1054392089999965,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 847,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 9.518166707959336,
+            "preview": "Pure BS is the fourth studio album by American country music artist Blake Shelton, released"
+          },
+          {
+            "doc_id": "D07",
+            "score": 3.256643439769348,
+            "preview": "Candy Coburn is an American national performing country music artist who has shared the stage"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.089117363953446,
+            "preview": "Signals, Calls, and Marches is an EP and the debut release by American post-punk band"
+          },
+          {
+            "doc_id": "D20",
+            "score": 1.6899007191030782,
+            "preview": "Burning Heart Records is an independent record label formed in 1993 in Fagersta, Sweden and"
+          },
+          {
+            "doc_id": "D02",
+            "score": 1.5775507962804247,
+            "preview": "It's What's Happenin' (subtitled The Varitone Sound of Clark Terry) is an album by American"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Warner Bros. Records Nashville\",\"reasoning_note\":\"Mama's Broken Heart was recorded by Miranda Lambert; her spouse is Blake Shelton, whose album Pure BS was released on Warner Bros. Records Nashville.\"}",
+      "usage": {
+        "prompt_tokens": 977,
+        "completion_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1190603750000037,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1090,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Warner Bros. Records Nashville",
+  "reasoning_note": "Mama's Broken Heart was recorded by Miranda Lambert; her spouse is Blake Shelton, whose album Pure BS was released on Warner Bros. Records Nashville.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 6,
+    "rounds": 9,
+    "input": 45459,
+    "raw_input": 297783,
+    "output": 1912
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "ba994c6fe1c454fd5ac7c824f93a114e03e1653abbd70cf4fb94c3d093491392",
+  "qid": "Q041",
+  "arm": "DR_both",
+  "sha256": "4f34d3c6ab056682758fcd1dc8856f3060436da0edb6d415e120bda7f55a0491"
+}

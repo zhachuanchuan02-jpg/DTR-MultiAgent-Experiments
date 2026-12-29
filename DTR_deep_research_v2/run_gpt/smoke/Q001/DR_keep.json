@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Eastern Saxony-Anhalt, Germany.\",\"reasoning_note\":\"Martin Luther preached his sermon on Marian devotion in Wittenberg, a district in eastern Saxony-Anhalt, Germany.\"}",
+      "usage": {
+        "prompt_tokens": 16418,
+        "completion_tokens": 48,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.595873291999993,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1656,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Eastern Saxony-Anhalt, Germany.",
+  "reasoning_note": "Martin Luther preached his sermon on Marian devotion in Wittenberg, a district in eastern Saxony-Anhalt, Germany.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46344,
+    "raw_input": 283582,
+    "output": 1952
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "86f4a7d1a7edb6132a82d9af494b8a1274154de28a437b61819cd089352edbcd",
+  "qid": "Q001",
+  "arm": "DR_keep",
+  "sha256": "cae425f99f3b8b44d92977eb16b324d76bf46429ac843c7e5fe4f4979e2dcf38"
+}

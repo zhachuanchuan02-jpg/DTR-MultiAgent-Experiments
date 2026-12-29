@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The fleur-de-lis\",\"reasoning_note\":\"Ernie K-Doe, who first recorded the song, was from New Orleans; the collection notes New Orleans sports teams use the fleur-de-lis, echoing the local flag.\"}",
+      "usage": {
+        "prompt_tokens": 1110,
+        "completion_tokens": 58,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4794332499999427,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1181,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "The fleur-de-lis",
+  "reasoning_note": "Ernie K-Doe, who first recorded the song, was from New Orleans; the collection notes New Orleans sports teams use the fleur-de-lis, echoing the local flag.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46819,
+    "raw_input": 298890,
+    "output": 1942
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "060d74a9aa1cefefdb644f4a0e578c31a19bbf01760314c389a3c3b923a59df1",
+  "qid": "Q036",
+  "arm": "DR_keep",
+  "sha256": "0e030d68e9ae8ab05f3a14c273942808522cb51a867b856bdccbce22b6bfd450"
+}

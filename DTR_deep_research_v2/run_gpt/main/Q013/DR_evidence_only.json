@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Ralph Rapson died Minneapolis\"}",
+      "usage": {
+        "prompt_tokens": 15622,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.61977437500002,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 786,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 6.885724690983332,
+            "preview": "Riverside Plaza is a modernist and brutalist apartment complex designed by Ralph Rapson that opened"
+          },
+          {
+            "doc_id": "D18",
+            "score": 5.066649316564232,
+            "preview": "Southeast Library's building was designed by master architect Ralph Rapson and originally functioned as a"
+          },
+          {
+            "doc_id": "D06",
+            "score": 2.815811767800946,
+            "preview": "Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence"
+          },
+          {
+            "doc_id": "D14",
+            "score": 2.3527594145329678,
+            "preview": "Linden Hills Library is a public library in the Linden Hills neighborhood of southwest Minneapolis"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.278013655856819,
+            "preview": "That evening, Eisenhower's body was placed onto a train en route to Abilene, Kansas, the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Treaty of Paris (1783)\",\"reasoning_note\":\"Ralph Rapson died in Minneapolis, which lies on the Mississippi River. The Treaty of Paris ceded territory west to that river.\"}",
+      "usage": {
+        "prompt_tokens": 15839,
+        "completion_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.631797290999998,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1032,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Treaty of Paris (1783)",
+  "reasoning_note": "Ralph Rapson died in Minneapolis, which lies on the Mississippi River. The Treaty of Paris ceded territory west to that river.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46182,
+    "raw_input": 268539,
+    "output": 1930
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "342b5e0806925c8191fef112d7cf70aef16fbd15b39a211c50580ae62affbf23",
+  "qid": "Q013",
+  "arm": "DR_evidence_only",
+  "sha256": "bb35e05ef13e7e8758fc23ae1834b1564d5e92b558e6dde59bca2d77581c63b1"
+}

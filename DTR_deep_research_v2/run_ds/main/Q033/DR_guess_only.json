@@ -1,0 +1,151 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"San Pietro in Montorio saint basilica named after same saint city country became\"}",
+      "usage": {
+        "prompt_tokens": 274,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0982970000000023,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 318,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D10",
+            "score": 7.4741576147912525,
+            "preview": "The Church of San Pietro in Montorio was built on the site of an earlier"
+          },
+          {
+            "doc_id": "D17",
+            "score": 5.661589142982795,
+            "preview": "The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro"
+          },
+          {
+            "doc_id": "D01",
+            "score": 5.319833190448531,
+            "preview": "Antonio Tosti (4 October 1776 – 20 March 1866) was Catholic Cardinal-Priest of San Pietro in"
+          },
+          {
+            "doc_id": "D13",
+            "score": 5.194590284082957,
+            "preview": "Mission San Juan Capistrano (originally christened in 1716 as \"La Misión San José de"
+          },
+          {
+            "doc_id": "D08",
+            "score": 4.826369755501679,
+            "preview": "Sant'Eustachio is a Roman Catholic titular church and minor basilica in Rome, named for the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D10\"}",
+      "usage": {
+        "prompt_tokens": 528,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.9905271249999714,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 563,
+      "result": {
+        "doc_id": "D10",
+        "text": "The Church of San Pietro in Montorio was built on the site of an earlier 9th-century church dedicated to Saint Peter on Rome's Janiculum hill. It serves as a shrine, marking the supposed site of St. Peter's crucifixion."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Vatican City became a country Lateran Treaty 1929\"}",
+      "usage": {
+        "prompt_tokens": 612,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1550287909999497,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 652,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D05",
+            "score": 14.312336375804694,
+            "preview": "The name Vatican city was first used in the Lateran Treaty, signed on 11 February"
+          },
+          {
+            "doc_id": "D17",
+            "score": 5.138774957983003,
+            "preview": "The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro"
+          },
+          {
+            "doc_id": "D16",
+            "score": 2.59925227752858,
+            "preview": "Sunni Islam is the dominant religion, representing as much as 99% of the population. A"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.4417272769966245,
+            "preview": "The Roman Catholic Diocese of San Luis, is located in the city of San Luis"
+          },
+          {
+            "doc_id": "D01",
+            "score": 2.3908552886729924,
+            "preview": "Antonio Tosti (4 October 1776 – 20 March 1866) was Catholic Cardinal-Priest of San Pietro in"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D05\"}",
+      "usage": {
+        "prompt_tokens": 860,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1269017089999807,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 886,
+      "result": {
+        "doc_id": "D05",
+        "text": "The name Vatican city was first used in the Lateran Treaty, signed on 11 February 1929, which established the modern city - state. The name is taken from Vatican Hill, the geographic location of the state. ``Vatican ''is derived from the name of an Etruscan settlement, Vatica or Vaticum meaning garden, located in the general area the Romans called vaticanus ager,`` Vatican territory''."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1929\",\"reasoning_note\":\"San Pietro in Montorio is dedicated to Saint Peter; St. Peter's Basilica is in Vatican City, which became a state in 1929 via the Lateran Treaty.\"}",
+      "usage": {
+        "prompt_tokens": 983,
+        "completion_tokens": 53,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1891259999999875,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1023,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1929",
+  "reasoning_note": "San Pietro in Montorio is dedicated to Saint Peter; St. Peter's Basilica is in Vatican City, which became a state in 1929 via the Lateran Treaty.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 4,
+    "rounds": 7,
+    "input": 44558,
+    "raw_input": 296743,
+    "output": 1873
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "c90eebe558023f810e144874a764450706f90e0dc094161bc176282242481ba4",
+  "qid": "Q033",
+  "arm": "DR_guess_only",
+  "sha256": "4e210247256753650b67e4fa656eddf556b04c0042de75760943ac3b84a4285e"
+}

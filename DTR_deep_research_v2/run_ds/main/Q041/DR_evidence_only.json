@@ -1,0 +1,135 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Miranda Lambert spouse record label\"}",
+      "usage": {
+        "prompt_tokens": 430,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.204150000000027,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 496,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D11",
+            "score": 5.30044550702429,
+            "preview": "\"Mama's Broken Heart\" is a song recorded by American country music artist Miranda Lambert. It"
+          },
+          {
+            "doc_id": "D07",
+            "score": 3.256643439769348,
+            "preview": "Candy Coburn is an American national performing country music artist who has shared the stage"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.089117363953446,
+            "preview": "Signals, Calls, and Marches is an EP and the debut release by American post-punk band"
+          },
+          {
+            "doc_id": "D20",
+            "score": 1.6899007191030782,
+            "preview": "Burning Heart Records is an independent record label formed in 1993 in Fagersta, Sweden and"
+          },
+          {
+            "doc_id": "D02",
+            "score": 1.5775507962804247,
+            "preview": "It's What's Happenin' (subtitled The Varitone Sound of Clark Terry) is an album by American"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Blake Shelton record label\"}",
+      "usage": {
+        "prompt_tokens": 669,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.5169388329999265,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 736,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 4.211950592666521,
+            "preview": "Pure BS is the fourth studio album by American country music artist Blake Shelton, released"
+          },
+          {
+            "doc_id": "D07",
+            "score": 3.256643439769348,
+            "preview": "Candy Coburn is an American national performing country music artist who has shared the stage"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.089117363953446,
+            "preview": "Signals, Calls, and Marches is an EP and the debut release by American post-punk band"
+          },
+          {
+            "doc_id": "D20",
+            "score": 1.6899007191030782,
+            "preview": "Burning Heart Records is an independent record label formed in 1993 in Fagersta, Sweden and"
+          },
+          {
+            "doc_id": "D02",
+            "score": 1.5775507962804247,
+            "preview": "It's What's Happenin' (subtitled The Varitone Sound of Clark Terry) is an album by American"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D04\"}",
+      "usage": {
+        "prompt_tokens": 906,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3312294999999494,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 973,
+      "result": {
+        "doc_id": "D04",
+        "text": "Pure BS is the fourth studio album by American country music artist Blake Shelton, released in 2007 on Warner Bros. Records Nashville. It produced the singles \"Don't Make Me\" and \"The More I Drink\". The album was re-released in 2008 with three bonus tracks, one of which — a cover of Michael Bublé's \"Home\" — was released as a single, becoming Shelton's fourth Number One country hit. Of the eleven tracks, Shelton co-wrote three. The album has been certified Gold by RIAA."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Warner Bros. Records Nashville\",\"reasoning_note\":\"Miranda Lambert performs the song; her spouse Blake Shelton released Pure BS on Warner Bros. Records Nashville.\"}",
+      "usage": {
+        "prompt_tokens": 1054,
+        "completion_tokens": 43,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1952968340000325,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1136,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Warner Bros. Records Nashville",
+  "reasoning_note": "Miranda Lambert performs the song; her spouse Blake Shelton released Pure BS on Warner Bros. Records Nashville.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 5,
+    "rounds": 8,
+    "input": 44659,
+    "raw_input": 296941,
+    "output": 1914
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "dcbea2e1c9945e7e2154f66984f1690dd48d7260ff62902385157a4ab257a731",
+  "qid": "Q041",
+  "arm": "DR_evidence_only",
+  "sha256": "9239ee24218fd2258a7bf8eed5957608116ab5250727b40f946cda4d622dc11f"
+}

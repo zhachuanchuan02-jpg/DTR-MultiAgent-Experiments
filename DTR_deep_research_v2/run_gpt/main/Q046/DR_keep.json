@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"To attend the papal conclave in Rome after Pope Pius XII’s death.\"}",
+      "usage": {
+        "prompt_tokens": 15880,
+        "completion_tokens": 29,
+        "reasoning_tokens": 0
+      },
+      "seconds": 19.476328833000025,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 958,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "To attend the papal conclave in Rome after Pope Pius XII’s death.",
+  "reasoning_note": "",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47042,
+    "raw_input": 284120,
+    "output": 1971
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "5c1e120724268d1051b28de0df23a63cb5d9fd40d2293bd663370f32bd8b38f3",
+  "qid": "Q046",
+  "arm": "DR_keep",
+  "sha256": "3686e91743eaa4fffe6a36b6f399aef789ce61824a336cd175ba59b305ac61ac"
+}

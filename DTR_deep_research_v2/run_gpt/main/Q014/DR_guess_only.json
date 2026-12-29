@@ -1,0 +1,290 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sacramento borders bordered adjacent neighboring city\"}",
+      "usage": {
+        "prompt_tokens": 15271,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.792470000000094,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 326,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 6.981980920608816,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.4900909138053366,
+            "preview": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.5642769581859586,
+            "preview": "Rio Linda High School is a high school located in Rio Linda, Sacramento, CA. It"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.294551813647022,
+            "preview": "The discovery of gold in Victoria in mid 1851 led to the Victorian gold rush"
+          },
+          {
+            "doc_id": "D11",
+            "score": 1.1672524912113116,
+            "preview": "\"Valley Girls\" is the twenty-fourth episode of the second season of The CW television series"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D17\"}",
+      "usage": {
+        "prompt_tokens": 15484,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.320126834000007,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 564,
+      "result": {
+        "doc_id": "D17",
+        "text": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus Sutter, Jr. in 1848 around an embarcadero that his father, John Sutter, Sr. constructed at the confluence of the American and Sacramento Rivers a few years prior."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sacramento California borders bordering adjacent north south east west\"}",
+      "usage": {
+        "prompt_tokens": 15573,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.548198875000026,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 665,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D15",
+            "score": 6.056852887641576,
+            "preview": "Notogawa Station (Location: N35.179899,E136.165913) is the only Japan Railway station in Higashiomi"
+          },
+          {
+            "doc_id": "D03",
+            "score": 5.40620835199083,
+            "preview": "A group of Cherokee crossed the South Platte and Cache la Poudre River valleys on"
+          },
+          {
+            "doc_id": "D17",
+            "score": 5.12478887821492,
+            "preview": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.7405319433475577,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.5642769581859586,
+            "preview": "Rio Linda High School is a high school located in Rio Linda, Sacramento, CA. It"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"former newspaper publisher selling supplies gold rush California founded city\"}",
+      "usage": {
+        "prompt_tokens": 15797,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 22.426030915999945,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 910,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D13",
+            "score": 10.79333131279487,
+            "preview": "Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper"
+          },
+          {
+            "doc_id": "D07",
+            "score": 5.187637918488546,
+            "preview": "The discovery of gold in Victoria in mid 1851 led to the Victorian gold rush"
+          },
+          {
+            "doc_id": "D03",
+            "score": 4.3580247741235345,
+            "preview": "A group of Cherokee crossed the South Platte and Cache la Poudre River valleys on"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.241448977261258,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D02",
+            "score": 2.5091628019177517,
+            "preview": "The Klondike Gold Rush was a migration by an estimated 100,000 prospectors to the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D12\"}",
+      "usage": {
+        "prompt_tokens": 16013,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.439804582999955,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1148,
+      "result": {
+        "doc_id": "D12",
+        "text": "Rio Linda High School is a high school located in Rio Linda, Sacramento, CA. It has an enrollment of 2,035 students. It is part of the Twin Rivers Unified School District, and was formerly part of the Grant Unified School District."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sacramento bordered borders neighboring communities county boundary\"}",
+      "usage": {
+        "prompt_tokens": 16090,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.433014583000045,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1241,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 3.7405319433475577,
+            "preview": "Oak Lawn is a suburb of Chicago, located southwest of the city. It shares borders"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.4900909138053366,
+            "preview": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.5642769581859586,
+            "preview": "Rio Linda High School is a high school located in Rio Linda, Sacramento, CA. It"
+          },
+          {
+            "doc_id": "D10",
+            "score": 2.5028117465239004,
+            "preview": "Dahongliutan () is a village and valley in Hotan County in the Xinjiang region of China"
+          },
+          {
+            "doc_id": "D08",
+            "score": 1.95677808164312,
+            "preview": "Leonhard Seppala was born in the village of Skibotn in Storfjord municipality, Troms county, Norway"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D13\"}",
+      "usage": {
+        "prompt_tokens": 16316,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.829472500000065,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1488,
+      "result": {
+        "doc_id": "D13",
+        "text": "Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper publisher and merchant Samuel Brannan. Brannan hurriedly set up a store to sell gold prospecting supplies, and walked through the streets of San Francisco, holding aloft a vial of gold, shouting ``Gold! Gold! Gold from the American River! ''"
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sacramento\"}",
+      "usage": {
+        "prompt_tokens": 16417,
+        "completion_tokens": 32,
+        "reasoning_tokens": 16
+      },
+      "seconds": 20.150580417000015,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1608,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 3.4900909138053366,
+            "preview": "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.5642769581859586,
+            "preview": "Rio Linda High School is a high school located in Rio Linda, Sacramento, CA. It"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "The Philadelphia dialect, which is spread throughout the Delaware Valley and South Jersey, is part"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "The Klondike Gold Rush was a migration by an estimated 100,000 prospectors to the"
+          },
+          {
+            "doc_id": "D03",
+            "score": 0.0,
+            "preview": "A group of Cherokee crossed the South Platte and Cache la Poudre River valleys on"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Rio Linda, California\",\"reasoning_note\":\"Samuel Brannan sold prospecting supplies and co-founded Sacramento. Rio Linda is the associated location, although the collection does not explicitly confirm the shared border.\"}",
+      "usage": {
+        "prompt_tokens": 16607,
+        "completion_tokens": 61,
+        "reasoning_tokens": 8
+      },
+      "seconds": 17.080976333999956,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1824,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Rio Linda, California",
+  "reasoning_note": "Samuel Brannan sold prospecting supplies and co-founded Sacramento. Rio Linda is the associated location, although the collection does not explicitly confirm the shared border.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 1,
+    "read": 3,
+    "rounds": 3,
+    "input": 38226,
+    "raw_input": 156432,
+    "output": 1752
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "99752710d1d2fea50287a81873d1bc113617f55db5d2514dd73e085e0374b1f4",
+  "qid": "Q014",
+  "arm": "DR_guess_only",
+  "sha256": "c4ae19439b4ca2363d9f0c8bc654d3eb9c2616d2df08d5f7647dd7e546757e81"
+}

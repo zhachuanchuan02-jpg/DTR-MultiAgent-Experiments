@@ -1,0 +1,160 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"You Wenhui birthplace\"}",
+      "usage": {
+        "prompt_tokens": 15262,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.07246350000014,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 282,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D03",
+            "score": 3.683461826551888,
+            "preview": "You Wenhui (; born October 20, 1979 in Shanghai) is a female Chinese beach volleyball player"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.3297397563733258,
+            "preview": "The John Trumbull Birthplace, also known as the Governor Jonathan Trumbull House, is a historic"
+          },
+          {
+            "doc_id": "D09",
+            "score": 1.5897565007865568,
+            "preview": "Annibale Bergonzoli (1 November 1884 – 31 July 1973), nicknamed \"\"barba elettrica\"\", \"Electric Whiskers\", was an"
+          },
+          {
+            "doc_id": "D15",
+            "score": 1.0583131929237481,
+            "preview": "San Miguel de Allende (Spanish pronunciation: (san mi'ɣel de a'ʎende)) is a city"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "On 10 June 1940, as the French government fled to Bordeaux during the German invasion"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Longest Night Shanghai production country\"}",
+      "usage": {
+        "prompt_tokens": 15511,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.5719569580001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 518,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 6.813624849734113,
+            "preview": "The Longest Night in Shanghai () is a 2007 film produced by Japan's Movie Eye Entertainment"
+          },
+          {
+            "doc_id": "D19",
+            "score": 4.492347214978588,
+            "preview": "The newlywed country bumpkins from Connecticut, Mr. and Mrs. Horace Jason (John Beal and Wanda"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.3718921674067817,
+            "preview": "USA Up All Night (also known as Up All Night and Up All Night with"
+          },
+          {
+            "doc_id": "D03",
+            "score": 2.9704774347194842,
+            "preview": "You Wenhui (; born October 20, 1979 in Shanghai) is a female Chinese beach volleyball player"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.1068534474542306,
+            "preview": "The Sandia Peak Tramway is an aerial tramway located adjacent to Albuquerque, New Mexico, USA"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"United States declaration of war Japan December 1941\"}",
+      "usage": {
+        "prompt_tokens": 15737,
+        "completion_tokens": 22,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.65618987500011,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 757,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D13",
+            "score": 11.41973710554884,
+            "preview": "On December 8, 1941, the United States Congress declared war (Public Law 77 - 328, 55"
+          },
+          {
+            "doc_id": "D02",
+            "score": 11.00818787517139,
+            "preview": "On 11 December 1941, Adolf Hitler and Nazi Germany declared war against the United States"
+          },
+          {
+            "doc_id": "D10",
+            "score": 5.819095294228112,
+            "preview": "The last time the United States declared war on any nation was in 1942, when"
+          },
+          {
+            "doc_id": "D06",
+            "score": 3.8436323045543475,
+            "preview": "The Allies of World War II, called the United Nations from the 1 January 1942"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.631955207414922,
+            "preview": "The Longest Night in Shanghai () is a 2007 film produced by Japan's Movie Eye Entertainment"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"December 8, 1941\",\"reasoning_note\":\"You Wenhui was born in Shanghai. The Longest Night in Shanghai was produced by a Japanese company. The United States declared war on Japan on December 8, 1941.\"}",
+      "usage": {
+        "prompt_tokens": 15958,
+        "completion_tokens": 62,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.829341333999764,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 991,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "December 8, 1941",
+  "reasoning_note": "You Wenhui was born in Shanghai. The Longest Night in Shanghai was produced by a Japanese company. The United States declared war on Japan on December 8, 1941.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 1,
+    "read": 4,
+    "rounds": 4,
+    "input": 45452,
+    "raw_input": 237532,
+    "output": 1880
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "afd60e15874e63361696ead72f318a04493b3723850c8bb11d87fd93349e4229",
+  "qid": "Q050",
+  "arm": "senior",
+  "sha256": "7a8a01d4f291e401d4c4bb1c498421ddd33048ae70bf828cfcf0ed95aaa6c4b7"
+}

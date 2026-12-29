@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"KUAT-TV\",\"reasoning_note\":\"Yuma is in Arizona; Tucson is Arizona's second largest city, and KUAT-TV is its PBS affiliate.\"}",
+      "usage": {
+        "prompt_tokens": 525,
+        "completion_tokens": 41,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1067539999999951,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 587,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "KUAT-TV",
+  "reasoning_note": "Yuma is in Arizona; Tucson is Arizona's second largest city, and KUAT-TV is its PBS affiliate.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47413,
+    "raw_input": 299475,
+    "output": 1959
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "99bf3f4d714a3c8acaa98bd7509073874858d8c4991d23d6746fd110a3959508",
+  "qid": "Q004",
+  "arm": "DR_evidence_only",
+  "sha256": "14277cf29f23117be298257cb8d3b2689d12f2cc5817949b4428415b26df1d61"
+}

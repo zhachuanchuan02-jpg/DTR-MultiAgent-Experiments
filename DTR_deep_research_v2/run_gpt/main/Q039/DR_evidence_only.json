@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Antonio Vivaldi born Venice\"}",
+      "usage": {
+        "prompt_tokens": 15489,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.57525016700015,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 558,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D03",
+            "score": 6.654725976141484,
+            "preview": "Orlando furioso RV 819 (, Teatro San Angelo, Venice 1714) is a three-act opera surviving in"
+          },
+          {
+            "doc_id": "D08",
+            "score": 4.879319781640538,
+            "preview": "Nulla in mundo pax sincera, RV 630, is a sacred motet composed by Antonio Vivaldi"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.826733926365773,
+            "preview": "Kimeru (most often written either in Romaji (Kimeru) or with Katakana (キメル), but has been written"
+          },
+          {
+            "doc_id": "D19",
+            "score": 2.2558146664953145,
+            "preview": "The Rialto Bridge (Italian: Ponte di Rialto; Venetian: Ponte de Rialto) is the oldest of"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "The San Luis Bridge, also known as State Bridge or Bridge over Culebra Creek, is"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Rialto Bridge\",\"reasoning_note\":\"Antonio Vivaldi composed the motet. His birthplace was Venice, where the Rialto Bridge spans the Grand Canal.\"}",
+      "usage": {
+        "prompt_tokens": 15725,
+        "completion_tokens": 45,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.583875915999897,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 786,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Rialto Bridge",
+  "reasoning_note": "Antonio Vivaldi composed the motet. His birthplace was Venice, where the Rialto Bridge spans the Grand Canal.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46656,
+    "raw_input": 268786,
+    "output": 1937
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "d9d2ab920d9c51bc5ec2cb01f52c4e02a58cda519a0b96474a6724a70e03ccd0",
+  "qid": "Q039",
+  "arm": "DR_evidence_only",
+  "sha256": "c13ee21e6c8534eb1d0b17de7176e8f62a2264506d1fbfc8a2b8d3a3e2b85846"
+}

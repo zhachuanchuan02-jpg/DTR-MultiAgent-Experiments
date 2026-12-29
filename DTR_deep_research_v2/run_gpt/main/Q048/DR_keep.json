@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Gabriel Narutowicz\",\"reasoning_note\":\"Many expelled French Jews settled in Hungary and Poland. Gabriel Narutowicz was Poland’s first elected president.\"}",
+      "usage": {
+        "prompt_tokens": 16241,
+        "completion_tokens": 45,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.05010729200012,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1403,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Gabriel Narutowicz",
+  "reasoning_note": "Many expelled French Jews settled in Hungary and Poland. Gabriel Narutowicz was Poland’s first elected president.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46597,
+    "raw_input": 283759,
+    "output": 1955
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "cc4c0ca81f4b1ed40c7a7805ce65b3c310f6cef552a0899796756648abcb904d",
+  "qid": "Q048",
+  "arm": "DR_keep",
+  "sha256": "768253367807f93a4a5e85d4e19d08fddfade02bc1292af85a782df7fb06fbb3"
+}

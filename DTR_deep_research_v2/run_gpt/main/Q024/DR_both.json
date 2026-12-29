@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Atlantic Ocean began to open million years ago\"}",
+      "usage": {
+        "prompt_tokens": 15648,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.197771292000084,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 819,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D20",
+            "score": 16.705179730291725,
+            "preview": "Rocks from the North Atlantic Igneous Province have been found in Greenland, the Irminger Basin"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.780920593765992,
+            "preview": "San Juan is located along the north - eastern coast of Puerto Rico. It lies south"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.3536348155437388,
+            "preview": "Virginia has a total area of , including of water, making it the 35th-largest state by"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.0322339158993277,
+            "preview": "Newport News is included in the Hampton Roads metropolitan area. It is at the southeastern"
+          },
+          {
+            "doc_id": "D01",
+            "score": 1.51561187536265,
+            "preview": "Tanum Tunnel () is double-track railway tunnel on the Asker Line, between Jong in Bærum"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"About 200 million years ago.\",\"reasoning_note\":\"The stations are in Virginia, which borders the Atlantic. Pangea began rifting around 200 million years ago, initiating the Atlantic’s opening.\"}",
+      "usage": {
+        "prompt_tokens": 15873,
+        "completion_tokens": 53,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.305529791000026,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1058,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "About 200 million years ago.",
+  "reasoning_note": "The stations are in Virginia, which borders the Atlantic. Pangea began rifting around 200 million years ago, initiating the Atlantic’s opening.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 46123,
+    "raw_input": 268479,
+    "output": 1927
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "4bdfbf280160be1801ceddca9ebfa071fb8a05045f2465235a00a2221bfb28fb",
+  "qid": "Q024",
+  "arm": "DR_both",
+  "sha256": "04d1245c516e74d81e4643b6e0df096170052bab0375e3ca2f37300687ad2024"
+}

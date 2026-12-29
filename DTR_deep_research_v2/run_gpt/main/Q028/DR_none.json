@@ -1,0 +1,167 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Thief 2005 novel author\"}",
+      "usage": {
+        "prompt_tokens": 15240,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.24989108300008,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 247,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 4.9464919430855465,
+            "preview": "Kamilla and the Thief (\"Kamilla og Tyven\") is a Norwegian family movie from 1988 directed"
+          },
+          {
+            "doc_id": "D15",
+            "score": 4.59477669837522,
+            "preview": "The Book Thief is a 2013 World War II war drama film directed by Brian"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.8953600657707166,
+            "preview": "The book was published in the United Kingdom by Bloomsbury and in the United States"
+          },
+          {
+            "doc_id": "D13",
+            "score": 2.5303087997470435,
+            "preview": "The Book Thief Theatrical release poster Directed by Brian Percival Produced by Karen Rosenfelt Ken"
+          },
+          {
+            "doc_id": "D04",
+            "score": 2.072243678162491,
+            "preview": "Demon Thief is a book in Darren Shan's \"Demonata\" series. Though it is the second"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D10\"}",
+      "usage": {
+        "prompt_tokens": 15461,
+        "completion_tokens": 65,
+        "reasoning_tokens": 47
+      },
+      "seconds": 18.27339120800002,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 476,
+      "result": {
+        "doc_id": "D10",
+        "text": "The book was published in the United Kingdom by Bloomsbury and in the United States by Scholastic; in both countries the release date was 8 July 2000, the first time a book in the series was published in both countries at the same time. The novel won a Hugo Award, the only Harry Potter novel to do so, in 2001. The book was made into a film, which was released worldwide on 18 November 2005, and a video game by Electronic Arts."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"1952 Olympics first participated nation flag stars\"}",
+      "usage": {
+        "prompt_tokens": 15588,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.85662445800017,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 624,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D08",
+            "score": 6.8340818807061705,
+            "preview": "Each country's delegation is led by a sign with the name of their country and"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.5663265434188114,
+            "preview": "Thirty nations sent competitors, which was the highest number of participants at a Winter Games"
+          },
+          {
+            "doc_id": "D14",
+            "score": 3.496813526540714,
+            "preview": "New Zealand Use National flag and state ensign Proportion 1: 2 Adopted 24 March 1902"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.4789795560351395,
+            "preview": "Forty - three countries participated in the contest, equalling the record of the 2008 and 2011"
+          },
+          {
+            "doc_id": "D16",
+            "score": 3.4356996942557263,
+            "preview": "A record total of 1,820 athletes representing 20 member nations of the Asian Games"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D01\"}",
+      "usage": {
+        "prompt_tokens": 15815,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.57442412499995,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 863,
+      "result": {
+        "doc_id": "D01",
+        "text": "Thirty nations sent competitors, which was the highest number of participants at a Winter Games. New Zealand and Portugal took part in the Winter Olympic Games for the first time. Australia, Germany, and Japan returned after a 16-year absence. South Korea, Liechtenstein, and Turkey competed in 1948 but did not participate in the 1952 Games."
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D14\"}",
+      "usage": {
+        "prompt_tokens": 15910,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.062351499999977,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 987,
+      "result": {
+        "doc_id": "D14",
+        "text": "New Zealand Use National flag and state ensign Proportion 1: 2 Adopted 24 March 1902 In use since 1869 Design A Blue Ensign with the Southern Cross of four white - edged red five - pointed stars centered on the outer half of the flag."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"4\",\"reasoning_note\":\"New Zealand first participated in the Winter Olympics in 1952, and its flag features four stars.\"}",
+      "usage": {
+        "prompt_tokens": 15996,
+        "completion_tokens": 38,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.53766366700006,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1080,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "4",
+  "reasoning_note": "New Zealand first participated in the Winter Olympics in 1952, and its flag features four stars.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 3,
+    "rounds": 6,
+    "input": 43723,
+    "raw_input": 205990,
+    "output": 1779
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "30d330628f6bde33629ca6bb5cd8db49aaf58641a1feb04a031c986fd5e652c8",
+  "qid": "Q028",
+  "arm": "DR_none",
+  "sha256": "2ca7aeddafb7d3d095a5efa156ad567fb639df5fa7e03b618be25d009c02f4a4"
+}

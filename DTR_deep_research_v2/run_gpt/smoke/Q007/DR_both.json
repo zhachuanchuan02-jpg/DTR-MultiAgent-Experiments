@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The first Sunday in April\",\"reasoning_note\":\"Markus Zusak is Australian. Nearby New Zealand observes daylight saving time until the first Sunday in April.\"}",
+      "usage": {
+        "prompt_tokens": 15389,
+        "completion_tokens": 43,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.240965624999717,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 440,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "The first Sunday in April",
+  "reasoning_note": "Markus Zusak is Australian. Nearby New Zealand observes daylight saving time until the first Sunday in April.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47560,
+    "raw_input": 284611,
+    "output": 1957
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "e43a55e37c770d266c9aa4db4beca276c6d9a198a9090a9ba3a6e3b82a6c8971",
+  "qid": "Q007",
+  "arm": "DR_both",
+  "sha256": "947c78cbf8e7e2ec4878ddfee8bedc2bfc6a1d41574820ad91ffac85bad31c44"
+}

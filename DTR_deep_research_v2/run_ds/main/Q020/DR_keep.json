@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5am\",\"reasoning_note\":\"Storm of the Century is set on a Maine island; Stephen King wrote the story 'Herman Wouk Is Still Alive,' and Herman Wouk wrote The Hope. The alcohol-sales document states sales may begin at 5am each day.\"}",
+      "usage": {
+        "prompt_tokens": 1404,
+        "completion_tokens": 66,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.332641792000004,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1430,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "5am",
+  "reasoning_note": "Storm of the Century is set on a Maine island; Stephen King wrote the story 'Herman Wouk Is Still Alive,' and Herman Wouk wrote The Hope. The alcohol-sales document states sales may begin at 5am each day.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46570,
+    "raw_input": 298596,
+    "output": 1934
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "daee0b47711626133e7fdf4c50aacf2214d6ad6f0702c1c024264c1b6605bd6f",
+  "qid": "Q020",
+  "arm": "DR_keep",
+  "sha256": "960d68a74eebb4835b51a99496ceb470cdb3ff8513a4926823cd968611ce18b3"
+}

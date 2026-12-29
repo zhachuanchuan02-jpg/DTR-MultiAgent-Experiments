@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1952\",\"reasoning_note\":\"The governorship of Vatican City ended with Camillo Serafini’s death in 1952. No successor was appointed.\"}",
+      "usage": {
+        "prompt_tokens": 15403,
+        "completion_tokens": 44,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.157023250000066,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 443,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1952",
+  "reasoning_note": "The governorship of Vatican City ended with Camillo Serafini’s death in 1952. No successor was appointed.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47557,
+    "raw_input": 284597,
+    "output": 1956
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "3bb7d17e7a4d9f0b43e5d7d6d420309788de25f8ff5f7cc67ec3aa232207e1b9",
+  "qid": "Q034",
+  "arm": "DR_both",
+  "sha256": "d319652d15e85061210ff6540f7fcc683ec28d294fedd4044c3dcdc519e52667"
+}

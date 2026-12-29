@@ -1,0 +1,176 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Eritrea religion percentage estimated adherence\"}",
+      "usage": {
+        "prompt_tokens": 210,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.443790292000017,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 242,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 4.770740201509273,
+            "preview": "The prevalence of circumcision is the percentage of males in a given population who have"
+          },
+          {
+            "doc_id": "D13",
+            "score": 4.420497166442304,
+            "preview": "During the Middle Ages, the Eritrea region was known as Medri Bahri (\"sea-land\"). The name"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.3758405999791457,
+            "preview": "Buddhism is a religion practiced by an estimated 488 million in the world, 495 million"
+          },
+          {
+            "doc_id": "D01",
+            "score": 3.2839183591739447,
+            "preview": "Estimates for the percentage of the population that are bisexual vary widely, at least in"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.723306524831297,
+            "preview": "According to recent estimates, 50% of the population adheres to Christianity, Islam 48%, while 2"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"country with second largest rainforest in the world\"}",
+      "usage": {
+        "prompt_tokens": 448,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.348085291000075,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 484,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 6.817337689355754,
+            "preview": "Wet tropical forests are the most species-rich biome, and tropical forests in the Americas are"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.2525887242944904,
+            "preview": "Islam is the most widely practised religion in Southeast Asia, numbering approximately 240 million adherents"
+          },
+          {
+            "doc_id": "D14",
+            "score": 3.1167894121809767,
+            "preview": "The climate in Southeast Asia is mainly tropical–hot and humid all year round with"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.8859572572745096,
+            "preview": "In 2011, 33% of Germans were not members of officially recognised religious associations with special"
+          },
+          {
+            "doc_id": "D03",
+            "score": 2.7311280974380567,
+            "preview": "As of the early 21st century, Christianity has approximately 2.4 billion adherents. The faith"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"second largest rainforest country Brazil Congo Indonesia\"}",
+      "usage": {
+        "prompt_tokens": 683,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0435487500000136,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 736,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D04",
+            "score": 6.7406965956287985,
+            "preview": "Islam is the most widely practised religion in Southeast Asia, numbering approximately 240 million adherents"
+          },
+          {
+            "doc_id": "D16",
+            "score": 5.53756078283392,
+            "preview": "Wet tropical forests are the most species-rich biome, and tropical forests in the Americas are"
+          },
+          {
+            "doc_id": "D14",
+            "score": 3.1167894121809767,
+            "preview": "The climate in Southeast Asia is mainly tropical–hot and humid all year round with"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.8859572572745096,
+            "preview": "In 2011, 33% of Germans were not members of officially recognised religious associations with special"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.0031917752032946,
+            "preview": "The prevalence of circumcision is the percentage of males in a given population who have"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D05\"}",
+      "usage": {
+        "prompt_tokens": 911,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.886713249999957,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 988,
+      "result": {
+        "doc_id": "D05",
+        "text": "According to recent estimates, 50% of the population adheres to Christianity, Islam 48%, while 2% of the population follows other religions including traditional African religion and animism. According to a study made by Pew Research Center, 63% adheres to Christianity and 36% adheres to Islam. Since May 2002, the government of Eritrea has officially recognized the Eritrean Orthodox Tewahedo Church (Oriental Orthodox), Sunni Islam, the Eritrean Catholic Church (a Metropolitanate sui juris) and the Evangelical Lutheran church. All other faiths and denominations are required to undergo a registration process. Among other things, the government's registration system requires religious groups to submit personal information on their membership to be allowed to worship."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"48%\",\"reasoning_note\":\"The region with the 2nd largest rainforest is the Congo Basin (Central Africa), where Christianity is widely practiced; in Eritrea, Islam is estimated at 48%.\"}",
+      "usage": {
+        "prompt_tokens": 1099,
+        "completion_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4343555839999453,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1236,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "48%",
+  "reasoning_note": "The region with the 2nd largest rainforest is the Congo Basin (Central Africa), where Christianity is widely practiced; in Eritrea, Islam is estimated at 48%.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 5,
+    "rounds": 7,
+    "input": 44314,
+    "raw_input": 296649,
+    "output": 1885
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "cf0a9f2fd59a6902baa6c8aca93abe50a50839e79c231ebb771271ebfab97f07",
+  "qid": "Q031",
+  "arm": "DR_none",
+  "sha256": "7399a03702d67ce56ab9f961bf484760ef204a1691efe82624f2a621c1e3f97f"
+}

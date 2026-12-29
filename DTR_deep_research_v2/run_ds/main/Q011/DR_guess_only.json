@@ -1,0 +1,119 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"expelled French Jews relocated country\"}",
+      "usage": {
+        "prompt_tokens": 277,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2959862080000022,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 343,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D03",
+            "score": 4.563896887206462,
+            "preview": "By the Middle Ages, large numbers of Jews lived in the Holy Roman Empire and"
+          },
+          {
+            "doc_id": "D15",
+            "score": 4.099396586620731,
+            "preview": "France's blended Jewish community is typical of the cultural recombination that is going on among"
+          },
+          {
+            "doc_id": "D05",
+            "score": 3.4491494774787634,
+            "preview": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.4363802023621193,
+            "preview": "Historical records show evidence of Jewish communities north of the Alps and Pyrenees as early"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.89351782596594,
+            "preview": "Since the existence of the earliest Jewish diaspora, many Jews have aspired to return to"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Kaliningrad Oblast between Lithuania Poland Russia exclave\"}",
+      "usage": {
+        "prompt_tokens": 499,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0450876250000007,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 582,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D18",
+            "score": 14.53580946166256,
+            "preview": "Kaliningrad (Russian: Калининград, IPA: (kəljɪnjɪnˈɡrat); former German name: Königsberg; Yiddish: קעניגסבערג, Kenigsberg"
+          },
+          {
+            "doc_id": "D16",
+            "score": 4.766122004998308,
+            "preview": "Country # France 702 Belgium 471 Italy 268 Netherlands 171 Spain 127 Germany 87 Luxembourg 70"
+          },
+          {
+            "doc_id": "D12",
+            "score": 3.9144564339255004,
+            "preview": "A 2006 study found Ashkenazi Jews to be a clear, homogeneous genetic subgroup. Strikingly, regardless"
+          },
+          {
+            "doc_id": "D14",
+            "score": 3.2114867729471483,
+            "preview": "After the end of World War I, Renault FTs were exported to many countries (Belgium"
+          },
+          {
+            "doc_id": "D04",
+            "score": 2.0319949478939847,
+            "preview": "Kaunas County () is one of ten counties of Lithuania. It is in the centre of"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Russia\",\"reasoning_note\":\"Expelled French Jews relocated largely to Poland; Marie Antoinette's mother was Austrian. The country between Lithuania and Poland is Russia (Kaliningrad Oblast).\"}",
+      "usage": {
+        "prompt_tokens": 773,
+        "completion_tokens": 48,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1902600829999983,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 834,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Russia",
+  "reasoning_note": "Expelled French Jews relocated largely to Poland; Marie Antoinette's mother was Austrian. The country between Lithuania and Poland is Russia (Kaliningrad Oblast).",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 6,
+    "rounds": 9,
+    "input": 46241,
+    "raw_input": 298451,
+    "output": 1918
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "5b0802f2434300c924aae6aa5b5eebf4dff83fe64bd1a0483ab517ad046dd048",
+  "qid": "Q011",
+  "arm": "DR_guess_only",
+  "sha256": "9bcd979ed4c669adec8f06f9e674b675fcebacf74e1225c85e25ae252b6015f5"
+}

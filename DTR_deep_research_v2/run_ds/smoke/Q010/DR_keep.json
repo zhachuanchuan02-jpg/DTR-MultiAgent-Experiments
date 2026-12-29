@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Montevideo\",\"reasoning_note\":\"KRSU is licensed to Appleton, Minnesota, which is in Swift County. Swift County borders Chippewa County, whose county seat is Montevideo.\"}",
+      "usage": {
+        "prompt_tokens": 1472,
+        "completion_tokens": 49,
+        "reasoning_tokens": 0
+      },
+      "seconds": 2.0680940830000054,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1482,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Montevideo",
+  "reasoning_note": "KRSU is licensed to Appleton, Minnesota, which is in Swift County. Swift County borders Chippewa County, whose county seat is Montevideo.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46518,
+    "raw_input": 298528,
+    "output": 1951
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "5ee6b1bcafb453798a4260a6c35be6eb57983439542df3bd836e47dc975f2855",
+  "qid": "Q010",
+  "arm": "DR_keep",
+  "sha256": "f65364f54c14e12a3058c1c15842e69250f144abe4437254958da9ea7f26a8e4"
+}

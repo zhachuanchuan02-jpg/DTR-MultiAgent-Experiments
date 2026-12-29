@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Toronto Coach Terminal, 610 Bay Street, Toronto.\",\"reasoning_note\":\"Danko Jones is from Toronto, where Greyhound Canada operated from the Toronto Coach Terminal.\"}",
+      "usage": {
+        "prompt_tokens": 16129,
+        "completion_tokens": 45,
+        "reasoning_tokens": 0
+      },
+      "seconds": 9.815726833999861,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1251,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Toronto Coach Terminal, 610 Bay Street, Toronto.",
+  "reasoning_note": "Danko Jones is from Toronto, where Greyhound Canada operated from the Toronto Coach Terminal.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46749,
+    "raw_input": 283871,
+    "output": 1955
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "23b39948d57b46987c994585338e831763d59880f356325d8a71480ff44d8656",
+  "qid": "Q032",
+  "arm": "DR_keep",
+  "sha256": "f8e35c60ab065d13c2da63cb8a77f6bb911c90a24998298430635cbce2dc51fe"
+}

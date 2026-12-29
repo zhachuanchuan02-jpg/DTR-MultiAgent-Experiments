@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"About 200 million years ago.\",\"reasoning_note\":\"Virginia borders the Atlantic Ocean, which began opening as Pangea split apart.\"}",
+      "usage": {
+        "prompt_tokens": 16122,
+        "completion_tokens": 39,
+        "reasoning_tokens": 0
+      },
+      "seconds": 19.869781582999963,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1356,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "About 200 million years ago.",
+  "reasoning_note": "Virginia borders the Atlantic Ocean, which began opening as Pangea split apart.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46644,
+    "raw_input": 283878,
+    "output": 1961
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "425c7e0c5aee4c1ccb6915a9cee0f3b1671e9a24b9fea2d21fe5fced4866bc17",
+  "qid": "Q024",
+  "arm": "DR_keep",
+  "sha256": "b40328b393ead86139f2986718f09a73222135c1338676a35439213f5c722872"
+}

@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Rialto Bridge\",\"reasoning_note\":\"Vivaldi composed Nulla in mundo pax sincera and was born in Venice; the Rialto Bridge is the famous bridge spanning the Grand Canal there.\"}",
+      "usage": {
+        "prompt_tokens": 560,
+        "completion_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3648813329999712,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 658,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Rialto Bridge",
+  "reasoning_note": "Vivaldi composed Nulla in mundo pax sincera and was born in Venice; the Rialto Bridge is the famous bridge spanning the Grand Canal there.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47342,
+    "raw_input": 299440,
+    "output": 1948
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "9e969aa2a4549eb9c838861c1c712de845f1d644f567a17a658de00f5169cf27",
+  "qid": "Q039",
+  "arm": "DR_both",
+  "sha256": "1e19fcf73de7c7d415aa274e5eb5eff65f79feb6f245a75bd1383e5400b945a9"
+}

@@ -1,0 +1,151 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Just Got Started Lovin' You\"}",
+      "usage": {
+        "prompt_tokens": 15264,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.314263333999861,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 296,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D11",
+            "score": 4.221683646231423,
+            "preview": "Sunset Man is the second studio album from American country music singer James Otto, released"
+          },
+          {
+            "doc_id": "D02",
+            "score": 4.131567659712401,
+            "preview": "\"Just Got Started Lovin' You\" is a song co-written and recorded by American country music"
+          },
+          {
+            "doc_id": "D20",
+            "score": 2.119130744160099,
+            "preview": "``I'm Lovin 'It ''Single by Justin Timberlake from the album Live From London B - side"
+          },
+          {
+            "doc_id": "D16",
+            "score": 1.781509428673209,
+            "preview": ", also known as , are a Japanese rock band from Onomichi (formerly Innoshima), Hiroshima Prefecture, Japan"
+          },
+          {
+            "doc_id": "D03",
+            "score": 1.2399867202670547,
+            "preview": "Happiness Is You is the 24th album by country singer Johnny Cash, released on Columbia"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D02\"}",
+      "usage": {
+        "prompt_tokens": 15489,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 14.546160332999989,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 536,
+      "result": {
+        "doc_id": "D02",
+        "text": "\"Just Got Started Lovin' You\" is a song co-written and recorded by American country music artist James Otto. It was released in July 2007 as the first single from his album \"Sunset Man\". On the Hot Country Songs chart dated for May 17, 2008, the song has also become Otto's first (and to date, his only) number-one hit. The song was also the number one song on Billboard's year-end 2008 Hot Country Songs chart."
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D11\"}",
+      "usage": {
+        "prompt_tokens": 15616,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 20.885247291999804,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 680,
+      "result": {
+        "doc_id": "D11",
+        "text": "Sunset Man is the second studio album from American country music singer James Otto, released April 8, 2008 on Warner Bros. Records. The lead-off single, \"Just Got Started Lovin' You\", reached Number One on the \"Billboard\" Hot Country Songs charts in May 2008. Following it were \"For You\" and \"These Are the Good Ole Days\", both of which peaked in the mid-30s. As of May 2010, the album has sold 389,000 according to Nielsen SoundScan."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Warner Bros. Records owner parent company\"}",
+      "usage": {
+        "prompt_tokens": 15761,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.922797208999782,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 833,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D15",
+            "score": 10.305331336545716,
+            "preview": "Warner Bros. Records Parent company Warner Music Group Founded March 19, 1958; 60 years ago"
+          },
+          {
+            "doc_id": "D12",
+            "score": 5.8916905865652645,
+            "preview": "Robert \"Bob\" Shad (born Abraham Shadrinsky; February 12, 1920 – March 13, 1985) was an American"
+          },
+          {
+            "doc_id": "D11",
+            "score": 4.579883941410459,
+            "preview": "Sunset Man is the second studio album from American country music singer James Otto, released"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.3916474179681364,
+            "preview": "Larry David Norman (April 8, 1947 – February 24, 2008) was an American musician, singer, songwriter"
+          },
+          {
+            "doc_id": "D16",
+            "score": 1.1907446555350234,
+            "preview": ", also known as , are a Japanese rock band from Onomichi (formerly Innoshima), Hiroshima Prefecture, Japan"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Warner Music Group\",\"reasoning_note\":\"James Otto’s album Sunset Man was released by Warner Bros. Records, whose parent company is Warner Music Group.\"}",
+      "usage": {
+        "prompt_tokens": 16010,
+        "completion_tokens": 43,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.293163542000002,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1085,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Warner Music Group",
+  "reasoning_note": "James Otto’s album Sunset Man was released by Warner Bros. Records, whose parent company is Warner Music Group.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 4,
+    "rounds": 7,
+    "input": 44570,
+    "raw_input": 221860,
+    "output": 1886
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "ebaa24d41328eaae0b94df53edeafdbb2e9a9d0dfea49c4d1ac13678a6fdc171",
+  "qid": "Q037",
+  "arm": "DR_guess_only",
+  "sha256": "dfe423ea615a26adb3e6d21a6945909e2947b1c23cf8a066d2d36f2430d888f9"
+}

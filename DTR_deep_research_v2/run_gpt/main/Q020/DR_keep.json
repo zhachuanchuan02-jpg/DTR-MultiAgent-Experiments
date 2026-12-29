@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"5 a.m. every day\",\"reasoning_note\":\"The collection identifies Maine as the setting and gives 5 a.m. as the daily start of alcohol sales.\"}",
+      "usage": {
+        "prompt_tokens": 15985,
+        "completion_tokens": 45,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.03064949999998,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1078,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "5 a.m. every day",
+  "reasoning_note": "The collection identifies Maine as the setting and gives 5 a.m. as the daily start of alcohol sales.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 46922,
+    "raw_input": 284015,
+    "output": 1955
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "573a97e70df3ff5e0b9371315b30c817648b7844f0ab4a3c69c29035d19b6c49",
+  "qid": "Q020",
+  "arm": "DR_keep",
+  "sha256": "bb9e4b976eccf767bba16d02800075591fc1547b49b4bcd92c76293643a081a3"
+}

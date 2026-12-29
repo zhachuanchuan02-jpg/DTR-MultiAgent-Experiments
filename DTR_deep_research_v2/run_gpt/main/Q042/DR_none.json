@@ -1,0 +1,151 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Michael Jackson documentary produced by\"}",
+      "usage": {
+        "prompt_tokens": 15214,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 13.785385583999869,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 227,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 10.820764599711815,
+            "preview": "Michael Jackson: The Life of an Icon is a documentary film about pop singer Michael"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.5368391985318977,
+            "preview": "``She's Out of My Life ''is a song written by American songwriter Tom Bahler and"
+          },
+          {
+            "doc_id": "D20",
+            "score": 2.0208565761254444,
+            "preview": "Bits of Life is a 1921 American film produced, written, and directed by Marshall Neilan"
+          },
+          {
+            "doc_id": "D01",
+            "score": 1.4766846706816281,
+            "preview": "Apur Panchali is a 2013 Bengali film directed by Kaushik Ganguly and produced by Shree"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "Sunbaker is a 1937 black-and-white photograph by Australian modernist photographer Max Dupain, depicting the head"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D06\"}",
+      "usage": {
+        "prompt_tokens": 15436,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 16.06940320800004,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 464,
+      "result": {
+        "doc_id": "D06",
+        "text": "Michael Jackson: The Life of an Icon is a documentary film about pop singer Michael Jackson produced by his friend, David Gest. The film features footage of the beginning of The Jackson 5, Jackson's solo career and the child molestation accusations made against him. It also has interviews with Jackson's mother, Katherine, and siblings, Tito and Rebbie Jackson, as well as other artists—who were inspired by him and had met him before his death—including Whitney Houston, Smokey Robinson and Dionne Warwick. The film was released on DVD and Blu-ray on November 2, 2011."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"David Gest married wife\"}",
+      "usage": {
+        "prompt_tokens": 15582,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.897787999999991,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 653,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D13",
+            "score": 6.92153883267536,
+            "preview": "Liza and David was a reality television series slated to air on VH1 in 2002"
+          },
+          {
+            "doc_id": "D06",
+            "score": 3.7860220570810412,
+            "preview": "Michael Jackson: The Life of an Icon is a documentary film about pop singer Michael"
+          },
+          {
+            "doc_id": "D07",
+            "score": 1.7820552081933385,
+            "preview": "Derek Kelly (born March 15, 1964) is an American actor best known for his role"
+          },
+          {
+            "doc_id": "D10",
+            "score": 1.5394955881925438,
+            "preview": "Born into the periphery of the British aristocracy and married to a politician and member"
+          },
+          {
+            "doc_id": "D09",
+            "score": 1.4888334544799142,
+            "preview": "Eliza (Buckminster) Lee (1792–1864) was an American author, the daughter of Joseph Buckminster. She"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D13\"}",
+      "usage": {
+        "prompt_tokens": 15806,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.411143625000022,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 881,
+      "result": {
+        "doc_id": "D13",
+        "text": "Liza and David was a reality television series slated to air on VH1 in 2002, featuring Liza Minnelli and her then-husband, David Gest."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Liza Minnelli\",\"reasoning_note\":\"David Gest produced the Michael Jackson documentary and was married to Liza Minnelli.\"}",
+      "usage": {
+        "prompt_tokens": 15867,
+        "completion_tokens": 37,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.309961042000168,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 946,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Liza Minnelli",
+  "reasoning_note": "David Gest produced the Michael Jackson documentary and was married to Liza Minnelli.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 4,
+    "rounds": 7,
+    "input": 44829,
+    "raw_input": 222095,
+    "output": 1898
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "a82a47e2d87bf94b6f8bb69272234d3e00fb8eb92e5a2ad8c98e44cb202e1a71",
+  "qid": "Q042",
+  "arm": "DR_none",
+  "sha256": "e859dd107570f4d8c70d40ededaa147b5b6cf9b8c44b401ea0d542b17174fb28"
+}

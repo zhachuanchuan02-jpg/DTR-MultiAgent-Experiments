@@ -1,0 +1,217 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"People's Socialist Republic of Albania member group political military functions effective control United States allies\"}",
+      "usage": {
+        "prompt_tokens": 214,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0753797079999003,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 251,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D05",
+            "score": 8.333000812764002,
+            "preview": "At the start of the war on 1 September 1939, the Allies consisted of France"
+          },
+          {
+            "doc_id": "D20",
+            "score": 7.931667009241577,
+            "preview": "The phrase \"51st state\" can be used in a positive sense, meaning that a region"
+          },
+          {
+            "doc_id": "D02",
+            "score": 6.31880743802798,
+            "preview": "Vangjush Dako is the current mayor of the city of Durrës, Albania. He was"
+          },
+          {
+            "doc_id": "D16",
+            "score": 5.615730375143903,
+            "preview": "Hero of Socialist Labour () was an honorary title in Albania and other Warsaw Pact countries"
+          },
+          {
+            "doc_id": "D03",
+            "score": 5.113221085297667,
+            "preview": "The Transcaucasian Socialist Federative Soviet Republic (Transcaucasian SFSR or TSFSR), also known as the Transcaucasian"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Warsaw Pact Albania member Soviet Union United States allies diplomatic relations established\"}",
+      "usage": {
+        "prompt_tokens": 466,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.167135084000165,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 510,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D05",
+            "score": 10.67802555318242,
+            "preview": "At the start of the war on 1 September 1939, the Allies consisted of France"
+          },
+          {
+            "doc_id": "D03",
+            "score": 6.890483508733197,
+            "preview": "The Transcaucasian Socialist Federative Soviet Republic (Transcaucasian SFSR or TSFSR), also known as the Transcaucasian"
+          },
+          {
+            "doc_id": "D16",
+            "score": 6.849616912146322,
+            "preview": "Hero of Socialist Labour () was an honorary title in Albania and other Warsaw Pact countries"
+          },
+          {
+            "doc_id": "D17",
+            "score": 6.366322031502447,
+            "preview": "The Warsaw Treaty's organization was two-fold: the Political Consultative Committee handled political matters, and the"
+          },
+          {
+            "doc_id": "D12",
+            "score": 4.389449729527797,
+            "preview": "Florjon Prokop Mima is a member of the Assembly of the Republic of Albania for"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D17\"}",
+      "usage": {
+        "prompt_tokens": 713,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2879757499999869,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 775,
+      "result": {
+        "doc_id": "D17",
+        "text": "The Warsaw Treaty's organization was two-fold: the Political Consultative Committee handled political matters, and the Combined Command of Pact Armed Forces controlled the assigned multi-national forces, with headquarters in Warsaw, Poland. Furthermore, the Supreme Commander of the Unified Armed Forces of the Warsaw Treaty Organization which commands and controls all the military forces of the member countries was also a First Deputy Minister of Defense of the USSR, and the Chief of Combined Staff of the Unified Armed Forces of the Warsaw Treaty Organization was also a First Deputy Chief of the General Staff of the Armed Forces of the USSR. Therefore, although ostensibly an international collective security alliance, the USSR dominated the Warsaw Treaty armed forces."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"United States diplomatic relations Soviet Union established 1933 recognition\"}",
+      "usage": {
+        "prompt_tokens": 878,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0480072079999445,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1023,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D03",
+            "score": 6.8904835087331975,
+            "preview": "The Transcaucasian Socialist Federative Soviet Republic (Transcaucasian SFSR or TSFSR), also known as the Transcaucasian"
+          },
+          {
+            "doc_id": "D05",
+            "score": 6.6504180593695965,
+            "preview": "At the start of the war on 1 September 1939, the Allies consisted of France"
+          },
+          {
+            "doc_id": "D20",
+            "score": 3.8496873120937174,
+            "preview": "The phrase \"51st state\" can be used in a positive sense, meaning that a region"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.1285706944246696,
+            "preview": "Pan-Slavism, a movement which came into prominence in the mid-19th century, emphasized the common heritage"
+          },
+          {
+            "doc_id": "D10",
+            "score": 2.116171373526138,
+            "preview": "On October 11, 1944, the Tuvan People's Republic joined the Russian SFSR as the Tuvan"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"United States Soviet Union established diplomatic relations 1933 Roosevelt Litvinov\"}",
+      "usage": {
+        "prompt_tokens": 1139,
+        "completion_tokens": 23,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.1397860419999688,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1279,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D03",
+            "score": 6.8904835087331975,
+            "preview": "The Transcaucasian Socialist Federative Soviet Republic (Transcaucasian SFSR or TSFSR), also known as the Transcaucasian"
+          },
+          {
+            "doc_id": "D05",
+            "score": 6.6504180593695965,
+            "preview": "At the start of the war on 1 September 1939, the Allies consisted of France"
+          },
+          {
+            "doc_id": "D20",
+            "score": 3.8496873120937174,
+            "preview": "The phrase \"51st state\" can be used in a positive sense, meaning that a region"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.1285706944246696,
+            "preview": "Pan-Slavism, a movement which came into prominence in the mid-19th century, emphasized the common heritage"
+          },
+          {
+            "doc_id": "D10",
+            "score": 2.116171373526138,
+            "preview": "On October 11, 1944, the Tuvan People's Republic joined the Russian SFSR as the Tuvan"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1933\",\"reasoning_note\":\"Albania was in the Warsaw Pact, whose military functions were effectively controlled by the USSR; the U.S. established diplomatic relations with the Soviet Union in 1933.\"}",
+      "usage": {
+        "prompt_tokens": 1403,
+        "completion_tokens": 52,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.175557124999841,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1537,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1933",
+  "reasoning_note": "Albania was in the Warsaw Pact, whose military functions were effectively controlled by the USSR; the U.S. established diplomatic relations with the Soviet Union in 1933.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 2,
+    "read": 5,
+    "rounds": 6,
+    "input": 42625,
+    "raw_input": 295187,
+    "output": 1843
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "6c9130603803a390a853e4d9dc52866ab4c2588454d0850a123f689db822dd0a",
+  "qid": "Q059",
+  "arm": "DR_none",
+  "sha256": "cc96d90d3d2006717ccbcb86c25efe07bcb43607a26230773c0b2dd0505ec789"
+}

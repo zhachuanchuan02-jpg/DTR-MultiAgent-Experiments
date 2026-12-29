@@ -1,0 +1,233 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"expelled French Jews relocated country\"}",
+      "usage": {
+        "prompt_tokens": 248,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3061805419999999,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 294,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D03",
+            "score": 4.563896887206462,
+            "preview": "By the Middle Ages, large numbers of Jews lived in the Holy Roman Empire and"
+          },
+          {
+            "doc_id": "D15",
+            "score": 4.099396586620731,
+            "preview": "France's blended Jewish community is typical of the cultural recombination that is going on among"
+          },
+          {
+            "doc_id": "D05",
+            "score": 3.4491494774787634,
+            "preview": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.4363802023621193,
+            "preview": "Historical records show evidence of Jewish communities north of the Alps and Pyrenees as early"
+          },
+          {
+            "doc_id": "D07",
+            "score": 2.89351782596594,
+            "preview": "Since the existence of the earliest Jewish diaspora, many Jews have aspired to return to"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Marie Antoinette mother citizenship Austria\"}",
+      "usage": {
+        "prompt_tokens": 470,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.5313937919999998,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 532,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D01",
+            "score": 7.083376636643271,
+            "preview": "Anne-Antoinette Diderot (born Anne-Antoinette Champion 22 February 1710 – 10 April 1796) was the wife of"
+          },
+          {
+            "doc_id": "D06",
+            "score": 6.70236721950537,
+            "preview": "He was born in Liège, Belgium, to Antoine, comte de Mercy-Argenteau, and entered the"
+          },
+          {
+            "doc_id": "D20",
+            "score": 4.467398529639983,
+            "preview": "The most famous passage in Burke's Reflections was his description of the events of 5"
+          },
+          {
+            "doc_id": "D09",
+            "score": 4.272477460577486,
+            "preview": "The Rohingya people have consistently faced human rights abuses by the Burmese regime that has"
+          },
+          {
+            "doc_id": "D02",
+            "score": 3.817565863830656,
+            "preview": "Marie-Jeanne Rose Bertin (2 July 1747, Abbeville, Picardy, France – 22 September 1813, Épinay-sur-Seine) was a"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"expelled Jews France 1306 settled Lithuania\"}",
+      "usage": {
+        "prompt_tokens": 737,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0681446669999999,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 781,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D05",
+            "score": 8.224531106939082,
+            "preview": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some"
+          },
+          {
+            "doc_id": "D07",
+            "score": 5.378574004754713,
+            "preview": "Since the existence of the earliest Jewish diaspora, many Jews have aspired to return to"
+          },
+          {
+            "doc_id": "D15",
+            "score": 4.601973417870617,
+            "preview": "France's blended Jewish community is typical of the cultural recombination that is going on among"
+          },
+          {
+            "doc_id": "D03",
+            "score": 2.921845393702645,
+            "preview": "By the Middle Ages, large numbers of Jews lived in the Holy Roman Empire and"
+          },
+          {
+            "doc_id": "D13",
+            "score": 2.8414178968017594,
+            "preview": "In an ethnic sense, an Ashkenazi Jew is one whose ancestry can be traced to"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D05\"}",
+      "usage": {
+        "prompt_tokens": 963,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.169696583,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1016,
+      "result": {
+        "doc_id": "D05",
+        "text": "Jewish communities were expelled from England in 1290 and from France in 1306. Although some were allowed back into France, most were not, and many Jews emigrated eastwards, settling in Poland and Hungary. The Jews were expelled from Spain in 1492, and dispersed to Turkey, France, Italy, and Holland. The rise of banking in Italy during the 13th century continued throughout the 14th century, fuelled partly by the increasing warfare of the period and the needs of the papacy to move money between kingdoms. Many banking firms loaned money to royalty, at great risk, as some were bankrupted when kings defaulted on their loans.[AE]"
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"country between Lithuania and Poland\"}",
+      "usage": {
+        "prompt_tokens": 1134,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.8751732909999994,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1222,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 5.415093429011748,
+            "preview": "Country # France 702 Belgium 471 Italy 268 Netherlands 171 Spain 127 Germany 87 Luxembourg 70"
+          },
+          {
+            "doc_id": "D04",
+            "score": 4.368341028307867,
+            "preview": "Kaunas County () is one of ten counties of Lithuania. It is in the centre of"
+          },
+          {
+            "doc_id": "D18",
+            "score": 3.239785966129235,
+            "preview": "Kaliningrad (Russian: Калининград, IPA: (kəljɪnjɪnˈɡrat); former German name: Königsberg; Yiddish: קעניגסבערג, Kenigsberg"
+          },
+          {
+            "doc_id": "D14",
+            "score": 3.2114867729471483,
+            "preview": "After the end of World War I, Renault FTs were exported to many countries (Belgium"
+          },
+          {
+            "doc_id": "D19",
+            "score": 3.0662364975584566,
+            "preview": "Pierre Goldman was born near the end of World War II, the illegitimate son of"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D18\"}",
+      "usage": {
+        "prompt_tokens": 1394,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3521994580000003,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1462,
+      "result": {
+        "doc_id": "D18",
+        "text": "Kaliningrad (Russian: Калининград, IPA: (kəljɪnjɪnˈɡrat); former German name: Königsberg; Yiddish: קעניגסבערג, Kenigsberg; Russian: Кёнигсберг, tr. Kyonigsberg; Old Prussian: Twangste, Kunnegsgarbs, Knigsberg) is the administrative center of Kaliningrad Oblast, a Russian exclave between Poland and Lithuania on the Baltic Sea."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Russia\",\"reasoning_note\":\"The expelled French Jews largely settled in Poland, and Marie Antoinette's mother was Austrian, so the question asks for the country between Lithuania and Poland. The Kaliningrad Oblast is described as a Russian exclave situated between Poland and Lithuania, making Russia the answer.\"}",
+      "usage": {
+        "prompt_tokens": 1533,
+        "completion_tokens": 70,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4806381670000004,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1581,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Russia",
+  "reasoning_note": "The expelled French Jews largely settled in Poland, and Marie Antoinette's mother was Austrian, so the question asks for the country between Lithuania and Poland. The Kaliningrad Oblast is described as a Russian exclave situated between Poland and Lithuania, making Russia the answer.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 0,
+    "read": 2,
+    "rounds": 1,
+    "input": 41112,
+    "raw_input": 293521,
+    "output": 1839
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "c96fd4ab3770d3a4f034259500e6ec8ddc2c5429a0f2fe84949a6521cf8a4004",
+  "qid": "Q011",
+  "arm": "senior",
+  "sha256": "e49aa28e37be84d13b554702fe021f61667105a282e466ffc07c4c95e6de2ad2"
+}

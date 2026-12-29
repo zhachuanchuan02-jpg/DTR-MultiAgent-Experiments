@@ -1,0 +1,119 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River empties into Gulf of Mexico delta Louisiana\"}",
+      "usage": {
+        "prompt_tokens": 1336,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3444118330000094,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1540,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D13",
+            "score": 7.90851341202645,
+            "preview": "The Mississippi River is the chief river of the second - largest drainage system on the"
+          },
+          {
+            "doc_id": "D15",
+            "score": 5.375371653482666,
+            "preview": "The Mississippi River has the world's fourth - largest drainage basin (``watershed ''or`` catchment''). The basin"
+          },
+          {
+            "doc_id": "D09",
+            "score": 4.889019862801828,
+            "preview": "The Gulf of Mexico (Spanish: Golfo de México) is an ocean basin and a"
+          },
+          {
+            "doc_id": "D03",
+            "score": 4.13920149792566,
+            "preview": "The storm originated over the Bahamas on August 23, 2005, from the merger of a"
+          },
+          {
+            "doc_id": "D04",
+            "score": 4.135081265423471,
+            "preview": "The Imperial Valley extends southward for 50 miles (80 km) from the southern end of"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Mississippi River mouth delta Louisiana Gulf of Mexico\"}",
+      "usage": {
+        "prompt_tokens": 1572,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.133295750000002,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1780,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D13",
+            "score": 7.9085134120264495,
+            "preview": "The Mississippi River is the chief river of the second - largest drainage system on the"
+          },
+          {
+            "doc_id": "D09",
+            "score": 4.8890198628018275,
+            "preview": "The Gulf of Mexico (Spanish: Golfo de México) is an ocean basin and a"
+          },
+          {
+            "doc_id": "D03",
+            "score": 4.13920149792566,
+            "preview": "The storm originated over the Bahamas on August 23, 2005, from the merger of a"
+          },
+          {
+            "doc_id": "D04",
+            "score": 4.13508126542347,
+            "preview": "The Imperial Valley extends southward for 50 miles (80 km) from the southern end of"
+          },
+          {
+            "doc_id": "D15",
+            "score": 3.9860052772310706,
+            "preview": "The Mississippi River has the world's fourth - largest drainage basin (``watershed ''or`` catchment''). The basin"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"The Mississippi River Delta in Louisiana\",\"reasoning_note\":\"Ralph Rapson designed Southeast Library; Minneapolis lies on the Mississippi River, which empties into the Gulf of Mexico via its delta in Louisiana.\"}",
+      "usage": {
+        "prompt_tokens": 1810,
+        "completion_tokens": 50,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2224552079999853,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 2018,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "The Mississippi River Delta in Louisiana",
+  "reasoning_note": "Ralph Rapson designed Southeast Library; Minneapolis lies on the Mississippi River, which empties into the Gulf of Mexico via its delta in Louisiana.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 6,
+    "rounds": 9,
+    "input": 42662,
+    "raw_input": 295282,
+    "output": 1912
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "498baca876358f748d2b0d6e491a701937c4f85292eed6bd79421d6bce36f5cb",
+  "qid": "Q005",
+  "arm": "DR_keep",
+  "sha256": "13baf57ab64e7b4541560e8a2dd98a6c46ba103cc510abb491447ef2accd58c7"
+}

@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Abel Tasman\",\"reasoning_note\":\"Markus Zusak is Australian. Dutch explorer Abel Tasman discovered nearby New Zealand for the Dutch in 1642.\"}",
+      "usage": {
+        "prompt_tokens": 15445,
+        "completion_tokens": 45,
+        "reasoning_tokens": 0
+      },
+      "seconds": 17.78706299999999,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 539,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Abel Tasman",
+  "reasoning_note": "Markus Zusak is Australian. Dutch explorer Abel Tasman discovered nearby New Zealand for the Dutch in 1642.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47461,
+    "raw_input": 284555,
+    "output": 1955
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "cc0fc51f73fc069625a813207a364a43fa2e6caba65e41517384b86a85381fde",
+  "qid": "Q023",
+  "arm": "DR_evidence_only",
+  "sha256": "1b18e318c87fdb9f2ba83d0828f7c489d0f0c7bb2300d49050b67297ed4e0e1d"
+}

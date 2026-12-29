@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"1905\",\"reasoning_note\":\"Tucson is Arizona’s second-largest city. Its wettest year was 1905, with 24.17 inches of precipitation.\"}",
+      "usage": {
+        "prompt_tokens": 15732,
+        "completion_tokens": 47,
+        "reasoning_tokens": 0
+      },
+      "seconds": 19.418427791000028,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 764,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "1905",
+  "reasoning_note": "Tucson is Arizona’s second-largest city. Its wettest year was 1905, with 24.17 inches of precipitation.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47236,
+    "raw_input": 284268,
+    "output": 1953
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "fd536fd705bbf2226b09077d807a487543f535e9260aff8e362a267c23659192",
+  "qid": "Q017",
+  "arm": "DR_both",
+  "sha256": "fde04150f87064ef390aa72334c0f701afc7a3f46057c569ddf7fe84099cc04a"
+}

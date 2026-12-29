@@ -1,0 +1,160 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"The Book Thief author citizenship\"}",
+      "usage": {
+        "prompt_tokens": 344,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0844144999999799,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 407,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D08",
+            "score": 4.558115437189557,
+            "preview": "Demon Thief is a book in Darren Shan's \"Demonata\" series. Though it is the second"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.47091799348445,
+            "preview": "The Book Thief is a 2013 World War II war drama film directed by Brian"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.9252714966921345,
+            "preview": "The Book Thief Theatrical release poster Directed by Brian Percival Produced by Karen Rosenfelt Ken"
+          },
+          {
+            "doc_id": "D06",
+            "score": 2.469630129926263,
+            "preview": "The Messenger is a 2002 Novel by Markus Zusak, and winner of the 2003 Children's"
+          },
+          {
+            "doc_id": "D09",
+            "score": 2.058025108271886,
+            "preview": "Kamilla and the Thief (\"Kamilla og Tyven\") is a Norwegian family movie from 1988 directed"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Markus Zusak nationality citizenship\"}",
+      "usage": {
+        "prompt_tokens": 587,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.374512999999979,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 637,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 5.231414508695051,
+            "preview": "The Messenger is a 2002 Novel by Markus Zusak, and winner of the 2003 Children's"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.1324466245245715,
+            "preview": "The Book Thief is a 2013 World War II war drama film directed by Brian"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.50245735925706,
+            "preview": "The Book Thief Theatrical release poster Directed by Brian Percival Produced by Karen Rosenfelt Ken"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Zimbabwe participated for the first time at the Olympic Games under its current name in"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "The games of the first genre are mostly single - screen platform / action puzzle types, featuring"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Markus Zusak born Australia nationality\"}",
+      "usage": {
+        "prompt_tokens": 812,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2963477499999954,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 863,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D06",
+            "score": 8.338322108475005,
+            "preview": "The Messenger is a 2002 Novel by Markus Zusak, and winner of the 2003 Children's"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.1324466245245715,
+            "preview": "The Book Thief is a 2013 World War II war drama film directed by Brian"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.624206788963339,
+            "preview": "Born in Penstrowed near Newtown, Montgomeryshire, Lewis was educated at Levana School, Wimbledon, and Westfield"
+          },
+          {
+            "doc_id": "D18",
+            "score": 2.50245735925706,
+            "preview": "The Book Thief Theatrical release poster Directed by Brian Percival Produced by Karen Rosenfelt Ken"
+          },
+          {
+            "doc_id": "D03",
+            "score": 2.460383474970252,
+            "preview": "Thirty nations sent competitors, which was the highest number of participants at a Winter Games"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Michael Joseph Savage\",\"reasoning_note\":\"The Book Thief author Markus Zusak is Australian; the nearby country is New Zealand, whose WW2-era prime minister was Michael Joseph Savage.\"}",
+      "usage": {
+        "prompt_tokens": 1056,
+        "completion_tokens": 48,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.4769533749999937,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1104,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Michael Joseph Savage",
+  "reasoning_note": "The Book Thief author Markus Zusak is Australian; the nearby country is New Zealand, whose WW2-era prime minister was Michael Joseph Savage.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 3,
+    "read": 6,
+    "rounds": 8,
+    "input": 44989,
+    "raw_input": 297201,
+    "output": 1904
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "70d16b0568733dfb44a5b8c0208e63fd6b55e68b1c0797a8b5f4d141558495dc",
+  "qid": "Q025",
+  "arm": "DR_evidence_only",
+  "sha256": "7e3373e2d2670af81dfe6dc83c916ec0b76f843e34eb0d911c16367dd8ebe6af"
+}

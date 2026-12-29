@@ -1,0 +1,151 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"legislators elected six year terms prime minister term\"}",
+      "usage": {
+        "prompt_tokens": 200,
+        "completion_tokens": 19,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0219696669998939,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 230,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D05",
+            "score": 5.254296128931069,
+            "preview": "Office Term limits President Limited to being elected to a total of 2 four - year"
+          },
+          {
+            "doc_id": "D16",
+            "score": 4.109737345871268,
+            "preview": "Judiciary: The Constitutional Court, Supreme Court and lower federal courts, whose judges are appointed by"
+          },
+          {
+            "doc_id": "D13",
+            "score": 3.6835685563840244,
+            "preview": "Manmohan Singh (; born 26 September 1932) is an Indian economist and politician who served as"
+          },
+          {
+            "doc_id": "D18",
+            "score": 3.5453994026792612,
+            "preview": "First convened in 1973, the Senate's composition and powers are established by the Article 59"
+          },
+          {
+            "doc_id": "D19",
+            "score": 3.470468748770235,
+            "preview": "In the United States, the president of the United States is elected indirectly through the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D18\"}",
+      "usage": {
+        "prompt_tokens": 435,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2804087090000849,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 478,
+      "result": {
+        "doc_id": "D18",
+        "text": "First convened in 1973, the Senate's composition and powers are established by the Article 59 of the Constitution of Pakistan. Each province of Pakistan are represented by fourteen senators and eight senators from the tribal areas regardless of population, who serve staggered six-year terms. The Senate secretariat is located in the east wing of the Parliament Building; the National Assembly convenes in the west wing of the same building."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Pakistan prime minister head of government term\"}",
+      "usage": {
+        "prompt_tokens": 550,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.9427927910001017,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 631,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D17",
+            "score": 5.297992104245606,
+            "preview": "In the UK, where devolved government is in place, the leaders of the Scottish, Northern"
+          },
+          {
+            "doc_id": "D11",
+            "score": 4.075081090431906,
+            "preview": "Prime Minister of the Islamic Republic of Pakistan وزیر اعظم Standard of the Prime Minister of Pakistan"
+          },
+          {
+            "doc_id": "D06",
+            "score": 3.6742695580912645,
+            "preview": "The Chief Minister of Delhi is the chief executive of the National Capital Territory of"
+          },
+          {
+            "doc_id": "D09",
+            "score": 3.3520083067168116,
+            "preview": "Fiame Mata'afa Faumuina Mulinu’u II, one of the four highest-ranking paramount chiefs in the country"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.2632488221801346,
+            "preview": "The Mayor of the City of Jersey City is the head of the executive branch"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D11\"}",
+      "usage": {
+        "prompt_tokens": 782,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0466555420000532,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 873,
+      "result": {
+        "doc_id": "D11",
+        "text": "Prime Minister of the Islamic Republic of Pakistan وزیر اعظم Standard of the Prime Minister of Pakistan Incumbent Nasirul Mulk (caretaker) since 1 June 2018 Style His Excellency (diplomatic) Mr. Prime Minister (informal) Honourable Prime Minister (formal) Member of Cabinet Common Interests Council National Assembly Reports to President Residence Prime Minister House Seat Islamabad Appointer ECP: by a Convention that is held in the National Assembly, based on appointee's ability to command confidence among the majority of the members. Term length 5 years. Inaugural holder Liaquat Ali Khan (1947 -- 1951) Formation 14 August 1947; 70 years ago (1947 - 08 - 14) Website www.pmo.gov.pk/"
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Prime Minister\",\"reasoning_note\":\"Pakistan's Senate legislators serve six-year terms, and the head of government is titled Prime Minister.\"}",
+      "usage": {
+        "prompt_tokens": 980,
+        "completion_tokens": 36,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0302789170000324,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1096,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Prime Minister",
+  "reasoning_note": "Pakistan's Senate legislators serve six-year terms, and the head of government is titled Prime Minister.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 4,
+    "rounds": 7,
+    "input": 44692,
+    "raw_input": 297053,
+    "output": 1901
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "f90d40e33e7f3b9dc88da4df3381c5054b1e09b28e116c2ea89e4e869cc72fb9",
+  "qid": "Q047",
+  "arm": "DR_none",
+  "sha256": "7d0d21e1b41222c749821371a417e5746c387da6945283ae22dea26a6d4b4b4a"
+}

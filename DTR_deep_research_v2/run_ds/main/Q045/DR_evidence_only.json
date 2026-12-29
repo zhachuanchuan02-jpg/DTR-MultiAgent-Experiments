@@ -1,0 +1,135 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Al gran sole carico d'amore setting city location\"}",
+      "usage": {
+        "prompt_tokens": 529,
+        "completion_tokens": 20,
+        "reasoning_tokens": 0
+      },
+      "seconds": 0.9448077500001091,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 622,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D11",
+            "score": 8.415129333464808,
+            "preview": "Al gran sole carico d'amore (\"In the Bright Sunshine Heavy with Love\") is an opera"
+          },
+          {
+            "doc_id": "D15",
+            "score": 5.808796003631704,
+            "preview": "Louis van Waefelghem (13 January 1840 in Bruges – 19 June 1908 in Paris) was a"
+          },
+          {
+            "doc_id": "D08",
+            "score": 5.619205687656626,
+            "preview": "Mezzanotte d'amore (Italian for \"Midnight of love\") is a 1970 Italian musicarello film directed by"
+          },
+          {
+            "doc_id": "D03",
+            "score": 2.645232952581458,
+            "preview": "Trigger Happy! is the sole album led by American jazz double bassist Trigger Alpert which"
+          },
+          {
+            "doc_id": "D14",
+            "score": 2.6096822389444654,
+            "preview": "The Grans Brewery (Grans Bryggeri AS) is a brewery founded in 1899 in Sandefjord, Norway"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D11\"}",
+      "usage": {
+        "prompt_tokens": 794,
+        "completion_tokens": 14,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.038974000000053,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 861,
+      "result": {
+        "doc_id": "D11",
+        "text": "Al gran sole carico d'amore (\"In the Bright Sunshine Heavy with Love\") is an opera (designated as an 'azione scenica') with music by Luigi Nono, based mainly on plays by Bertolt Brecht, but also incorporating texts of Fidel Castro, Che Guevara, Karl Marx, and Vladimir Lenin. Nono himself and Yuri Lyubimov wrote the libretto. It premiered at the Teatro alla Scala on 4 April 1975, conducted by Claudio Abbado. Lyubimov directed the original production. The UK premiere was at the 32nd Edinburgh Festival in 1978. In addition to vocal soloists, chorus and orchestra, the work incorporates taped sounds. This work is a product of Nono's strong political activism through the mid-1970s."
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Luigi Nono Al gran sole carico d'amore setting Venice merchant\"}",
+      "usage": {
+        "prompt_tokens": 994,
+        "completion_tokens": 24,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.2984039169998596,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1084,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D11",
+            "score": 13.24424981241047,
+            "preview": "Al gran sole carico d'amore (\"In the Bright Sunshine Heavy with Love\") is an opera"
+          },
+          {
+            "doc_id": "D15",
+            "score": 5.808796003631704,
+            "preview": "Louis van Waefelghem (13 January 1840 in Bruges – 19 June 1908 in Paris) was a"
+          },
+          {
+            "doc_id": "D08",
+            "score": 5.619205687656626,
+            "preview": "Mezzanotte d'amore (Italian for \"Midnight of love\") is a 1970 Italian musicarello film directed by"
+          },
+          {
+            "doc_id": "D17",
+            "score": 5.539489455009519,
+            "preview": "He studied under Giacomo Favretto, Alessandro Milesi, and Luigi Nono at the Academy of Fine"
+          },
+          {
+            "doc_id": "D20",
+            "score": 4.151866661985947,
+            "preview": "The Merchant of Venice is a 16th - century play by William Shakespeare in which a"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Between 1596 and 1599\",\"reasoning_note\":\"The opera is by Luigi Nono, associated with Venice; The Merchant of Venice was written between 1596 and 1599.\"}",
+      "usage": {
+        "prompt_tokens": 1256,
+        "completion_tokens": 50,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.3228583329998855,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1325,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Between 1596 and 1599",
+  "reasoning_note": "The opera is by Luigi Nono, associated with Venice; The Merchant of Venice was written between 1596 and 1599.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 4,
+    "read": 5,
+    "rounds": 8,
+    "input": 44108,
+    "raw_input": 296427,
+    "output": 1892
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "30856b6cf480eda16c35c805610c3fdc335228e9bd7ff82efd160eef87c5cbd4",
+  "qid": "Q045",
+  "arm": "DR_evidence_only",
+  "sha256": "936016ad6d8902bc4d22cb83e3e34c7420a19c6e463ac55fd92f9dfaced0192b"
+}

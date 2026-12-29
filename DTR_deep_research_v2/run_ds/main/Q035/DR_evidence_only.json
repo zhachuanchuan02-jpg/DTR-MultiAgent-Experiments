@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Mount Hood\",\"reasoning_note\":\"Frozen Run is in Columbia County, Pennsylvania; Portland is in Pennsylvania, and Mount Hood is visible from Portland, Oregon.\"}",
+      "usage": {
+        "prompt_tokens": 526,
+        "completion_tokens": 42,
+        "reasoning_tokens": 0
+      },
+      "seconds": 1.0957848330000388,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 633,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Mount Hood",
+  "reasoning_note": "Frozen Run is in Columbia County, Pennsylvania; Portland is in Pennsylvania, and Mount Hood is visible from Portland, Oregon.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47367,
+    "raw_input": 299474,
+    "output": 1958
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "b9a078d1db0c19f55f81b39d5ba83411a497b8c17029a7f39a5f409e0a7e27e2",
+  "qid": "Q035",
+  "arm": "DR_evidence_only",
+  "sha256": "9fee67e287865bf9b01b1225c9fcbe9eafd8198eefd382b6d10493bdfa04d437"
+}

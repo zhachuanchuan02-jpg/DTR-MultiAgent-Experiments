@@ -1,0 +1,258 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sazerac Company headquarters\"}",
+      "usage": {
+        "prompt_tokens": 15492,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.128503582999656,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 601,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 4.852645114964271,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D10",
+            "score": 3.474212402582117,
+            "preview": "The Sazerac is a local New Orleans variation of a cognac or whiskey cocktail, named"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.1982400675383684,
+            "preview": "The Dunbar Hospital was the first hospital for the black community in Detroit, Michigan. It"
+          },
+          {
+            "doc_id": "D12",
+            "score": 2.5791769804580094,
+            "preview": "Organisations such as Wetherspoons, Punch Taverns and O'Neill's were formed in the UK in the"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Hardin Bigelow (1809 in Michigan Territory – November 27, 1850 in San Francisco, California) was the"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"first black mayor New Orleans\"}",
+      "usage": {
+        "prompt_tokens": 15716,
+        "completion_tokens": 17,
+        "reasoning_tokens": 0
+      },
+      "seconds": 11.654558499999894,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 836,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 7.454458432544646,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D10",
+            "score": 4.202832497564491,
+            "preview": "The Sazerac is a local New Orleans variation of a cognac or whiskey cocktail, named"
+          },
+          {
+            "doc_id": "D04",
+            "score": 3.1743150362771777,
+            "preview": "James Hannell (1 December 1813 – 31 December 1876) was an auctioneer, publican, and Australian politician"
+          },
+          {
+            "doc_id": "D05",
+            "score": 2.646656869795455,
+            "preview": "Hayrat is a town and district of Trabzon Province, located in the Black Sea region"
+          },
+          {
+            "doc_id": "D17",
+            "score": 2.596614508670897,
+            "preview": "The Dunbar Hospital was the first hospital for the black community in Detroit, Michigan. It"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"elected first black mayor African American mayor election\"}",
+      "usage": {
+        "prompt_tokens": 15935,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "seconds": 12.106991332999769,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1072,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D08",
+            "score": 7.766483305008025,
+            "preview": "E. Denise Simmons is the former mayor of Cambridge, Massachusetts, having served her first mayoral"
+          },
+          {
+            "doc_id": "D02",
+            "score": 5.650292103628793,
+            "preview": "Raeanne Presley is an American politician of the Republican Party, having served four terms as"
+          },
+          {
+            "doc_id": "D09",
+            "score": 5.543364963484022,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D13",
+            "score": 4.231422851307874,
+            "preview": "This was the first election to not feature either of the two previous holders of"
+          },
+          {
+            "doc_id": "D14",
+            "score": 4.0773699605185385,
+            "preview": "Néria Lúcio Buzatto (born January 13, 1980, in Monte Santo de Minas) is"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Orleans Morial 1977 Louisville Bardstown\"}",
+      "usage": {
+        "prompt_tokens": 16152,
+        "completion_tokens": 28,
+        "reasoning_tokens": 4
+      },
+      "seconds": 11.02213708399995,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1312,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D16",
+            "score": 3.8372956772363565,
+            "preview": "Kentucky Tavern is a brand of straight bourbon whiskey produced by the Sazerac Company at"
+          },
+          {
+            "doc_id": "D09",
+            "score": 2.8448904028806727,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D10",
+            "score": 2.5791769804580094,
+            "preview": "The Sazerac is a local New Orleans variation of a cognac or whiskey cocktail, named"
+          },
+          {
+            "doc_id": "D01",
+            "score": 0.0,
+            "preview": "Hardin Bigelow (1809 in Michigan Territory – November 27, 1850 in San Francisco, California) was the"
+          },
+          {
+            "doc_id": "D02",
+            "score": 0.0,
+            "preview": "Raeanne Presley is an American politician of the Republican Party, having served four terms as"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Sazerac headquartered Louisiana mayoral election New Orleans Ernest Morial\"}",
+      "usage": {
+        "prompt_tokens": 16366,
+        "completion_tokens": 25,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.483967790999941,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1546,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D10",
+            "score": 7.6770449001466075,
+            "preview": "The Sazerac is a local New Orleans variation of a cognac or whiskey cocktail, named"
+          },
+          {
+            "doc_id": "D20",
+            "score": 4.851111690137432,
+            "preview": "The 2017 Atlantic City mayoral election was held on November 7, 2017 to elect the"
+          },
+          {
+            "doc_id": "D09",
+            "score": 4.635819072451934,
+            "preview": "Though Brazilians of at least partial African heritage make up a large percentage of the"
+          },
+          {
+            "doc_id": "D06",
+            "score": 3.3251423013554775,
+            "preview": "St. Petersburg mayoral election, 2017 ← 2013 November 7, 2017 2021 → Nominee Rick Kriseman Rick Baker"
+          },
+          {
+            "doc_id": "D11",
+            "score": 3.159512913873746,
+            "preview": "The 2013 Dunedin mayoral election was held on Saturday, 12 October 2013 and was conducted"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"read_doc\",\"doc_id\":\"D09\"}",
+      "usage": {
+        "prompt_tokens": 16607,
+        "completion_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "seconds": 18.18874929200001,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 1794,
+      "result": {
+        "doc_id": "D09",
+        "text": "Though Brazilians of at least partial African heritage make up a large percentage of the population, few blacks have been elected as politicians. The city of Salvador, Bahia, for instance, is 80% people of color, but voters have not elected a mayor of color. Journalists like to say that US cities with black majorities, such as Detroit and New Orleans, have not elected white mayors since after the civil rights movement, when the Voting Rights Act of 1965 protected the franchise for minorities, and blacks in the South regained the power to vote for the first time since the turn of the 20th century. New Orleans elected its first black mayor in the 1970s. New Orleans elected a white mayor after the widescale disruption and damage of Hurricane Katrina in 2005."
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"In the 1970s.\",\"reasoning_note\":\"The collection states that New Orleans elected its first Black mayor in the 1970s, although it does not explicitly confirm Sazerac’s headquarters.\"}",
+      "usage": {
+        "prompt_tokens": 16795,
+        "completion_tokens": 53,
+        "reasoning_tokens": 0
+      },
+      "seconds": 15.200793167000029,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 2039,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "In the 1970s.",
+  "reasoning_note": "The collection states that New Orleans elected its first Black mayor in the 1970s, although it does not explicitly confirm Sazerac’s headquarters.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 1,
+    "read": 5,
+    "rounds": 5,
+    "input": 38800,
+    "raw_input": 186937,
+    "output": 1819
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "81b2ea86c81c67a6b7524c39894585cdf7ff589b447eb89efd0c0d836119f0a8",
+  "qid": "Q049",
+  "arm": "DR_both",
+  "sha256": "a7f3e814c2fbc4fac9db10dbff6516b996a1327495dea8b2a0108cb2fd61403a"
+}

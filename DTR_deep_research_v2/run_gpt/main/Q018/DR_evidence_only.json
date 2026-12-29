@@ -1,0 +1,37 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"2016 Summer Olympics\",\"reasoning_note\":\"Tito is buried in Belgrade. The film Belgrade uses Serbian, a co-official language of Kosovo, which made its Olympic debut in 2016.\"}",
+      "usage": {
+        "prompt_tokens": 15606,
+        "completion_tokens": 54,
+        "reasoning_tokens": 0
+      },
+      "seconds": 21.728709458000026,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 711,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "2016 Summer Olympics",
+  "reasoning_note": "Tito is buried in Belgrade. The film Belgrade uses Serbian, a co-official language of Kosovo, which made its Olympic debut in 2016.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 6,
+    "read": 6,
+    "rounds": 11,
+    "input": 47289,
+    "raw_input": 284394,
+    "output": 1946
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "878fbb4e9ff1c21ad2e8578d0b8b1742ccdb533bed8a7b59d939d67c6cc1550b",
+  "qid": "Q018",
+  "arm": "DR_evidence_only",
+  "sha256": "93226ca283873ec27349da20a7dc891c9577e47b156f5df05aa511d04360feb2"
+}

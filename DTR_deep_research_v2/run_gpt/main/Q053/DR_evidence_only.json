@@ -1,0 +1,78 @@
+{
+  "current": [
+    {
+      "text": "{\"action\":\"search\",\"query\":\"Juicy Lucy city Mississippi River\"}",
+      "usage": {
+        "prompt_tokens": 15301,
+        "completion_tokens": 18,
+        "reasoning_tokens": 0
+      },
+      "seconds": 9.294584834000034,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 339,
+      "result": {
+        "hits": [
+          {
+            "doc_id": "D09",
+            "score": 5.408390721953726,
+            "preview": "A Jucy Lucy (sic) or Juicy Lucy is a cheeseburger that has the cheese inside"
+          },
+          {
+            "doc_id": "D15",
+            "score": 4.840975168716233,
+            "preview": "Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence"
+          },
+          {
+            "doc_id": "D04",
+            "score": 4.4354529526995075,
+            "preview": "The river then follows a roughly southwest and then west - northwest course until Cincinnati, before"
+          },
+          {
+            "doc_id": "D17",
+            "score": 3.615952557523273,
+            "preview": "The River Ekulu is a long river and the largest body of water in the"
+          },
+          {
+            "doc_id": "D19",
+            "score": 3.0673647086692917,
+            "preview": "Despite Sue's warning, Henry invites Lucy to have breakfast with him. Eventually she does, but"
+          }
+        ]
+      }
+    },
+    {
+      "text": "{\"action\":\"submit\",\"answer\":\"Cairo, Illinois\",\"reasoning_note\":\"Minneapolis, home of the Juicy Lucy, lies on the Mississippi River, which meets the Ohio River at Cairo, Illinois.\"}",
+      "usage": {
+        "prompt_tokens": 15513,
+        "completion_tokens": 47,
+        "reasoning_tokens": 0
+      },
+      "seconds": 10.340650083000128,
+      "retries": 0,
+      "turn": "normal",
+      "input_estimate": 572,
+      "result": {
+        "submitted": true
+      }
+    }
+  ],
+  "answer": "Cairo, Illinois",
+  "reasoning_note": "Minneapolis, home of the Juicy Lucy, lies on the Mississippi River, which meets the Ohio River at Cairo, Illinois.",
+  "rewrites": 0,
+  "final_used": false,
+  "remaining": {
+    "search": 5,
+    "read": 6,
+    "rounds": 10,
+    "input": 47089,
+    "raw_input": 269186,
+    "output": 1935
+  },
+  "status": "submitted",
+  "complete": true,
+  "identity": "0a33ec172dc6cc1d1e8e2a3e4992648aa7b6798789ce87ebf3decf7667d8b327",
+  "qid": "Q053",
+  "arm": "DR_evidence_only",
+  "sha256": "ca231a15ed75164f31bf96b2bb0ceb671d5255bdab4bf6e7d9e0b1f1ba3290b3"
+}
