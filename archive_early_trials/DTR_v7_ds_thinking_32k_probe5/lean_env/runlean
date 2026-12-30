@@ -1,0 +1,11 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")"
+tc="/Users/chen/.elan/toolchains/leanprover--lean4---v4.33.1"
+ml="$PWD/mathlib"
+lp="$ml/.lake/build/lib/lean"
+test -r "$lp/Mathlib.olean" || { echo 'Mathlib.olean missing' >&2; exit 1; }
+for p in "$ml"/.lake/packages/*/.lake/build/lib/lean; do
+  if [[ -d "$p" ]]; then lp="$lp:$p"; fi
+done
+exec /usr/bin/env -i HOME="$PWD/home" TMPDIR="$PWD/tmp" PATH="$tc/bin:/usr/bin:/bin" LANG=en_US.UTF-8 LEAN_PATH="$lp" "$tc/bin/lean" -j2 "$@"

@@ -1,6 +1,6 @@
 # 早期探索、过渡跑与探测归档
 
-这里存放 13 个早期或过渡实验目录，主结论以仓库根目录下的 `01_lean4_math/`、`02_python_bugfix/` 和 `03_deep_research/` 为准。
+这里存放 14 个早期或过渡实验目录，主结论以仓库根目录下的 `01_lean4_math/`、`02_python_bugfix/` 和 `03_deep_research/` 为准。
 
 | 目录 | 阶段 | 说明 |
 | --- | --- | --- |
@@ -17,3 +17,4 @@
 | [`DTR_v7_fact_only_astra100/`](DTR_v7_fact_only_astra100) | v7 过渡 | Astra 16 题小池过渡跑 |
 | [`DTR_v8_high_probe10/`](DTR_v8_high_probe10) | v8 探测 | 10 题高档位探测脚本与结果 |
 | [`DTR_v9_interactive_lean10/`](DTR_v9_interactive_lean10) | v9 探测 | 10 题交互式 Mathlib 检索探测 |
+| [`DTR_v7_ds_thinking_32k_probe5/`](DTR_v7_ds_thinking_32k_probe5) | v7 探测 | DS 开思考 32k 预算 5 题探测（已脱敏归档） |
